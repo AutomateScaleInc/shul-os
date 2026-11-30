@@ -31,6 +31,7 @@ import shul_updater
 import torah_db
 import torah_scribe
 import voice_engine
+import wifi_manager
 
 BASE_DIR = pathlib.Path(__file__).resolve().parent
 STATIC_DIR = BASE_DIR / "static"
@@ -804,6 +805,14 @@ class TorahHandler(http.server.BaseHTTPRequestHandler):
             self._send_json({"config": safe})
             return
 
+        if path == "/api/system/wifi":
+            if not wifi_manager.is_local_or_lan_request(self.client_address[0], self.headers):
+                self._send_json({"available": False, "local_only": True}, status=403)
+                return
+            rescan = qs.get("rescan", ["0"])[0] == "1"
+            self._send_json(wifi_manager.get_wifi_status(rescan=rescan))
+            return
+
         self.send_error(404, "Not Found")
 
     def do_POST(self):
@@ -1030,6 +1039,30 @@ class TorahHandler(http.server.BaseHTTPRequestHandler):
             body = self._read_json_body()
             force = bool(body.get("force", False))
             self._send_json(shul_updater.apply_update(force=force, restart_service=True))
+            return
+
+        if path == "/api/system/wifi/connect":
+            if not wifi_manager.is_local_or_lan_request(self.client_address[0], self.headers):
+                self._send_json({"ok": False, "error": "Wi-Fi management is only available locally on the Shul.OS station."}, status=403)
+                return
+            body = self._read_json_body()
+            res = wifi_manager.connect_wifi(body.get("ssid", ""), body.get("password", ""))
+            self._send_json(res, status=200 if res.get("ok") else 400)
+            return
+
+        if path == "/api/system/wifi/disconnect":
+            if not wifi_manager.is_local_or_lan_request(self.client_address[0], self.headers):
+                self._send_json({"ok": False, "error": "Local kiosk only."}, status=403)
+                return
+            self._send_json(wifi_manager.disconnect_wifi())
+            return
+
+        if path == "/api/system/wifi/forget":
+            if not wifi_manager.is_local_or_lan_request(self.client_address[0], self.headers):
+                self._send_json({"ok": False, "error": "Local kiosk only."}, status=403)
+                return
+            body = self._read_json_body()
+            self._send_json(wifi_manager.forget_wifi(body.get("ssid", "")))
             return
 
         if path == "/api/ask":

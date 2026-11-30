@@ -2517,6 +2517,7 @@
       <button class="tool-btn" onclick="adjustFont(0.1)" title="Larger text">A+</button>
       <button class="tool-btn" id="langBtn" onclick="cycleShulLang()" title="Switch Brussels Lobby Language: English / Français / עברית" style="font-weight:800;color:var(--accent);border-color:rgba(92,182,229,0.45);">EN</button>
       <button class="tool-btn" onclick="toggleTheme()" id="themeBtn">Parchment</button>
+      <button class="tool-btn" id="hdrWifiBtn" onclick="openWifiModal()" style="display:none;border-color:rgba(92,182,229,0.55);color:#9ee2ff;font-weight:700;" title="Connect this Shul.OS station to Wi-Fi">📶 Wi-Fi</button>
       <div class="status-pill" id="statusPill" title="Local Offline AI Status"><span class="dot"></span><span>3b</span></div>
     </div>
   </header>
@@ -3175,6 +3176,18 @@
           <p class="muted" style="font-size:0.85rem;margin-bottom:14px;">Works 100% offline using local Ollama. Optionally connect cloud AI, Shul.OS Studio camera streams, or external calendar &amp; syndication webhooks.</p>
           <div class="settings-stack">
 
+            <div class="settings-section" id="settingsWifiCard" style="border-color:rgba(92,182,229,0.45);background:rgba(12,24,48,0.65);">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+                <div>
+                  <div class="settings-section-title" style="margin-bottom:4px;">📶 Wi-Fi &amp; Internet Setup (1-Click Kiosk Connect)</div>
+                  <div class="muted" id="settingsWifiSummary" style="font-size:0.82rem;">Checking Wi-Fi &amp; Ethernet status…</div>
+                </div>
+                <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                  <button type="button" class="btn-primary" onclick="openWifiModal()">📶 Connect / Switch Wi-Fi</button>
+                </div>
+              </div>
+            </div>
+
             <div class="settings-section">
               <div class="settings-section-title">🏛️ Synagogue Identity, Rabbi Launch Kit &amp; Sacred Sky Location</div>
               <div class="settings-row-2">
@@ -3486,6 +3499,52 @@
     </div>
     <button class="tool-btn" id="tickerPauseBtn" onclick="toggleTickerPause()" title="Pause/Resume scrolling ticker">⏸</button>
   </footer>
+</div>
+
+<!-- LOCAL APPLIANCE 1-CLICK WI-FI & INTERNET SETUP MODAL -->
+<div class="coach-backdrop" id="wifiModal" onclick="if(event.target===this) closeWifiModal()">
+  <div class="coach-card" style="max-width:620px;max-height:88vh;display:flex;flex-direction:column;overflow:hidden;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:10px;flex-shrink:0;">
+      <div>
+        <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);">📶 SHUL.OS APPLIANCE NETWORK SETUP</div>
+        <h2 style="margin:3px 0 0;font-family:var(--serif);color:var(--gold);">Connect to Synagogue Wi-Fi</h2>
+      </div>
+      <div style="display:flex;gap:8px;">
+        <button class="tool-btn" type="button" onclick="refreshWifiModal(true)">🔄 Scan</button>
+        <button class="tool-btn" type="button" onclick="closeWifiModal()">✕ Close</button>
+      </div>
+    </div>
+
+    <div id="wifiCurrentBanner" style="padding:10px 13px;border-radius:10px;background:rgba(12,24,48,0.75);border:1px solid var(--border);font-size:0.84rem;margin-bottom:12px;flex-shrink:0;">
+      Checking current connection…
+    </div>
+
+    <div style="padding:12px;border-radius:12px;background:rgba(255,255,255,0.03);border:1px solid var(--border);margin-bottom:12px;flex-shrink:0;">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;">
+        <label class="settings-field">Wi-Fi Network Name (SSID)
+          <input class="form-input" id="wifiSsidInput" placeholder="Tap a network below or type SSID">
+        </label>
+        <label class="settings-field">Wi-Fi Password (leave blank if open)
+          <div style="display:flex;gap:6px;">
+            <input class="form-input" id="wifiPassInput" type="password" placeholder="Enter Wi-Fi password" onkeydown="if(event.key==='Enter') submitWifiConnect()">
+            <button class="tool-btn" type="button" onclick="toggleWifiPassVis()" title="Show/Hide Password" style="flex-shrink:0;">👁</button>
+          </div>
+        </label>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <button class="btn-primary" type="button" id="wifiConnectBtn" onclick="submitWifiConnect()">📶 Connect &amp; Save</button>
+        <button class="tool-btn" type="button" id="wifiDisconnectBtn" onclick="disconnectWifiNow()" style="display:none;">Disconnect Wi-Fi</button>
+        <span id="wifiActionMsg" class="muted" style="font-size:0.82rem;"></span>
+      </div>
+    </div>
+
+    <div style="font-size:0.74rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;flex-shrink:0;">
+      Nearby Wi-Fi Networks (Tap to Select)
+    </div>
+    <div id="wifiNetworksList" style="overflow-y:auto;flex:1 1 auto;display:flex;flex-direction:column;gap:6px;padding-right:4px;">
+      <div class="muted" style="font-size:0.84rem;">Scanning nearby Wi-Fi networks…</div>
+    </div>
+  </div>
 </div>
 
 <!-- SPACIOUS CLASSICAL COMMENTARY READER MODAL (TABBED RASHI · RAMBAN · IBN EZRA · SFORNO · MIDRASH) -->
@@ -8760,6 +8819,164 @@ async function loadCampaignHistory() {
     el.textContent = 'History unavailable.';
   }
 }
+
+// =============================================================================
+// 1-CLICK LOCAL APPLIANCE WI-FI MANAGER (ONLY ACTIVE ON LOCAL/LAN KIOSK)
+// =============================================================================
+function wifiSignalBars(sig) {
+  if (sig >= 75) return '▂▄▆█';
+  if (sig >= 50) return '▂▄▆░';
+  if (sig >= 25) return '▂▄░░';
+  return '▂░░░';
+}
+
+async function pollWifiHeaderStatus() {
+  const hdrBtn = document.getElementById('hdrWifiBtn');
+  const sumEl = document.getElementById('settingsWifiSummary');
+  try {
+    const r = await fetch('/api/system/wifi');
+    if (!r.ok) {
+      if (hdrBtn) hdrBtn.style.display = 'none';
+      const card = document.getElementById('settingsWifiCard');
+      if (card) card.style.display = 'none';
+      return;
+    }
+    const d = await r.json();
+    if (!d.available) {
+      if (hdrBtn) hdrBtn.style.display = 'none';
+      return;
+    }
+    if (hdrBtn) {
+      hdrBtn.style.display = 'inline-flex';
+      if (d.connected) {
+        const label = d.wifi_ssid ? `📶 ${d.wifi_ssid.slice(0, 14)}` : '🔌 Wired';
+        hdrBtn.textContent = label;
+        hdrBtn.style.borderColor = 'rgba(74,222,128,0.55)';
+        hdrBtn.style.color = '#86efac';
+      } else {
+        hdrBtn.textContent = '📶 Connect Wi-Fi';
+        hdrBtn.style.borderColor = 'rgba(245,158,11,0.85)';
+        hdrBtn.style.color = '#fcd34d';
+      }
+    }
+    if (sumEl) {
+      if (d.wifi_ssid) {
+        sumEl.innerHTML = `✅ Connected to Wi-Fi <strong>${esc(d.wifi_ssid)}</strong> (${esc(d.wifi_ip || 'IP assigned')})${d.ethernet_connected ? ' + Ethernet (' + esc(d.ethernet_ip) + ')' : ''}`;
+      } else if (d.ethernet_connected) {
+        sumEl.innerHTML = `✅ Connected via Ethernet (<strong>${esc(d.ethernet_ip)}</strong>) · Wi-Fi radio ready to join any synagogue network.`;
+      } else {
+        sumEl.innerHTML = `🟡 <strong>Offline (Local Sanctuary Mode Active)</strong> — Click "Connect / Switch Wi-Fi" to join the synagogue Wi-Fi.`;
+      }
+    }
+  } catch {}
+}
+
+function openWifiModal() {
+  const m = document.getElementById('wifiModal');
+  if (m) m.classList.add('open');
+  refreshWifiModal(true);
+}
+function closeWifiModal() {
+  const m = document.getElementById('wifiModal');
+  if (m) m.classList.remove('open');
+}
+function toggleWifiPassVis() {
+  const inp = document.getElementById('wifiPassInput');
+  if (inp) inp.type = inp.type === 'password' ? 'text' : 'password';
+}
+function selectWifiSsid(ssid, isOpen, isSaved) {
+  const sInp = document.getElementById('wifiSsidInput');
+  const pInp = document.getElementById('wifiPassInput');
+  if (sInp) sInp.value = ssid;
+  if (pInp) {
+    pInp.value = '';
+    pInp.placeholder = isOpen ? 'Open network (no password needed)' : (isSaved ? 'Saved — click Connect, or type new password' : 'Enter Wi-Fi password');
+    if (!isOpen && !isSaved) pInp.focus();
+  }
+}
+
+async function refreshWifiModal(rescan = false) {
+  const list = document.getElementById('wifiNetworksList');
+  const banner = document.getElementById('wifiCurrentBanner');
+  const discBtn = document.getElementById('wifiDisconnectBtn');
+  if (rescan && list) list.innerHTML = '<div class="muted" style="font-size:0.84rem;">🔄 Scanning nearby Wi-Fi networks…</div>';
+  try {
+    const r = await fetch('/api/system/wifi' + (rescan ? '?rescan=1' : ''));
+    const d = await r.json();
+    if (!d.available) {
+      if (banner) banner.textContent = d.error || 'Wi-Fi manager is only available locally on the Shul.OS appliance.';
+      if (list) list.innerHTML = '';
+      return;
+    }
+    if (banner) {
+      if (d.wifi_ssid) {
+        banner.innerHTML = `🟢 <strong>Connected to Wi-Fi: ${esc(d.wifi_ssid)}</strong> · IP: <code>${esc(d.wifi_ip || '—')}</code>${d.ethernet_connected ? ` · Wired: <code>${esc(d.ethernet_ip)}</code>` : ''}`;
+      } else if (d.ethernet_connected) {
+        banner.innerHTML = `🟢 <strong>Connected via Ethernet</strong> · IP: <code>${esc(d.ethernet_ip)}</code> · Pick any Wi-Fi below to pre-save or switch.`;
+      } else {
+        banner.innerHTML = `🟡 <strong>Currently Offline</strong> (Shul.OS is running 100% locally). Select a Wi-Fi network below and enter its password to connect.`;
+      }
+    }
+    if (discBtn) discBtn.style.display = d.wifi_ssid ? 'inline-flex' : 'none';
+    const nets = d.networks || [];
+    if (!nets.length) {
+      if (list) list.innerHTML = '<div class="muted" style="font-size:0.84rem;">No Wi-Fi networks found yet — click <strong>🔄 Scan</strong> to try again, or type the SSID above.</div>';
+    } else if (list) {
+      list.innerHTML = nets.map(n => `
+        <button type="button" onclick="selectWifiSsid('${esc(n.ssid)}', ${n.open ? 'true' : 'false'}, ${n.saved ? 'true' : 'false'})"
+          style="display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;padding:10px 13px;border-radius:10px;background:${n.in_use ? 'rgba(74,222,128,0.14)' : 'rgba(255,255,255,0.04)'};border:1px solid ${n.in_use ? 'rgba(74,222,128,0.55)' : 'var(--border)'};color:var(--ink);cursor:pointer;">
+          <div style="display:flex;align-items:center;gap:8px;min-width:0;">
+            <span style="font-family:monospace;color:var(--gold);">${wifiSignalBars(n.signal)}</span>
+            <strong style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(n.ssid)}</strong>
+            ${n.in_use ? '<span style="font-size:0.72rem;padding:2px 7px;border-radius:999px;background:rgba(74,222,128,0.2);color:#86efac;">Connected</span>' : (n.saved ? '<span style="font-size:0.72rem;padding:2px 7px;border-radius:999px;background:rgba(228,188,105,0.18);color:var(--gold);">Saved</span>' : '')}
+          </div>
+          <span class="muted" style="font-size:0.76rem;white-space:nowrap;">${n.open ? '🔓 Open' : '🔒 ' + esc(n.security)} · ${n.signal}%</span>
+        </button>
+      `).join('');
+    }
+    pollWifiHeaderStatus();
+  } catch (e) {
+    if (banner) banner.textContent = 'Wi-Fi scan error: ' + e.message;
+  }
+}
+
+async function submitWifiConnect() {
+  const ssid = (document.getElementById('wifiSsidInput')?.value || '').trim();
+  const password = (document.getElementById('wifiPassInput')?.value || '');
+  const msg = document.getElementById('wifiActionMsg');
+  const btn = document.getElementById('wifiConnectBtn');
+  if (!ssid) { if (msg) msg.textContent = 'Select a Wi-Fi network below or type its name first.'; return; }
+  if (btn) btn.disabled = true;
+  if (msg) msg.textContent = `⏳ Connecting to "${ssid}"…`;
+  try {
+    const r = await fetch('/api/system/wifi/connect', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ssid, password }),
+    });
+    const d = await r.json();
+    if (msg) msg.textContent = d.ok ? ('✅ ' + d.message) : ('❌ ' + (d.error || 'Connection failed.'));
+    if (d.ok) {
+      document.getElementById('wifiPassInput').value = '';
+      refreshWifiModal(false);
+    }
+  } catch (e) {
+    if (msg) msg.textContent = '❌ Connection error: ' + e.message;
+  } finally {
+    if (btn) btn.disabled = false;
+  }
+}
+
+async function disconnectWifiNow() {
+  const msg = document.getElementById('wifiActionMsg');
+  if (msg) msg.textContent = 'Disconnecting Wi-Fi…';
+  await fetch('/api/system/wifi/disconnect', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
+  if (msg) msg.textContent = 'Wi-Fi disconnected.';
+  refreshWifiModal(false);
+}
+
+pollWifiHeaderStatus();
+setInterval(pollWifiHeaderStatus, 25000);
 
 async function loadOsTelemetry() {
   const box = document.getElementById('osTelemetryBox');
