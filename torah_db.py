@@ -69,13 +69,16 @@ REF_RE = re.compile(
 )
 
 STOPWORDS = {
-    "the", "and", "for", "that", "this", "with", "from", "what", "when", "where", "who", "why", "how",
+    "the", "and", "for", "that", "this", "with", "from", "what", "whats", "when", "where", "who", "why", "how",
     "does", "did", "about", "into", "your", "their", "have", "has", "had", "was", "were", "are", "is",
     "tell", "story", "explain", "mean", "meaning", "say", "says", "teach", "torah", "bible", "old",
     "testament", "verse", "chapter", "book", "please", "can", "you", "me", "give", "show", "interpret",
     "interpretation", "commentary", "rashi", "ramban", "midrash", "sforno", "ibn", "ezra", "chaim",
-    "hachaim", "yakar", "chizkuni", "rashbam", "parasha", "parashat", "parshah", "today", "terms",
-    "apply", "applying", "aliyah", "reading", "weekly", "portion", "families", "warmly",
+    "hachaim", "yakar", "chizkuni", "rashbam", "parasha", "parashat", "parshah", "parsha", "today", "todays",
+    "terms", "apply", "applying", "aliyah", "reading", "weekly", "week", "weeks", "portion", "families",
+    "warmly", "time", "times", "current", "upcoming", "right", "source", "sources", "survey", "surveys",
+    "shul", "synagogue", "rabbi", "brussels", "find", "pull", "pulling", "list", "help", "much", "many",
+    "candle", "lighting", "shabbat", "shabbos", "havdalah", "schedule", "event", "events", "program", "programs",
 }
 
 COMMENTATOR_HINTS = [
@@ -161,14 +164,31 @@ def get_conn() -> sqlite3.Connection:
     return conn
 
 
-def _fts_query(raw: str) -> str:
+def _fts_tokens(raw: str) -> list[str]:
     tokens = re.findall(r"[\w\u0590-\u05FF']+", raw.lower())
-    clean = [t.strip("'") for t in tokens if len(t.strip("'")) >= 2 and t.strip("'") not in STOPWORDS]
-    if not clean:
-        clean = [t.strip("'") for t in tokens if len(t.strip("'")) >= 2]
+    clean = [t.strip("'") for t in tokens if len(t.strip("'")) >= 3 and t.strip("'") not in STOPWORDS]
+    # Deduplicate preserving order
+    seen = set()
+    out = []
+    for t in clean:
+        if t not in seen:
+            seen.add(t)
+            out.append(t)
+    return out
+
+
+def _fts_query(raw: str) -> str:
+    clean = _fts_tokens(raw)
     if not clean:
         return ""
     return " OR ".join(f'"{t}"' for t in clean[:8])
+
+
+def _fts_query_and(raw: str) -> str:
+    clean = _fts_tokens(raw)
+    if len(clean) < 2:
+        return ""
+    return " AND ".join(f'"{t}"' for t in clean[:5])
 
 
 def parse_refs(text: str):
@@ -295,6 +315,7 @@ def search_all(query: str, limit_verses: int = 8, limit_comm: int = 6, limit_doc
 
     exact_verses = lookup_verses(q, max_verses=10)
     fts_q = _fts_query(q)
+    fts_q_and = _fts_query_and(q)
     req_comms = _detect_requested_commentators(q)
     verses, comm_pool, docs, paras = [], [], [], []
     with get_conn() as conn:
@@ -335,6 +356,18 @@ def search_all(query: str, limit_verses: int = 8, limit_comm: int = 6, limit_doc
             name_hit = bool(p_name and re.search(rf"\b{re.escape(p_name)}\b", q_low))
             if name_hit or (p_slug and p_slug in q_tokens) or (p.get("he_name") and p["he_name"] in q):
                 paras.append(p)
+        # Auto-match THIS WEEK'S Parashah when user asks about "this week's parashah / today's reading / Shabbat"!
+        asks_current_parasha = any(
+            kw in q_low
+            for kw in ("this week", "parashah", "parasha", "parshah", "parsha", "today's reading", "todays reading", "aliyah", "weekly portion")
+        )
+        if not paras and asks_current_parasha:
+            try:
+                cur_p = get_weekly_parasha()
+                if cur_p:
+                    paras.append(cur_p)
+            except Exception:
+                pass
         if not paras:
             like_q = f"%{q}%"
             p_rows = conn.execute(
@@ -343,6 +376,26 @@ def search_all(query: str, limit_verses: int = 8, limit_comm: int = 6, limit_doc
             ).fetchall()
             paras = [dict(r) for r in p_rows]
         paras = paras[:3]
+
+        # If a specific Parashah matched and no exact verses were given, pull its opening verses & Rashi!
+        if paras and not exact_verses:
+            p_ref = paras[0].get("ref") or ""
+            p_m = re.match(r"^([A-Za-z ]+?)\s+(\d+):(\d+)", p_ref)
+            if p_m:
+                bk_name = BOOK_ALIASES.get(p_m.group(1).strip().lower(), p_m.group(1).strip())
+                ch_n, v_n = int(p_m.group(2)), int(p_m.group(3))
+                pv_rows = conn.execute(
+                    "SELECT ref, book_title, he_book_title, section, chapter, verse, en_text, he_text FROM verses WHERE book_title = ? AND chapter = ? AND verse >= ? ORDER BY verse LIMIT 4",
+                    (bk_name, ch_n, v_n),
+                ).fetchall()
+                exact_verses = [dict(r) for r in pv_rows]
+                if exact_verses:
+                    bk_slug = exact_verses[0]["book_title"].replace(" ", "_")
+                    pc_rows = conn.execute(
+                        "SELECT commentator, ref, target_ref, en_text, he_text FROM commentaries WHERE target_book = ? AND chapter = ? AND verse IN (?, ?) ORDER BY comment_idx LIMIT ?",
+                        (bk_slug, ch_n, v_n, v_n + 1, limit_comm * 2),
+                    ).fetchall()
+                    comm_pool.extend(dict(r) for r in pc_rows)
 
         # 3. Auto-boost matching Living Scribe (Mini-Orca) Parashah & Tanakh Book study sheets!
         seen_doc_slugs = set()
@@ -368,28 +421,47 @@ def search_all(query: str, limit_verses: int = 8, limit_comm: int = 6, limit_doc
                     break
 
         if fts_q:
-            try:
-                v_rows = conn.execute(
-                    """
-                    SELECT v.ref, v.book_title, v.he_book_title, v.section, v.chapter, v.verse, v.en_text, v.he_text
-                    FROM verses_fts f
-                    JOIN verses v ON v.id = f.rowid
-                    WHERE verses_fts MATCH ?
-                    ORDER BY bm25(verses_fts)
-                    LIMIT ?
-                    """,
-                    (fts_q, limit_verses),
-                ).fetchall()
-                verses = [dict(r) for r in v_rows]
-            except sqlite3.OperationalError:
-                pass
+            # Precision-first: try strict AND query before widening to OR so unrelated single-word matches don't pollute sources!
+            def _run_fts(sql_tpl: str, extra_params: tuple, lim: int):
+                rows = []
+                if fts_q_and:
+                    try:
+                        rows = conn.execute(sql_tpl, (fts_q_and, *extra_params, lim)).fetchall()
+                    except sqlite3.OperationalError:
+                        rows = []
+                if len(rows) < 2:
+                    try:
+                        or_rows = conn.execute(sql_tpl, (fts_q, *extra_params, lim)).fetchall()
+                        seen_ids = {tuple(r) for r in rows}
+                        for r in or_rows:
+                            if tuple(r) not in seen_ids:
+                                rows.append(r)
+                                seen_ids.add(tuple(r))
+                            if len(rows) >= lim:
+                                break
+                    except sqlite3.OperationalError:
+                        pass
+                return [dict(r) for r in rows[:lim]]
+
+            verses = _run_fts(
+                """
+                SELECT v.ref, v.book_title, v.he_book_title, v.section, v.chapter, v.verse, v.en_text, v.he_text
+                FROM verses_fts f
+                JOIN verses v ON v.id = f.rowid
+                WHERE verses_fts MATCH ?
+                ORDER BY bm25(verses_fts)
+                LIMIT ?
+                """,
+                (),
+                limit_verses,
+            )
 
             # Pull FTS commentaries (including explicit commentator boost if requested!)
-            try:
-                if req_comms:
-                    like_clauses = " OR ".join("lower(c.commentator) LIKE ?" for _ in req_comms)
-                    like_params = [f"%{rc.lower()}%" for rc in req_comms]
-                    c_pref = conn.execute(
+            if req_comms:
+                like_clauses = " OR ".join("lower(c.commentator) LIKE ?" for _ in req_comms)
+                like_params = tuple(f"%{rc.lower()}%" for rc in req_comms)
+                comm_pool.extend(
+                    _run_fts(
                         f"""
                         SELECT c.commentator, c.ref, c.target_ref, c.en_text, c.he_text
                         FROM commentaries_fts f
@@ -398,11 +470,13 @@ def search_all(query: str, limit_verses: int = 8, limit_comm: int = 6, limit_doc
                         ORDER BY bm25(commentaries_fts)
                         LIMIT ?
                         """,
-                        (fts_q, *like_params, limit_comm * 2),
-                    ).fetchall()
-                    comm_pool.extend(dict(r) for r in c_pref)
+                        like_params,
+                        limit_comm * 2,
+                    )
+                )
 
-                c_rows = conn.execute(
+            comm_pool.extend(
+                _run_fts(
                     """
                     SELECT c.commentator, c.ref, c.target_ref, c.en_text, c.he_text
                     FROM commentaries_fts f
@@ -411,31 +485,26 @@ def search_all(query: str, limit_verses: int = 8, limit_comm: int = 6, limit_doc
                     ORDER BY bm25(commentaries_fts)
                     LIMIT ?
                     """,
-                    (fts_q, limit_comm * 3),
-                ).fetchall()
-                comm_pool.extend(dict(r) for r in c_rows)
-            except sqlite3.OperationalError:
-                pass
+                    (),
+                    limit_comm * 3,
+                )
+            )
 
-            try:
-                d_rows = conn.execute(
-                    """
-                    SELECT d.slug, d.category, d.title, d.he_title, d.subtitle, d.refs, d.kid_story, d.adult_analysis, d.commentators_note, d.discussion_questions, d.body_md
-                    FROM documents_fts f
-                    JOIN documents d ON d.id = f.rowid
-                    WHERE documents_fts MATCH ?
-                    ORDER BY bm25(documents_fts)
-                    LIMIT ?
-                    """,
-                    (fts_q, limit_docs + 2),
-                ).fetchall()
-                for r in d_rows:
-                    d = dict(r)
-                    if d["slug"] not in seen_doc_slugs:
-                        docs.append(d)
-                        seen_doc_slugs.add(d["slug"])
-            except sqlite3.OperationalError:
-                pass
+            for d in _run_fts(
+                """
+                SELECT d.slug, d.category, d.title, d.he_title, d.subtitle, d.refs, d.kid_story, d.adult_analysis, d.commentators_note, d.discussion_questions, d.body_md
+                FROM documents_fts f
+                JOIN documents d ON d.id = f.rowid
+                WHERE documents_fts MATCH ?
+                ORDER BY bm25(documents_fts)
+                LIMIT ?
+                """,
+                (),
+                limit_docs + 2,
+            ):
+                if d["slug"] not in seen_doc_slugs:
+                    docs.append(d)
+                    seen_doc_slugs.add(d["slug"])
 
     comms = _diversify_commentaries(comm_pool, limit=limit_comm, preferred=req_comms)
     return {

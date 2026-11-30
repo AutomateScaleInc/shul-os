@@ -3235,13 +3235,17 @@
             <div class="settings-section" id="settingsWifiCard" style="border-color:rgba(92,182,229,0.45);background:rgba(12,24,48,0.65);">
               <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
                 <div>
-                  <div class="settings-section-title" style="margin-bottom:4px;">📶 Wi-Fi &amp; Internet Setup (1-Click Kiosk Connect)</div>
+                  <div class="settings-section-title" style="margin-bottom:4px;">📶 Wi-Fi, Terminal &amp; On-Location Station Control</div>
                   <div class="muted" id="settingsWifiSummary" style="font-size:0.82rem;">Checking Wi-Fi &amp; Ethernet status…</div>
+                  <div class="muted" style="font-size:0.75rem;margin-top:4px;">Shortcuts on this station: <code>Super+Shift+T</code> Floating Terminal · <code>Super+Shift+W</code> Wi-Fi (nmtui) · <code>Super+Shift+H</code> Revive Shul.OS</div>
                 </div>
                 <div style="display:flex;gap:8px;flex-wrap:wrap;">
                   <button type="button" class="btn-primary" onclick="openWifiModal()">📶 Connect / Switch Wi-Fi</button>
+                  <button type="button" class="btn-secondary" onclick="launchLocalTerminal()">💻 Open Terminal</button>
+                  <button type="button" class="btn-secondary" onclick="restartShulService()">🔄 Restart Shul.OS</button>
                 </div>
               </div>
+              <div id="stationCtrlMsg" class="muted" style="font-size:0.8rem;margin-top:6px;"></div>
             </div>
 
             <div class="settings-section">
@@ -3304,27 +3308,69 @@
             </div>
 
             <div class="settings-section">
-              <div class="settings-section-title">🧠 Local &amp; Hybrid AI · Voice · Living OS</div>
+              <div class="settings-section-title">🧠 AI Engine — Local Ollama, Own Inference Server &amp; OAuth / Cloud Providers</div>
               <div class="settings-row-2">
-                <label class="settings-field">Local Ollama Model
-                  <input class="form-input" id="cfgOllamaModel" value="qwen2.5:1.5b">
+                <label class="settings-field">Local Offline Ollama Model (Always Ready Fallback)
+                  <input class="form-input" id="cfgOllamaModel" value="qwen2.5:3b">
                 </label>
-                <label class="settings-field">Optional Cloud AI Provider
-                  <select id="cfgCloudProv">
-                    <option value="none">Offline Only (Local Ollama)</option>
-                    <option value="gemini">Google Gemini</option>
-                    <option value="anthropic">Anthropic Claude</option>
-                    <option value="openai">OpenAI</option>
+                <label class="settings-field">Primary AI Provider
+                  <select id="cfgCloudProv" onchange="toggleAiProviderFields()">
+                    <option value="none">Offline Only (Local On-Device Ollama)</option>
+                    <option value="openrouter">OpenRouter (OAuth 1-Click or API Key — Claude / GPT / Gemini / Qwen)</option>
+                    <option value="remote_ollama">Own Inference Server / Data Center (Remote Ollama)</option>
+                    <option value="custom_openai">Custom OpenAI-Compatible Server (vLLM / LiteLLM / Groq / Together)</option>
+                    <option value="gemini">Google Gemini (API Key)</option>
+                    <option value="anthropic">Anthropic Claude (API Key)</option>
+                    <option value="openai">OpenAI (API Key)</option>
                   </select>
                 </label>
               </div>
-              <div class="settings-row-2">
+              <div id="aiOpenRouterOAuthRow" style="display:none;background:rgba(228,188,105,0.09);border:1px solid rgba(228,188,105,0.38);border-radius:10px;padding:10px 12px;margin:6px 0 8px;">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+                  <div style="font-size:0.82rem;color:#f3e5c5;">
+                    <strong>🔐 1-Click OpenRouter OAuth Sign-In</strong> — authorize once with your OpenRouter account (Claude, Gemini, GPT, Qwen, DeepSeek) without manually pasting API keys.
+                  </div>
+                  <button type="button" class="btn-primary" style="padding:6px 13px;font-size:0.82rem;" onclick="startOpenRouterOAuth()">🔐 Sign in with OpenRouter</button>
+                </div>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;align-items:center;">
+                  <span class="muted" style="font-size:0.74rem;">Quick models:</span>
+                  <button type="button" class="tool-btn" style="font-size:0.74rem;padding:3px 8px;" onclick="pickCloudModel('google/gemini-2.5-flash')">Gemini 2.5 Flash</button>
+                  <button type="button" class="tool-btn" style="font-size:0.74rem;padding:3px 8px;" onclick="pickCloudModel('anthropic/claude-sonnet-4')">Claude Sonnet 4</button>
+                  <button type="button" class="tool-btn" style="font-size:0.74rem;padding:3px 8px;" onclick="pickCloudModel('openai/gpt-4o-mini')">GPT-4o Mini</button>
+                  <button type="button" class="tool-btn" style="font-size:0.74rem;padding:3px 8px;" onclick="pickCloudModel('qwen/qwen-2.5-72b-instruct')">Qwen 2.5 72B</button>
+                  <button type="button" class="tool-btn" style="font-size:0.74rem;padding:3px 8px;" onclick="pickCloudModel('deepseek/deepseek-chat')">DeepSeek V3</button>
+                </div>
+              </div>
+              <div id="aiRemoteOllamaRow" style="display:none;margin:6px 0 8px;">
+                <div class="settings-row-2">
+                  <label class="settings-field">Own Inference Server URL (Ollama over LAN / Tailscale)
+                    <input class="form-input" id="cfgRemoteOllamaUrl" placeholder="http://100.x.x.x:11434">
+                  </label>
+                  <label class="settings-field">Remote Ollama Model
+                    <div style="display:flex;gap:6px;">
+                      <input class="form-input" id="cfgRemoteOllamaModel" placeholder="e.g. qwen2.5:7b or qwen2.5:3b" style="flex:1;">
+                      <button type="button" class="btn-secondary" style="padding:6px 10px;font-size:0.8rem;" onclick="probeRemoteOllamaModels()">↻ Models</button>
+                    </div>
+                  </label>
+                </div>
+                <div id="remoteOllamaModelsList" class="muted" style="font-size:0.77rem;margin-top:4px;">Automatically falls back to local on-device Ollama if offline or unreachable.</div>
+              </div>
+              <div id="aiCustomBaseRow" style="display:none;margin:6px 0 8px;">
+                <label class="settings-field">Custom OpenAI-Compatible Base URL
+                  <input class="form-input" id="cfgCloudBaseUrl" placeholder="e.g. https://api.groq.com/openai/v1 or http://100.x.x.x:8000/v1">
+                </label>
+              </div>
+              <div class="settings-row-2" id="aiCloudCredsRow">
                 <label class="settings-field">Cloud Model (optional override)
                   <input class="form-input" id="cfgCloudModel" placeholder="Leave blank for default">
                 </label>
-                <label class="settings-field">Cloud API Key (0600 local only)
+                <label class="settings-field">API Key (0600 local only · auto-filled by OAuth)
                   <input class="form-input" type="password" id="cfgCloudKey" placeholder="Optional API key">
                 </label>
+              </div>
+              <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:6px 0 10px;">
+                <button type="button" class="btn-secondary" style="padding:6px 12px;font-size:0.82rem;" onclick="testAiConnectionUi()">🧪 Test Active AI Engine</button>
+                <span id="aiTestResult" class="muted" style="font-size:0.8rem;">Automatically falls back to Local Ollama whenever offline.</span>
               </div>
               <label class="settings-field">Local Neural Voice Profile (100% Offline Piper + Bass Mastering)
                 <select id="cfgVoiceProf">
@@ -8646,6 +8692,113 @@ async function triggerScribe(mission) {
   setTimeout(() => { loadScribeStatus(); loadHealth(); }, 20000);
 }
 
+function toggleAiProviderFields() {
+  const prov = (document.getElementById('cfgCloudProv')?.value || 'none').toLowerCase();
+  const orRow = document.getElementById('aiOpenRouterOAuthRow');
+  const remRow = document.getElementById('aiRemoteOllamaRow');
+  const baseRow = document.getElementById('aiCustomBaseRow');
+  const credRow = document.getElementById('aiCloudCredsRow');
+  if (orRow) orRow.style.display = prov === 'openrouter' ? 'block' : 'none';
+  if (remRow) remRow.style.display = prov === 'remote_ollama' ? 'block' : 'none';
+  if (baseRow) baseRow.style.display = prov === 'custom_openai' ? 'block' : 'none';
+  if (credRow) credRow.style.display = (prov === 'none' || prov === 'remote_ollama') ? 'none' : 'grid';
+}
+
+function pickCloudModel(modelId) {
+  const el = document.getElementById('cfgCloudModel');
+  if (el) el.value = modelId;
+}
+
+function startOpenRouterOAuth() {
+  window.location.href = '/api/auth/openrouter/start';
+}
+
+async function probeRemoteOllamaModels() {
+  const url = (document.getElementById('cfgRemoteOllamaUrl')?.value || '').trim();
+  const out = document.getElementById('remoteOllamaModelsList');
+  if (!url) {
+    if (out) out.textContent = 'Enter your server URL first (e.g. http://100.x.x.x:11434).';
+    return;
+  }
+  if (out) out.textContent = 'Probing inference server...';
+  try {
+    const r = await fetch('/api/system/ollama/models?url=' + encodeURIComponent(url));
+    const d = await r.json();
+    if (!d.ok) {
+      if (out) out.innerHTML = `<span style="color:#f87171;">⚠️ Unreachable: ${esc(d.error || 'Cannot connect')}</span>`;
+      return;
+    }
+    const models = d.models || [];
+    if (!models.length) {
+      if (out) out.textContent = 'Server reachable, but no Ollama models found.';
+      return;
+    }
+    if (out) {
+      out.innerHTML = '<span style="color:#4ade80;">✓ Online · Pick model:</span> ' + models.map(m =>
+        `<button type="button" class="tool-btn" style="font-size:0.73rem;padding:2px 7px;margin:2px;" onclick="document.getElementById('cfgRemoteOllamaModel').value='${esc(m)}'">${esc(m)}</button>`
+      ).join('');
+    }
+  } catch (e) {
+    if (out) out.innerHTML = `<span style="color:#f87171;">⚠️ ${esc(String(e))}</span>`;
+  }
+}
+
+async function testAiConnectionUi() {
+  const out = document.getElementById('aiTestResult');
+  if (out) out.textContent = 'Testing AI engine...';
+  try {
+    const payload = {
+      cloud_provider: document.getElementById('cfgCloudProv')?.value || 'none',
+      cloud_model: document.getElementById('cfgCloudModel')?.value.trim() || '',
+      cloud_api_key: document.getElementById('cfgCloudKey')?.value.trim() || '',
+      cloud_base_url: document.getElementById('cfgCloudBaseUrl')?.value.trim() || '',
+      remote_ollama_url: document.getElementById('cfgRemoteOllamaUrl')?.value.trim() || '',
+      remote_ollama_model: document.getElementById('cfgRemoteOllamaModel')?.value.trim() || '',
+      ollama_model: document.getElementById('cfgOllamaModel')?.value.trim() || 'qwen2.5:3b',
+    };
+    const r = await fetch('/api/ai/test', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    const d = await r.json();
+    if (d.ok) {
+      if (out) out.innerHTML = `<span style="color:#4ade80;font-weight:700;">✅ ${esc(d.backend)} (${d.latency_ms}ms):</span> ${esc(d.preview || 'OK')}`;
+    } else {
+      if (out) out.innerHTML = `<span style="color:#f87171;">⚠️ ${esc(d.error || 'Connection failed')}</span>`;
+    }
+  } catch (e) {
+    if (out) out.innerHTML = `<span style="color:#f87171;">⚠️ ${esc(String(e))}</span>`;
+  }
+}
+
+async function launchLocalTerminal() {
+  const msg = document.getElementById('stationCtrlMsg');
+  if (msg) msg.textContent = 'Opening floating terminal in Shul.OS workspace...';
+  try {
+    const r = await fetch('/api/system/terminal', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
+    const d = await r.json();
+    if (d.ok) {
+      if (msg) msg.innerHTML = `<span style="color:#4ade80;">✓ Terminal launched in <code>${esc(d.cwd || '')}</code> (also available anytime via <code>Super+Shift+T</code>).</span>`;
+    } else {
+      if (msg) msg.innerHTML = `<span style="color:#f87171;">⚠️ ${esc(d.error || 'Failed to launch terminal')}</span>`;
+    }
+  } catch (e) {
+    if (msg) msg.innerHTML = `<span style="color:#f87171;">⚠️ ${esc(String(e))}</span>`;
+  }
+}
+
+async function restartShulService() {
+  const msg = document.getElementById('stationCtrlMsg');
+  if (msg) msg.textContent = 'Restarting Shul.OS service... page will reload in 4 seconds.';
+  try {
+    await fetch('/api/system/service/restart', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
+    setTimeout(() => location.reload(), 4200);
+  } catch (e) {
+    if (msg) msg.innerHTML = `<span style="color:#f87171;">⚠️ ${esc(String(e))}</span>`;
+  }
+}
+
 async function loadSettings() {
   await loadHealth();
   loadScribeStatus();
@@ -8677,10 +8830,14 @@ async function loadSettings() {
   document.getElementById('cfgScribeEnabled').checked = c.scribe_enabled !== false;
   document.getElementById('cfgScribeOnline').checked = c.scribe_online_ingest !== false;
   if (document.getElementById('cfgDreamEnabled')) document.getElementById('cfgDreamEnabled').checked = c.dream_inference_enabled !== false;
-  document.getElementById('cfgOllamaModel').value = c.ollama_model || 'qwen2.5:1.5b';
+  document.getElementById('cfgOllamaModel').value = c.ollama_model || 'qwen2.5:3b';
   document.getElementById('cfgCloudProv').value = c.cloud_provider || 'none';
   document.getElementById('cfgCloudModel').value = c.cloud_model || '';
   document.getElementById('cfgCloudKey').value = c.cloud_api_key || '';
+  if (document.getElementById('cfgCloudBaseUrl')) document.getElementById('cfgCloudBaseUrl').value = c.cloud_base_url || '';
+  if (document.getElementById('cfgRemoteOllamaUrl')) document.getElementById('cfgRemoteOllamaUrl').value = c.remote_ollama_url || '';
+  if (document.getElementById('cfgRemoteOllamaModel')) document.getElementById('cfgRemoteOllamaModel').value = c.remote_ollama_model || '';
+  toggleAiProviderFields();
   document.getElementById('cfgVoiceProf').value = c.voice_profile || 'grand_narrator';
   document.getElementById('cfgAutoSpeak').checked = c.auto_speak !== false;
   currentVoiceProfile = c.voice_profile || 'grand_narrator';
@@ -8744,10 +8901,13 @@ async function saveSettings() {
     scribe_enabled: document.getElementById('cfgScribeEnabled').checked,
     scribe_online_ingest: document.getElementById('cfgScribeOnline').checked,
     dream_inference_enabled: document.getElementById('cfgDreamEnabled') ? document.getElementById('cfgDreamEnabled').checked : true,
-    ollama_model: document.getElementById('cfgOllamaModel').value.trim() || 'qwen2.5:1.5b',
+    ollama_model: document.getElementById('cfgOllamaModel').value.trim() || 'qwen2.5:3b',
     cloud_provider: document.getElementById('cfgCloudProv').value,
     cloud_model: document.getElementById('cfgCloudModel').value.trim(),
     cloud_api_key: document.getElementById('cfgCloudKey').value.trim(),
+    cloud_base_url: document.getElementById('cfgCloudBaseUrl') ? document.getElementById('cfgCloudBaseUrl').value.trim() : '',
+    remote_ollama_url: document.getElementById('cfgRemoteOllamaUrl') ? document.getElementById('cfgRemoteOllamaUrl').value.trim() : '',
+    remote_ollama_model: document.getElementById('cfgRemoteOllamaModel') ? document.getElementById('cfgRemoteOllamaModel').value.trim() : '',
     voice_profile: document.getElementById('cfgVoiceProf').value,
     auto_speak: document.getElementById('cfgAutoSpeak').checked,
     calendar_ics_url: document.getElementById('cfgIcsUrl').value.trim(),
@@ -10501,8 +10661,14 @@ setTimeout(syncAlwaysOnQr, 5000);
 setTimeout(syncAlwaysOnQr, 14000);
 try {
   const _usp = new URLSearchParams(location.search);
-  const _initView = _usp.get('view');
+  const _initView = _usp.get('view') || _usp.get('tab');
   if (_initView && document.getElementById('view-' + _initView)) switchView(_initView);
+  if (_usp.get('openrouter') === 'connected') {
+    setTimeout(() => {
+      const el = document.getElementById('aiTestResult');
+      if (el) el.innerHTML = '<span style="color:#4ade80;font-weight:700;">✅ OpenRouter OAuth Connected! Click "🧪 Test Active AI Engine" to verify.</span>';
+    }, 800);
+  }
   if (_usp.get('demo') === 'shabbat') {
     const _retSec = parseInt(_usp.get('return') || '0', 10);
     setTimeout(() => {

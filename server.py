@@ -4,15 +4,21 @@ Torah Sanctuary — Standalone Synagogue Kiosk & Study Web Server (Port 8080).
 Pure Python standard library + SQLite FTS5 + Hybrid Ollama/Cloud streaming SSE.
 """
 
+import base64
+import hashlib
 import http.server
 import io
 import json
 import os
 import pathlib
+import secrets
+import shutil
 import socketserver
 import subprocess
 import tarfile
 import tempfile
+import threading
+import time
 import urllib.parse
 import urllib.request
 
@@ -39,6 +45,48 @@ BASE_DIR = pathlib.Path(__file__).resolve().parent
 STATIC_DIR = BASE_DIR / "static"
 PORT = int(os.environ.get("TORAH_PORT", "8080"))
 HOST = os.environ.get("TORAH_HOST", "0.0.0.0")
+
+_OPENROUTER_PKCE: dict = {"verifier": "", "ts": 0.0}
+
+
+def _launch_local_terminal() -> dict:
+    """Launch a floating terminal directly in the Shul.OS directory on the local Wayland/X11 desktop."""
+    env = dict(os.environ)
+    uid = os.getuid()
+    rt_dir = env.get("XDG_RUNTIME_DIR") or f"/run/user/{uid}"
+    env["XDG_RUNTIME_DIR"] = rt_dir
+    if not env.get("WAYLAND_DISPLAY"):
+        rt_path = pathlib.Path(rt_dir)
+        if rt_path.exists():
+            socks = sorted(p.name for p in rt_path.glob("wayland-*") if not p.name.endswith(".lock"))
+            if socks:
+                env["WAYLAND_DISPLAY"] = socks[0]
+    if not env.get("HYPRLAND_INSTANCE_SIGNATURE"):
+        hypr_dir = pathlib.Path(rt_dir) / "hypr"
+        if hypr_dir.exists():
+            sigs = [p.name for p in hypr_dir.iterdir() if p.is_dir()]
+            if sigs:
+                env["HYPRLAND_INSTANCE_SIGNATURE"] = sigs[0]
+
+    dev_bin = pathlib.Path.home() / ".local" / "bin" / "shul-dev"
+    shell_cmd = str(dev_bin) if dev_bin.exists() else f"cd {BASE_DIR} && exec bash -l"
+
+    cmd = None
+    if shutil.which("hyprctl") and shutil.which("foot"):
+        cmd = ["hyprctl", "dispatch", "exec", f"[float;size 1180 740;center] foot -D {BASE_DIR} -e bash -lc '{shell_cmd}'"]
+    elif shutil.which("foot"):
+        cmd = ["foot", "-D", str(BASE_DIR), "-e", "bash", "-lc", shell_cmd]
+    elif shutil.which("alacritty"):
+        cmd = ["alacritty", "--working-directory", str(BASE_DIR)]
+    elif shutil.which("kitty"):
+        cmd = ["kitty", "--directory", str(BASE_DIR)]
+    if not cmd:
+        return {"ok": False, "error": "No supported terminal emulator (foot/alacritty/kitty) found on this host."}
+    try:
+        subprocess.Popen(cmd, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
+        return {"ok": True, "launched": cmd[0], "cwd": str(BASE_DIR)}
+    except Exception as e:
+        return {"ok": False, "error": str(e)}
 
 
 class ThreadedHTTPServer(socketserver.ThreadingMixIn, http.server.HTTPServer):
@@ -533,6 +581,12 @@ class TorahHandler(http.server.BaseHTTPRequestHandler):
 
         if path == "/api/health":
             cfg = ai_engine.load_config()
+            cprov = (cfg.get("cloud_provider") or "none").lower().strip()
+            c_ready = (
+                (cprov in ("openrouter", "openai", "anthropic", "gemini") and bool(cfg.get("cloud_api_key")))
+                or (cprov == "custom_openai" and bool(cfg.get("cloud_base_url")))
+                or (cprov == "remote_ollama" and bool(cfg.get("remote_ollama_url")))
+            )
             self._send_json({
                 "ok": True,
                 "synagogue_name": cfg.get("synagogue_name", "Torah Sanctuary"),
@@ -540,8 +594,10 @@ class TorahHandler(http.server.BaseHTTPRequestHandler):
                 "ollama": ai_engine.check_ollama_status(cfg),
                 "voice": voice_engine.voice_status(),
                 "voice_profile": cfg.get("voice_profile", "grand_narrator"),
-                "cloud_configured": bool(cfg.get("cloud_provider") not in ("", "none") and cfg.get("cloud_api_key")),
-                "cloud_provider": cfg.get("cloud_provider", "none"),
+                "cloud_configured": c_ready,
+                "cloud_provider": cprov,
+                "cloud_model": cfg.get("cloud_model") or cfg.get("remote_ollama_model") or "",
+                "local_station": wifi_manager.is_local_or_lan_request(self.client_address[0], self.headers),
             })
             return
 
@@ -822,6 +878,95 @@ class TorahHandler(http.server.BaseHTTPRequestHandler):
             self._send_json(wifi_manager.get_wifi_status(rescan=rescan))
             return
 
+        if path == "/api/system/ollama/models":
+            if not wifi_manager.is_local_or_lan_request(self.client_address[0], self.headers):
+                self._send_json({"ok": False, "error": "Local kiosk only."}, status=403)
+                return
+            target_url = (qs.get("url", [""])[0] or "").strip() or ai_engine.load_config().get("ollama_url", "http://127.0.0.1:11434")
+            self._send_json(ai_engine.list_ollama_models(target_url))
+            return
+
+        if path == "/api/auth/openrouter/start":
+            if not wifi_manager.is_local_or_lan_request(self.client_address[0], self.headers):
+                self._send_json({"ok": False, "error": "OAuth sign-in is only permitted locally on the Shul.OS station."}, status=403)
+                return
+            verifier = base64.urlsafe_b64encode(secrets.token_bytes(48)).decode("ascii").rstrip("=")
+            challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode("ascii")).digest()).decode("ascii").rstrip("=")
+            _OPENROUTER_PKCE["verifier"] = verifier
+            _OPENROUTER_PKCE["ts"] = time.time()
+            host_hdr = self.headers.get("Host") or f"127.0.0.1:{PORT}"
+            scheme = "https" if self.headers.get("X-Forwarded-Proto") == "https" else "http"
+            cb_url = f"{scheme}://{host_hdr}/api/auth/openrouter/callback"
+            auth_url = (
+                "https://openrouter.ai/auth?"
+                + urllib.parse.urlencode({
+                    "callback_url": cb_url,
+                    "code_challenge": challenge,
+                    "code_challenge_method": "S256",
+                })
+            )
+            self.send_response(302)
+            self.send_header("Location", auth_url)
+            self.end_headers()
+            return
+
+        if path == "/api/auth/openrouter/callback":
+            if not wifi_manager.is_local_or_lan_request(self.client_address[0], self.headers):
+                self._send_json({"ok": False, "error": "Local kiosk only."}, status=403)
+                return
+            code = (qs.get("code", [""])[0] or "").strip()
+            verifier = _OPENROUTER_PKCE.get("verifier", "")
+            if not code or not verifier:
+                self._send_html(
+                    "<html><body style='background:#081020;color:#f3d796;font-family:sans-serif;padding:40px;text-align:center;'>"
+                    "<h2>⚠️ OpenRouter OAuth Code Missing or Expired</h2>"
+                    "<p>Please close this tab or return to Shul.OS Settings and click Sign in with OpenRouter again.</p>"
+                    "<p><a href='/?tab=settings' style='color:#60a5fa;'>← Return to Shul.OS Settings</a></p></body></html>",
+                    status=400,
+                )
+                return
+            try:
+                req = urllib.request.Request(
+                    "https://openrouter.ai/api/v1/auth/keys",
+                    data=json.dumps({
+                        "code": code,
+                        "code_verifier": verifier,
+                        "code_challenge_method": "S256",
+                    }).encode("utf-8"),
+                    headers={"Content-Type": "application/json"},
+                )
+                with urllib.request.urlopen(req, timeout=20) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                api_key = (data.get("key") or "").strip()
+                if not api_key:
+                    raise RuntimeError("OpenRouter did not return an API key.")
+                cur_cfg = ai_engine.load_config()
+                updates = {
+                    "cloud_provider": "openrouter",
+                    "cloud_api_key": api_key,
+                }
+                if not (cur_cfg.get("cloud_model") or "").strip():
+                    updates["cloud_model"] = "google/gemini-2.5-flash"
+                ai_engine.save_config(updates)
+                _OPENROUTER_PKCE["verifier"] = ""
+                self._send_html(
+                    "<html><head><meta http-equiv='refresh' content='1.5;url=/?tab=settings&openrouter=connected'></head>"
+                    "<body style='background:#081020;color:#e8dfd0;font-family:sans-serif;padding:48px;text-align:center;'>"
+                    "<h1 style='color:#e4bc69;'>✅ Connected to OpenRouter!</h1>"
+                    "<p>Your Shul.OS station is now authorized with OpenRouter OAuth (saved locally with 0600 permissions).</p>"
+                    "<p>Returning to Shul.OS Settings...</p>"
+                    "<p><a href='/?tab=settings&openrouter=connected' style='color:#60a5fa;'>Continue to Shul.OS →</a></p>"
+                    "</body></html>"
+                )
+            except Exception as e:
+                self._send_html(
+                    f"<html><body style='background:#081020;color:#f87171;font-family:sans-serif;padding:40px;text-align:center;'>"
+                    f"<h2>⚠️ OpenRouter OAuth Exchange Failed</h2><p>{e}</p>"
+                    f"<p><a href='/?tab=settings' style='color:#60a5fa;'>← Return to Shul.OS Settings</a></p></body></html>",
+                    status=500,
+                )
+            return
+
         self.send_error(404, "Not Found")
 
     def do_POST(self):
@@ -1072,6 +1217,36 @@ class TorahHandler(http.server.BaseHTTPRequestHandler):
                 return
             body = self._read_json_body()
             self._send_json(wifi_manager.forget_wifi(body.get("ssid", "")))
+            return
+
+        if path == "/api/system/terminal":
+            if not wifi_manager.is_local_or_lan_request(self.client_address[0], self.headers):
+                self._send_json({"ok": False, "error": "Local kiosk only."}, status=403)
+                return
+            res = _launch_local_terminal()
+            self._send_json(res, status=200 if res.get("ok") else 500)
+            return
+
+        if path == "/api/system/service/restart":
+            if not wifi_manager.is_local_or_lan_request(self.client_address[0], self.headers):
+                self._send_json({"ok": False, "error": "Local kiosk only."}, status=403)
+                return
+            def _do_restart():
+                time.sleep(0.6)
+                try:
+                    subprocess.Popen(["systemctl", "--user", "restart", "torah-sanctuary.service"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                except Exception:
+                    pass
+            threading.Thread(target=_do_restart, daemon=True).start()
+            self._send_json({"ok": True, "message": "Restarting Shul.OS service..."})
+            return
+
+        if path == "/api/ai/test":
+            if not wifi_manager.is_local_or_lan_request(self.client_address[0], self.headers):
+                self._send_json({"ok": False, "error": "Local kiosk only."}, status=403)
+                return
+            body = self._read_json_body()
+            self._send_json(ai_engine.test_ai_connection(body if isinstance(body, dict) else None))
             return
 
         if path == "/api/ask":
