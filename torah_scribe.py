@@ -841,14 +841,23 @@ def mission_daily_website_sync() -> tuple[bool, str, int]:
 
     try:
         import chabad_sources
-        cs = chabad_sources.get_chabad_and_shul_sources(parasha.get("en_name", ""))
-        chabad_fact = (
-            f"Official Source Connection: {shul_name} ({cs['portals']['shul_home']}) is connected to Chabad.org "
-            f"(Brussels locationId={cs['chabad_location_id']}). Official Daily Chitas (Chumash w/ Rashi, Tehillim, Tanya, Hayom Yom, Rambam): "
-            f"{cs['portals']['chabad_dailystudy']} | Weekly Parshah: {cs['portals']['chabad_parshah']} | Brussels Zmanim: {cs['portals']['chabad_zmanim']}."
-        )
-        if upsert_shul_fact("chabad-theshul-authority", "source_authority", f"Official Chabad.org & {shul_name} Source Connection", chabad_fact, source="chabad_org_theshul"):
-            facts_updated += 1
+        cs = chabad_sources.get_chabad_and_shul_sources(parasha.get("en_name", ""), force_refresh=True)
+        daily_items = cs.get("live_daily_study") or []
+        zman_items = cs.get("live_zmanim") or []
+        mag_items = cs.get("live_magazine") or []
+
+        if daily_items:
+            chitas_summary = "; ".join(f"{it['title']}: {it['description']}" for it in daily_items[:6])
+            if upsert_shul_fact("chabad-daily-chitas-live", "daily_study", "Today's Chitas & Rambam (Live from theshul.eu / Chabad.org RSS)", chitas_summary, source="theshul_eu_rss"):
+                facts_updated += 1
+        if zman_items:
+            z_summary = " | ".join(it["title"] for it in zman_items[:12])
+            if upsert_shul_fact("chabad-brussels-zmanim-live", "zmanim", f"Official Brussels Zmanim (Chabad.org ID {cs['chabad_location_id']})", z_summary, source="theshul_eu_rss"):
+                facts_updated += 1
+        if mag_items:
+            m_summary = "; ".join(f"{it['title']} ({it['link']})" for it in mag_items[:5])
+            if upsert_shul_fact("chabad-weekly-magazine-live", "parasha_essays", "This Week's Torah & Holiday Essays (theshul.eu / Chabad.org RSS)", m_summary, source="theshul_eu_rss"):
+                facts_updated += 1
     except Exception:
         pass
 

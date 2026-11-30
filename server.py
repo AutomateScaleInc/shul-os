@@ -720,7 +720,8 @@ class TorahHandler(http.server.BaseHTTPRequestHandler):
 
         if path == "/api/chabad/sources":
             p_name = (qs.get("parasha", [""])[0] or "").strip()
-            self._send_json(chabad_sources.get_chabad_and_shul_sources(parasha_name=p_name))
+            force = qs.get("refresh", ["0"])[0] == "1"
+            self._send_json(chabad_sources.get_chabad_and_shul_sources(parasha_name=p_name, force_refresh=force))
             return
 
         if path == "/api/campaigns/types":

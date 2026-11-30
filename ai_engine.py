@@ -32,7 +32,7 @@ DEFAULT_CONFIG = {
     "cloud_model": "",
     "cloud_api_key": "",
     "calendar_ics_url": "",
-    "shul_rss_url": "",
+    "shul_rss_url": "https://www.theshul.eu/tools/rss/magazine_rss.xml",
     "mailing_webhook_url": "",
     "mailing_provider": "webhook",  # webhook | resend | mailgun | brevo | smtp
     "mailing_from_name": "The European Synagogue",

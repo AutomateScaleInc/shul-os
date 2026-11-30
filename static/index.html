@@ -2612,12 +2612,13 @@
       <div class="card" id="chabadSourcesBar" style="margin-bottom:14px;border-color:rgba(228,188,105,0.5);background:linear-gradient(135deg,rgba(14,24,48,0.88),rgba(24,34,62,0.82));">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px;">
           <div>
-            <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold);">✡ OFFICIAL CHABAD.ORG &amp; THESHUL.EU SOURCE CONNECTION</div>
-            <div class="muted" id="chabadProvText" style="font-size:0.81rem;margin-top:2px;">Connected to theshul.eu (Chabad-Lubavitch of Brussels) &amp; Chabad.org Daily Chitas, Weekly Parshah &amp; Brussels Zmanim (Location ID 86).</div>
+            <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold);">✡ LIVE RSS · CHABAD.ORG &amp; THESHUL.EU DAILY STUDY, ZMANIM &amp; ESSAYS</div>
+            <div class="muted" id="chabadProvText" style="font-size:0.81rem;margin-top:2px;">Syncing live public RSS feeds from theshul.eu &amp; Chabad.org (Brussels Location ID 86)…</div>
           </div>
           <div style="display:flex;gap:7px;flex-wrap:wrap;" id="chabadQuickLinks"></div>
         </div>
-        <div style="display:flex;gap:7px;flex-wrap:wrap;" id="chabadChitasLinks"></div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin-top:10px;" id="chabadLiveRssGrid"></div>
+        <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:10px;" id="chabadChitasLinks"></div>
       </div>
       <div class="ask-layout">
         <div>
@@ -9006,26 +9007,50 @@ async function disconnectWifiNow() {
 pollWifiHeaderStatus();
 setInterval(pollWifiHeaderStatus, 25000);
 
-async function loadChabadSourcesBar() {
+async function loadChabadSourcesBar(forceRefresh = false) {
   const qEl = document.getElementById('chabadQuickLinks');
   const cEl = document.getElementById('chabadChitasLinks');
+  const gEl = document.getElementById('chabadLiveRssGrid');
   const pEl = document.getElementById('chabadProvText');
   if (!qEl || !cEl) return;
   try {
-    const r = await fetch('/api/chabad/sources');
+    const r = await fetch('/api/chabad/sources' + (forceRefresh ? '?refresh=1' : ''));
     const d = await r.json();
-    if (pEl && d.provenance_summary) pEl.textContent = d.provenance_summary;
+    if (pEl && d.provenance_summary) {
+      pEl.textContent = d.provenance_summary + (d.live_rss_updated ? ` · Last RSS sync: ${d.live_rss_updated}` : '');
+    }
     const p = d.portals || {};
     qEl.innerHTML = [
       { lbl: '🏛 theshul.eu', url: p.shul_home },
       { lbl: '📖 Chabad.org Parshah', url: p.chabad_parshah },
       { lbl: `🕯 Zmanim (ID ${d.chabad_location_id || 86})`, url: p.chabad_zmanim },
-      { lbl: '💛 Donate (theshul.eu)', url: p.shul_donate },
-    ].filter(x => x.url).map(x => `<a class="tool-btn" href="${esc(x.url)}" target="_blank" style="text-decoration:none;border-color:rgba(228,188,105,0.55);color:var(--gold);font-weight:700;">${esc(x.lbl)} ↗</a>`).join('');
-    cEl.innerHTML = (d.chitas_tracks || []).map(t => `<a class="tool-btn" href="${esc(t.shul_url || t.url)}" target="_blank" style="text-decoration:none;font-size:0.78rem;">📚 ${esc(t.title)} <span style="color:var(--gold);margin-left:3px;">${esc(t.he)}</span> ↗</a>`).join('');
+      { lbl: '💛 Donate', url: p.shul_donate },
+    ].filter(x => x.url).map(x => `<a class="tool-btn" href="${esc(x.url)}" target="_blank" style="text-decoration:none;border-color:rgba(228,188,105,0.55);color:var(--gold);font-weight:700;">${esc(x.lbl)} ↗</a>`).join('') +
+    `<button type="button" class="tool-btn" onclick="loadChabadSourcesBar(true)">🔄 Sync RSS</button>`;
+
+    if (gEl) {
+      const ds = (d.live_daily_study || []).filter(x => !x.title.includes('(Hebrew)')).slice(0, 5);
+      const zm = (d.live_zmanim || []).slice(0, 6);
+      const mg = (d.live_magazine || []).slice(0, 4);
+      gEl.innerHTML = `
+        <div style="padding:10px 12px;border-radius:10px;background:rgba(7,13,26,0.65);border:1px solid var(--border);">
+          <div style="font-size:0.72rem;font-weight:800;color:var(--gold);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:6px;">📚 Today's Live Chitas (theshul.eu RSS)</div>
+          ${ds.length ? ds.map(it => `<div style="margin-bottom:6px;font-size:0.79rem;line-height:1.4;"><a href="${esc(it.link)}" target="_blank" style="color:var(--ink);font-weight:700;text-decoration:none;">${esc(it.title)} ↗</a><div class="muted" style="font-size:0.75rem;">${esc(it.description.slice(0, 110))}</div></div>`).join('') : '<div class="muted" style="font-size:0.78rem;">Offline — cached study ready.</div>'}
+        </div>
+        <div style="padding:10px 12px;border-radius:10px;background:rgba(7,13,26,0.65);border:1px solid var(--border);">
+          <div style="font-size:0.72rem;font-weight:800;color:var(--gold);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:6px;">🕯 Live Brussels Zmanim (Chabad.org RSS)</div>
+          ${zm.length ? zm.map(it => `<div style="padding:3px 0;border-bottom:1px solid rgba(255,255,255,0.05);font-size:0.78rem;color:var(--ink);">${esc(it.title.replace(/\s*--\s*\([^)]+\)/, ''))}</div>`).join('') : '<div class="muted" style="font-size:0.78rem;">Offline astronomical Zmanim active.</div>'}
+        </div>
+        <div style="padding:10px 12px;border-radius:10px;background:rgba(7,13,26,0.65);border:1px solid var(--border);">
+          <div style="font-size:0.72rem;font-weight:800;color:var(--gold);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:6px;">✨ Weekly Magazine &amp; Parshah (theshul.eu RSS)</div>
+          ${mg.length ? mg.map(it => `<div style="margin-bottom:6px;font-size:0.78rem;line-height:1.4;"><a href="${esc(it.link)}" target="_blank" style="color:var(--accent);font-weight:600;text-decoration:none;">${esc(it.title.slice(0, 95))} ↗</a></div>`).join('') : '<div class="muted" style="font-size:0.78rem;">Connect Wi-Fi to sync essays.</div>'}
+        </div>
+      `;
+    }
+    cEl.innerHTML = (d.chitas_tracks || []).map(t => `<a class="tool-btn" href="${esc(t.shul_url || t.url)}" target="_blank" style="text-decoration:none;font-size:0.76rem;">📚 ${esc(t.title)} <span style="color:var(--gold);margin-left:3px;">${esc(t.he)}</span> ↗</a>`).join('');
   } catch {}
 }
-loadChabadSourcesBar();
+loadChabadSourcesBar(false);
 
 async function loadOsTelemetry() {
   const box = document.getElementById('osTelemetryBox');
