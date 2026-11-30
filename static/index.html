@@ -2609,6 +2609,16 @@
     <!-- 0B. SHUL CALENDAR, RABBI MICHOEL'S PROGRAMS & MAILINGS (theshul.eu) -->
     <section id="view-shul" class="view">
       <div class="card" id="shulHero">Loading The European Synagogue (theshul.eu) calendar &amp; Brussels Shabbat times...</div>
+      <div class="card" id="chabadSourcesBar" style="margin-bottom:14px;border-color:rgba(228,188,105,0.5);background:linear-gradient(135deg,rgba(14,24,48,0.88),rgba(24,34,62,0.82));">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px;">
+          <div>
+            <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold);">✡ OFFICIAL CHABAD.ORG &amp; THESHUL.EU SOURCE CONNECTION</div>
+            <div class="muted" id="chabadProvText" style="font-size:0.81rem;margin-top:2px;">Connected to theshul.eu (Chabad-Lubavitch of Brussels) &amp; Chabad.org Daily Chitas, Weekly Parshah &amp; Brussels Zmanim (Location ID 86).</div>
+          </div>
+          <div style="display:flex;gap:7px;flex-wrap:wrap;" id="chabadQuickLinks"></div>
+        </div>
+        <div style="display:flex;gap:7px;flex-wrap:wrap;" id="chabadChitasLinks"></div>
+      </div>
       <div class="ask-layout">
         <div>
           <!-- 🎙 RABBI'S DESK: 1-CLICK SHABBAT DVAR TORAH & WHATSAPP BULLETIN STUDIO -->
@@ -2822,6 +2832,14 @@
     </section>
 
     <section id="view-ask" class="view">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;padding:8px 13px;border-radius:10px;background:rgba(14,24,48,0.72);border:1px solid rgba(228,188,105,0.38);font-size:0.8rem;">
+        <span>✡ <strong style="color:var(--gold);">Orthodox Chabad.org &amp; theshul.eu Source Grounding</strong> — Verbatim Masoretic Tanakh + Classical Rishonim (Rashi, Ramban, Or HaChaim, Rambam, Midrash).</span>
+        <span style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="https://www.theshul.eu" target="_blank" style="color:var(--gold);text-decoration:none;font-weight:700;">🏛 theshul.eu ↗</a>
+          <a href="https://www.chabad.org/parshah" target="_blank" style="color:var(--accent);text-decoration:none;font-weight:700;">📖 Chabad.org Parshah ↗</a>
+          <a href="https://www.chabad.org/dailystudy" target="_blank" style="color:var(--accent);text-decoration:none;font-weight:700;">📚 Daily Chitas ↗</a>
+        </span>
+      </div>
       <div class="ask-layout">
         <div>
           <div class="mode-bar" id="modeBar">
@@ -3215,9 +3233,15 @@
                 <label class="settings-field">Synagogue Street Address
                   <input class="form-input" id="cfgShulAddr" placeholder="e.g. Rue Froissart 109, 1040 Brussels">
                 </label>
-                <label class="settings-field">Synagogue Website
+                <label class="settings-field">Synagogue Website (Chabad One / theshul.eu)
                   <input class="form-input" id="cfgShulWeb" placeholder="https://www.theshul.eu">
                 </label>
+              </div>
+              <div class="settings-row-2">
+                <label class="settings-field">Chabad.org Location ID (Brussels = 86 · Jerusalem = 247)
+                  <input class="form-input" id="cfgChabadLocId" type="number" value="86" placeholder="86">
+                </label>
+                <label class="settings-check" style="align-self:end;padding-bottom:8px;"><input type="checkbox" id="cfgChabadEnabled" checked> ✡ Align AI, Chitas &amp; Zmanim via Chabad.org &amp; theshul.eu</label>
               </div>
               <label class="settings-field">Sacred Sky Location Preset (Sun, Moon &amp; Exact Halachic Zmanim)
                 <select id="cfgCityPreset" onchange="applyCityPreset(this.value)">
@@ -8576,6 +8600,8 @@ async function loadSettings() {
   if (document.getElementById('cfgRabbiWa')) document.getElementById('cfgRabbiWa').value = c.rabbi_whatsapp || '';
   if (document.getElementById('cfgShulAddr')) document.getElementById('cfgShulAddr').value = c.shul_address || 'Rue Froissart 109, 1040 Brussels';
   if (document.getElementById('cfgShulWeb')) document.getElementById('cfgShulWeb').value = c.shul_website || 'https://www.theshul.eu';
+  if (document.getElementById('cfgChabadLocId')) document.getElementById('cfgChabadLocId').value = c.chabad_location_id || 86;
+  if (document.getElementById('cfgChabadEnabled')) document.getElementById('cfgChabadEnabled').checked = c.chabad_org_enabled !== false;
   if (document.getElementById('cfgAutoUpdate')) document.getElementById('cfgAutoUpdate').checked = c.auto_update_enabled !== false;
   if (document.getElementById('cfgMeshType')) document.getElementById('cfgMeshType').value = c.mesh_node_type || 'synagogue';
   if (document.getElementById('cfgMeshCam')) document.getElementById('cfgMeshCam').value = c.mesh_camera_url || '';
@@ -8642,6 +8668,8 @@ async function saveSettings() {
     rabbi_whatsapp: document.getElementById('cfgRabbiWa') ? document.getElementById('cfgRabbiWa').value.trim() : '',
     shul_address: document.getElementById('cfgShulAddr') ? document.getElementById('cfgShulAddr').value.trim() : '',
     shul_website: document.getElementById('cfgShulWeb') ? document.getElementById('cfgShulWeb').value.trim() : 'https://www.theshul.eu',
+    chabad_location_id: document.getElementById('cfgChabadLocId') ? (parseInt(document.getElementById('cfgChabadLocId').value, 10) || 86) : 86,
+    chabad_org_enabled: document.getElementById('cfgChabadEnabled') ? document.getElementById('cfgChabadEnabled').checked : true,
     auto_update_enabled: document.getElementById('cfgAutoUpdate') ? document.getElementById('cfgAutoUpdate').checked : true,
     location: {
       city: document.getElementById('cfgLocCity').value.trim() || 'Brussels, Belgium',
@@ -8977,6 +9005,27 @@ async function disconnectWifiNow() {
 
 pollWifiHeaderStatus();
 setInterval(pollWifiHeaderStatus, 25000);
+
+async function loadChabadSourcesBar() {
+  const qEl = document.getElementById('chabadQuickLinks');
+  const cEl = document.getElementById('chabadChitasLinks');
+  const pEl = document.getElementById('chabadProvText');
+  if (!qEl || !cEl) return;
+  try {
+    const r = await fetch('/api/chabad/sources');
+    const d = await r.json();
+    if (pEl && d.provenance_summary) pEl.textContent = d.provenance_summary;
+    const p = d.portals || {};
+    qEl.innerHTML = [
+      { lbl: '🏛 theshul.eu', url: p.shul_home },
+      { lbl: '📖 Chabad.org Parshah', url: p.chabad_parshah },
+      { lbl: `🕯 Zmanim (ID ${d.chabad_location_id || 86})`, url: p.chabad_zmanim },
+      { lbl: '💛 Donate (theshul.eu)', url: p.shul_donate },
+    ].filter(x => x.url).map(x => `<a class="tool-btn" href="${esc(x.url)}" target="_blank" style="text-decoration:none;border-color:rgba(228,188,105,0.55);color:var(--gold);font-weight:700;">${esc(x.lbl)} ↗</a>`).join('');
+    cEl.innerHTML = (d.chitas_tracks || []).map(t => `<a class="tool-btn" href="${esc(t.shul_url || t.url)}" target="_blank" style="text-decoration:none;font-size:0.78rem;">📚 ${esc(t.title)} <span style="color:var(--gold);margin-left:3px;">${esc(t.he)}</span> ↗</a>`).join('');
+  } catch {}
+}
+loadChabadSourcesBar();
 
 async function loadOsTelemetry() {
   const box = document.getElementById('osTelemetryBox');

@@ -839,6 +839,19 @@ def mission_daily_website_sync() -> tuple[bool, str, int]:
     if upsert_shul_fact("weekly-shabbat-schedule", "schedule", f"Weekly Shabbat & Parashah Schedule — {shul_name}", shab_fact, source="daily_sync"):
         facts_updated += 1
 
+    try:
+        import chabad_sources
+        cs = chabad_sources.get_chabad_and_shul_sources(parasha.get("en_name", ""))
+        chabad_fact = (
+            f"Official Source Connection: {shul_name} ({cs['portals']['shul_home']}) is connected to Chabad.org "
+            f"(Brussels locationId={cs['chabad_location_id']}). Official Daily Chitas (Chumash w/ Rashi, Tehillim, Tanya, Hayom Yom, Rambam): "
+            f"{cs['portals']['chabad_dailystudy']} | Weekly Parshah: {cs['portals']['chabad_parshah']} | Brussels Zmanim: {cs['portals']['chabad_zmanim']}."
+        )
+        if upsert_shul_fact("chabad-theshul-authority", "source_authority", f"Official Chabad.org & {shul_name} Source Connection", chabad_fact, source="chabad_org_theshul"):
+            facts_updated += 1
+    except Exception:
+        pass
+
     hols = shab.get("upcoming_holidays") or []
     if hols:
         hol_lines = "; ".join(f"{h.get('title', '')} ({h.get('date', '')})" for h in hols[:6])

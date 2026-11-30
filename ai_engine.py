@@ -23,6 +23,9 @@ DEFAULT_CONFIG = {
     "rabbi_whatsapp": "",
     "shul_website": "https://www.theshul.eu",
     "shul_address": "Rue Froissart 109, 1040 Brussels",
+    "chabad_org_enabled": True,
+    "chabad_location_id": 86,
+    "source_authority_mode": "chabad_orthodox",
     "ollama_url": "http://127.0.0.1:11434",
     "ollama_model": "qwen2.5:3b",
     "cloud_provider": "none",  # none | openai | anthropic | gemini
@@ -388,10 +391,19 @@ def stream_answer(question: str, mode: str = "all", history: list = None):
 
     context_str, sources = build_rag_context(question, mode=mode, compact=not use_cloud)
 
+    chabad_preamble = ""
+    try:
+        import chabad_sources
+        chabad_preamble = chabad_sources.format_ai_authority_preamble(cfg)
+        sources["chabad_sources"] = chabad_sources.get_chabad_and_shul_sources()
+    except Exception:
+        pass
+
     system_prompt = (
         MODE_INSTRUCTIONS[mode]
+        + chabad_preamble
         + "\n\nGROUNDING SOURCES FROM LOCAL SYNAGOGUE LIBRARY (use these exact citations & facts; do not fabricate quotes):\n"
-        + (context_str or "(No direct local excerpt matched — answer faithfully from verified Torah/Tanakh scholarship and note the relevant books/chapters.)")
+        + (context_str or "(No direct local excerpt matched — answer faithfully from verified Orthodox Torah/Tanakh scholarship and note the relevant books/chapters.)")
     )
 
     messages = []

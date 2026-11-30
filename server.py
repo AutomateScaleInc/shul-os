@@ -18,6 +18,7 @@ import urllib.request
 
 import ai_engine
 import broadcast_hub
+import chabad_sources
 import community_hub
 import sacred_astronomy
 import sacred_books
@@ -715,6 +716,11 @@ class TorahHandler(http.server.BaseHTTPRequestHandler):
 
         if path == "/api/shul/mailing":
             self._send_json(shul_events.generate_weekly_mailing())
+            return
+
+        if path == "/api/chabad/sources":
+            p_name = (qs.get("parasha", [""])[0] or "").strip()
+            self._send_json(chabad_sources.get_chabad_and_shul_sources(parasha_name=p_name))
             return
 
         if path == "/api/campaigns/types":
