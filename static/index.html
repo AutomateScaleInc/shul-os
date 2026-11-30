@@ -717,30 +717,32 @@
 
   /* Thoughtful Explanatory Illustration Museum Plaque */
   .art-explain-plaque {
-    margin: 0; padding: 11px 14px; border-radius: 12px;
-    background: linear-gradient(135deg, rgba(16, 28, 54, 0.86), rgba(11, 19, 38, 0.82));
-    border: 1px solid rgba(228, 188, 105, 0.34);
-    font-size: 0.82rem; line-height: 1.5;
+    margin: 0; padding: 8px 12px; border-radius: 11px;
+    background: linear-gradient(135deg, rgba(16, 28, 54, 0.88), rgba(11, 19, 38, 0.84));
+    border: 1px solid rgba(228, 188, 105, 0.36);
+    font-size: 0.77rem; line-height: 1.42;
+    flex-shrink: 0;
   }
   .art-explain-head {
     display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
-    margin-bottom: 6px;
+    margin-bottom: 4px;
   }
   .art-explain-kicker {
-    font-size: 0.69rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold);
+    font-size: 0.67rem; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--gold);
   }
   .art-explain-ref {
-    font-size: 0.72rem; color: var(--accent); font-weight: 700;
+    font-size: 0.7rem; color: var(--accent); font-weight: 700;
   }
   .art-explain-details {
-    margin: 0 0 7px; padding-left: 16px; color: #e8e2d5;
+    margin: 0 0 5px; padding-left: 15px; color: #e8e2d5;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 3px 16px;
   }
-  .art-explain-details li { margin: 2px 0; }
+  .art-explain-details li { margin: 0; }
   .art-explain-meaning {
-    color: #d6cbb4; font-size: 0.81rem; border-top: 1px solid rgba(228, 188, 105, 0.16); padding-top: 6px;
+    color: #d6cbb4; font-size: 0.76rem; border-top: 1px solid rgba(228, 188, 105, 0.16); padding-top: 4px;
   }
   .art-explain-takeaway {
-    margin-top: 5px; color: var(--gold); font-weight: 600; font-size: 0.8rem; font-style: italic;
+    margin-top: 3px; color: var(--gold); font-weight: 600; font-size: 0.76rem; font-style: italic;
   }
   [data-theme="parchment"] .art-explain-plaque {
     background: linear-gradient(135deg, #fbf5e6, #f5ead2);
