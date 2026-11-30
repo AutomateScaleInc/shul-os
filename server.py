@@ -17,6 +17,7 @@ import urllib.parse
 import urllib.request
 
 import ai_engine
+import art_explanations
 import broadcast_hub
 import chabad_sources
 import community_hub
@@ -653,6 +654,7 @@ class TorahHandler(http.server.BaseHTTPRequestHandler):
                 )
                 daily["art_catalog"] = sanctuary_rich_data.ART_CAPTIONS
                 daily["art_gallery"] = sanctuary_rich_data.ALL_ILLUMINATED_ARTS
+                daily["art_explanations"] = art_explanations.ART_EXPLANATIONS
             except Exception:
                 pass
             try:

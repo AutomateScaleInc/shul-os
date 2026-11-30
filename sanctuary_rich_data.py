@@ -2337,6 +2337,10 @@ ALL_ILLUMINATED_ARTS = [
     "/art/galilee-kinneret-stars.jpg",
     "/art/negev-desert-pillars.jpg",
     "/art/jerusalem-western-wall-dawn.jpg",
+    "/art/vayeshev-sheaves-stars.jpg",
+    "/art/joseph-pit-caravan.jpg",
+    "/art/chanukah-window-menorah.jpg",
+    "/art/shabbat-lights-peace.jpg",
 ]
 
 ART_CAPTIONS = {
@@ -2370,6 +2374,10 @@ ART_CAPTIONS = {
     "/art/galilee-kinneret-stars.jpg": "Starlit Waters of the Kinneret & Hills of Safed · Night Watch",
     "/art/negev-desert-pillars.jpg": "Crimson Sandstone Canyons of the Paran Wilderness · Bamidbar",
     "/art/jerusalem-western-wall-dawn.jpg": "Pre-Dawn Rose-Gold Light Upon the Stones of Jerusalem · Kotel",
+    "/art/vayeshev-sheaves-stars.jpg": "Joseph's Twin Dreams — Bowing Sheaves on Earth & Celestial Stars Above · Vayeshev",
+    "/art/joseph-pit-caravan.jpg": "The Empty Cistern & Caravan of Fragrant Spices (Hashgachah Pratit) · Vayeshev",
+    "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
+    "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
     "/art/burning-bush.jpg": "The Burning Bush at Mount Horeb · Shemot",
     "/art/exodus-sea.jpg": "Crossing the Sea of Reeds · Beshalach",
@@ -2406,7 +2414,15 @@ PARASHA_STORY_ARTS = {
         "/art/rachel-road-bethlehem.jpg",   # Fri · 6th Aliyah: Road to Bethlehem & Matzevah
         "/art/shabbat-table-candles.jpg",   # Sat · 7th Aliyah / Shabbat Sanctuary Crown
     ),
-    "vayeshev": ("/art/joseph-coat-shechem.jpg", "/art/joseph-egypt.jpg", "/art/jacob-gifts-caravan.jpg", "/art/rachel-well-haran.jpg", "/art/chanukah-menorah.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
+    "vayeshev": (
+        "/art/vayeshev-sheaves-stars.jpg",    # Sun · 1st Aliyah: Joseph's twin dreams of sheaves & stars
+        "/art/joseph-coat-shechem.jpg",       # Mon · 2nd Aliyah: Tunic of colors & seeking brothers in Shechem
+        "/art/joseph-pit-caravan.jpg",        # Tue · 3rd Aliyah: The dry cistern & spice caravan (Rashi's Providence)
+        "/art/hebron-oaks-mamre.jpg",         # Wed · 4th Aliyah: Jacob in Hebron & Judah's chapter
+        "/art/joseph-egypt.jpg",              # Thu · 5th Aliyah: Joseph's integrity in Egypt
+        "/art/chanukah-window-menorah.jpg",   # Fri · 6th Aliyah / Erev Chanukah light at the window
+        "/art/shabbat-lights-peace.jpg",      # Sat · 7th Aliyah / Shabbat Shalom Bayit crown
+    ),
     "miketz": ("/art/joseph-egypt.jpg", "/art/chanukah-menorah.jpg", "/art/joseph-coat-shechem.jpg", "/art/jacob-gifts-caravan.jpg", "/art/solomon-temple.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
     "shemot": ("/art/burning-bush.jpg", "/art/exodus-sea.jpg", "/art/passover-seder-table.jpg", "/art/sinai-tablets.jpg", "/art/mishkan-tabernacle.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
     "beshalach": ("/art/exodus-sea.jpg", "/art/burning-bush.jpg", "/art/passover-seder-table.jpg", "/art/sinai-tablets.jpg", "/art/mishkan-tabernacle.jpg", "/art/promised-land.jpg", "/art/shabbat-table-candles.jpg"),
@@ -2451,6 +2467,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("david", "psalm", "harp", "goliath"), "/art/david-harp.jpg"),
         (("solomon", "temple", "zion", "jerusalem"), "/art/solomon-temple.jpg"),
         (("elijah", "still small voice", "carmel"), "/art/elijah-horeb.jpg"),
+        (("sheaf", "sheaves", "eleven stars", "sun and moon", "bowing down", "dreamed a dream"), "/art/vayeshev-sheaves-stars.jpg"),
+        (("pit", "cistern", "ishmaelites", "spices", "balm", "myrrh", "caravan", "sold"), "/art/joseph-pit-caravan.jpg"),
+        (("pirsumei", "window", "eight days", "shamash", "kislev"), "/art/chanukah-window-menorah.jpg"),
+        (("shalom bayit", "two candles", "lechem mishneh", "zachor", "shamor"), "/art/shabbat-lights-peace.jpg"),
         (("shechem", "hamor", "dinah", "gate of the city", "city gate"), "/art/shechem-valley-gates.jpg"),
         (("hebron", "mamre", "kiryat arba", "isaac"), "/art/hebron-oaks-mamre.jpg"),
         (("jordan", "gilead", "valley", "river", "crossed over"), "/art/jordan-valley-dawn.jpg"),
@@ -2521,6 +2541,13 @@ def assign_unique_slide_illustrations(slides: list, parasha_key: str = "", day_i
                 used.add(nxt)
                 sl["art"] = nxt
                 sl["art_caption"] = ART_CAPTIONS.get(nxt, "Illuminated Torah Sanctuary Plate")
+    try:
+        import art_explanations
+        for sl in slides:
+            if sl.get("art"):
+                sl["art_explain"] = art_explanations.get_art_explanation(sl["art"])
+    except Exception:
+        pass
     return slides
 
 DAY_VISUAL_PALETTES = [

@@ -1,0 +1,601 @@
+#!/usr/bin/env python3
+"""Shul.OS — Thoughtful, Explanatory Museum Study Guide for Every Torah Illustration.
+
+Every painting in Shul.OS carries built-in Torah symbolism, visual details to notice,
+classical Orthodox commentary (Rashi, Ramban, Midrash Rabbah, Or HaChaim, Chassidus/Chabad.org),
+and a memorable Shabbat-table takeaway — turning each slide from decoration into living Torah education.
+"""
+from __future__ import annotations
+
+from typing import Any, Dict
+
+ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
+    "/art/vayeshev-sheaves-stars.jpg": {
+        "title": "Joseph's Twin Dreams — Sheaves on Earth & Stars in Heaven",
+        "verse_anchor": "Genesis 37:7–9",
+        "visual_details": [
+            "Tall central wheat sheaf surrounded by bowing sheaves in the harvest field — represents sustaining the physical world with bread and integrity (Genesis 37:7).",
+            "Celestial arc of stars, crescent moon & setting sun arching across the twilight sky — mirrors the earthly harvest in spiritual elevation (Genesis 37:9).",
+            "Horizon line joining field and cosmos — Chassidus teaches that Joseph's mission was uniting material work (wheat) with heavenly consciousness (stars).",
+        ],
+        "torah_meaning": "Rashi explains why Joseph dreamed twice — first of grain, then of celestial bodies: his leadership would not be mere political power, but physical sustenance (grain in Egypt) guided by unwavering spiritual clarity.",
+        "takeaway": "Every practical task we do honestly on earth can shine like a star in heaven.",
+    },
+    "/art/joseph-pit-caravan.jpg": {
+        "title": "The Empty Cistern & the Caravan of Fragrant Spices",
+        "verse_anchor": "Genesis 37:24–25",
+        "visual_details": [
+            "Dry stone cistern in the foreground — Rashi (citing Shabbat 22a) notes: 'There was no water in it, yet Torah is compared to water.'",
+            "Camel caravan carrying aromatic spices, balm & resin — normally Ishmaelite traders carried foul-smelling pitch and kerosene.",
+            "Golden sunlight piercing the desert ridge — symbolizes hidden Hashgachah Pratit (Divine Providence) cushioning Joseph's journey.",
+        ],
+        "torah_meaning": "Rashi highlights why the Torah pauses to list the caravan's cargo (spices, balm, lotus): G-d arranged for Joseph to travel alongside pleasant fragrances rather than foul odors — proving that even inside our hardest chapters, loving Providence is quietly active.",
+        "takeaway": "Even when the path feels unexpected, look closely — small mercies are woven into every step.",
+    },
+    "/art/chanukah-window-menorah.jpg": {
+        "title": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Night",
+        "verse_anchor": "Talmud Shabbat 21b · Numbers 8:2",
+        "visual_details": [
+            "Placed right at the window facing the dark street — fulfills Pirsumei Nisa (publicizing the miracle outward into the world).",
+            "Eight branches plus one elevated Shamash — teaches that we grow in holiness every single night (Ma'alin BaKodesh), never standing still.",
+            "Warm amber glow piercing deep winter blue — a single small flame dispels a vast room of darkness.",
+        ],
+        "torah_meaning": "The Lubavitcher Rebbe emphasizes why the Chanukah lamp is placed specifically at the doorway or window facing outside: Torah light is not meant to stay private — it warms the street outside when winter is darkest.",
+        "takeaway": "You never fight darkness with a stick; you simply add one more steady candle of light.",
+    },
+    "/art/shabbat-lights-peace.jpg": {
+        "title": "Shalom Bayit — Two Candles, Two Challot & Kiddush Cup",
+        "verse_anchor": "Exodus 20:8 · Deuteronomy 5:12 · Shabbat 23b",
+        "visual_details": [
+            "Two bright flames — correspond to 'Zachor' (Remember the Shabbat) and 'Shamor' (Guard the Shabbat), spoken in a single Divine utterance.",
+            "Two braided challot under an embroidered cover (Lechem Mishneh) — recalls the double portion of manna that fell every Friday in the desert, covered by dew above and below.",
+            "Silver Kiddush cup — sanctifies time itself with joy and gratitude before the meal begins.",
+        ],
+        "torah_meaning": "The Talmud (Shabbat 23b) teaches that Shabbat candles bring Shalom Bayit — peace and clarity inside the home — transforming an ordinary Friday table into a miniature Sanctuary (Mikdash Me'at).",
+        "takeaway": "When we pause to light the candles, time stops rushing and peace enters the room.",
+    },
+    "/art/joseph-coat-shechem.jpg": {
+        "title": "The Striped Tunic (Ketonet Passim) in the Valley of Shechem",
+        "verse_anchor": "Genesis 37:3, 14",
+        "visual_details": [
+            "Richly woven multi-colored tunic — signifies Jacob's deep affection and also warns how visible favoritism can spark sibling tension.",
+            "Open valley of Shechem — the historic crossroads where Joseph walked alone seeking 'my brothers' (Et Achai Anochi Mevakesh).",
+            "Long afternoon shadows — hints at the turning point about to reshape the entire Jewish family's destiny.",
+        ],
+        "torah_meaning": "The Talmud (Shabbat 10b) draws a timeless family lesson from the Ketonet Passim: a mere strip of fine wool sparked jealousy that led to Egypt — reminding parents to treasure every child's distinct gift with balanced love.",
+        "takeaway": "Honor every person's unique color without ever making another feel unseen.",
+    },
+    "/art/joseph-egypt.jpg": {
+        "title": "Joseph the Viceroy — Storing Grain & Wisdom in Egypt",
+        "verse_anchor": "Genesis 41:41–49",
+        "visual_details": [
+            "Grand Egyptian stone columns bathed in golden light — shows Joseph rising from dungeon to palace without losing his Hebrew identity.",
+            "Overflowing granaries — symbolizes foresight during years of plenty so families survive years of scarcity.",
+            "Warm sunlight streaming inward — reflects the Torah's description: 'A man in whom is the Spirit of G-d.'",
+        ],
+        "torah_meaning": "Chassidic masters point out that Joseph kept his faith intact in the heart of Egyptian splendor — proving that holiness isn't limited to quiet study halls; it shines brightest in real-world responsibility.",
+        "takeaway": "Use seasons of abundance wisely so you can become a source of nourishment for others.",
+    },
+    "/art/creation-shabbat.jpg": {
+        "title": "Bereshit — Light Breaking Across Creation Toward Shabbat",
+        "verse_anchor": "Genesis 1:1–2:3",
+        "visual_details": [
+            "Radiant golden dawn parting deep indigo waters — evokes 'Yehi Or' (Let there be light), the very first spoken word of Creation.",
+            "Order emerging from mist into sky and sea — reflects the Six Days of purposeful building.",
+            "Still, glassy horizon — points to the Seventh Day (Shabbat), the crown and purpose of the entire universe.",
+        ],
+        "torah_meaning": "Rashi's opening words on the Torah explain that Creation belongs to G-d as a purposeful home for goodness and justice — and Shabbat is the palace in time built to complete it.",
+        "takeaway": "Every morning is a fresh invitation to partner in bringing order and light to the world.",
+    },
+    "/art/noah-rainbow.jpg": {
+        "title": "The Covenant of the Rainbow Over Renewed Earth",
+        "verse_anchor": "Genesis 9:12–16",
+        "visual_details": [
+            "Seven-hued rainbow arcing out of retreating storm clouds — a warrior's bow turned upward, symbolizing peace instead of destruction.",
+            "Sunlit green hills emerging from mist — shows the world washed clean and given a fresh beginning.",
+            "Calm reflecting water — mirrors heaven's enduring promise to every living creature.",
+        ],
+        "torah_meaning": "Ramban notes that the rainbow's curve points away from earth toward heaven — like a king laying down his bow as an eternal sign of mercy and partnership with humanity.",
+        "takeaway": "After every storm, the very clouds that brought rain become the canvas for the rainbow.",
+    },
+    "/art/abraham-stars.jpg": {
+        "title": "Abraham Beneath the Countless Stars — Lech Lecha",
+        "verse_anchor": "Genesis 15:5",
+        "visual_details": [
+            "Vast canopy of uncountable stars over desert dunes — G-d's promise: 'Look now toward heaven and count the stars... so shall your descendants be.'",
+            "Quiet desert horizon — shows Abraham stepping beyond narrow calculations into boundless faith (Emunah).",
+            "Warm lantern glow in the tent below — recalls Abraham's open-door hospitality (Hachnasat Orchim) on all four sides.",
+        ],
+        "torah_meaning": "Rashi (citing Shabbat 156a) teaches that 'G-d took him outside' meant lifting Abraham above astrological limitation: Israel is not bound by fatalism, for prayer, mitzvot, and kindness rise above the stars.",
+        "takeaway": "Step outside your limits and look up — your potential is larger than today's horizon.",
+    },
+    "/art/akedah-moriah.jpg": {
+        "title": "Mount Moriah at Dawn — The Ram in the Thicket",
+        "verse_anchor": "Genesis 22:13–14",
+        "visual_details": [
+            "First amber dawn rays over Mount Moriah — the exact mountain where the Holy Temple in Jerusalem would later stand.",
+            "Ram caught in the thicket — becomes the eternal source of the Rosh Hashanah Shofar.",
+            "Quiet limestone summit — marks ultimate devotion (Mesirut Nefesh) answered by life and mercy.",
+        ],
+        "torah_meaning": "Every Rosh Hashanah we blow a ram's horn to recall Mount Moriah — reminding us that G-d desires living devotion and compassion, not human sacrifice.",
+        "takeaway": "Wholehearted courage opens doors we could never see until we climb the mountain.",
+    },
+    "/art/rachel-well-haran.jpg": {
+        "title": "The Well of Haran at Golden Hour — Living Waters",
+        "verse_anchor": "Genesis 29:2–10",
+        "visual_details": [
+            "Heavy stone resting over the well's mouth — represents obstacles that seem immovable until purposeful love arrives.",
+            "Flocks gathering in warm golden light — mirrors the Torah's image of water as life-giving wisdom.",
+            "Desert oasis trees — shows how a single well transforms barren ground into community.",
+        ],
+        "torah_meaning": "Midrash Rabbah teaches that when Jacob saw Rachel, he rolled away the stone single-handedly like removing a stopper from a bottle — illustrating how love and purpose multiply human strength.",
+        "takeaway": "When you act for someone else's good, heavy stones become light enough to lift.",
+    },
+    "/art/jacobs-ladder.jpg": {
+        "title": "Jacob's Ladder Between Earth & Heaven",
+        "verse_anchor": "Genesis 28:12–17",
+        "visual_details": [
+            "Ladder firmly planted on rocky ground while its top touches heaven — Judaism's blueprint: don't escape earth, elevate it.",
+            "Angels ascending first and then descending — Rashi explains the guardian angels of Eretz Yisrael escort Jacob upward while Diaspora angels descend to accompany him abroad.",
+            "Humble stone pillow below — Midrash says twelve stones merged into one, symbolizing unity among the Twelve Tribes.",
+        ],
+        "torah_meaning": "Upon waking, Jacob declared: 'Surely G-d is in this place, and I did not know it!' — teaching that sacredness isn't only in palaces; any ordinary stone becomes Bethel ('House of G-d') when approached with awareness.",
+        "takeaway": "Keep your feet firmly on earth and your mind anchored in heaven.",
+    },
+    "/art/jacob-camp-night.jpg": {
+        "title": "Alone at the Jabbok Ford Beneath the Stars",
+        "verse_anchor": "Genesis 32:23–25",
+        "visual_details": [
+            "Quiet glowing river crossing at midnight — the Jabbok ford where Jacob ferried his family across to safety first.",
+            "Lone camp lantern under deep night sky — Rashi (Chullin 91a) notes Jacob went back even for small earthen jars (Pachim Ketanim).",
+            "Calm reflective water — symbolizes inner composure before an uncertain dawn.",
+        ],
+        "torah_meaning": "The Talmud marvels that righteous people care for even small possessions because every honest resource is a trust from G-d — and that quiet integrity prepared Jacob for his greatest spiritual breakthrough.",
+        "takeaway": "Faithfulness in small, unseen details prepares us for life's defining moments.",
+    },
+    "/art/esau-riders-horizon.jpg": {
+        "title": "Mount Seir Horizon — Preparing With Prayer, Diplomacy & Courage",
+        "verse_anchor": "Genesis 32:4–9",
+        "visual_details": [
+            "Distant riders silhouetted along the ochre ridge — illustrates looming challenge on the horizon.",
+            "Wide sunlit valley between camps — shows space for wisdom and preparation before conflict.",
+            "Golden dust catching dawn light — evokes Jacob's three-part classical strategy.",
+        ],
+        "torah_meaning": "Rashi explains Jacob's timeless three-step response to crisis: Doron (peaceful diplomacy/gifts), Tefillah (humble prayer), and Milchamah (practical readiness) — trusting G-d while acting responsibly.",
+        "takeaway": "Meet every challenge with an open hand of peace, a humble prayer, and steady preparation.",
+    },
+    "/art/jacob-gifts-caravan.jpg": {
+        "title": "The Caravan of Peace Gifts Crossing Gilead",
+        "verse_anchor": "Genesis 32:14–21",
+        "visual_details": [
+            "Successive waves of flocks separated by open space — Jacob spaced each gift out so generosity would soften anger step by step.",
+            "Winding hillside path through Gilead — bridges estrangement across generations.",
+            "Warm golden afternoon glow — reflects humble peacemaking in action.",
+        ],
+        "torah_meaning": "Rashi notes Jacob's wisdom in leaving space between each drove: patient, repeated gestures of respect accomplish what a single hurried speech cannot.",
+        "takeaway": "Patience and generosity can melt walls that anger only builds higher.",
+    },
+    "/art/jacob-angel-dawn.jpg": {
+        "title": "Peniel — Wrestling Until Dawn & Becoming Israel",
+        "verse_anchor": "Genesis 32:25–32",
+        "visual_details": [
+            "First golden sunbeams breaking over the Jabbok valley — the Torah says 'The sun rose upon him' to heal his limp.",
+            "Mist parting from night into morning — symbolizes emerging from struggle with a deeper identity.",
+            "Steady footing on rocky shore — reflects refusing to let go of a hardship until it yields a blessing.",
+        ],
+        "torah_meaning": "Jacob receives the name Yisrael ('one who wrestled with the divine and human and prevailed') — proving that honest struggle doesn't weaken faith; it reveals who we truly are.",
+        "takeaway": "Never walk away from a hard night without asking what blessing it came to teach you.",
+    },
+    "/art/jacob-esau-reunion.jpg": {
+        "title": "Reconciliation on the Hills of Gilead",
+        "verse_anchor": "Genesis 33:4",
+        "visual_details": [
+            "Two long-estranged brothers meeting in open sunlight on the green hills of Gilead — replaces decades of tension with an embrace.",
+            "Open sky above both camps — echoes Jacob's remarkable words: 'Seeing your face is like seeing the face of G-d.'",
+            "Peaceful landscape — honors the dignity of choosing reconciliation over revenge.",
+        ],
+        "torah_meaning": "In the Torah scroll, special dots (Nekudot) appear above the word 'Vayishakeihu' (and he kissed him) — Rashi shares both views, including Rabbi Shimon bar Yochai's view that in that genuine moment Esau's compassion truly awoke.",
+        "takeaway": "When we approach another person seeing the Divine spark within them, old resentments can heal.",
+    },
+    "/art/bethel-altar-stones.jpg": {
+        "title": "The Anointed Stone Pillar of Bethel Beneath the Oak",
+        "verse_anchor": "Genesis 35:1–15",
+        "visual_details": [
+            "Stacked limestone altar & standing pillar (Matzevah) — Jacob fulfilled the vow he made twenty years earlier when fleeing empty-handed.",
+            "Ancient sheltering oak tree — anchors memory and gratitude across generations.",
+            "Soft golden rays descending onto stone — marks G-d confirming the name Israel anew.",
+        ],
+        "torah_meaning": "Keeping a promise made in hard times once prosperity arrives is one of Torah's highest measures of character — returning to Bethel closes the circle in gratitude.",
+        "takeaway": "Remember in bright days the promises and gratitude you felt in the dark.",
+    },
+    "/art/rachel-road-bethlehem.jpg": {
+        "title": "The Quiet Road to Bethlehem — Kever Rachel",
+        "verse_anchor": "Genesis 35:19–20",
+        "visual_details": [
+            "Lonely stone roadside memorial at warm twilight — Rachel was buried right along the public highway rather than in the distant Cave of Machpelah.",
+            "Gentle cypresses & olive path — symbolizes a mother waiting beside the road of Jewish history.",
+            "Soft violet-gold horizon — evokes comfort, mercy, and enduring hope.",
+        ],
+        "torah_meaning": "Rashi explains why Jacob buried Rachel on the road to Bethlehem: centuries later, when her children walked past into exile, Mama Rachel would weep and pray for them until G-d answered (Jeremiah 31:16): 'Your children shall return to their border.'",
+        "takeaway": "True love places itself right along the road where others walk, ready to comfort them.",
+    },
+    "/art/burning-bush.jpg": {
+        "title": "The Burning Bush at Mount Horeb — Fire That Never Consumes",
+        "verse_anchor": "Exodus 3:2–5",
+        "visual_details": [
+            "Humble desert thornbush glowing with radiant fire yet remaining green and whole — teaches that Divine presence rests in humility, not arrogance.",
+            "Quiet desert mountainside — Moses noticed the wonder only because he paused and 'turned aside to see.'",
+            "Warm sacred light — symbolizes the eternal resilience of the Jewish people through every fire.",
+        ],
+        "torah_meaning": "Rashi asks why G-d appeared inside a lowly thornbush instead of a towering cedar: to say 'I am with them in their distress' — no place is too humble for G-d's presence.",
+        "takeaway": "Slow down enough to notice the quiet miracles burning right beside your daily path.",
+    },
+    "/art/exodus-sea.jpg": {
+        "title": "Splitting the Sea of Reeds — Courage Before the Miracle",
+        "verse_anchor": "Exodus 14:21–22",
+        "visual_details": [
+            "Towering walls of luminous turquoise water opening a dry path — reveals nature itself yielding to freedom and redemption.",
+            "Shaft of golden light guiding forward — recalls the Pillar of Cloud and Pillar of Fire.",
+            "Calm pathway through the depths — echoes Nachshon ben Aminadav stepping into the waves before they parted.",
+        ],
+        "torah_meaning": "The Talmud (Sotah 37a) teaches that the sea did not split while Israel stood debating on the shore — it split the moment Nachshon walked forward in trust.",
+        "takeaway": "Take the first courageous step of faith, and the waters ahead will make a way.",
+    },
+    "/art/passover-seder-table.jpg": {
+        "title": "The Illuminated Passover Seder Table — Four Cups & Matzah",
+        "verse_anchor": "Exodus 13:8 · Pesachim 116b",
+        "visual_details": [
+            "Silver Seder plate with six symbolic foods (Maror, Charoset, Karpas, Zeroa, Beitzah, Chazeret) — turns the entire dinner table into an interactive classroom for children.",
+            "Three Matzot & Four Cups of Wine — represent the four expressions of Redemption and the haste of freedom.",
+            "Warm candlelight — fulfills 'In every generation, each person must see themselves as though they personally left Egypt.'",
+        ],
+        "torah_meaning": "Passover places the youngest child's questions (Mah Nishtanah) at the center of the night — proving that Jewish continuity thrives on curiosity, story, and warmth.",
+        "takeaway": "Freedom begins when we ask honest questions and pass our story to the next generation.",
+    },
+    "/art/sinai-tablets.jpg": {
+        "title": "Mount Sinai — The Two Tablets of the Covenant",
+        "verse_anchor": "Exodus 20:1–14",
+        "visual_details": [
+            "Two matching stone tablets — the first five commandments govern our relationship with G-d; the second five govern how we treat every human being.",
+            "Golden lightning breaking through Sinai clouds — reflects the Midrash that Sinai's voice echoed in all 70 languages.",
+            "Parallel engraved structure — shows that honoring G-d and honoring people are inseparable halves of one covenant.",
+        ],
+        "torah_meaning": "The Mechilta points out that Tablet 1 ('I am G-d') stands directly opposite Tablet 2 ('Do not murder'): harming a human being diminishes the Divine image stamped upon every soul.",
+        "takeaway": "Love of Heaven is proven by how gently and honestly we treat the person standing next to us.",
+    },
+    "/art/mishkan-tabernacle.jpg": {
+        "title": "The Mishkan — Building a Sanctuary in the Wilderness",
+        "verse_anchor": "Exodus 25:8",
+        "visual_details": [
+            "Woven blue, purple & crimson tapestries framing golden vessels — every color and timber came from voluntary generous hearts (Nedivat Lev).",
+            "Golden Menorah & Altar courtyard — symbolizes spiritual light paired with daily service.",
+            "Portable sanctuary under desert skies — teaches that G-d travels with us wherever life leads.",
+        ],
+        "torah_meaning": "The Torah says 'Make Me a sanctuary, and I will dwell *within them*' — not merely inside the building, note the sages, but inside every single heart that welcomes holiness.",
+        "takeaway": "Every home and heart becomes a Mishkan when filled with kindness, study, and prayer.",
+    },
+    "/art/sukkot-arba-minim.jpg": {
+        "title": "Sukkot — The Four Species (Arba Minim) & Joyful Unity",
+        "verse_anchor": "Leviticus 23:40",
+        "visual_details": [
+            "Golden Etrog (taste & fragrance), Lulav palm (taste), Hadas myrtle (fragrance), and Aravah willow — four completely different plants bound together in one hand.",
+            "Sunlit leafy Sukkah shade (Schach) — reminds us that true security comes from G-d's shelter, not thick roofs.",
+            "Vibrant autumn harvest hues — celebrates Zeman Simchateinu, the Season of Our Joy.",
+        ],
+        "torah_meaning": "Midrash Rabbah explains that the Four Species represent four types of people in every community — and the mitzvah is ONLY fulfilled when all four are held tightly together as one!",
+        "takeaway": "A community is only complete when every single person — different as they may be — is embraced together.",
+    },
+    "/art/shabbat-table-candles.jpg": {
+        "title": "Shabbat Sanctuary Table — Crown of the Week",
+        "verse_anchor": "Genesis 2:1–3",
+        "visual_details": [
+            "Radiant twin candles casting golden warmth across white linen — welcomes Shabbat Kallah (the Shabbat Bride).",
+            "Braided challah & kiddush cup — transforms physical nourishment into spiritual celebration.",
+            "Quiet evening glow — invites screens off, conversation on, and hearts unhurried.",
+        ],
+        "torah_meaning": "Ahad Ha'am famously wrote: 'More than the Jewish people have kept Shabbat, Shabbat has kept the Jewish people' — a weekly sanctuary in time that restores family and soul.",
+        "takeaway": "Give your soul one unhurried day to simply rejoice in what already is.",
+    },
+    "/art/chanukah-menorah.jpg": {
+        "title": "The Golden Menorah — One Pure Cruse of Olive Oil",
+        "verse_anchor": "Talmud Shabbat 21b",
+        "visual_details": [
+            "Gleaming golden branches lit with steady flames — recalls the single sealed cruse of pure olive oil that burned eight miraculous days.",
+            "Warm chiaroscuro contrast — symbolizes spiritual integrity triumphing over pressure to assimilate.",
+            "Ascending light — each evening shines brighter than the night before.",
+        ],
+        "torah_meaning": "Chassidus explains that the sealed cruse of oil represents the Pintele Yid — the untouched core of pure faith inside every soul that can never be extinguished.",
+        "takeaway": "Even one small drop of pure sincerity can burn far longer than anyone expects.",
+    },
+    "/art/jonah-sea.jpg": {
+        "title": "Jonah & the Stormy Sea — Teshuvah Knows No Border",
+        "verse_anchor": "Jonah 1:4–15 · Yom Kippur Minchah",
+        "visual_details": [
+            "Dramatic wooden vessel riding cobalt swells beneath breaking golden clouds — reminds us we can never sail away from our calling.",
+            "Shaft of light piercing storm waves — symbolizes G-d's mercy reaching even Nineveh.",
+            "Vast ocean horizon — read every Yom Kippur afternoon to proclaim that Teshuvah (return) is always open.",
+        ],
+        "torah_meaning": "We read the Book of Jonah at the climax of Yom Kippur because it proves two unshakable truths: no one is beyond G-d's care, and honest repentance always transforms destiny.",
+        "takeaway": "It is never too late to turn around, answer your calling, and begin again.",
+    },
+    "/art/promised-land.jpg": {
+        "title": "Eretz Yisrael — Land of Milk, Honey & Promise",
+        "verse_anchor": "Deuteronomy 8:7–10",
+        "visual_details": [
+            "Sweeping hills, valleys, and sunlit golden orchards — evokes Moses gazing across the Jordan from Mount Nebo.",
+            "Flowing waters & terraced land — fulfills the Torah's blessing of the Seven Species.",
+            "Wide luminous sky — embodies the eternal bond between the Jewish people and the Land of Israel.",
+        ],
+        "torah_meaning": "The Torah describes Israel as 'a land that the eyes of G-d are continuously upon, from the beginning of the year until the end of the year' (Deut. 11:12).",
+        "takeaway": "Gratitude turns every blessing of land and livelihood into a song of thanks.",
+    },
+    "/art/jerusalem-scroll.jpg": {
+        "title": "Sefer Torah & Eternal Jerusalem — Tree of Life",
+        "verse_anchor": "Proverbs 3:18 · Isaiah 2:3",
+        "visual_details": [
+            "Unrolled kosher parchment scroll illuminated by warm lamp light — 'It is a Tree of Life to those who hold fast to it.'",
+            "Golden Jerusalem stone silhouette in the distance — recalls 'From Zion shall go forth Torah.'",
+            "Carefully balanced columns — symbolizes unbroken transmission from Sinai to today.",
+        ],
+        "torah_meaning": "Every letter in a Sefer Torah is essential — if even one single letter is missing, the entire scroll is incomplete, just like every single Jew in the community.",
+        "takeaway": "You are an irreplaceable letter in the living scroll of your community.",
+    },
+    "/art/ruth-harvest.jpg": {
+        "title": "Ruth in the Barley Fields of Bethlehem — Quiet Chessed",
+        "verse_anchor": "Ruth 2:2–12 · Shavuot",
+        "visual_details": [
+            "Golden sunlit barley harvest fields — illustrates the Torah's social safety net (Leket, Shichechah & Pe'ah — leaving sheaves for the needy).",
+            "Distant limestone village of Bethlehem — birthplace of King David's dynasty through Ruth's loyalty.",
+            "Warm golden-hour glow — embodies unselfish loving-kindness (Chessed).",
+        ],
+        "torah_meaning": "The Midrash notes that the Book of Ruth contains no laws of purity or impurity — it was written solely to teach how vast is the reward of simple, loyal kindness.",
+        "takeaway": "Ordinary acts of quiet loyalty and kindness build legacies that last forever.",
+    },
+    "/art/david-harp.jpg": {
+        "title": "King David's Harp (Kinnor) — The Midnight Song of Psalms",
+        "verse_anchor": "Psalm 57:9 · Berachot 3b",
+        "visual_details": [
+            "Carved wooden harp catching gentle night breeze — Talmud Berachot 3b describes the north wind playing across David's harp at midnight to wake him for Torah study.",
+            "Starlit Jerusalem terrace — transforms both tears and triumph into eternal poetry (Tehillim).",
+            "Warm amber candlelight — invites heartfelt prayer in every mood of life.",
+        ],
+        "torah_meaning": "King David poured every human emotion — joy, fear, gratitude, longing — into the 150 Psalms so every generation would have honest words for speaking to G-d.",
+        "takeaway": "Let your heart's honest song — whether joyful or aching — become your prayer.",
+    },
+    "/art/solomon-temple.jpg": {
+        "title": "The Beit HaMikdash — House of Prayer for All Nations",
+        "verse_anchor": "1 Kings 8:27–43 · Isaiah 56:7",
+        "visual_details": [
+            "Monumental sunlit Jerusalem limestone courts and golden sanctuary gates — built in peace without iron weapons striking stone.",
+            "Broad welcoming steps — recalls King Solomon's prayer that even the stranger from a distant land be answered here.",
+            "Radiant dawn sky — symbolizes universal peace and spiritual harmony.",
+        ],
+        "torah_meaning": "The Talmud (Shabbat 119b) teaches that Jerusalem's enduring foundation is the Torah voices of schoolchildren and acts of mutual love (Ahavat Chinam).",
+        "takeaway": "Every act of groundless love rebuilds a stone of the sanctuary.",
+    },
+    "/art/elijah-horeb.jpg": {
+        "title": "Elijah at Mount Horeb — The Still Small Voice",
+        "verse_anchor": "1 Kings 19:11–13",
+        "visual_details": [
+            "Quiet mountain cave overlooking dramatic wind-swept cliffs — shows G-d was not in the hurricane, earthquake, or fire.",
+            "Soft gentle beam of still morning light — illustrates Kol Demamah Dakah, the 'still, small voice.'",
+            "Serene desert stillness — reminds us that truth whispers louder than noise.",
+        ],
+        "torah_meaning": "Elijah learned on the very mountain of Sinai that G-d's deepest presence is heard not in spectacle or shouting, but in quiet, attentive stillness.",
+        "takeaway": "Step back from the noise — the clearest wisdom almost always arrives in a whisper.",
+    },
+    "/art/esther-shushan.jpg": {
+        "title": "Scroll of Esther in Shushan — Hidden Miracles (Venahafoch Hu)",
+        "verse_anchor": "Esther 4:14 · Purim",
+        "visual_details": [
+            "Ornate Persian marble arches bathed in golden evening light — reflects a world where G-d's Name is never once written explicitly, yet His hand guides every coincidence.",
+            "Luminous courtyard lantern — recalls Mordechai's words: 'Who knows if it was for this very moment you reached royalty?'",
+            "Warm royal tapestry tones — celebrates courage, unity, and turning sorrow into joy.",
+        ],
+        "torah_meaning": "Purim reveals that 'natural coincidences' are simply miracles wearing everyday clothes — and when Jews stand united in courage and generosity (Mishloach Manot & Matanot LaEvyonim), fate flips for good.",
+        "takeaway": "Never underestimate why you were placed exactly where you are right now.",
+    },
+    "/art/sacred-symbols.jpg": {
+        "title": "Sacred Emblems of Jewish Life — Menorah, Star & Scroll",
+        "verse_anchor": "Exodus 25:31 · Proverbs 6:23",
+        "visual_details": [
+            "Seven-branched Menorah — light of wisdom radiating outward to the world.",
+            "Star of David (Magen David) — two interlocking triangles joining heaven reaching down and earth reaching up.",
+            "Torah scroll & golden flame — 'For a mitzvah is a candle, and Torah is light.'",
+        ],
+        "torah_meaning": "Every Jewish symbol is not mere ornament — it is a visual reminder of our covenant to carry light, justice, and warmth into everyday life.",
+        "takeaway": "Carry your heritage openly with warmth, dignity, and light.",
+    },
+    "/art/shechem-valley-gates.jpg": {
+        "title": "The Gates of Ancient Shechem Between Gerizim & Ebal",
+        "verse_anchor": "Genesis 33:18 · Deuteronomy 27",
+        "visual_details": [
+            "Walled stone city nestled between twin mountains — Mount Gerizim (Mountain of Blessing) and Mount Ebal (Mountain of Accountability).",
+            "Caravan road entering the open gate — recalls Jacob arriving 'Shalem' (whole in body, wealth, and Torah).",
+            "Olive terraces climbing the slopes — reflects rooted life in the Land of Israel.",
+        ],
+        "torah_meaning": "Between the twin peaks of Gerizim and Ebal, Israel stood to affirm mutual responsibility ('Kol Yisrael Areivim Zeh BaZeh') — reminding us that every choice echoes across the community.",
+        "takeaway": "Stand at life's crossroads with wholeness of heart and choose the path of blessing.",
+    },
+    "/art/hebron-oaks-mamre.jpg": {
+        "title": "The Oaks of Mamre in Hebron — Home of the Patriarchs",
+        "verse_anchor": "Genesis 18:1 · Genesis 35:27",
+        "visual_details": [
+            "Ancient gnarled oak trees shading a welcoming desert tent — where Abraham ran despite pain to welcome three dusty travelers.",
+            "Terraced hills of Hebron — where Jacob finally reunited with his father Isaac in peace.",
+            "Golden sunlight filtering through leaves — symbolizes hospitality that invites the Divine presence.",
+        ],
+        "torah_meaning": "The Talmud (Shabbat 127a) learns from Abraham under the Oaks of Mamre that welcoming guests is even greater than greeting the Divine Presence itself.",
+        "takeaway": "An open door and a warm table are among the holiest mitzvot on earth.",
+    },
+    "/art/jordan-valley-dawn.jpg": {
+        "title": "Dawn Over the Jordan Valley & Hills of Gilead",
+        "verse_anchor": "Joshua 3:14–17",
+        "visual_details": [
+            "Silver morning mist rising above winding river waters — marks the threshold between wilderness wandering and purposeful building.",
+            "Green tamarisk banks — shows life flourishing wherever living water flows.",
+            "Golden sunrise — echoes the renewal of each morning's Modeh Ani gratitude.",
+        ],
+        "torah_meaning": "Crossing the Jordan transformed a nomadic generation into builders of homes, vineyards, and communities — turning faith from desert miracle into daily craft.",
+        "takeaway": "Bring yesterday's inspiration across the river into today's practical life.",
+    },
+    "/art/canaan-olive-groves.jpg": {
+        "title": "Olive Groves & Pomegranates of Judea",
+        "verse_anchor": "Deuteronomy 8:8 · Song of Songs 4:3",
+        "visual_details": [
+            "Ancient olive trees — Rashi & Talmud Menachot 53b compare Israel to the olive: just as pure oil emerges only when pressed, inner brilliance shines under challenge.",
+            "Ruby pomegranates — traditionally said to mirror the 613 mitzvot filled with sweetness.",
+            "Warm limestone terraces — reflects patience across generations.",
+        ],
+        "torah_meaning": "Just as olive oil never mixes away into other liquids and always rises to the top, timeless Torah values preserve their clarity in every era.",
+        "takeaway": "Even the quietest person is as full of merit as a pomegranate is full of seeds.",
+    },
+    "/art/samson-wheat-fields.jpg": {
+        "title": "Golden Wheat Fields & Vineyards of Judea",
+        "verse_anchor": "Judges 15 · Psalm 126:5",
+        "visual_details": [
+            "Ripening golden wheat swaying under amber clouds — recalls 'Those who sow in tears shall reap in joy.'",
+            "Stone vineyard walls — symbolizes careful stewardship and boundaries that protect growth.",
+            "Dramatic sunlit hills — evokes the heroic era of the Judges.",
+        ],
+        "torah_meaning": "The sages teach that physical strength alone fades quickly — true might ('Eizehu Gibor?') belongs to the person who masters their own impulses (Pirkei Avot 4:1).",
+        "takeaway": "Sow patience and goodness today; the harvest always arrives in its season.",
+    },
+    "/art/psalms-harp-jerusalem.jpg": {
+        "title": "The Cedar Harp Overlooking Jerusalem at Twilight",
+        "verse_anchor": "Psalm 137:5–6 · Psalm 122",
+        "visual_details": [
+            "Carved cedar kinnor resting on warm Jerusalem limestone — bridges private devotion with the collective heartbeat of Zion.",
+            "Golden Temple-era skyline glowing at dusk — echoes 'Pray for the peace of Jerusalem.'",
+            "Twilight indigo clouds clearing into gold — symbolizes hope that outlasts exile.",
+        ],
+        "torah_meaning": "Chassidus teaches that music (Niggun) is the 'pen of the soul' — reaching higher than spoken words to awaken joy and yearning.",
+        "takeaway": "Keep a melody of hope in your heart; song lifts the spirit where words fall short.",
+    },
+    "/art/daniel-babylon-window.jpg": {
+        "title": "Daniel's Window Facing Jerusalem Beneath Babylonian Stars",
+        "verse_anchor": "Daniel 6:11 · Berachot 30a",
+        "visual_details": [
+            "Arched eastern palace window open toward Jerusalem — the biblical source for facing Mizrach / Jerusalem during the Amidah prayer.",
+            "Single glowing brass lamp on the stone sill — shows quiet daily consistency three times a day even in exile.",
+            "Starlit sky uniting distant lands — proves prayer crosses every border instantly.",
+        ],
+        "torah_meaning": "Daniel didn't wait for ideal conditions to pray — facing Jerusalem three times daily kept his compass true in the heart of Babylon.",
+        "takeaway": "No matter where you travel, keep an open window in your heart facing Jerusalem.",
+    },
+    "/art/nehemiah-walls-dawn.jpg": {
+        "title": "Rebuilding the Walls of Jerusalem at Sunrise",
+        "verse_anchor": "Nehemiah 4:11–17",
+        "visual_details": [
+            "Freshly dressed honey-colored limestone blocks & timber scaffolding — every family rebuilt the section right outside their own door.",
+            "Morning sun breaking over the hills — celebrates resilience, teamwork, and renewal after destruction.",
+            "Solid cornerstone joints — shows lasting communities are built stone by stone.",
+        ],
+        "torah_meaning": "Nehemiah's genius was assigning each family to rebuild the piece of wall directly in front of their own home — when everyone tends their corner, the whole city stands strong.",
+        "takeaway": "Start rebuilding the world right outside your own front door.",
+    },
+    "/art/shavuot-bikkurim-basket.jpg": {
+        "title": "Bikkurim Basket — The Seven Species of Israel",
+        "verse_anchor": "Deuteronomy 8:8, 26:2 · Shavuot",
+        "visual_details": [
+            "All Seven Species woven together (wheat, barley, grapes, figs, pomegranates, olives, dates) — brought joyfully to Jerusalem as first-fruits of gratitude.",
+            "Simple reed basket on ancient stone — Mishnah Bikkurim notes rich and poor alike carried their basket on their own shoulder.",
+            "Warm morning sunlight — honors Shavuot, the anniversary of Receiving the Torah at Sinai.",
+        ],
+        "torah_meaning": "Bringing the very first ripe fruit as Bikkurim teaches Hakarat HaTov (deep gratitude): before enjoying success, we pause and thank the Source of every gift.",
+        "takeaway": "Gratitude is the soil in which every future blessing grows.",
+    },
+    "/art/rosh-hashanah-shofar.jpg": {
+        "title": "Rosh Hashanah — Shofar, Apples & Golden Honey",
+        "verse_anchor": "Leviticus 23:24 · Rambam Hilchot Teshuvah 3:4",
+        "visual_details": [
+            "Curved natural ram's horn shofar — bent in humility, recalling Mount Moriah and awakening the sleeping heart.",
+            "Sweet red apples & golden honey on white linen — symbolizes praying for a Shanah Tovah U'Metukah, a good and sweet new year.",
+            "Warm candlelight — marks the birthday of humanity and fresh beginnings.",
+        ],
+        "torah_meaning": "Maimonides writes that the Shofar's simple, wordless cry says: 'Awake, you sleepers, from your slumber! Examine your deeds and remember your Creator.'",
+        "takeaway": "Let every new year begin with an honest awakening and a taste of sweetness.",
+    },
+    "/art/yom-kippur-white-ark.jpg": {
+        "title": "Yom Kippur — The White Parochet & Eternal Ner Tamid",
+        "verse_anchor": "Isaiah 1:18 · Leviticus 16:30",
+        "visual_details": [
+            "Pure white Torah Ark curtain (Parochet) — echoes Isaiah's promise: 'Though your sins be like scarlet, they shall become white as snow.'",
+            "Warm amber Ner Tamid (Eternal Light) glowing above — symbolizes G-d's undying love that never flickers out.",
+            "Hushed sanctuary stillness — evokes Ne'ilah, the closing hour when the gates of mercy open widest.",
+        ],
+        "torah_meaning": "Rabbi Akiva declared (Yoma 85b): 'Happy are you, O Israel! Before Whom do you purify yourselves, and Who purifies you? Your Father in Heaven!'",
+        "takeaway": "Every soul remains fundamentally pure — Yom Kippur simply wipes the dust off the mirror.",
+    },
+    "/art/havdalah-braided-candle.jpg": {
+        "title": "Havdalah — Braided Flame, Silver Cup & Spice Tower",
+        "verse_anchor": "Pesachim 103b · Berachot 51b",
+        "visual_details": [
+            "Multi-wick braided candle — many individual strands united into one bright torch, symbolizing Jewish unity as we enter the week.",
+            "Ornate silver Besamim (spice tower) — sweet fragrance comforts the soul as the extra Shabbat spirit departs.",
+            "Overflowing silver wine cup — invokes abundant blessing for the six workdays ahead.",
+        ],
+        "torah_meaning": "Havdalah doesn't end Shabbat's holiness — it bottles Shabbat's warmth, fragrance, and light so we carry them straight into Sunday morning.",
+        "takeaway": "Bring the peace and fragrance of Shabbat with you into the coming week.",
+    },
+    "/art/torah-scribe-sofer.jpg": {
+        "title": "The Sofer's Desk — Blank Kosher Klaf & Quill",
+        "verse_anchor": "Shabbat 133b · Kiddushin 30a",
+        "visual_details": [
+            "Smooth ivory parchment (Klaf) & goose-feather quill — every single letter of a Torah scroll must be written by hand with sacred intention (Lishmah).",
+            "Warm study lamp — recalls the care and love invested in preserving every syllable across 3,300 years.",
+            "Blank parchment ready for ink — symbolizes each new day waiting to be written with mitzvot.",
+        ],
+        "torah_meaning": "When Rabbi Ishmael warned Rabbi Meir to be extraordinarily careful as a Sofer, he said: 'If you omit or add a single letter, you affect an entire world!'",
+        "takeaway": "Write each day with the same care and sacred intention a scribe gives to parchment.",
+    },
+    "/art/galilee-kinneret-stars.jpg": {
+        "title": "Starlit Kinneret & Hills of Safed — Night Watch of Wisdom",
+        "verse_anchor": "Psalm 19:2 · Berachot 3a",
+        "visual_details": [
+            "Constellations mirrored in the glassy waters of the Sea of Galilee — illustrates 'The heavens declare the glory of G-d.'",
+            "Warm hillside lights of Safed & Tiberias — historic homes of the Talmud Yerushalmi, Shulchan Aruch, and Kabbalistic renewal.",
+            "Deep peaceful indigo — invites quiet evening contemplation (Tikkun Chatzot / Maariv).",
+        ],
+        "torah_meaning": "In the quiet hills above the Kinneret, Rabbi Yosef Karo codified the Shulchan Aruch and Rabbi Shlomo Alkabetz wrote Lecha Dodi — uniting clear Jewish law with radiant mystical joy.",
+        "takeaway": "Even the quietest night reflects the stars when the waters of the mind grow calm.",
+    },
+    "/art/negev-desert-pillars.jpg": {
+        "title": "Canyons of the Paran Wilderness — Forty Years of Trust",
+        "verse_anchor": "Numbers 10:12 · Jeremiah 2:2",
+        "visual_details": [
+            "Towering crimson-gold sandstone cliffs — evokes the vast desert where Israel walked protected by Clouds of Glory, Manna, and Miriam's Well.",
+            "Warm open desert sky — recalls Jeremiah's tender memory: 'I remember the kindness of your youth, your following Me in the wilderness.'",
+            "Sculpted rock formations — teaches endurance and trust through uncertain terrain.",
+        ],
+        "torah_meaning": "Midrash Rabbah asks why the Torah was given in an ownerless wilderness rather than a walled city: so no one could claim monopoly over Torah — it belongs freely to every open heart.",
+        "takeaway": "Wilderness seasons aren't wasted detours; they are where resilience and trust are forged.",
+    },
+    "/art/jerusalem-western-wall-dawn.jpg": {
+        "title": "The Kotel at Pre-Dawn — Stones That Hold Every Prayer",
+        "verse_anchor": "Song of Songs 2:9 · Midrash Shemot Rabbah 2:2",
+        "visual_details": [
+            "Monumental honey-colored Herodian limestone blocks glowing rose-gold at dawn — Midrash teaches the Divine Presence (Shechinah) has never departed from the Western Wall.",
+            "Green caper leaves sprouting right from solid stone crevices — a living emblem of Jewish vitality flourishing against all odds.",
+            "Quiet glistening plaza stones — reflects centuries of whispered prayers rising toward Heaven.",
+        ],
+        "torah_meaning": "Even when the outer Temple walls fell, this quiet retaining wall endured for two millennia — teaching that what is built on faith and prayer outlasts every empire.",
+        "takeaway": "Like green leaves blooming out of ancient stone, hope always finds a way to grow.",
+    },
+}
+
+
+def get_art_explanation(art_path: str) -> Dict[str, Any]:
+    """Return structured museum explanation (visual details, Torah/Chassidic meaning & takeaway) for any illustration."""
+    key = (art_path or "").strip()
+    if key in ART_EXPLANATIONS:
+        return ART_EXPLANATIONS[key]
+    return {
+        "title": "Illuminated Torah Sanctuary Plate",
+        "verse_anchor": "Tanakh",
+        "visual_details": [
+            "Composed in classical museum chiaroscuro to invite unhurried reflection on today's Torah portion.",
+        ],
+        "torah_meaning": "Classical commentators (Rashi, Ramban, Or HaChaim) and Chabad Chassidus teach that every detail of Scripture illuminates how to bring holiness into daily life.",
+        "takeaway": "Pause to notice the deeper lesson woven into today's Torah reading.",
+    }

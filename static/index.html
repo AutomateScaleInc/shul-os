@@ -714,6 +714,41 @@
     box-shadow: inset 0 0 0 4px #fbf5e6, inset 0 0 0 5px rgba(154,105,24,0.28);
   }
   [data-theme="parchment"] .manuscript-verse-folio .spot-en { color: #261c12; }
+
+  /* Thoughtful Explanatory Illustration Museum Plaque */
+  .art-explain-plaque {
+    margin: 0; padding: 11px 14px; border-radius: 12px;
+    background: linear-gradient(135deg, rgba(16, 28, 54, 0.86), rgba(11, 19, 38, 0.82));
+    border: 1px solid rgba(228, 188, 105, 0.34);
+    font-size: 0.82rem; line-height: 1.5;
+  }
+  .art-explain-head {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-bottom: 6px;
+  }
+  .art-explain-kicker {
+    font-size: 0.69rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold);
+  }
+  .art-explain-ref {
+    font-size: 0.72rem; color: var(--accent); font-weight: 700;
+  }
+  .art-explain-details {
+    margin: 0 0 7px; padding-left: 16px; color: #e8e2d5;
+  }
+  .art-explain-details li { margin: 2px 0; }
+  .art-explain-meaning {
+    color: #d6cbb4; font-size: 0.81rem; border-top: 1px solid rgba(228, 188, 105, 0.16); padding-top: 6px;
+  }
+  .art-explain-takeaway {
+    margin-top: 5px; color: var(--gold); font-weight: 600; font-size: 0.8rem; font-style: italic;
+  }
+  [data-theme="parchment"] .art-explain-plaque {
+    background: linear-gradient(135deg, #fbf5e6, #f5ead2);
+    border-color: rgba(154, 105, 24, 0.4);
+  }
+  [data-theme="parchment"] .art-explain-details { color: #2c2216; }
+  [data-theme="parchment"] .art-explain-meaning { color: #473927; }
+  [data-theme="parchment"] .art-explain-takeaway { color: #7c4f0a; }
   [data-theme="parchment"] .story-crown-title { color: #221910; }
   [data-theme="parchment"] .story-crown-bar { border-bottom-color: rgba(154,105,24,0.28); }
   #spotlightContent::-webkit-scrollbar { display: none; }
@@ -3885,7 +3920,8 @@ function weaveLivingShow(d) {
     '/art/daniel-babylon-window.jpg', '/art/nehemiah-walls-dawn.jpg', '/art/shavuot-bikkurim-basket.jpg',
     '/art/rosh-hashanah-shofar.jpg', '/art/yom-kippur-white-ark.jpg', '/art/havdalah-braided-candle.jpg',
     '/art/torah-scribe-sofer.jpg', '/art/galilee-kinneret-stars.jpg', '/art/negev-desert-pillars.jpg',
-    '/art/jerusalem-western-wall-dawn.jpg',
+    '/art/jerusalem-western-wall-dawn.jpg', '/art/vayeshev-sheaves-stars.jpg', '/art/joseph-pit-caravan.jpg',
+    '/art/chanukah-window-menorah.jpg', '/art/shabbat-lights-peace.jpg',
   ];
   // Rotate fallback gallery uniquely per day of week so Sun..Sat never share the same sequence!
   const dayOff = ((Number(d.selected_day_index || 0) * 5) + (d.parasha && d.parasha.en_name ? d.parasha.en_name.length : 0)) % allGallery.length;
@@ -5597,6 +5633,18 @@ function renderSpotlight() {
       ? (s.kind === 'story' ? renderMarkdown(s.commentary) : formatClassicalCommentary(s.commentary, { compact: s.kind === 'verse', maxChars: 290 }))
       : '';
     const plateCaption = s.art_caption || rich.art_caption || `Parashat ${(dailyData.parasha && dailyData.parasha.en_name) || 'Torah'} · Illuminated Plate`;
+    const artExMap = (dailyData && dailyData.art_explanations) || {};
+    const artEx = s.art_explain || (slideArt ? artExMap[slideArt] : null) || null;
+    const artExplainHtml = (slideArt && artEx) ? `
+      <div class="art-explain-plaque">
+        <div class="art-explain-head">
+          <span class="art-explain-kicker">🔍 Meaning Built Into This Illustration · ${esc(artEx.title || plateCaption)}</span>
+          ${artEx.verse_anchor ? `<span class="art-explain-ref">${esc(artEx.verse_anchor)}</span>` : ''}
+        </div>
+        ${Array.isArray(artEx.visual_details) && artEx.visual_details.length ? `<ul class="art-explain-details">${artEx.visual_details.slice(0, 3).map(d => `<li>${esc(d)}</li>`).join('')}</ul>` : ''}
+        ${artEx.torah_meaning ? `<div class="art-explain-meaning"><strong style="color:var(--gold);">Torah &amp; Chassidic Insight:</strong> ${esc(artEx.torah_meaning)}</div>` : ''}
+        ${artEx.takeaway ? `<div class="art-explain-takeaway">✦ ${esc(artEx.takeaway)}</div>` : ''}
+      </div>` : '';
     document.getElementById('spotlightContent').innerHTML = `
       <div class="sanctuary-reveal">
         <div class="story-crown-bar">
@@ -5617,6 +5665,7 @@ function renderSpotlight() {
           </div>
         </div>
         <div class="story-body-stack">
+          ${artExplainHtml}
           ${s.he_text ? `<div class="spot-he-wrap" style="margin:0;"><div class="verse-micro-badge" title="Illuminated Verse Emblem">${getVerseMicroEmblem(s)}</div><div class="spot-he" style="margin:0;flex:1;">${esc(s.he_text)}</div></div>` : ''}
           <div class="spot-en" style="margin:0;">${s.kind === 'story' ? renderMarkdown(s.en_text) : esc(s.en_text)}</div>
           ${s.commentary ? `<div class="spot-comm" style="margin:0;"><div class="c-head"><div class="c-label">${esc(s.commentator || 'Classical Insight')}</div>${commMoreBtn}</div>${commBodyHtml}</div>` : ''}
@@ -7260,6 +7309,13 @@ function renderPresSlide() {
 
   const box = document.getElementById('presSlideBox');
   const slideArt = s.art || presDeck.art;
+  const presArtEx = (state.today && state.today.art_explanations && slideArt) ? state.today.art_explanations[slideArt] : null;
+  const presArtNoteHtml = presArtEx ? `
+    <div style="margin-top:10px;padding:10px 14px;border-radius:12px;background:rgba(12,20,38,0.82);border:1px solid rgba(228,188,105,0.34);font-size:0.86rem;line-height:1.45;color:#e6dfd2;">
+      <div style="font-size:0.68rem;text-transform:uppercase;letter-spacing:0.12em;color:#e4bc69;font-weight:800;margin-bottom:4px;">🔍 Illustration Meaning · ${esc(presArtEx.verse_anchor || '')}</div>
+      <div>${esc(presArtEx.torah_meaning || '')}</div>
+      ${presArtEx.takeaway ? `<div style="margin-top:5px;color:#f3d796;font-style:italic;">✦ ${esc(presArtEx.takeaway)}</div>` : ''}
+    </div>` : '';
   if (s.type === 'title') {
     box.innerHTML = `
       <div class="pres-title-hero sanctuary-reveal">
@@ -7269,7 +7325,7 @@ function renderPresSlide() {
           ${s.he_title ? `<div class="pres-he-big" style="text-align:left;">${esc(s.he_title)}</div>` : ''}
           <p class="pres-body" style="color:#d6deec;">${esc(s.subtitle)}</p>
         </div>
-        <div>${renderLivingScene(slideArt, '420px', '', '', 'border-radius:20px;border:2px solid rgba(228,188,105,0.55);')}</div>
+        <div>${renderLivingScene(slideArt, '360px', '', '', 'border-radius:20px;border:2px solid rgba(228,188,105,0.55);')}${presArtNoteHtml}</div>
       </div>`;
   } else if (s.type === 'story') {
     box.innerHTML = `
@@ -7281,7 +7337,7 @@ function renderPresSlide() {
           <div class="pres-body" style="font-size:1.18rem;">${renderMarkdown(s.body)}</div>
           ${(s.traits || []).length ? `<div style="margin-top:12px;">${s.traits.map(t => `<span class="trait-pill" style="font-size:0.88rem;padding:5px 12px;">${esc(t)}</span>`).join('')}</div>` : ''}
         </div>
-        <div>${renderLivingScene(slideArt, '400px', '', '', 'border-radius:20px;border:2px solid rgba(228,188,105,0.55);')}</div>
+        <div>${renderLivingScene(slideArt, '340px', '', '', 'border-radius:20px;border:2px solid rgba(228,188,105,0.55);')}${presArtNoteHtml}</div>
       </div>`;
   } else if (s.type === 'characters') {
     box.innerHTML = `
