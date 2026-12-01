@@ -92,10 +92,11 @@ if [[ "$BOOT_MODE" -eq 1 ]]; then
   makoctl dismiss -a 2>/dev/null || swaync-client -C 2>/dev/null || true
 fi
 
-# 5. Scrub Chromium 'Crashed' exit flag so a hard power-unplug NEVER triggers "Restore pages?" bubble
+# 5. Scrub stale Chromium Singleton locks & 'Crashed' exit flag so a hard power-unplug NEVER blocks boot or shows "Restore pages?"
 PROFILE_DIR="$HOME/torah-sanctuary/data/kiosk-profile"
 [[ -d "$HOME/shul-os" && ! -d "$HOME/torah-sanctuary" ]] && PROFILE_DIR="$HOME/shul-os/data/kiosk-profile"
 mkdir -p "$PROFILE_DIR/Default"
+rm -f "$PROFILE_DIR/SingletonLock" "$PROFILE_DIR/SingletonSocket" "$PROFILE_DIR/SingletonCookie" 2>/dev/null || true
 PREFS="$PROFILE_DIR/Default/Preferences"
 if [[ -f "$PREFS" ]]; then
   sed -i 's/"exit_type":"Crashed"/"exit_type":"Normal"/g; s/"exited_cleanly":false/"exited_cleanly":true/g' "$PREFS" 2>/dev/null || true
