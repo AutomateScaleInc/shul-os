@@ -603,8 +603,8 @@
   .story-illustration-plate {
     position: relative;
     flex: 1 1 auto;
-    min-height: 185px;
-    max-height: 360px;
+    min-height: 230px;
+    max-height: 365px;
     border-radius: 16px;
     overflow: hidden;
     border: 1.5px solid rgba(228,188,105,0.52);
@@ -616,11 +616,111 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 35%;
+    object-position: center 40%;
     display: block;
     transform-origin: center center;
+    transition: transform 2.2s cubic-bezier(0.22, 1, 0.36, 1), transform-origin 1.8s ease;
     animation: kenBurnsSanctuary 28s ease-in-out infinite alternate;
     will-change: transform;
+  }
+  /* Interactive In-Picture Self-Explanatory Callout Pins & Pop-ups */
+  .art-hotspot-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    pointer-events: none;
+  }
+  .art-pin {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1.8px solid rgba(243, 215, 150, 0.92);
+    background: rgba(10, 18, 36, 0.78);
+    color: #fff8df;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    pointer-events: auto;
+    box-shadow: 0 0 0 0 rgba(228, 188, 105, 0.65), 0 4px 14px rgba(0,0,0,0.55);
+    transition: transform 0.32s ease, background 0.32s ease, border-color 0.32s ease;
+    animation: pinBeacon 2.8s ease-out infinite;
+    z-index: 5;
+  }
+  .art-pin:hover, .art-pin.active {
+    transform: translate(-50%, -50%) scale(1.22);
+    background: linear-gradient(135deg, rgba(228, 188, 105, 0.96), rgba(186, 134, 42, 0.95));
+    color: #0b1426;
+    border-color: #fff6d6;
+    z-index: 7;
+  }
+  @keyframes pinBeacon {
+    0% { box-shadow: 0 0 0 0 rgba(243, 215, 150, 0.72), 0 4px 14px rgba(0,0,0,0.55); }
+    70% { box-shadow: 0 0 0 13px rgba(243, 215, 150, 0), 0 4px 14px rgba(0,0,0,0.55); }
+    100% { box-shadow: 0 0 0 0 rgba(243, 215, 150, 0), 0 4px 14px rgba(0,0,0,0.55); }
+  }
+  .art-callout-popup {
+    position: absolute;
+    max-width: min(315px, 66%);
+    padding: 9px 12px;
+    border-radius: 12px;
+    background: rgba(8, 15, 31, 0.88);
+    border: 1.4px solid rgba(228, 188, 105, 0.72);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.62), 0 0 18px rgba(228,188,105,0.18);
+    color: #f6efe0;
+    pointer-events: auto;
+    z-index: 8;
+    animation: calloutPop 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @keyframes calloutPop {
+    from { opacity: 0; transform: translateY(6px) scale(0.96); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  .art-callout-kicker {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.62rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 3px;
+  }
+  .art-callout-title {
+    font-family: var(--serif);
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #fffaf0;
+    line-height: 1.25;
+    margin-bottom: 3px;
+  }
+  .art-callout-desc {
+    font-size: 0.75rem;
+    line-height: 1.4;
+    color: #dfd6c3;
+  }
+  .art-callout-dots {
+    display: inline-flex;
+    gap: 4px;
+    align-items: center;
+  }
+  .art-callout-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: rgba(243, 215, 150, 0.32);
+  }
+  .art-callout-dot.active {
+    background: var(--gold);
+    width: 14px;
+    border-radius: 99px;
   }
   .story-illustration-plate::after {
     content: "";
@@ -3952,24 +4052,18 @@ function weaveLivingShow(d) {
   const anatomy = ex.story_anatomy || null;
   const catalog = d.art_catalog || {};
   const allGallery = (Array.isArray(d.art_gallery) && d.art_gallery.length) ? d.art_gallery.slice() : [
-    '/art/esau-riders-horizon.jpg', '/art/jacob-gifts-caravan.jpg', '/art/jacob-angel-dawn.jpg',
-    '/art/jacob-esau-reunion.jpg', '/art/jacob-camp-night.jpg', '/art/bethel-altar-stones.jpg',
-    '/art/rachel-road-bethlehem.jpg', '/art/rachel-well-haran.jpg', '/art/jacobs-ladder.jpg',
-    '/art/joseph-coat-shechem.jpg', '/art/joseph-egypt.jpg', '/art/abraham-stars.jpg',
-    '/art/akedah-moriah.jpg', '/art/creation-shabbat.jpg', '/art/noah-rainbow.jpg',
-    '/art/burning-bush.jpg', '/art/exodus-sea.jpg', '/art/passover-seder-table.jpg',
-    '/art/sinai-tablets.jpg', '/art/mishkan-tabernacle.jpg', '/art/sukkot-arba-minim.jpg',
-    '/art/promised-land.jpg', '/art/jerusalem-scroll.jpg', '/art/ruth-harvest.jpg',
-    '/art/david-harp.jpg', '/art/solomon-temple.jpg', '/art/elijah-horeb.jpg',
-    '/art/esther-shushan.jpg', '/art/jonah-sea.jpg', '/art/chanukah-menorah.jpg',
-    '/art/shabbat-table-candles.jpg', '/art/sacred-symbols.jpg',
-    '/art/shechem-valley-gates.jpg', '/art/hebron-oaks-mamre.jpg', '/art/jordan-valley-dawn.jpg',
+    '/art/vayeshev-sheaves-stars.jpg', '/art/joseph-coat-shechem.jpg', '/art/joseph-pit-caravan.jpg',
+    '/art/joseph-silver-coins-midianites.jpg', '/art/jacob-torn-coat-hebron.jpg', '/art/judah-tamar-signet-staff.jpg',
+    '/art/potiphar-house-integrity.jpg', '/art/joseph-prison-dreams.jpg', '/art/pharaoh-nile-grain-dreams.jpg',
+    '/art/joseph-egypt.jpg', '/art/chanukah-window-menorah.jpg', '/art/shabbat-lights-peace.jpg',
+    '/art/hebron-oaks-mamre.jpg', '/art/shechem-valley-gates.jpg', '/art/jordan-valley-dawn.jpg',
     '/art/canaan-olive-groves.jpg', '/art/samson-wheat-fields.jpg', '/art/psalms-harp-jerusalem.jpg',
-    '/art/daniel-babylon-window.jpg', '/art/nehemiah-walls-dawn.jpg', '/art/shavuot-bikkurim-basket.jpg',
-    '/art/rosh-hashanah-shofar.jpg', '/art/yom-kippur-white-ark.jpg', '/art/havdalah-braided-candle.jpg',
-    '/art/torah-scribe-sofer.jpg', '/art/galilee-kinneret-stars.jpg', '/art/negev-desert-pillars.jpg',
-    '/art/jerusalem-western-wall-dawn.jpg', '/art/vayeshev-sheaves-stars.jpg', '/art/joseph-pit-caravan.jpg',
-    '/art/chanukah-window-menorah.jpg', '/art/shabbat-lights-peace.jpg',
+    '/art/nehemiah-walls-dawn.jpg', '/art/shavuot-bikkurim-basket.jpg', '/art/rosh-hashanah-shofar.jpg',
+    '/art/yom-kippur-white-ark.jpg', '/art/havdalah-braided-candle.jpg', '/art/torah-scribe-sofer.jpg',
+    '/art/galilee-kinneret-stars.jpg', '/art/negev-desert-pillars.jpg', '/art/jerusalem-western-wall-dawn.jpg',
+    '/art/jerusalem-scroll.jpg', '/art/sacred-symbols.jpg', '/art/promised-land.jpg',
+    '/art/solomon-temple.jpg', '/art/abraham-stars.jpg', '/art/rachel-well-haran.jpg',
+    '/art/jacobs-ladder.jpg', '/art/creation-shabbat.jpg', '/art/shabbat-table-candles.jpg',
   ];
   // Rotate fallback gallery uniquely per day of week so Sun..Sat never share the same sequence!
   const dayOff = ((Number(d.selected_day_index || 0) * 5) + (d.parasha && d.parasha.en_name ? d.parasha.en_name.length : 0)) % allGallery.length;
@@ -4724,6 +4818,56 @@ function getLivingOverlaySvg(artUrl) {
       ).join('')}
     </svg>`;
   }
+  if (a.includes('vayeshev-sheaves-stars')) {
+    return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
+      <defs><linearGradient id="dreamBeam" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff5cc" stop-opacity="0.34"/><stop offset="100%" stop-color="#f3c96b" stop-opacity="0"/></linearGradient></defs>
+      <polygon points="245,0 355,0 410,240 190,240" fill="url(#dreamBeam)" style="transform-origin:300px 100px;animation:rayPulse 5.2s ease-in-out infinite"/>
+      ${[[120,38,2.1,0],[175,26,2.3,0.4],[235,20,2.5,0.8],[300,18,2.7,1.2],[365,20,2.4,1.6],[425,26,2.2,2.0],[480,38,2.0,0.6],[205,48,1.8,1.4],[395,48,1.9,0.9]].map(([x,y,r,d]) =>
+        `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff6d2" style="transform-origin:${x}px ${y}px;animation:starTwinkle ${2.2+(d%1.3)}s ease-in-out ${d}s infinite"/>`
+      ).join('')}
+      ${[140,210,300,390,460].map((x,i) =>
+        `<g style="transform-origin:${x}px 255px;animation:wheatSway ${3.6+(i%3)*0.45}s ease-in-out ${i*0.3}s infinite">
+          <path d="M${x} 255 Q${x+3} 224 ${x+6} 198" stroke="rgba(255,222,128,0.45)" stroke-width="2" fill="none"/>
+        </g>`
+      ).join('')}
+    </svg>`;
+  }
+  if (a.includes('jacob-torn-coat-hebron')) {
+    return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
+      <defs><radialGradient id="hebronLamp"><stop offset="0%" stop-color="#fff4bf" stop-opacity="0.72"/><stop offset="50%" stop-color="#f59e0b" stop-opacity="0.28"/><stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="354" cy="172" r="56" fill="url(#hebronLamp)" style="transform-origin:354px 172px;animation:flameDance 2.7s ease-in-out infinite"/>
+      ${[[275,38,1.8,0],[302,28,2.2,0.7],[328,44,1.7,1.3],[292,56,1.6,1.9],[318,62,1.5,0.4]].map(([x,y,r,d]) =>
+        `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff7d6" style="transform-origin:${x}px ${y}px;animation:starTwinkle ${2.5+(d%1.2)}s ease-in-out ${d}s infinite"/>`
+      ).join('')}
+    </svg>`;
+  }
+  if (a.includes('chanukah') || a.includes('shabbat-lights') || a.includes('shabbat-table') || a.includes('havdalah')) {
+    return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
+      <defs><radialGradient id="candleHalo"><stop offset="0%" stop-color="#fff8d1" stop-opacity="0.65"/><stop offset="52%" stop-color="#f5b942" stop-opacity="0.24"/><stop offset="100%" stop-color="#f5b942" stop-opacity="0"/></radialGradient></defs>
+      <ellipse cx="300" cy="110" rx="145" ry="68" fill="url(#candleHalo)" style="transform-origin:300px 110px;animation:flameDance 3.1s ease-in-out infinite"/>
+      ${[[195,120,0],[255,104,0.6],[300,92,1.2],[345,104,1.8],[405,120,0.9]].map(([x,y,d]) =>
+        `<circle cx="${x}" cy="${y}" r="3.1" fill="#ffe699" style="animation:emberFloat 5.2s ease-out ${d}s infinite"/>`
+      ).join('')}
+    </svg>`;
+  }
+  if (a.includes('joseph-prison-dreams') || a.includes('potiphar-house-integrity') || a.includes('judah-tamar-signet')) {
+    return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
+      <defs><linearGradient id="sunShaft" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fff5cc" stop-opacity="0.46"/><stop offset="65%" stop-color="#f3c96b" stop-opacity="0.14"/><stop offset="100%" stop-color="#f3c96b" stop-opacity="0"/></linearGradient></defs>
+      <polygon points="85,0 245,0 475,260 220,260" fill="url(#sunShaft)" style="transform-origin:240px 100px;animation:rayPulse 5.4s ease-in-out infinite"/>
+      ${[[185,95,0],[248,132,1.1],[315,158,2.1],[375,182,0.7],[285,112,1.7]].map(([x,y,d]) =>
+        `<circle cx="${x}" cy="${y}" r="2.8" fill="#fff2be" style="animation:emberFloat 6.2s ease-out ${d}s infinite"/>`
+      ).join('')}
+    </svg>`;
+  }
+  if (a.includes('joseph-pit-caravan') || a.includes('joseph-silver-coins') || a.includes('pharaoh-nile-grain')) {
+    return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
+      <defs><linearGradient id="warmHorizon" x1="0" y1="0" x2="1" y2="0.6"><stop offset="0%" stop-color="#ffe9a6" stop-opacity="0.34"/><stop offset="100%" stop-color="#f3c96b" stop-opacity="0"/></linearGradient></defs>
+      <ellipse cx="340" cy="88" rx="195" ry="62" fill="url(#warmHorizon)" style="transform-origin:340px 88px;animation:rayPulse 5.6s ease-in-out infinite"/>
+      ${[[120,175,0],[215,148,1.0],[330,136,1.9],[445,152,0.5],[510,168,2.4]].map(([x,y,d]) =>
+        `<circle cx="${x}" cy="${y}" r="2.9" fill="#ffe8a3" style="animation:emberFloat 6.8s ease-out ${d}s infinite"/>`
+      ).join('')}
+    </svg>`;
+  }
   if (a.includes('ruth-harvest')) {
     return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
       ${[70,130,210,390,465,530].map((x, i) =>
@@ -4745,6 +4889,78 @@ function getLivingOverlaySvg(artUrl) {
       `<circle cx="${x}" cy="${y}" r="3.4" fill="#ffe8a8" style="animation:emberFloat 6s ease-out ${d}s infinite"/>`
     ).join('')}
   </svg>`;
+}
+
+const _artHotspotRegistry = {};
+let _artHotspotInterval = null;
+
+function _buildCalloutPopupHtml(spots, activeIdx) {
+  const sp = spots[activeIdx];
+  if (!sp) return '';
+  const x = Math.max(12, Math.min(88, Number(sp.x || 50)));
+  const y = Math.max(14, Math.min(82, Number(sp.y || 45)));
+  const alignRight = x > 54;
+  const placeAbove = y > 54;
+  const posStyle = [
+    alignRight ? `right:${Math.max(4, Math.min(62, 100 - x + 4))}%` : `left:${Math.max(4, Math.min(60, x + 4))}%`,
+    placeAbove ? `bottom:${Math.max(14, Math.min(64, 100 - y + 5))}%` : `top:${Math.max(8, Math.min(54, y + 6))}%`,
+  ].join(';');
+  const dots = spots.map((_, i) => `<span class="art-callout-dot ${i === activeIdx ? 'active' : ''}"></span>`).join('');
+  return `
+    <div class="art-callout-popup" style="${posStyle}" onclick="event.stopPropagation()">
+      <div class="art-callout-kicker">
+        <span>${esc(sp.icon || '✦')} WHAT YOU'RE SEEING · ${activeIdx + 1}/${spots.length}</span>
+        <span class="art-callout-dots">${dots}</span>
+      </div>
+      <div class="art-callout-title">${esc(sp.label || '')}</div>
+      <div class="art-callout-desc">${esc(sp.detail || '')}</div>
+    </div>`;
+}
+
+function renderArtHotspotLayer(artEx, uid) {
+  const spots = (artEx && Array.isArray(artEx.hotspots) && artEx.hotspots.length) ? artEx.hotspots.slice(0, 3) : [];
+  if (!spots.length) return '';
+  _artHotspotRegistry[uid] = { spots, idx: 0 };
+  const pins = spots.map((sp, i) => `
+    <button type="button" class="art-pin ${i === 0 ? 'active' : ''}" data-hidx="${i}"
+      style="left:${Math.max(10, Math.min(90, Number(sp.x || 50)))}%;top:${Math.max(14, Math.min(84, Number(sp.y || 45)))}%;"
+      onclick="focusArtHotspot('${esc(uid)}', ${i}, event)"
+      title="${esc(sp.label || 'Explore detail')}">${esc(sp.icon || (i + 1))}</button>`).join('');
+  return `<div class="art-hotspot-layer" id="hotspotLayer-${esc(uid)}">
+    ${pins}
+    <div id="hotspotPopup-${esc(uid)}">${_buildCalloutPopupHtml(spots, 0)}</div>
+  </div>`;
+}
+
+function focusArtHotspot(uid, idx, ev) {
+  if (ev && ev.stopPropagation) ev.stopPropagation();
+  const reg = _artHotspotRegistry[uid];
+  if (!reg || !reg.spots.length) return;
+  const nextIdx = ((idx % reg.spots.length) + reg.spots.length) % reg.spots.length;
+  reg.idx = nextIdx;
+  const layer = document.getElementById('hotspotLayer-' + uid);
+  const pop = document.getElementById('hotspotPopup-' + uid);
+  if (!layer || !pop) return;
+  layer.querySelectorAll('.art-pin').forEach((btn, i) => btn.classList.toggle('active', i === nextIdx));
+  pop.innerHTML = _buildCalloutPopupHtml(reg.spots, nextIdx);
+  // Subtle purposeful camera focus shift toward the active detail in the painting
+  const plate = layer.closest('.story-illustration-plate, .living-stage');
+  const img = plate ? plate.querySelector('img') : null;
+  const sp = reg.spots[nextIdx];
+  if (img && sp) {
+    img.style.transformOrigin = `${sp.x || 50}% ${sp.y || 50}%`;
+  }
+}
+
+function startArtHotspotCycle(uid) {
+  if (_artHotspotInterval) { clearInterval(_artHotspotInterval); _artHotspotInterval = null; }
+  const reg = _artHotspotRegistry[uid];
+  if (!reg || reg.spots.length < 2) return;
+  _artHotspotInterval = setInterval(() => {
+    const layer = document.getElementById('hotspotLayer-' + uid);
+    if (!layer) { clearInterval(_artHotspotInterval); _artHotspotInterval = null; return; }
+    focusArtHotspot(uid, (reg.idx + 1) % reg.spots.length, null);
+  }, 4400);
 }
 
 function renderLivingScene(artUrl, heightCss = '210px', captionHtml = '', onClickAttr = '', extraStyle = '') {
@@ -5683,14 +5899,14 @@ function renderSpotlight() {
     const plateCaption = s.art_caption || rich.art_caption || `Parashat ${(dailyData.parasha && dailyData.parasha.en_name) || 'Torah'} · Illuminated Plate`;
     const artExMap = (dailyData && dailyData.art_explanations) || {};
     const artEx = s.art_explain || (slideArt ? artExMap[slideArt] : null) || null;
+    const spotHotspotHtml = (slideArt && artEx) ? renderArtHotspotLayer(artEx, 'spotArt') : '';
     const artExplainHtml = (slideArt && artEx) ? `
       <div class="art-explain-plaque">
         <div class="art-explain-head">
           <span class="art-explain-kicker">🔍 Meaning Built Into This Illustration · ${esc(artEx.title || plateCaption)}</span>
           ${artEx.verse_anchor ? `<span class="art-explain-ref">${esc(artEx.verse_anchor)}</span>` : ''}
         </div>
-        ${Array.isArray(artEx.visual_details) && artEx.visual_details.length ? `<ul class="art-explain-details">${artEx.visual_details.slice(0, 3).map(d => `<li>${esc(d)}</li>`).join('')}</ul>` : ''}
-        ${artEx.torah_meaning ? `<div class="art-explain-meaning"><strong style="color:var(--gold);">Torah &amp; Chassidic Insight:</strong> ${esc(artEx.torah_meaning)}</div>` : ''}
+        ${artEx.torah_meaning ? `<div class="art-explain-meaning" style="border-top:none;padding-top:2px;"><strong style="color:var(--gold);">Torah &amp; Chassidic Insight:</strong> ${esc(artEx.torah_meaning)}</div>` : ''}
         ${artEx.takeaway ? `<div class="art-explain-takeaway">✦ ${esc(artEx.takeaway)}</div>` : ''}
       </div>` : '';
     document.getElementById('spotlightContent').innerHTML = `
@@ -5703,10 +5919,10 @@ function renderSpotlight() {
           ${s.he_kicker ? `<div class="story-crown-he" style="color:${esc(dayAccent)};">${esc(s.he_kicker)}</div>` : ''}
         </div>
         ${slideArt ? `
-        <div class="story-illustration-plate" onclick="openPresentation('parasha','')" title="Click to open Full-Screen Presentation">
+        <div class="story-illustration-plate" onclick="openPresentation('parasha','')" title="Tap pins to explore details · Click image for Full-Screen Presentation">
           <img class="plate-img" src="${esc(slideArt)}" alt="${esc(plateCaption)}">
           ${getLivingOverlaySvg(slideArt)}
-          <div class="mid-popin" id="midPopIn"><div class="mp-k">${esc(popKicker)}</div><div class="mp-v">${esc(popMsg.slice(0, 105))}</div></div>
+          ${spotHotspotHtml}
           <div class="story-plate-caption">
             <span class="story-plate-pill"><span class="sp-star">✦</span> ${esc(plateCaption)}</span>
             <span class="story-plate-hint">🎬 Full Presentation</span>
@@ -5728,11 +5944,13 @@ function renderSpotlight() {
           ${richBar}
         </div>`}
       </div>`;
-    // Mid-slide animated pop-in pill at 3.8s so viewers always see what's coming up next!
-    showBeatTimers.push(setTimeout(() => {
-      const mp = document.getElementById('midPopIn');
-      if (mp) mp.classList.add('in');
-    }, 3800));
+    // Cycle interactive in-picture callout pop-ups smoothly across the illustration
+    if (slideArt && artEx) {
+      startArtHotspotCycle('spotArt');
+    } else if (_artHotspotInterval) {
+      clearInterval(_artHotspotInterval);
+      _artHotspotInterval = null;
+    }
   }
 
   const acts = document.getElementById('spotActions');
@@ -7357,13 +7575,15 @@ function renderPresSlide() {
 
   const box = document.getElementById('presSlideBox');
   const slideArt = s.art || presDeck.art;
-  const presArtEx = (state.today && state.today.art_explanations && slideArt) ? state.today.art_explanations[slideArt] : null;
+  const presArtEx = (dailyData && dailyData.art_explanations && slideArt) ? dailyData.art_explanations[slideArt] : null;
+  const presHotspots = presArtEx ? renderArtHotspotLayer(presArtEx, 'presArt') : '';
   const presArtNoteHtml = presArtEx ? `
     <div style="margin-top:10px;padding:10px 14px;border-radius:12px;background:rgba(12,20,38,0.82);border:1px solid rgba(228,188,105,0.34);font-size:0.86rem;line-height:1.45;color:#e6dfd2;">
       <div style="font-size:0.68rem;text-transform:uppercase;letter-spacing:0.12em;color:#e4bc69;font-weight:800;margin-bottom:4px;">🔍 Illustration Meaning · ${esc(presArtEx.verse_anchor || '')}</div>
       <div>${esc(presArtEx.torah_meaning || '')}</div>
       ${presArtEx.takeaway ? `<div style="margin-top:5px;color:#f3d796;font-style:italic;">✦ ${esc(presArtEx.takeaway)}</div>` : ''}
     </div>` : '';
+  const renderPresScene = (hCss) => slideArt ? `<div class="living-stage" style="height:${hCss};border-radius:20px;border:2px solid rgba(228,188,105,0.55);position:relative;overflow:hidden;"><img class="living-img" src="${esc(slideArt)}" alt="Illuminated Torah Scene">${getLivingOverlaySvg(slideArt)}${presHotspots}</div>` : '';
   if (s.type === 'title') {
     box.innerHTML = `
       <div class="pres-title-hero sanctuary-reveal">
@@ -7373,8 +7593,9 @@ function renderPresSlide() {
           ${s.he_title ? `<div class="pres-he-big" style="text-align:left;">${esc(s.he_title)}</div>` : ''}
           <p class="pres-body" style="color:#d6deec;">${esc(s.subtitle)}</p>
         </div>
-        <div>${renderLivingScene(slideArt, '360px', '', '', 'border-radius:20px;border:2px solid rgba(228,188,105,0.55);')}${presArtNoteHtml}</div>
+        <div>${renderPresScene('360px')}${presArtNoteHtml}</div>
       </div>`;
+    if (presArtEx) startArtHotspotCycle('presArt');
   } else if (s.type === 'story') {
     box.innerHTML = `
       <div class="pres-title-hero sanctuary-reveal">
@@ -7385,8 +7606,9 @@ function renderPresSlide() {
           <div class="pres-body" style="font-size:1.18rem;">${renderMarkdown(s.body)}</div>
           ${(s.traits || []).length ? `<div style="margin-top:12px;">${s.traits.map(t => `<span class="trait-pill" style="font-size:0.88rem;padding:5px 12px;">${esc(t)}</span>`).join('')}</div>` : ''}
         </div>
-        <div>${renderLivingScene(slideArt, '340px', '', '', 'border-radius:20px;border:2px solid rgba(228,188,105,0.55);')}${presArtNoteHtml}</div>
+        <div>${renderPresScene('340px')}${presArtNoteHtml}</div>
       </div>`;
+    if (presArtEx) startArtHotspotCycle('presArt');
   } else if (s.type === 'characters') {
     box.innerHTML = `
       <div class="sanctuary-reveal">

@@ -13,6 +13,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/vayeshev-sheaves-stars.jpg": {
         "title": "Joseph's Twin Dreams — Sheaves on Earth & Stars in Heaven",
         "verse_anchor": "Genesis 37:7–9",
+        "hotspots": [
+            {"x": 50, "y": 64, "icon": "🌾", "label": "The Upright Sheaf", "detail": "Joseph's sheaf rises tall in the harvest field — symbolizing honest work that feeds and sustains the physical world."},
+            {"x": 24, "y": 72, "icon": "🤝", "label": "Bowing Surrounding Sheaves", "detail": "The surrounding sheaves bow inward, foreshadowing how Joseph's leadership will one day rescue his entire family from famine."},
+            {"x": 54, "y": 24, "icon": "✨", "label": "Celestial Arc of Stars & Moon", "detail": "The second dream lifts the exact same scene into heaven — uniting earthly bread (wheat) with spiritual vision (stars)."},
+        ],
         "visual_details": [
             "Tall central wheat sheaf surrounded by bowing sheaves in the harvest field — represents sustaining the physical world with bread and integrity (Genesis 37:7).",
             "Celestial arc of stars, crescent moon & setting sun arching across the twilight sky — mirrors the earthly harvest in spiritual elevation (Genesis 37:9).",
@@ -24,6 +29,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/joseph-pit-caravan.jpg": {
         "title": "The Empty Cistern & the Caravan of Fragrant Spices",
         "verse_anchor": "Genesis 37:24–25",
+        "hotspots": [
+            {"x": 28, "y": 68, "icon": "🪨", "label": "The Dry Stone Cistern", "detail": "'There was no water in it' (Gen 37:24) — Rashi teaches that where Torah ('water') is missing, danger creeps in."},
+            {"x": 70, "y": 54, "icon": "🐪", "label": "Caravan of Fragrant Spices", "detail": "Ishmaelite traders normally carried foul tar — G-d arranged sweet spices, balm & myrrh so Joseph would travel in dignity."},
+            {"x": 54, "y": 24, "icon": "☀️", "label": "Sunbeams of Hidden Providence", "detail": "Golden light breaking over the ridge shows Hashgachah Pratit — loving Divine care quietly working inside hard moments."},
+        ],
         "visual_details": [
             "Dry stone cistern in the foreground — Rashi (citing Shabbat 22a) notes: 'There was no water in it, yet Torah is compared to water.'",
             "Camel caravan carrying aromatic spices, balm & resin — normally Ishmaelite traders carried foul-smelling pitch and kerosene.",
@@ -35,6 +45,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/chanukah-window-menorah.jpg": {
         "title": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Night",
         "verse_anchor": "Talmud Shabbat 21b · Numbers 8:2",
+        "hotspots": [
+            {"x": 50, "y": 32, "icon": "🕯️", "label": "Raised Central Shamash", "detail": "The 'helper candle' stands higher to serve and kindle all eight flames — true greatness elevates others without losing its own light."},
+            {"x": 36, "y": 46, "icon": "🔥", "label": "Eight Growing Flames", "detail": "We add one flame every night (Ma'alin BaKodesh) — in holiness, yesterday's light is never enough for today."},
+            {"x": 76, "y": 58, "icon": "❄️", "label": "Window Facing the Winter Street", "detail": "Placed right by the window for Pirsumei Nisa — Torah warmth shines outward to brighten the darkest winter night."},
+        ],
         "visual_details": [
             "Placed right at the window facing the dark street — fulfills Pirsumei Nisa (publicizing the miracle outward into the world).",
             "Eight branches plus one elevated Shamash — teaches that we grow in holiness every single night (Ma'alin BaKodesh), never standing still.",
@@ -46,6 +61,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/shabbat-lights-peace.jpg": {
         "title": "Shalom Bayit — Two Candles, Two Challot & Kiddush Cup",
         "verse_anchor": "Exodus 20:8 · Deuteronomy 5:12 · Shabbat 23b",
+        "hotspots": [
+            {"x": 28, "y": 36, "icon": "🕯️", "label": "Two Shabbat Flames", "detail": "Zachor ('Remember') & Shamor ('Guard') — bringing Shalom Bayit (peace & clarity) into the home before sunset."},
+            {"x": 56, "y": 66, "icon": "🍞", "label": "Two Covered Challot (Lechem Mishneh)", "detail": "Recalls the double Friday portion of desert manna wrapped in dew above and below — gratitude for abundance."},
+            {"x": 76, "y": 52, "icon": "🍷", "label": "Silver Kiddush Cup", "detail": "Sanctifies time itself with joy, transforming an ordinary Friday table into a miniature Sanctuary (Mikdash Me'at)."},
+        ],
         "visual_details": [
             "Two bright flames — correspond to 'Zachor' (Remember the Shabbat) and 'Shamor' (Guard the Shabbat), spoken in a single Divine utterance.",
             "Two braided challot under an embroidered cover (Lechem Mishneh) — recalls the double portion of manna that fell every Friday in the desert, covered by dew above and below.",
@@ -57,6 +77,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/joseph-coat-shechem.jpg": {
         "title": "The Striped Tunic (Ketonet Passim) in the Valley of Shechem",
         "verse_anchor": "Genesis 37:3, 14",
+        "hotspots": [
+            {"x": 32, "y": 58, "icon": "🧥", "label": "The Multi-Colored Tunic", "detail": "Jacob's tender gift to Joseph — yet the Talmud (Shabbat 10b) warns how visible favoritism can spark family jealousy."},
+            {"x": 58, "y": 42, "icon": "🌄", "label": "Open Valley of Shechem", "detail": "Here Joseph wandered searching for his brothers, answering 'Et Achai Anochi Mevakesh — I seek my brothers.'"},
+            {"x": 78, "y": 66, "icon": "🌇", "label": "Long Afternoon Shadows", "detail": "Marks the quiet turning point before Joseph's descent to Egypt reshapes the destiny of Israel."},
+        ],
         "visual_details": [
             "Richly woven multi-colored tunic — signifies Jacob's deep affection and also warns how visible favoritism can spark sibling tension.",
             "Open valley of Shechem — the historic crossroads where Joseph walked alone seeking 'my brothers' (Et Achai Anochi Mevakesh).",
@@ -64,6 +89,102 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         ],
         "torah_meaning": "The Talmud (Shabbat 10b) draws a timeless family lesson from the Ketonet Passim: a mere strip of fine wool sparked jealousy that led to Egypt — reminding parents to treasure every child's distinct gift with balanced love.",
         "takeaway": "Honor every person's unique color without ever making another feel unseen.",
+    },
+    "/art/joseph-silver-coins-midianites.jpg": {
+        "title": "Twenty Pieces of Silver & the Road to Egypt",
+        "verse_anchor": "Genesis 37:28",
+        "hotspots": [
+            {"x": 26, "y": 78, "icon": "🪙", "label": "Twenty Silver Coins", "detail": "Sold by his own brothers for twenty pieces of silver — the price of envy that could never erase Joseph's soul."},
+            {"x": 74, "y": 48, "icon": "🐪", "label": "Caravan Crossing Dothan Ridge", "detail": "Midianite and Ishmaelite merchants carrying Joseph toward Egypt — unknowingly transporting the future savior of the world."},
+            {"x": 52, "y": 26, "icon": "🌥️", "label": "Amber Dusk Over the Valley", "detail": "Even when human choices darken the sky, Providence already sees the sunrise waiting twenty-two years ahead."},
+        ],
+        "visual_details": [
+            "Twenty gleaming silver shekels on a weathered stone ledge — recalls the exact price paid in Dothan when sibling jealousy overtook brotherhood (Genesis 37:28).",
+            "Distant spice caravan winding westward toward Egypt — what looked like exile was actually G-d sending a provider ahead before famine struck.",
+            "Towering amber and indigo clouds at dusk — captures the tension between human pain and hidden Divine redemption.",
+        ],
+        "torah_meaning": "Joseph later tells his brothers (Genesis 45:5): 'Do not grieve that you sold me here, for G-d sent me ahead of you to preserve life.' Chassidus teaches that every descent (Yeridah) carries the hidden seed of a higher ascent (Aliyah).",
+        "takeaway": "What looks like an unfair detour today may be the exact road preparing you to help others tomorrow.",
+    },
+    "/art/jacob-torn-coat-hebron.jpg": {
+        "title": "Jacob's Tent in Hebron — Grief Sustained by a Single Lamp",
+        "verse_anchor": "Genesis 37:33–35",
+        "hotspots": [
+            {"x": 34, "y": 68, "icon": "🧥", "label": "The Torn Royal Tunic", "detail": "Jacob recognizes the striped coat and refuses to be comforted — Rashi notes a heart cannot be comforted over someone who is truly still alive!"},
+            {"x": 59, "y": 68, "icon": "🪔", "label": "Single Flickering Clay Lamp", "detail": "Even in Jacob's twenty-two years of sorrow, the quiet lamp of faith inside his Hebron tent never goes completely out."},
+            {"x": 50, "y": 26, "icon": "🌌", "label": "Starlit Oaks of Hebron", "detail": "Through the open tent flap, the stars of Abraham's covenant still shine — promising reunion is coming."},
+        ],
+        "visual_details": [
+            "Torn multi-colored tunic resting on a cedar chest — marks the heartbreaking moment Jacob believed Joseph was lost (Genesis 37:33).",
+            "Single warm clay oil lamp glowing beside it — symbolizes the quiet spark of Emunah (faith) that endures through twenty-two years of uncertainty.",
+            "Ancient oaks of Hebron visible beneath a velvet starry sky — recalls the eternal covenant made with Abraham, Isaac, and Jacob.",
+        ],
+        "torah_meaning": "Rashi explains why Jacob 'refused to be comforted' (Genesis 37:35): the human heart naturally finds consolation over the departed, yet cannot be comforted for one who is alive — Jacob's soul quietly sensed Joseph still lived!",
+        "takeaway": "Keep a single lamp burning in dark seasons — hope often knows the truth before our eyes can see it.",
+    },
+    "/art/judah-tamar-signet-staff.jpg": {
+        "title": "Signet, Cord & Staff — Judah's Courage to Admit the Truth",
+        "verse_anchor": "Genesis 38:18, 26",
+        "hotspots": [
+            {"x": 55, "y": 70, "icon": "💍", "label": "Royal Signet Seal & Crimson Cord", "detail": "Tamar sent Judah's own pledges quietly rather than shaming him publicly — Talmud Sotah 10b derives from her that one must never humiliate another person."},
+            {"x": 76, "y": 54, "icon": "🦯", "label": "The Shepherd's Staff", "detail": "Judah immediately spoke three historic words: 'Tzadkah Mimeni — She is more righteous than I!' — earning eternal leadership."},
+            {"x": 28, "y": 28, "icon": "🌅", "label": "Dawn Over the Hills of Bethlehem", "detail": "From Judah and Tamar's courage springs the royal line of King David and the timeless light of Moshiach."},
+        ],
+        "visual_details": [
+            "Carved golden signet ring and twisted crimson cord — the personal tokens Tamar returned discreetly to awaken Judah's conscience.",
+            "Smooth olive-wood staff resting on sunlit Judean stone — emblem of true leadership earned through honesty and accountability.",
+            "Golden sunrise warming the terraced hills of Bethlehem — hints at King David, born from this very chapter of courage and repair.",
+        ],
+        "torah_meaning": "The Sages teach that Judah won the eternal crown of kingship (and the name 'Yehudi' / Jew) the very instant he chose truth over ego and declared publicly: 'She is right; I was wrong' (Genesis 38:26).",
+        "takeaway": "Admitting a mistake with honesty doesn't weaken leadership — it is what makes someone worthy to lead.",
+    },
+    "/art/potiphar-house-integrity.jpg": {
+        "title": "The Cloak Left Behind — Choosing Integrity When No One Watches",
+        "verse_anchor": "Genesis 39:9–12",
+        "hotspots": [
+            {"x": 24, "y": 72, "icon": "🧣", "label": "The Cloak Left on the Floor", "detail": "Joseph left his garment behind and fled outside (Gen 39:12) — showing that walking away cleanly is the bravest victory."},
+            {"x": 74, "y": 44, "icon": "🚪", "label": "Doorway Opening Into Sunlight", "detail": "Choosing inner freedom over a golden trap — the Talmud (Sotah 36b) says Joseph pictured his father Jacob's face at the window."},
+            {"x": 42, "y": 30, "icon": "🏛️", "label": "Palace Columns of Egypt", "detail": "Far from home and family, Joseph proved that Jewish character shines brightest when tested in private."},
+        ],
+        "visual_details": [
+            "Fine linen cloak abandoned upon the marble floor — Joseph literally left his outer garment rather than compromise his inner integrity.",
+            "Tall arched doorway opening out into brilliant Egyptian morning sunlight — symbolizes stepping cleanly away from temptation into moral clarity.",
+            "Grand carved sandstone columns — shows that real nobility isn't measured by palace walls, but by self-mastery.",
+        ],
+        "torah_meaning": "From this single moment of quiet moral courage in Potiphar's house, Joseph earned the eternal title 'Yosef HaTzaddik' (Joseph the Righteous) — proving that who we are when nobody is watching defines our whole life.",
+        "takeaway": "Real strength is knowing when to walk out the door with your conscience clean.",
+    },
+    "/art/joseph-prison-dreams.jpg": {
+        "title": "Sunlight in the Dungeon — Listening to Another Person's Sadness",
+        "verse_anchor": "Genesis 40:6–18",
+        "hotspots": [
+            {"x": 22, "y": 26, "icon": "☀️", "label": "Diagonal Sunbeam in Stone Vault", "detail": "Even unfairly imprisoned, Joseph noticed two sad faces and asked, 'Why do you look troubled today?' — that single act of empathy freed him!"},
+            {"x": 44, "y": 56, "icon": "🍇", "label": "Silver Chalice & Blossoming Vine", "detail": "The royal cupbearer's dream of budding grapevine branches — Joseph saw hope and restoration in three days."},
+            {"x": 64, "y": 62, "icon": "🧺", "label": "Three Woven Bread Baskets", "detail": "The royal baker's dream — Joseph spoke truth gently while reminding both officers that 'interpretations belong to G-d.'"},
+        ],
+        "visual_details": [
+            "Gleaming royal chalice entwined with a blossoming grapevine — depicts the chief cupbearer's vivid dream (Genesis 40:9–10).",
+            "Three stacked woven baskets of golden bread — depicts the chief baker's dream interpreted with quiet spiritual clarity.",
+            "Warm diagonal sunbeam piercing a stone prison chamber — illustrates how Joseph brought kindness and light even into a dungeon.",
+        ],
+        "torah_meaning": "Chassidic masters point out that Joseph's rise to Viceroy of Egypt began with one tiny question in prison (Genesis 40:7): 'Why are your faces downcast today?' Despite his own unjust suffering, he still noticed someone else's pain.",
+        "takeaway": "When you feel stuck in your own hard chapter, lifting someone else's spirit often opens your own door.",
+    },
+    "/art/pharaoh-nile-grain-dreams.jpg": {
+        "title": "Golden Harvest by the Nile — Foresight in Abundance",
+        "verse_anchor": "Genesis 41:5–7, 34–36",
+        "hotspots": [
+            {"x": 78, "y": 40, "icon": "🌾", "label": "Radiant Golden Ears of Grain", "detail": "Evokes Pharaoh's dream of seven lush years of plenty — good times are a gift entrusted to us to prepare wisely."},
+            {"x": 40, "y": 64, "icon": "🌊", "label": "Calm Shimmering Nile Waters", "detail": "Egypt worshiped the Nile as its source of wealth, yet Joseph stood before Pharaoh and declared: 'It is not me — G-d will answer!'"},
+            {"x": 68, "y": 60, "icon": "🏛️", "label": "Distant Royal Granaries", "detail": "Joseph didn't just interpret the dream — he offered a practical plan to store grain during abundance and save an entire region from famine."},
+        ],
+        "visual_details": [
+            "Tall sunlit ears of ripe golden wheat in the foreground — evokes Pharaoh's dream of seven years of abundant harvest (Genesis 41:5).",
+            "Calm sunlit Nile waters lined with palms — the lifeline of ancient Egypt, reminding us all blessing flows from Heaven.",
+            "Stone granaries gleaming on the distant bank — symbolizes practical wisdom: turning spiritual insight into real-world preparation.",
+        ],
+        "torah_meaning": "The Lubavitcher Rebbe draws a living lesson from Miketz: during years of spiritual and material abundance, we intentionally store warmth, Torah, and kindness so we can nourish both ourselves and others during lean seasons.",
+        "takeaway": "True wisdom turns a dream into a practical plan that feeds others.",
     },
     "/art/joseph-egypt.jpg": {
         "title": "Joseph the Viceroy — Storing Grain & Wisdom in Egypt",
@@ -585,17 +706,55 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
 }
 
 
+_DEFAULT_HOTSPOT_ANCHORS = [
+    (25, 64, "✦"),
+    (52, 30, "🔍"),
+    (76, 58, "✨"),
+]
+
+
+def _hydrate_hotspots(entry: Dict[str, Any]) -> Dict[str, Any]:
+    out = dict(entry)
+    if out.get("hotspots"):
+        return out
+    details = out.get("visual_details") or []
+    spots = []
+    for idx, raw in enumerate(details[:3]):
+        x, y, icon = _DEFAULT_HOTSPOT_ANCHORS[idx % len(_DEFAULT_HOTSPOT_ANCHORS)]
+        txt = str(raw or "").strip()
+        if " — " in txt:
+            lbl, desc = txt.split(" — ", 1)
+        elif ": " in txt:
+            lbl, desc = txt.split(": ", 1)
+        else:
+            lbl, desc = f"Detail {idx + 1}", txt
+        spots.append({
+            "x": x,
+            "y": y,
+            "icon": icon,
+            "label": lbl.strip()[:44],
+            "detail": desc.strip()[:165],
+        })
+    out["hotspots"] = spots
+    return out
+
+
 def get_art_explanation(art_path: str) -> Dict[str, Any]:
-    """Return structured museum explanation (visual details, Torah/Chassidic meaning & takeaway) for any illustration."""
+    """Return structured museum explanation (hotspots, visual details, Torah/Chassidic meaning & takeaway) for any illustration."""
     key = (art_path or "").strip()
     if key in ART_EXPLANATIONS:
-        return ART_EXPLANATIONS[key]
-    return {
+        return _hydrate_hotspots(ART_EXPLANATIONS[key])
+    return _hydrate_hotspots({
         "title": "Illuminated Torah Sanctuary Plate",
         "verse_anchor": "Tanakh",
         "visual_details": [
-            "Composed in classical museum chiaroscuro to invite unhurried reflection on today's Torah portion.",
+            "Classical chiaroscuro composition — invites unhurried reflection on today's Torah portion.",
         ],
         "torah_meaning": "Classical commentators (Rashi, Ramban, Or HaChaim) and Chabad Chassidus teach that every detail of Scripture illuminates how to bring holiness into daily life.",
         "takeaway": "Pause to notice the deeper lesson woven into today's Torah reading.",
-    }
+    })
+
+
+def get_all_art_explanations() -> Dict[str, Dict[str, Any]]:
+    """Return all 58 museum art explanations hydrated with interactive in-picture spatial hotspots."""
+    return {k: _hydrate_hotspots(v) for k, v in ART_EXPLANATIONS.items()}

@@ -2339,9 +2339,141 @@ ALL_ILLUMINATED_ARTS = [
     "/art/jerusalem-western-wall-dawn.jpg",
     "/art/vayeshev-sheaves-stars.jpg",
     "/art/joseph-pit-caravan.jpg",
+    "/art/joseph-silver-coins-midianites.jpg",
+    "/art/jacob-torn-coat-hebron.jpg",
+    "/art/judah-tamar-signet-staff.jpg",
+    "/art/potiphar-house-integrity.jpg",
+    "/art/joseph-prison-dreams.jpg",
+    "/art/pharaoh-nile-grain-dreams.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
+
+# Timeless Holy Land landscapes, Torah scrolls & Shabbat/sanctuary plates safe for ANY Parashah
+UNIVERSAL_SANCTUARY_ARTS = [
+    "/art/hebron-oaks-mamre.jpg",
+    "/art/canaan-olive-groves.jpg",
+    "/art/jordan-valley-dawn.jpg",
+    "/art/shechem-valley-gates.jpg",
+    "/art/samson-wheat-fields.jpg",
+    "/art/negev-desert-pillars.jpg",
+    "/art/galilee-kinneret-stars.jpg",
+    "/art/jerusalem-western-wall-dawn.jpg",
+    "/art/jerusalem-scroll.jpg",
+    "/art/torah-scribe-sofer.jpg",
+    "/art/sacred-symbols.jpg",
+    "/art/promised-land.jpg",
+    "/art/shabbat-lights-peace.jpg",
+    "/art/shabbat-table-candles.jpg",
+    "/art/havdalah-braided-candle.jpg",
+    "/art/psalms-harp-jerusalem.jpg",
+    "/art/nehemiah-walls-dawn.jpg",
+    "/art/solomon-temple.jpg",
+    "/art/abraham-stars.jpg",
+    "/art/rachel-well-haran.jpg",
+    "/art/creation-shabbat.jpg",
+    "/art/shavuot-bikkurim-basket.jpg",
+    "/art/rosh-hashanah-shofar.jpg",
+    "/art/yom-kippur-white-ark.jpg",
+]
+
+# Story-locked paintings that must ONLY appear in their matching Parashah / explicit narrative
+STORY_LOCKED_PARASHA_ARTS = {
+    "/art/jacob-esau-reunion.jpg": {"vayishlach"},
+    "/art/jacob-angel-dawn.jpg": {"vayishlach"},
+    "/art/esau-riders-horizon.jpg": {"vayishlach"},
+    "/art/jacob-gifts-caravan.jpg": {"vayishlach"},
+    "/art/rachel-road-bethlehem.jpg": {"vayishlach"},
+    "/art/burning-bush.jpg": {"shemot", "vaera"},
+    "/art/exodus-sea.jpg": {"beshalach", "bo", "shemot"},
+    "/art/passover-seder-table.jpg": {"bo", "beshalach", "tzav"},
+    "/art/sinai-tablets.jpg": {"yitro", "mishpatim", "ki-tisa", "vaetchanan"},
+    "/art/mishkan-tabernacle.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "vayikra"},
+    "/art/noah-rainbow.jpg": {"noach"},
+    "/art/akedah-moriah.jpg": {"vayera"},
+    "/art/jonah-sea.jpg": {"yom-kippur", "haazinu"},
+    "/art/esther-shushan.jpg": {"tetzaveh", "ki-tisa", "purim"},
+    "/art/daniel-babylon-window.jpg": {"daniel"},
+    "/art/elijah-horeb.jpg": {"pinchas"},
+    "/art/ruth-harvest.jpg": {"bamidbar", "shavuot"},
+    "/art/sukkot-arba-minim.jpg": {"emor", "haazinu", "vezot-haberachah"},
+}
+
+PARASHA_CURATED_EXTRAS = {
+    "vayeshev": [
+        "/art/vayeshev-sheaves-stars.jpg",
+        "/art/joseph-coat-shechem.jpg",
+        "/art/joseph-pit-caravan.jpg",
+        "/art/joseph-silver-coins-midianites.jpg",
+        "/art/jacob-torn-coat-hebron.jpg",
+        "/art/judah-tamar-signet-staff.jpg",
+        "/art/potiphar-house-integrity.jpg",
+        "/art/joseph-prison-dreams.jpg",
+        "/art/joseph-egypt.jpg",
+        "/art/chanukah-window-menorah.jpg",
+        "/art/chanukah-menorah.jpg",
+        "/art/jacobs-ladder.jpg",
+        "/art/jacob-camp-night.jpg",
+        "/art/bethel-altar-stones.jpg",
+    ],
+    "miketz": [
+        "/art/pharaoh-nile-grain-dreams.jpg",
+        "/art/joseph-egypt.jpg",
+        "/art/joseph-prison-dreams.jpg",
+        "/art/chanukah-window-menorah.jpg",
+        "/art/chanukah-menorah.jpg",
+        "/art/vayeshev-sheaves-stars.jpg",
+        "/art/joseph-silver-coins-midianites.jpg",
+        "/art/jacob-torn-coat-hebron.jpg",
+        "/art/potiphar-house-integrity.jpg",
+        "/art/joseph-coat-shechem.jpg",
+    ],
+    "vayigash": [
+        "/art/joseph-egypt.jpg",
+        "/art/pharaoh-nile-grain-dreams.jpg",
+        "/art/jacob-torn-coat-hebron.jpg",
+        "/art/judah-tamar-signet-staff.jpg",
+        "/art/vayeshev-sheaves-stars.jpg",
+    ],
+    "vayishlach": [
+        "/art/esau-riders-horizon.jpg",
+        "/art/jacob-gifts-caravan.jpg",
+        "/art/jacob-angel-dawn.jpg",
+        "/art/jacob-esau-reunion.jpg",
+        "/art/jacob-camp-night.jpg",
+        "/art/bethel-altar-stones.jpg",
+        "/art/rachel-road-bethlehem.jpg",
+        "/art/jacobs-ladder.jpg",
+    ],
+}
+
+
+def get_parasha_safe_gallery(parasha_key: str = "") -> list:
+    """Return a curated, story-authentic painting pool for this Parashah — NEVER leaking unrelated story paintings (like hugging brothers in Vayeshev!)."""
+    p_slug = (parasha_key or "").lower().strip().replace(" ", "-")
+    seen = set()
+    out = []
+    for art in PARASHA_CURATED_EXTRAS.get(p_slug, []):
+        if art not in seen:
+            seen.add(art)
+            out.append(art)
+    for art in PARASHA_STORY_ARTS.get(p_slug, ()):
+        if art not in seen:
+            seen.add(art)
+            out.append(art)
+    for art in UNIVERSAL_SANCTUARY_ARTS:
+        if art not in seen:
+            seen.add(art)
+            out.append(art)
+    for art in ALL_ILLUMINATED_ARTS:
+        if art in seen:
+            continue
+        allowed_for = STORY_LOCKED_PARASHA_ARTS.get(art)
+        if allowed_for and p_slug not in allowed_for:
+            continue
+        seen.add(art)
+        out.append(art)
+    return out
 
 ART_CAPTIONS = {
     "/art/creation-shabbat.jpg": "Creation & the Crown of Sacred Rest · Bereshit",
@@ -2376,6 +2508,12 @@ ART_CAPTIONS = {
     "/art/jerusalem-western-wall-dawn.jpg": "Pre-Dawn Rose-Gold Light Upon the Stones of Jerusalem · Kotel",
     "/art/vayeshev-sheaves-stars.jpg": "Joseph's Twin Dreams — Bowing Sheaves on Earth & Celestial Stars Above · Vayeshev",
     "/art/joseph-pit-caravan.jpg": "The Empty Cistern & Caravan of Fragrant Spices (Hashgachah Pratit) · Vayeshev",
+    "/art/joseph-silver-coins-midianites.jpg": "Twenty Pieces of Silver & the Caravan Crossing Dothan · Vayeshev",
+    "/art/jacob-torn-coat-hebron.jpg": "Jacob's Tent in Hebron — The Torn Tunic & Lamp of Enduring Hope · Vayeshev",
+    "/art/judah-tamar-signet-staff.jpg": "Signet, Crimson Cord & Staff — Judah's Courageous Truth · Vayeshev",
+    "/art/potiphar-house-integrity.jpg": "The Cloak Left Behind — Choosing Integrity in Private · Vayeshev",
+    "/art/joseph-prison-dreams.jpg": "Sunlight in the Dungeon — The Cupbearer's Vine & Baker's Baskets · Vayeshev",
+    "/art/pharaoh-nile-grain-dreams.jpg": "Golden Harvest by the Nile — Foresight in Years of Abundance · Miketz",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -2415,15 +2553,23 @@ PARASHA_STORY_ARTS = {
         "/art/shabbat-table-candles.jpg",   # Sat · 7th Aliyah / Shabbat Sanctuary Crown
     ),
     "vayeshev": (
-        "/art/vayeshev-sheaves-stars.jpg",    # Sun · 1st Aliyah: Joseph's twin dreams of sheaves & stars
-        "/art/joseph-coat-shechem.jpg",       # Mon · 2nd Aliyah: Tunic of colors & seeking brothers in Shechem
-        "/art/joseph-pit-caravan.jpg",        # Tue · 3rd Aliyah: The dry cistern & spice caravan (Rashi's Providence)
-        "/art/hebron-oaks-mamre.jpg",         # Wed · 4th Aliyah: Jacob in Hebron & Judah's chapter
-        "/art/joseph-egypt.jpg",              # Thu · 5th Aliyah: Joseph's integrity in Egypt
-        "/art/chanukah-window-menorah.jpg",   # Fri · 6th Aliyah / Erev Chanukah light at the window
-        "/art/shabbat-lights-peace.jpg",      # Sat · 7th Aliyah / Shabbat Shalom Bayit crown
+        "/art/vayeshev-sheaves-stars.jpg",           # Sun · 1st Aliyah: Joseph's twin dreams of sheaves & stars
+        "/art/joseph-coat-shechem.jpg",              # Mon · 2nd Aliyah: Tunic of colors & seeking brothers in Shechem
+        "/art/joseph-pit-caravan.jpg",               # Tue · 3rd Aliyah: The dry cistern, 20 silver coins & spice caravan
+        "/art/judah-tamar-signet-staff.jpg",         # Wed · 4th Aliyah: Judah & Tamar — signet, cord & staff of truth
+        "/art/potiphar-house-integrity.jpg",         # Thu · 5th Aliyah: Joseph's moral courage in Potiphar's house
+        "/art/joseph-prison-dreams.jpg",             # Fri · 6th Aliyah: Sunlight in prison — cupbearer & baker dreams
+        "/art/chanukah-window-menorah.jpg",          # Sat · 7th Aliyah / Pre-Chanukah Shabbat light
     ),
-    "miketz": ("/art/joseph-egypt.jpg", "/art/chanukah-menorah.jpg", "/art/joseph-coat-shechem.jpg", "/art/jacob-gifts-caravan.jpg", "/art/solomon-temple.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
+    "miketz": (
+        "/art/pharaoh-nile-grain-dreams.jpg",
+        "/art/joseph-egypt.jpg",
+        "/art/chanukah-window-menorah.jpg",
+        "/art/joseph-prison-dreams.jpg",
+        "/art/vayeshev-sheaves-stars.jpg",
+        "/art/chanukah-menorah.jpg",
+        "/art/shabbat-lights-peace.jpg",
+    ),
     "shemot": ("/art/burning-bush.jpg", "/art/exodus-sea.jpg", "/art/passover-seder-table.jpg", "/art/sinai-tablets.jpg", "/art/mishkan-tabernacle.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
     "beshalach": ("/art/exodus-sea.jpg", "/art/burning-bush.jpg", "/art/passover-seder-table.jpg", "/art/sinai-tablets.jpg", "/art/mishkan-tabernacle.jpg", "/art/promised-land.jpg", "/art/shabbat-table-candles.jpg"),
     "yitro": ("/art/sinai-tablets.jpg", "/art/burning-bush.jpg", "/art/exodus-sea.jpg", "/art/mishkan-tabernacle.jpg", "/art/jerusalem-scroll.jpg", "/art/sacred-symbols.jpg", "/art/shabbat-table-candles.jpg"),
@@ -2432,65 +2578,81 @@ PARASHA_STORY_ARTS = {
 
 
 def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: str = "/art/jerusalem-scroll.jpg", used_arts: set | None = None) -> tuple[str, str]:
-    """Match a slide to its most accurate UNUSED museum painting — NEVER repeating an already-shown painting."""
+    """Match a slide to its most accurate UNUSED museum painting — strictly respecting story boundaries so unrelated scenes (like Esau & Jacob hugging) never leak into other Parashiyot."""
     used = used_arts if used_arts is not None else set()
+    p_slug = (parasha_key or "").lower().strip().replace(" ", "-")
     blob = " ".join(
         str(slide.get(k) or "") for k in ("title", "ref", "kicker", "en_text", "commentary")
     ).lower()
 
-    # Granular, non-overlapping scene rules (each painting maps ONLY to its specific moment!)
+    # Granular, story-accurate scene rules (specific Vayeshev/Miketz moments first!)
     keyword_rules = [
-        (("peniel", "penuel", "wrestl", "limp", "hip", "sunrise", "sun rose", "dawn", "daybreak"), "/art/jacob-angel-dawn.jpg"),
-        (("kissed", "fell on his neck", "embrac", "wept", "reconcil"), "/art/jacob-esau-reunion.jpg"),
-        (("four hundred", "400", "seir", "edom", "messengers", "looking up"), "/art/esau-riders-horizon.jpg"),
-        (("gift", "present", "camels", "goats", "herds", "drove", "appease"), "/art/jacob-gifts-caravan.jpg"),
-        (("ford", "jabbok", "alone", "night", "crossed the stream"), "/art/jacob-camp-night.jpg"),
-        (("bethel", "pillar", "oak", "altar", "anointed"), "/art/bethel-altar-stones.jpg"),
-        (("bethlehem", "ephrath", "buried", "tomb", "road"), "/art/rachel-road-bethlehem.jpg"),
-        (("well", "haran", "flock", "sheep", "shepherd", "laban"), "/art/rachel-well-haran.jpg"),
-        (("ladder", "angels ascending", "dream", "stone pillow"), "/art/jacobs-ladder.jpg"),
-        (("coat", "tunic", "shechem", "dothan"), "/art/joseph-coat-shechem.jpg"),
-        (("moriah", "ram", "thicket", "isaac", "akedah"), "/art/akedah-moriah.jpg"),
-        (("chanukah", "hanukkah", "menorah", "lampstand", "olive oil", "maccab"), "/art/chanukah-menorah.jpg"),
-        (("tabernacle", "mishkan", "ark", "curtain", "cherub", "laver"), "/art/mishkan-tabernacle.jpg"),
-        (("jonah", "whale", "nineveh", "tarshish", "stormy sea"), "/art/jonah-sea.jpg"),
-        (("passover", "pesach", "matzah", "seder", "haggadah"), "/art/passover-seder-table.jpg"),
-        (("sukkah", "sukkot", "etrog", "lulav", "booths"), "/art/sukkot-arba-minim.jpg"),
-        (("shabbat", "sabbath", "kiddush", "challah", "seventh day", "candle"), "/art/shabbat-table-candles.jpg"),
-        (("burning bush", "horeb", "unconsumed", "midian"), "/art/burning-bush.jpg"),
-        (("red sea", "sea of reeds", "pharaoh", "chariot", "parted"), "/art/exodus-sea.jpg"),
-        (("sinai", "commandment", "tablet", "thunder"), "/art/sinai-tablets.jpg"),
-        (("joseph", "egypt", "grain", "viceroy"), "/art/joseph-egypt.jpg"),
-        (("rainbow", "flood", "noah", "dove"), "/art/noah-rainbow.jpg"),
-        (("stars", "abraham", "sarah"), "/art/abraham-stars.jpg"),
-        (("ruth", "boaz", "harvest", "barley"), "/art/ruth-harvest.jpg"),
-        (("david", "psalm", "harp", "goliath"), "/art/david-harp.jpg"),
-        (("solomon", "temple", "zion", "jerusalem"), "/art/solomon-temple.jpg"),
-        (("elijah", "still small voice", "carmel"), "/art/elijah-horeb.jpg"),
+        # Parashat Vayeshev & Miketz — exact chapter-by-chapter visual storytelling
+        (("twenty", "silver", "midianite", "merchant", "ishmaelite", "sold joseph", "sold him"), "/art/joseph-silver-coins-midianites.jpg"),
+        (("tore his", "rent his", "sackcloth", "mourned", "refused to be comforted", "wild beast", "dipped the tunic", "blood"), "/art/jacob-torn-coat-hebron.jpg"),
+        (("signet", "seal", "cord", "staff", "tamar", "more righteous", "perez", "zerah"), "/art/judah-tamar-signet-staff.jpg"),
+        (("potiphar", "left his garment", "fled outside", "master's wife", "caught him by his garment", "sin against god"), "/art/potiphar-house-integrity.jpg"),
+        (("cupbearer", "butler", "baker", "three branches", "grapevine", "baskets", "prison", "dungeon", "ward", "pharaoh's cup"), "/art/joseph-prison-dreams.jpg"),
+        (("nile", "seven ears", "seven cows", "kine", "seven years", "plenty", "famine", "granar", "storehouse"), "/art/pharaoh-nile-grain-dreams.jpg"),
         (("sheaf", "sheaves", "eleven stars", "sun and moon", "bowing down", "dreamed a dream"), "/art/vayeshev-sheaves-stars.jpg"),
-        (("pit", "cistern", "ishmaelites", "spices", "balm", "myrrh", "caravan", "sold"), "/art/joseph-pit-caravan.jpg"),
-        (("pirsumei", "window", "eight days", "shamash", "kislev"), "/art/chanukah-window-menorah.jpg"),
+        (("pit", "cistern", "spices", "balm", "myrrh", "caravan", "reuben"), "/art/joseph-pit-caravan.jpg"),
+        (("coat", "tunic", "ornamented", "many colors", "dothan", "seek my brothers"), "/art/joseph-coat-shechem.jpg"),
+        (("joseph", "egypt", "viceroy"), "/art/joseph-egypt.jpg"),
+        # Parashat Vayishlach — strictly story-locked to Vayishlach / Esau
+        (("peniel", "penuel", "wrestl", "limp", "hip"), "/art/jacob-angel-dawn.jpg"),
+        (("esau ran", "fell on his neck", "esau embraced", "reconcil"), "/art/jacob-esau-reunion.jpg"),
+        (("four hundred", "400", "seir", "edom", "esau"), "/art/esau-riders-horizon.jpg"),
+        (("appease", "herds", "drove", "present for my lord esau"), "/art/jacob-gifts-caravan.jpg"),
+        (("ford", "jabbok", "crossed the stream"), "/art/jacob-camp-night.jpg"),
+        (("bethel", "pillar", "anointed"), "/art/bethel-altar-stones.jpg"),
+        (("bethlehem", "ephrath", "rachel died", "rachel's tomb"), "/art/rachel-road-bethlehem.jpg"),
+        # Other Torah & Tanakh stories (strictly anchored to unmistakable terms)
+        (("well", "haran", "laban", "rachel"), "/art/rachel-well-haran.jpg"),
+        (("ladder", "angels ascending", "stone pillow"), "/art/jacobs-ladder.jpg"),
+        (("moriah", "ram in the thicket", "akedah", "binding of isaac"), "/art/akedah-moriah.jpg"),
+        (("pirsumei", "eight days", "shamash", "kislev"), "/art/chanukah-window-menorah.jpg"),
+        (("chanukah", "hanukkah", "menorah", "lampstand", "olive oil", "maccab"), "/art/chanukah-menorah.jpg"),
         (("shalom bayit", "two candles", "lechem mishneh", "zachor", "shamor"), "/art/shabbat-lights-peace.jpg"),
+        (("tabernacle", "mishkan", "cherub", "laver"), "/art/mishkan-tabernacle.jpg"),
+        (("jonah", "nineveh", "tarshish"), "/art/jonah-sea.jpg"),
+        (("passover", "pesach", "matzah", "seder", "haggadah"), "/art/passover-seder-table.jpg"),
+        (("sukkah", "sukkot", "etrog", "lulav"), "/art/sukkot-arba-minim.jpg"),
+        (("shabbat", "sabbath", "kiddush", "challah", "seventh day"), "/art/shabbat-table-candles.jpg"),
+        (("burning bush", "horeb", "unconsumed"), "/art/burning-bush.jpg"),
+        (("red sea", "sea of reeds", "chariots of pharaoh", "parted the sea"), "/art/exodus-sea.jpg"),
+        (("sinai", "ten commandments", "two tablets"), "/art/sinai-tablets.jpg"),
+        (("rainbow", "flood", "noah's ark", "dove"), "/art/noah-rainbow.jpg"),
+        (("stars", "abraham", "sarah"), "/art/abraham-stars.jpg"),
+        (("ruth", "boaz", "glean"), "/art/ruth-harvest.jpg"),
+        (("king david", "goliath", "psalm"), "/art/david-harp.jpg"),
+        (("solomon", "holy temple", "zion"), "/art/solomon-temple.jpg"),
+        (("elijah", "still small voice", "mount carmel"), "/art/elijah-horeb.jpg"),
         (("shechem", "hamor", "dinah", "gate of the city", "city gate"), "/art/shechem-valley-gates.jpg"),
-        (("hebron", "mamre", "kiryat arba", "isaac"), "/art/hebron-oaks-mamre.jpg"),
-        (("jordan", "gilead", "valley", "river", "crossed over"), "/art/jordan-valley-dawn.jpg"),
+        (("hebron", "mamre", "kiryat arba"), "/art/hebron-oaks-mamre.jpg"),
+        (("jordan", "gilead", "valley"), "/art/jordan-valley-dawn.jpg"),
         (("canaan", "olive", "vineyard", "pomegranate", "land of"), "/art/canaan-olive-groves.jpg"),
-        (("wheat", "harvest", "barley", "field", "samson"), "/art/samson-wheat-fields.jpg"),
-        (("psalm", "song", "harp", "lyre", "sing"), "/art/psalms-harp-jerusalem.jpg"),
-        (("daniel", "babylon", "window", "east"), "/art/daniel-babylon-window.jpg"),
-        (("nehemiah", "rebuild", "walls of jerusalem", "stones"), "/art/nehemiah-walls-dawn.jpg"),
+        (("wheat", "harvest", "barley", "field"), "/art/samson-wheat-fields.jpg"),
+        (("song", "harp", "lyre", "sing"), "/art/psalms-harp-jerusalem.jpg"),
+        (("daniel", "babylon"), "/art/daniel-babylon-window.jpg"),
+        (("nehemiah", "walls of jerusalem"), "/art/nehemiah-walls-dawn.jpg"),
         (("shavuot", "first fruits", "bikkurim", "seven species"), "/art/shavuot-bikkurim-basket.jpg"),
-        (("shofar", "rosh hashanah", "trumpet", "honey", "new year"), "/art/rosh-hashanah-shofar.jpg"),
-        (("yom kippur", "atonement", "fast", "white", "parochet"), "/art/yom-kippur-white-ark.jpg"),
-        (("havdalah", "spice", "besamim", "braided", "separation"), "/art/havdalah-braided-candle.jpg"),
-        (("scribe", "sofer", "scroll", "parchment", "write", "book of"), "/art/torah-scribe-sofer.jpg"),
-        (("galilee", "kinneret", "safed", "constellation", "night sky"), "/art/galilee-kinneret-stars.jpg"),
-        (("desert", "wilderness", "negev", "paran", "sinai desert", "wandering"), "/art/negev-desert-pillars.jpg"),
-        (("kotel", "western wall", "jerusalem", "holy city"), "/art/jerusalem-western-wall-dawn.jpg"),
+        (("shofar", "rosh hashanah", "new year"), "/art/rosh-hashanah-shofar.jpg"),
+        (("yom kippur", "atonement", "parochet"), "/art/yom-kippur-white-ark.jpg"),
+        (("havdalah", "besamim", "braided candle"), "/art/havdalah-braided-candle.jpg"),
+        (("scribe", "sofer", "scroll", "parchment"), "/art/torah-scribe-sofer.jpg"),
+        (("galilee", "kinneret", "safed", "night sky"), "/art/galilee-kinneret-stars.jpg"),
+        (("desert", "wilderness", "negev", "paran"), "/art/negev-desert-pillars.jpg"),
+        (("kotel", "western wall", "jerusalem"), "/art/jerusalem-western-wall-dawn.jpg"),
         (("esther", "shushan", "mordechai", "purim"), "/art/esther-shushan.jpg"),
     ]
     for keys, art_path in keyword_rules:
-        if art_path not in used and any(k in blob for k in keys):
+        if art_path in used:
+            continue
+        locked = STORY_LOCKED_PARASHA_ARTS.get(art_path)
+        if locked and p_slug and p_slug not in locked:
+            # Never allow story-locked paintings (e.g. Esau/Jacob reunion, Burning Bush, Red Sea) onto an unrelated Parashah!
+            continue
+        if any(k in blob for k in keys):
             return art_path, ART_CAPTIONS.get(art_path, "Illuminated Torah Sanctuary Plate")
 
     if slide.get("kind") == "verse":
@@ -2498,24 +2660,24 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     if fallback_art and fallback_art not in used:
         return fallback_art, ART_CAPTIONS.get(fallback_art, "Illuminated Torah Sanctuary Plate")
-    for art_path in ALL_ILLUMINATED_ARTS:
+    for art_path in get_parasha_safe_gallery(p_slug):
         if art_path not in used:
             return art_path, ART_CAPTIONS.get(art_path, "Illuminated Torah Sanctuary Plate")
     return "", ""
 
 
 def assign_unique_slide_illustrations(slides: list, parasha_key: str = "", day_index: int = 0, primary_art: str = "") -> list:
-    """2-Pass Full-Gallery Zero-Repeat Curator:
-    Pass 1: Claim hero plate (slide 0) + exact scene-matched paintings first.
-    Pass 2: Distribute ALL remaining unused paintings from the 48-painting museum library
-            across every remaining verse/story slide (day-rotated, ZERO duplicates!).
+    """2-Pass Story-Locked Museum Curator:
+    Pass 1: Claim hero plate (slide 0) + exact story-accurate scene matches first.
+    Pass 2: Distribute ONLY Parashah-safe museum paintings (curated story plates + timeless Holy Land/Torah scenes)
+            across remaining slides — ZERO duplicates AND ZERO off-story mismatches (no hugging brothers in Vayeshev!).
     """
     used = set()
-    p_slug = (parasha_key or "").lower().replace(" ", "-")
+    p_slug = (parasha_key or "").lower().strip().replace(" ", "-")
     day_fallback = primary_art or "/art/jerusalem-scroll.jpg"
     week_seed = sum((i + 1) * ord(ch) for i, ch in enumerate(p_slug or "torah"))
 
-    # Pass 1: Hero slide + exact semantic matches
+    # Pass 1: Hero slide + exact semantic matches (strictly story-locked!)
     for idx, sl in enumerate(slides):
         if idx == 0 and day_fallback and day_fallback not in used:
             art_path = day_fallback
@@ -2527,11 +2689,18 @@ def assign_unique_slide_illustrations(slides: list, parasha_key: str = "", day_i
         sl["art"] = art_path
         sl["art_caption"] = art_cap
 
-    # Pass 2: Never leave museum paintings unused on the bench while slides stay blank!
-    remaining_pool = [a for a in ALL_ILLUMINATED_ARTS if a not in used]
+    # Pass 2: Pull ONLY from this Parashah's curated safe gallery (never unrelated story paintings!)
+    safe_gallery = get_parasha_safe_gallery(p_slug)
+    remaining_pool = [a for a in safe_gallery if a not in used]
     if remaining_pool:
-        rot = (int(day_index or 0) * 11 + week_seed) % len(remaining_pool)
-        remaining_pool = remaining_pool[rot:] + remaining_pool[:rot]
+        # Keep the top curated story plates prioritized first, only gently rotating timeless landscapes by day
+        story_priority = set(PARASHA_CURATED_EXTRAS.get(p_slug, []))
+        top_story = [a for a in remaining_pool if a in story_priority]
+        landscapes = [a for a in remaining_pool if a not in story_priority]
+        if landscapes:
+            rot = (int(day_index or 0) * 5 + week_seed) % len(landscapes)
+            landscapes = landscapes[rot:] + landscapes[:rot]
+        remaining_pool = top_story + landscapes
     pool_iter = iter(remaining_pool)
 
     for sl in slides:

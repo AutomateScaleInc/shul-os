@@ -709,8 +709,8 @@ class TorahHandler(http.server.BaseHTTPRequestHandler):
                     primary_art=day_vis["art"],
                 )
                 daily["art_catalog"] = sanctuary_rich_data.ART_CAPTIONS
-                daily["art_gallery"] = sanctuary_rich_data.ALL_ILLUMINATED_ARTS
-                daily["art_explanations"] = art_explanations.ART_EXPLANATIONS
+                daily["art_gallery"] = sanctuary_rich_data.get_parasha_safe_gallery(p_key)
+                daily["art_explanations"] = art_explanations.get_all_art_explanations()
             except Exception:
                 pass
             try:
