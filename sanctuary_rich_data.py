@@ -2581,21 +2581,22 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
     """Match a slide to its most accurate UNUSED museum painting — strictly respecting story boundaries so unrelated scenes (like Esau & Jacob hugging) never leak into other Parashiyot."""
     used = used_arts if used_arts is not None else set()
     p_slug = (parasha_key or "").lower().strip().replace(" ", "-")
+    # Match against the actual Torah verse/title/kicker — NOT incidental Talmud tractate citations (like 'Shabbat 22a') in commentary!
     blob = " ".join(
-        str(slide.get(k) or "") for k in ("title", "ref", "kicker", "en_text", "commentary")
+        str(slide.get(k) or "") for k in ("title", "ref", "kicker", "en_text")
     ).lower()
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz moments first!)
     keyword_rules = [
         # Parashat Vayeshev & Miketz — exact chapter-by-chapter visual storytelling
-        (("twenty", "silver", "midianite", "merchant", "ishmaelite", "sold joseph", "sold him"), "/art/joseph-silver-coins-midianites.jpg"),
-        (("tore his", "rent his", "sackcloth", "mourned", "refused to be comforted", "wild beast", "dipped the tunic", "blood"), "/art/jacob-torn-coat-hebron.jpg"),
+        (("twenty", "silver", "midianite", "merchant", "sold joseph", "sold him"), "/art/joseph-silver-coins-midianites.jpg"),
+        (("tore his", "rent his", "sackcloth", "mourned", "refused to be comforted", "wild beast", "dipped the tunic", "slaughtered a kid"), "/art/jacob-torn-coat-hebron.jpg"),
         (("signet", "seal", "cord", "staff", "tamar", "more righteous", "perez", "zerah"), "/art/judah-tamar-signet-staff.jpg"),
         (("potiphar", "left his garment", "fled outside", "master's wife", "caught him by his garment", "sin against god"), "/art/potiphar-house-integrity.jpg"),
         (("cupbearer", "butler", "baker", "three branches", "grapevine", "baskets", "prison", "dungeon", "ward", "pharaoh's cup"), "/art/joseph-prison-dreams.jpg"),
         (("nile", "seven ears", "seven cows", "kine", "seven years", "plenty", "famine", "granar", "storehouse"), "/art/pharaoh-nile-grain-dreams.jpg"),
         (("sheaf", "sheaves", "eleven stars", "sun and moon", "bowing down", "dreamed a dream"), "/art/vayeshev-sheaves-stars.jpg"),
-        (("pit", "cistern", "spices", "balm", "myrrh", "caravan", "reuben"), "/art/joseph-pit-caravan.jpg"),
+        (("pit", "cistern", "ishmaelite", "spices", "balm", "myrrh", "caravan", "reuben"), "/art/joseph-pit-caravan.jpg"),
         (("coat", "tunic", "ornamented", "many colors", "dothan", "seek my brothers"), "/art/joseph-coat-shechem.jpg"),
         (("joseph", "egypt", "viceroy"), "/art/joseph-egypt.jpg"),
         # Parashat Vayishlach — strictly story-locked to Vayishlach / Esau

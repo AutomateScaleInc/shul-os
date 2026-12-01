@@ -189,6 +189,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/joseph-egypt.jpg": {
         "title": "Joseph the Viceroy — Storing Grain & Wisdom in Egypt",
         "verse_anchor": "Genesis 41:41–49",
+        "hotspots": [
+            {"x": 28, "y": 44, "icon": "🏛️", "label": "Egyptian Palace Columns", "detail": "Joseph rose from dungeon to viceroy yet never traded away his Hebrew conscience or faith."},
+            {"x": 54, "y": 66, "icon": "🌾", "label": "Overflowing Royal Granaries", "detail": "Foresight during seven years of plenty prepared food to sustain Egypt and his entire family."},
+            {"x": 74, "y": 28, "icon": "☀️", "label": "Sunlight Streaming Inward", "detail": "Reflects Pharaoh's astonished words: 'Can we find another man like this, in whom is the Spirit of G-d?'"},
+        ],
         "visual_details": [
             "Grand Egyptian stone columns bathed in golden light — shows Joseph rising from dungeon to palace without losing his Hebrew identity.",
             "Overflowing granaries — symbolizes foresight during years of plenty so families survive years of scarcity.",
@@ -244,6 +249,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/rachel-well-haran.jpg": {
         "title": "The Well of Haran at Golden Hour — Living Waters",
         "verse_anchor": "Genesis 29:2–10",
+        "hotspots": [
+            {"x": 42, "y": 68, "icon": "🪨", "label": "Heavy Stone Over the Well", "detail": "Obstacles that look immovable to a whole crowd become light when purposeful love arrives."},
+            {"x": 72, "y": 58, "icon": "🐑", "label": "Flocks at Golden Hour", "detail": "Mirrors the Torah's timeless image of living water nourishing a whole community."},
+            {"x": 26, "y": 32, "icon": "🌴", "label": "Oasis Palms of Haran", "detail": "Shows how a single open well transforms barren desert ground into life."},
+        ],
         "visual_details": [
             "Heavy stone resting over the well's mouth — represents obstacles that seem immovable until purposeful love arrives.",
             "Flocks gathering in warm golden light — mirrors the Torah's image of water as life-giving wisdom.",
@@ -255,6 +265,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/jacobs-ladder.jpg": {
         "title": "Jacob's Ladder Between Earth & Heaven",
         "verse_anchor": "Genesis 28:12–17",
+        "hotspots": [
+            {"x": 50, "y": 74, "icon": "🪨", "label": "Planted Firmly on Earth", "detail": "Judaism's core blueprint: don't flee the physical world — elevate everyday life right where your feet stand."},
+            {"x": 50, "y": 42, "icon": "✨", "label": "Angels Ascending & Descending", "detail": "Rashi notes angels ascend first: spiritual elevation starts with human choices down on earth."},
+            {"x": 50, "y": 18, "icon": "🌌", "label": "Gateway to Heaven (Bethel)", "detail": "Jacob awoke and exclaimed: 'Surely G-d is in this place, and I did not know it!'"},
+        ],
         "visual_details": [
             "Ladder firmly planted on rocky ground while its top touches heaven — Judaism's blueprint: don't escape earth, elevate it.",
             "Angels ascending first and then descending — Rashi explains the guardian angels of Eretz Yisrael escort Jacob upward while Diaspora angels descend to accompany him abroad.",
@@ -713,6 +728,14 @@ _DEFAULT_HOTSPOT_ANCHORS = [
 ]
 
 
+def _clean_word_trim(text: str, limit: int) -> str:
+    s = (text or "").strip()
+    if len(s) <= limit:
+        return s
+    cut = s[:limit].rsplit(" ", 1)[0].rstrip(" ,;:-(")
+    return cut if len(cut) >= 12 else s[:limit].rstrip(" ,;:-(")
+
+
 def _hydrate_hotspots(entry: Dict[str, Any]) -> Dict[str, Any]:
     out = dict(entry)
     if out.get("hotspots"):
@@ -732,8 +755,8 @@ def _hydrate_hotspots(entry: Dict[str, Any]) -> Dict[str, Any]:
             "x": x,
             "y": y,
             "icon": icon,
-            "label": lbl.strip()[:44],
-            "detail": desc.strip()[:165],
+            "label": _clean_word_trim(lbl, 40),
+            "detail": _clean_word_trim(desc, 160),
         })
     out["hotspots"] = spots
     return out
