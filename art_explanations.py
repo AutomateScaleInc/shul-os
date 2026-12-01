@@ -205,6 +205,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/creation-shabbat.jpg": {
         "title": "Bereshit — Light Breaking Across Creation Toward Shabbat",
         "verse_anchor": "Genesis 1:1–2:3",
+        "hotspots": [
+            {"x": 50, "y": 28, "icon": "🌅", "label": "First Light (Yehi Or)", "detail": "Radiant golden dawn parting deep indigo — evoking the very first spoken word of Creation."},
+            {"x": 28, "y": 60, "icon": "🌊", "label": "Order Emerging From Mist", "detail": "Six days of purposeful building separating sky, sea, and life with harmony."},
+            {"x": 74, "y": 66, "icon": "🕊️", "label": "Horizon of Shabbat Rest", "detail": "The still, glassy Seventh Day — the palace in time built to crown the entire universe."},
+        ],
         "visual_details": [
             "Radiant golden dawn parting deep indigo waters — evokes 'Yehi Or' (Let there be light), the very first spoken word of Creation.",
             "Order emerging from mist into sky and sea — reflects the Six Days of purposeful building.",
@@ -227,6 +232,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/abraham-stars.jpg": {
         "title": "Abraham Beneath the Countless Stars — Lech Lecha",
         "verse_anchor": "Genesis 15:5",
+        "hotspots": [
+            {"x": 50, "y": 24, "icon": "✨", "label": "Countless Desert Stars", "detail": "G-d's promise to Abraham: 'Look toward heaven and count the stars — so shall your descendants be.'"},
+            {"x": 26, "y": 64, "icon": "🏜️", "label": "Rising Above Fatalism", "detail": "Rashi (Shabbat 156a) teaches 'G-d took him outside' meant prayer and kindness rise above destiny."},
+            {"x": 74, "y": 68, "icon": "🏮", "label": "Open-Door Tent Lantern", "detail": "Recalls Abraham's hospitality (Hachnasat Orchim) welcoming travelers from all four directions."},
+        ],
         "visual_details": [
             "Vast canopy of uncountable stars over desert dunes — G-d's promise: 'Look now toward heaven and count the stars... so shall your descendants be.'",
             "Quiet desert horizon — shows Abraham stepping beyond narrow calculations into boundless faith (Emunah).",
@@ -493,6 +503,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/jerusalem-scroll.jpg": {
         "title": "Sefer Torah & Eternal Jerusalem — Tree of Life",
         "verse_anchor": "Proverbs 3:18 · Isaiah 2:3",
+        "hotspots": [
+            {"x": 42, "y": 62, "icon": "📜", "label": "Unrolled Kosher Parchment", "detail": "'It is a Tree of Life to those who hold fast to it' — every single letter is indispensable."},
+            {"x": 72, "y": 36, "icon": "🏛️", "label": "Golden Jerusalem Silhouette", "detail": "Echoes Isaiah 2:3: 'From Zion shall go forth Torah, and the word of G-d from Jerusalem.'"},
+            {"x": 26, "y": 42, "icon": "🕯️", "label": "Unbroken Chain From Sinai", "detail": "Every balanced column preserves the exact sacred text transmitted across 3,300 years."},
+        ],
         "visual_details": [
             "Unrolled kosher parchment scroll illuminated by warm lamp light — 'It is a Tree of Life to those who hold fast to it.'",
             "Golden Jerusalem stone silhouette in the distance — recalls 'From Zion shall go forth Torah.'",
@@ -515,6 +530,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/david-harp.jpg": {
         "title": "King David's Harp (Kinnor) — The Midnight Song of Psalms",
         "verse_anchor": "Psalm 57:9 · Berachot 3b",
+        "hotspots": [
+            {"x": 42, "y": 58, "icon": "🎵", "label": "David's Midnight Harp", "detail": "Talmud Berachot 3b tells how the north wind brushed David's strings at midnight to wake him for Torah."},
+            {"x": 68, "y": 30, "icon": "🌌", "label": "Starlit Jerusalem Terrace", "detail": "Where King David turned both tears and triumph into the 150 timeless Psalms (Tehillim)."},
+            {"x": 24, "y": 68, "icon": "🕯️", "label": "Candlelight of Honest Prayer", "detail": "Invites every generation to pour joy, fear, and gratitude honestly before Heaven."},
+        ],
         "visual_details": [
             "Carved wooden harp catching gentle night breeze — Talmud Berachot 3b describes the north wind playing across David's harp at midnight to wake him for Torah study.",
             "Starlit Jerusalem terrace — transforms both tears and triumph into eternal poetry (Tehillim).",
@@ -580,6 +600,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/shechem-valley-gates.jpg": {
         "title": "The Gates of Ancient Shechem Between Gerizim & Ebal",
         "verse_anchor": "Genesis 33:18 · Deuteronomy 27",
+        "hotspots": [
+            {"x": 50, "y": 54, "icon": "🏛️", "label": "Walled City Between Twin Peaks", "detail": "Mount Gerizim (Blessing) and Mount Ebal (Accountability) — standing at life's moral crossroads."},
+            {"x": 28, "y": 68, "icon": "🛤️", "label": "Open Gate of Wholeness", "detail": "Recalls Jacob arriving 'Shalem' — whole in body, spirit, and Torah."},
+            {"x": 74, "y": 38, "icon": "🫒", "label": "Terraced Olive Slopes", "detail": "Mutual responsibility ('Kol Yisrael Areivim Zeh BaZeh') echoing across the valley."},
+        ],
         "visual_details": [
             "Walled stone city nestled between twin mountains — Mount Gerizim (Mountain of Blessing) and Mount Ebal (Mountain of Accountability).",
             "Caravan road entering the open gate — recalls Jacob arriving 'Shalem' (whole in body, wealth, and Torah).",
@@ -591,6 +616,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/hebron-oaks-mamre.jpg": {
         "title": "The Oaks of Mamre in Hebron — Home of the Patriarchs",
         "verse_anchor": "Genesis 18:1 · Genesis 35:27",
+        "hotspots": [
+            {"x": 38, "y": 46, "icon": "🌳", "label": "Ancient Oaks of Mamre", "detail": "Where Abraham ran despite pain to welcome three dusty strangers — Talmud Shabbat 127a calls hospitality supreme."},
+            {"x": 70, "y": 58, "icon": "⛺", "label": "Open Tent of Welcome", "detail": "Open on all four sides so no traveler ever had to walk around to find a warm meal."},
+            {"x": 54, "y": 24, "icon": "☀️", "label": "Sunlight Over Hebron Hills", "detail": "Where Jacob finally returned home to his father Isaac in lasting peace."},
+        ],
         "visual_details": [
             "Ancient gnarled oak trees shading a welcoming desert tent — where Abraham ran despite pain to welcome three dusty travelers.",
             "Terraced hills of Hebron — where Jacob finally reunited with his father Isaac in peace.",
@@ -602,6 +632,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/jordan-valley-dawn.jpg": {
         "title": "Dawn Over the Jordan Valley & Hills of Gilead",
         "verse_anchor": "Joshua 3:14–17",
+        "hotspots": [
+            {"x": 46, "y": 64, "icon": "🌊", "label": "Winding Jordan Waters", "detail": "The threshold between forty years of desert wandering and building permanent homes and communities."},
+            {"x": 26, "y": 52, "icon": "🌿", "label": "Green Tamarisk Banks", "detail": "Shows how life flourishes wherever living water of Torah and kindness flows."},
+            {"x": 70, "y": 26, "icon": "🌅", "label": "Modeh Ani Golden Dawn", "detail": "Echoes each morning's fresh gratitude for bringing yesterday's inspiration into today's craft."},
+        ],
         "visual_details": [
             "Silver morning mist rising above winding river waters — marks the threshold between wilderness wandering and purposeful building.",
             "Green tamarisk banks — shows life flourishing wherever living water flows.",
@@ -629,6 +664,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/samson-wheat-fields.jpg": {
         "title": "Golden Wheat Fields & Vineyards of Judea",
         "verse_anchor": "Judges 15 · Psalm 126:5",
+        "hotspots": [
+            {"x": 30, "y": 64, "icon": "🌾", "label": "Ripening Golden Wheat", "detail": "Psalm 126:5: 'Those who sow in tears shall reap in joy' — patience always yields its harvest."},
+            {"x": 66, "y": 58, "icon": "🧱", "label": "Stone Vineyard Walls", "detail": "Healthy boundaries protect growth — Pirkei Avot 4:1 teaches true might is mastering oneself."},
+            {"x": 52, "y": 24, "icon": "🌇", "label": "Amber Judean Horizon", "detail": "Evokes the sunlit foothills of Judea where courage and stewardship meet."},
+        ],
         "visual_details": [
             "Ripening golden wheat swaying under amber clouds — recalls 'Those who sow in tears shall reap in joy.'",
             "Stone vineyard walls — symbolizes careful stewardship and boundaries that protect growth.",
@@ -683,6 +723,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/shavuot-bikkurim-basket.jpg": {
         "title": "Bikkurim Basket — The Seven Species of Israel",
         "verse_anchor": "Deuteronomy 8:8, 26:2 · Shavuot",
+        "hotspots": [
+            {"x": 48, "y": 56, "icon": "🍇", "label": "All Seven Species Together", "detail": "Wheat, barley, grapes, figs, pomegranates, olives & dates — brought to Jerusalem in deep gratitude."},
+            {"x": 28, "y": 68, "icon": "🧺", "label": "Simple Woven Reed Basket", "detail": "Mishnah Bikkurim notes rich and poor alike carried their own first-fruits on their shoulder."},
+            {"x": 72, "y": 28, "icon": "☀️", "label": "Morning Light of Shavuot", "detail": "Honors Hakarat HaTov — thanking the Source of every gift before enjoying our harvest."},
+        ],
         "visual_details": [
             "All Seven Species woven together (wheat, barley, grapes, figs, pomegranates, olives, dates) — brought joyfully to Jerusalem as first-fruits of gratitude.",
             "Simple reed basket on ancient stone — Mishnah Bikkurim notes rich and poor alike carried their basket on their own shoulder.",
@@ -694,6 +739,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/rosh-hashanah-shofar.jpg": {
         "title": "Rosh Hashanah — Shofar, Apples & Golden Honey",
         "verse_anchor": "Leviticus 23:24 · Rambam Hilchot Teshuvah 3:4",
+        "hotspots": [
+            {"x": 34, "y": 54, "icon": "📯", "label": "Curved Ram's Horn Shofar", "detail": "Bent in humility — Rambam says its wordless cry calls: 'Awake, sleepers, and remember your Creator!'"},
+            {"x": 66, "y": 66, "icon": "🍯", "label": "Apples & Golden Honey", "detail": "Our timeless prayer for a Shanah Tovah U'Metukah — a year filled with goodness and sweetness."},
+            {"x": 52, "y": 28, "icon": "🕯️", "label": "Festival Candlelight", "detail": "Marks the birthday of humanity and a clean, hopeful beginning."},
+        ],
         "visual_details": [
             "Curved natural ram's horn shofar — bent in humility, recalling Mount Moriah and awakening the sleeping heart.",
             "Sweet red apples & golden honey on white linen — symbolizes praying for a Shanah Tovah U'Metukah, a good and sweet new year.",
@@ -705,6 +755,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/yom-kippur-white-ark.jpg": {
         "title": "Yom Kippur — The White Parochet & Eternal Ner Tamid",
         "verse_anchor": "Isaiah 1:18 · Leviticus 16:30",
+        "hotspots": [
+            {"x": 50, "y": 58, "icon": "🤍", "label": "White Ark Curtain (Parochet)", "detail": "Isaiah 1:18: 'Though your sins be like scarlet, they shall become white as snow.'"},
+            {"x": 50, "y": 22, "icon": "🕯️", "label": "Eternal Light (Ner Tamid)", "detail": "Warm amber flame glowing above — G-d's undying love that never flickers out."},
+            {"x": 28, "y": 72, "icon": "🕊️", "label": "Hushed Hour of Ne'ilah", "detail": "Every soul remains fundamentally pure — repentance simply wipes dust off the mirror."},
+        ],
         "visual_details": [
             "Pure white Torah Ark curtain (Parochet) — echoes Isaiah's promise: 'Though your sins be like scarlet, they shall become white as snow.'",
             "Warm amber Ner Tamid (Eternal Light) glowing above — symbolizes G-d's undying love that never flickers out.",
@@ -748,6 +803,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/galilee-kinneret-stars.jpg": {
         "title": "Starlit Kinneret & Hills of Safed — Night Watch of Wisdom",
         "verse_anchor": "Psalm 19:2 · Berachot 3a",
+        "hotspots": [
+            {"x": 48, "y": 64, "icon": "🌊", "label": "Stars Mirrored on the Kinneret", "detail": "Psalm 19:2: 'The heavens declare the glory of G-d' — calm waters reflect the highest light."},
+            {"x": 74, "y": 46, "icon": "🏮", "label": "Hillside Lights of Safed", "detail": "Where Rabbi Yosef Karo wrote the Shulchan Aruch and Rabbi Shlomo Alkabetz composed Lecha Dodi."},
+            {"x": 28, "y": 24, "icon": "🌌", "label": "Peaceful Indigo Night Watch", "detail": "Invites quiet evening reflection (Maariv & Tikkun Chatzot) when the mind grows still."},
+        ],
         "visual_details": [
             "Constellations mirrored in the glassy waters of the Sea of Galilee — illustrates 'The heavens declare the glory of G-d.'",
             "Warm hillside lights of Safed & Tiberias — historic homes of the Talmud Yerushalmi, Shulchan Aruch, and Kabbalistic renewal.",
@@ -759,6 +819,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/negev-desert-pillars.jpg": {
         "title": "Canyons of the Paran Wilderness — Forty Years of Trust",
         "verse_anchor": "Numbers 10:12 · Jeremiah 2:2",
+        "hotspots": [
+            {"x": 30, "y": 54, "icon": "🏜️", "label": "Crimson Sandstone Cliffs", "detail": "Evokes the desert where Israel walked protected by Clouds of Glory, Manna, and Miriam's Well."},
+            {"x": 54, "y": 24, "icon": "☀️", "label": "Ownerless Open Wilderness", "detail": "Midrash asks why Torah was given in a desert: so no one owns a monopoly — it belongs to every open heart."},
+            {"x": 74, "y": 64, "icon": "🧭", "label": "Path of Resilience & Trust", "detail": "Jeremiah 2:2: 'I remember the kindness of your youth, following Me through an unsown land.'"},
+        ],
         "visual_details": [
             "Towering crimson-gold sandstone cliffs — evokes the vast desert where Israel walked protected by Clouds of Glory, Manna, and Miriam's Well.",
             "Warm open desert sky — recalls Jeremiah's tender memory: 'I remember the kindness of your youth, your following Me in the wilderness.'",
@@ -770,6 +835,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/jerusalem-western-wall-dawn.jpg": {
         "title": "The Kotel at Pre-Dawn — Stones That Hold Every Prayer",
         "verse_anchor": "Song of Songs 2:9 · Midrash Shemot Rabbah 2:2",
+        "hotspots": [
+            {"x": 46, "y": 52, "icon": "🧱", "label": "Herodian Limestone Blocks", "detail": "Midrash teaches the Shechinah (Divine Presence) has never departed from the Western Wall."},
+            {"x": 68, "y": 38, "icon": "🌿", "label": "Green Leaves From Solid Stone", "detail": "Living caper leaves blooming out of 2,000-year-old stone — emblem of hope growing against all odds."},
+            {"x": 28, "y": 72, "icon": "🕊️", "label": "Glistening Pre-Dawn Plaza", "detail": "Holds centuries of whispered prayers rising peacefully toward Heaven."},
+        ],
         "visual_details": [
             "Monumental honey-colored Herodian limestone blocks glowing rose-gold at dawn — Midrash teaches the Divine Presence (Shechinah) has never departed from the Western Wall.",
             "Green caper leaves sprouting right from solid stone crevices — a living emblem of Jewish vitality flourishing against all odds.",
