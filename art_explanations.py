@@ -221,6 +221,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/noah-rainbow.jpg": {
         "title": "The Covenant of the Rainbow Over Renewed Earth",
         "verse_anchor": "Genesis 9:12–16",
+        "hotspots": [
+            {"x": 50, "y": 26, "icon": "🌈", "label": "Bow Turned Upward in Peace", "detail": "Ramban notes the warrior's bow points away from earth — Heaven laying down its weapon in lasting mercy."},
+            {"x": 28, "y": 62, "icon": "🌿", "label": "Renewed Sunlit Hills", "detail": "The world washed clean and entrusted anew to human stewardship and kindness."},
+            {"x": 72, "y": 68, "icon": "🌊", "label": "Mirror of Eternal Promise", "detail": "Calm water reflecting Heaven's universal covenant with every living creature on earth."},
+        ],
         "visual_details": [
             "Seven-hued rainbow arcing out of retreating storm clouds — a warrior's bow turned upward, symbolizing peace instead of destruction.",
             "Sunlit green hills emerging from mist — shows the world washed clean and given a fresh beginning.",
@@ -248,6 +253,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/akedah-moriah.jpg": {
         "title": "Mount Moriah at Dawn — The Ram in the Thicket",
         "verse_anchor": "Genesis 22:13–14",
+        "hotspots": [
+            {"x": 52, "y": 26, "icon": "🌅", "label": "Dawn Over Mount Moriah", "detail": "The exact mountain summit where the Holy Temple in Jerusalem would later stand."},
+            {"x": 34, "y": 64, "icon": "🐏", "label": "The Ram in the Thicket", "detail": "Becomes the eternal source of the Rosh Hashanah Shofar — celebrating living devotion and mercy."},
+            {"x": 72, "y": 60, "icon": "⛰️", "label": "Summit of Wholehearted Trust", "detail": "Marks Abraham and Isaac's devotion answered by life, compassion, and blessing."},
+        ],
         "visual_details": [
             "First amber dawn rays over Mount Moriah — the exact mountain where the Holy Temple in Jerusalem would later stand.",
             "Ram caught in the thicket — becomes the eternal source of the Rosh Hashanah Shofar.",
@@ -307,6 +317,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/esau-riders-horizon.jpg": {
         "title": "Mount Seir Horizon — Preparing With Prayer, Diplomacy & Courage",
         "verse_anchor": "Genesis 32:4–9",
+        "hotspots": [
+            {"x": 68, "y": 48, "icon": "🐎", "label": "Riders on Mount Seir Ridge", "detail": "Looming crisis on the horizon — prompting Jacob's timeless three-part response."},
+            {"x": 34, "y": 64, "icon": "🕊️", "label": "Wide Valley of Diplomacy", "detail": "Rashi explains Jacob's blueprint: Doron (peaceful gifts), Tefillah (prayer), and practical readiness."},
+            {"x": 50, "y": 26, "icon": "☀️", "label": "Golden Dawn Dust", "detail": "Shows steady trust in Heaven paired with calm, responsible preparation."},
+        ],
         "visual_details": [
             "Distant riders silhouetted along the ochre ridge — illustrates looming challenge on the horizon.",
             "Wide sunlit valley between camps — shows space for wisdom and preparation before conflict.",
@@ -318,6 +333,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/jacob-gifts-caravan.jpg": {
         "title": "The Caravan of Peace Gifts Crossing Gilead",
         "verse_anchor": "Genesis 32:14–21",
+        "hotspots": [
+            {"x": 32, "y": 62, "icon": "🐪", "label": "Spaced Waves of Gifts", "detail": "Rashi notes Jacob left open space between each drove so generosity would soften anger step by step."},
+            {"x": 64, "y": 54, "icon": "🛤️", "label": "Hillside Road Through Gilead", "detail": "Patient gestures of respect bridging twenty years of estrangement."},
+            {"x": 48, "y": 26, "icon": "🌇", "label": "Warm Peacemaking Glow", "detail": "Proves humility and generosity can melt walls that anger only builds higher."},
+        ],
         "visual_details": [
             "Successive waves of flocks separated by open space — Jacob spaced each gift out so generosity would soften anger step by step.",
             "Winding hillside path through Gilead — bridges estrangement across generations.",
@@ -329,6 +349,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/jacob-angel-dawn.jpg": {
         "title": "Peniel — Wrestling Until Dawn & Becoming Israel",
         "verse_anchor": "Genesis 32:25–32",
+        "hotspots": [
+            {"x": 54, "y": 24, "icon": "🌅", "label": "Healing Sunrise at Peniel", "detail": "'The sun rose upon him' (Gen 32:32) — Rashi teaches the morning sun shone to heal Jacob's limp."},
+            {"x": 30, "y": 58, "icon": "🔥", "label": "Struggle Yielding a Blessing", "detail": "'I will not let you go unless you bless me' — earning the eternal name Yisrael."},
+            {"x": 72, "y": 66, "icon": "🪨", "label": "Steady Footing on Rocky Shore", "detail": "Honest struggle doesn't weaken faith; it reveals who we truly are."},
+        ],
         "visual_details": [
             "First golden sunbeams breaking over the Jabbok valley — the Torah says 'The sun rose upon him' to heal his limp.",
             "Mist parting from night into morning — symbolizes emerging from struggle with a deeper identity.",
@@ -340,6 +365,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/jacob-esau-reunion.jpg": {
         "title": "Reconciliation on the Hills of Gilead",
         "verse_anchor": "Genesis 33:4",
+        "hotspots": [
+            {"x": 50, "y": 54, "icon": "🤝", "label": "Reunion After Twenty Years", "detail": "Special dots (Nekudot) sit above 'and he kissed him' in the Torah scroll — Rabbi Shimon says Esau's compassion truly awoke."},
+            {"x": 52, "y": 24, "icon": "☀️", "label": "Open Sunlight Above Both Camps", "detail": "Jacob's healing words: 'Seeing your face is like seeing the face of G-d.'"},
+            {"x": 26, "y": 68, "icon": "🕊️", "label": "Green Hills of Gilead", "detail": "Honors choosing dignity, humility, and reconciliation over old bitterness."},
+        ],
         "visual_details": [
             "Two long-estranged brothers meeting in open sunlight on the green hills of Gilead — replaces decades of tension with an embrace.",
             "Open sky above both camps — echoes Jacob's remarkable words: 'Seeing your face is like seeing the face of G-d.'",
@@ -367,6 +397,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/rachel-road-bethlehem.jpg": {
         "title": "The Quiet Road to Bethlehem — Kever Rachel",
         "verse_anchor": "Genesis 35:19–20",
+        "hotspots": [
+            {"x": 46, "y": 58, "icon": "🪨", "label": "Roadside Pillar of Rachel", "detail": "Buried right beside the highway so Mama Rachel could pray for her children walking past into exile."},
+            {"x": 26, "y": 66, "icon": "🌿", "label": "Cypress & Olive Path", "detail": "Symbolizes a mother's love waiting faithfully along the road of Jewish history."},
+            {"x": 70, "y": 28, "icon": "🌇", "label": "Promise of Return", "detail": "Jeremiah 31:16: 'Refrain your voice from weeping... your children shall return to their border.'"},
+        ],
         "visual_details": [
             "Lonely stone roadside memorial at warm twilight — Rachel was buried right along the public highway rather than in the distant Cave of Machpelah.",
             "Gentle cypresses & olive path — symbolizes a mother waiting beside the road of Jewish history.",
@@ -378,6 +413,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/burning-bush.jpg": {
         "title": "The Burning Bush at Mount Horeb — Fire That Never Consumes",
         "verse_anchor": "Exodus 3:2–5",
+        "hotspots": [
+            {"x": 50, "y": 58, "icon": "🔥", "label": "Blazing Yet Unconsumed", "detail": "Rashi asks why G-d chose a lowly thornbush: 'I am with them in their distress' — enduring every fire."},
+            {"x": 28, "y": 66, "icon": "👁️", "label": "Turning Aside to Notice", "detail": "Moses earned leadership the moment he paused his busy flock and turned aside to look closely."},
+            {"x": 70, "y": 28, "icon": "⛰️", "label": "Quiet Slopes of Mount Horeb", "detail": "No corner of the desert is too humble for G-d's presence to shine."},
+        ],
         "visual_details": [
             "Humble desert thornbush glowing with radiant fire yet remaining green and whole — teaches that Divine presence rests in humility, not arrogance.",
             "Quiet desert mountainside — Moses noticed the wonder only because he paused and 'turned aside to see.'",
@@ -389,6 +429,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/exodus-sea.jpg": {
         "title": "Splitting the Sea of Reeds — Courage Before the Miracle",
         "verse_anchor": "Exodus 14:21–22",
+        "hotspots": [
+            {"x": 24, "y": 54, "icon": "🌊", "label": "Towering Walls of Turquoise", "detail": "Nature itself yields to freedom — standing like crystal walls on right and left."},
+            {"x": 50, "y": 68, "icon": "👣", "label": "Nachshon's First Step", "detail": "Talmud Sotah 37a teaches the sea split ONLY after Nachshon walked bravely into the waves."},
+            {"x": 50, "y": 22, "icon": "☀️", "label": "Pillar of Light Guiding Forward", "detail": "Divine protection illuminating the dry path straight through impossible depths."},
+        ],
         "visual_details": [
             "Towering walls of luminous turquoise water opening a dry path — reveals nature itself yielding to freedom and redemption.",
             "Shaft of golden light guiding forward — recalls the Pillar of Cloud and Pillar of Fire.",
@@ -400,6 +445,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/passover-seder-table.jpg": {
         "title": "The Illuminated Passover Seder Table — Four Cups & Matzah",
         "verse_anchor": "Exodus 13:8 · Pesachim 116b",
+        "hotspots": [
+            {"x": 48, "y": 64, "icon": "🍽️", "label": "Six-Symbol Seder Plate", "detail": "Turns the entire dinner table into an interactive classroom designed to spark children's questions."},
+            {"x": 28, "y": 54, "icon": "🍷", "label": "Four Cups of Redemption", "detail": "Honors the four Divine promises of freedom in Exodus 6:6–7."},
+            {"x": 74, "y": 52, "icon": "🫓", "label": "Three Hand-Baked Matzot", "detail": "The bread of humility and swift liberation — reminding each generation to see itself leaving Egypt."},
+        ],
         "visual_details": [
             "Silver Seder plate with six symbolic foods (Maror, Charoset, Karpas, Zeroa, Beitzah, Chazeret) — turns the entire dinner table into an interactive classroom for children.",
             "Three Matzot & Four Cups of Wine — represent the four expressions of Redemption and the haste of freedom.",
@@ -411,6 +461,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/sinai-tablets.jpg": {
         "title": "Mount Sinai — The Two Tablets of the Covenant",
         "verse_anchor": "Exodus 20:1–14",
+        "hotspots": [
+            {"x": 38, "y": 56, "icon": "🪨", "label": "First Five: Between Us & G-d", "detail": "Anchored in faith, Shabbat, and honoring parents — paired side-by-side with human ethics."},
+            {"x": 62, "y": 56, "icon": "⚖️", "label": "Second Five: Between People", "detail": "Mechilta notes 'I am G-d' faces 'Do not murder' — honoring Heaven means honoring every human soul."},
+            {"x": 50, "y": 22, "icon": "⚡", "label": "Voice Echoing in 70 Languages", "detail": "Midrash teaches Sinai's truth radiated outward for all humanity to hear."},
+        ],
         "visual_details": [
             "Two matching stone tablets — the first five commandments govern our relationship with G-d; the second five govern how we treat every human being.",
             "Golden lightning breaking through Sinai clouds — reflects the Midrash that Sinai's voice echoed in all 70 languages.",
@@ -422,6 +477,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/mishkan-tabernacle.jpg": {
         "title": "The Mishkan — Building a Sanctuary in the Wilderness",
         "verse_anchor": "Exodus 25:8",
+        "hotspots": [
+            {"x": 46, "y": 56, "icon": "⛺", "label": "Tapestries of Generous Hearts", "detail": "Every woven blue, purple, and crimson thread came from voluntary Nedivat Lev donations."},
+            {"x": 70, "y": 64, "icon": "🕎", "label": "Golden Vessels of Light", "detail": "Unites daily practical service with spiritual illumination inside the camp."},
+            {"x": 32, "y": 24, "icon": "🌌", "label": "'I Will Dwell Within Them'", "detail": "The Sages note Exodus 25:8 says 'within THEM' — every open heart becomes a portable Sanctuary."},
+        ],
         "visual_details": [
             "Woven blue, purple & crimson tapestries framing golden vessels — every color and timber came from voluntary generous hearts (Nedivat Lev).",
             "Golden Menorah & Altar courtyard — symbolizes spiritual light paired with daily service.",
@@ -433,6 +493,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/sukkot-arba-minim.jpg": {
         "title": "Sukkot — The Four Species (Arba Minim) & Joyful Unity",
         "verse_anchor": "Leviticus 23:40",
+        "hotspots": [
+            {"x": 36, "y": 64, "icon": "🍋", "label": "Golden Etrog (Taste & Scent)", "detail": "Represents Torah learning paired with good deeds — held right beside all three other species."},
+            {"x": 64, "y": 52, "icon": "🌿", "label": "Lulav, Myrtle & Willow Bound", "detail": "Midrash Rabbah teaches the mitzvah is ONLY complete when all four types of people stand together as one."},
+            {"x": 50, "y": 22, "icon": "✨", "label": "Leafy Schach Under Open Sky", "detail": "Reminds us that true shelter comes from trust in Heaven, not thick concrete walls."},
+        ],
         "visual_details": [
             "Golden Etrog (taste & fragrance), Lulav palm (taste), Hadas myrtle (fragrance), and Aravah willow — four completely different plants bound together in one hand.",
             "Sunlit leafy Sukkah shade (Schach) — reminds us that true security comes from G-d's shelter, not thick roofs.",
@@ -476,6 +541,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/jonah-sea.jpg": {
         "title": "Jonah & the Stormy Sea — Teshuvah Knows No Border",
         "verse_anchor": "Jonah 1:4–15 · Yom Kippur Minchah",
+        "hotspots": [
+            {"x": 46, "y": 60, "icon": "⛵", "label": "Vessel Riding Storm Swells", "detail": "Reminds us we can never sail away from our calling or from G-d's compassionate care."},
+            {"x": 52, "y": 24, "icon": "☀️", "label": "Mercy Piercing Storm Clouds", "detail": "Read at the climax of Yom Kippur to declare that G-d's mercy reaches even distant Nineveh."},
+            {"x": 76, "y": 68, "icon": "🌊", "label": "Gates of Return Always Open", "detail": "Honest Teshuvah can turn any storm around and rewrite destiny."},
+        ],
         "visual_details": [
             "Dramatic wooden vessel riding cobalt swells beneath breaking golden clouds — reminds us we can never sail away from our calling.",
             "Shaft of light piercing storm waves — symbolizes G-d's mercy reaching even Nineveh.",
@@ -519,6 +589,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/ruth-harvest.jpg": {
         "title": "Ruth in the Barley Fields of Bethlehem — Quiet Chessed",
         "verse_anchor": "Ruth 2:2–12 · Shavuot",
+        "hotspots": [
+            {"x": 32, "y": 66, "icon": "🌾", "label": "Gleaning Sheaves (Leket & Pe'ah)", "detail": "The Torah's built-in dignity for the needy — leaving harvest corners so everyone eats with honor."},
+            {"x": 68, "y": 42, "icon": "🏘️", "label": "Hills of Bethlehem", "detail": "Through Ruth's quiet, unselfish loyalty (Chessed) arose the royal dynasty of King David."},
+            {"x": 50, "y": 24, "icon": "🌇", "label": "Golden-Hour Warmth", "detail": "Midrash notes the Book of Ruth was written simply to show how vast is the reward of kindness."},
+        ],
         "visual_details": [
             "Golden sunlit barley harvest fields — illustrates the Torah's social safety net (Leket, Shichechah & Pe'ah — leaving sheaves for the needy).",
             "Distant limestone village of Bethlehem — birthplace of King David's dynasty through Ruth's loyalty.",
@@ -562,6 +637,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/elijah-horeb.jpg": {
         "title": "Elijah at Mount Horeb — The Still Small Voice",
         "verse_anchor": "1 Kings 19:11–13",
+        "hotspots": [
+            {"x": 50, "y": 32, "icon": "✨", "label": "Kol Demamah Dakah (Whisper)", "detail": "G-d was not in the hurricane, earthquake, or fire — but in the quiet, still small voice."},
+            {"x": 28, "y": 62, "icon": "⛰️", "label": "Mountain Cave of Horeb", "detail": "On the very mountain of Sinai, Elijah discovered that truth whispers louder than noise."},
+            {"x": 72, "y": 66, "icon": "🕊️", "label": "Serene Desert Stillness", "detail": "Invites us to step back from distraction so we can hear inner clarity."},
+        ],
         "visual_details": [
             "Quiet mountain cave overlooking dramatic wind-swept cliffs — shows G-d was not in the hurricane, earthquake, or fire.",
             "Soft gentle beam of still morning light — illustrates Kol Demamah Dakah, the 'still, small voice.'",
@@ -573,6 +653,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/esther-shushan.jpg": {
         "title": "Scroll of Esther in Shushan — Hidden Miracles (Venahafoch Hu)",
         "verse_anchor": "Esther 4:14 · Purim",
+        "hotspots": [
+            {"x": 34, "y": 44, "icon": "🏛️", "label": "Persian Marble Arches", "detail": "G-d's Name never once appears in Megillat Esther — yet His hidden hand guides every coincidence."},
+            {"x": 66, "y": 54, "icon": "🏮", "label": "Courtyard Lantern of Courage", "detail": "Mordechai's call: 'Who knows if it was for this very moment you reached the palace?'"},
+            {"x": 48, "y": 72, "icon": "👑", "label": "Venahafoch Hu (Turning to Joy)", "detail": "When a community stands united in courage and generosity, sorrow flips into celebration."},
+        ],
         "visual_details": [
             "Ornate Persian marble arches bathed in golden evening light — reflects a world where G-d's Name is never once written explicitly, yet His hand guides every coincidence.",
             "Luminous courtyard lantern — recalls Mordechai's words: 'Who knows if it was for this very moment you reached royalty?'",
@@ -696,6 +781,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/daniel-babylon-window.jpg": {
         "title": "Daniel's Window Facing Jerusalem Beneath Babylonian Stars",
         "verse_anchor": "Daniel 6:11 · Berachot 30a",
+        "hotspots": [
+            {"x": 50, "y": 42, "icon": "🪟", "label": "Window Open Toward Jerusalem", "detail": "The biblical source (Berachot 30a) for facing Jerusalem (Mizrach) during the Amidah prayer."},
+            {"x": 32, "y": 68, "icon": "🪔", "label": "Steady Brass Study Lamp", "detail": "Daniel prayed three times daily even in exile — keeping his inner compass true anywhere on earth."},
+            {"x": 68, "y": 24, "icon": "🌌", "label": "Stars Uniting Distant Lands", "detail": "Proves that heartfelt prayer crosses every ocean and border in a single instant."},
+        ],
         "visual_details": [
             "Arched eastern palace window open toward Jerusalem — the biblical source for facing Mizrach / Jerusalem during the Amidah prayer.",
             "Single glowing brass lamp on the stone sill — shows quiet daily consistency three times a day even in exile.",
