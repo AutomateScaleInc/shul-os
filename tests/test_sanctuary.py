@@ -124,6 +124,29 @@ class TestRichVisualAtlas(unittest.TestCase):
         shown = [s["art"] for s in sample_slides if s.get("art")]
         self.assertEqual(len(shown), len(set(shown)), f"Duplicate slide arts within one day: {shown}")
 
+    def test_story_locked_art_and_100pct_bespoke_hotspots(self):
+        import art_explanations
+        raw = art_explanations.ART_EXPLANATIONS
+        self.assertEqual(len(raw), len(srd.ALL_ILLUMINATED_ARTS))
+        for art_path, entry in raw.items():
+            spots = entry.get("hotspots") or []
+            self.assertEqual(len(spots), 3, f"Expected 3 bespoke hotspots for {art_path}")
+        forbidden = {"/art/jacob-esau-reunion.jpg", "/art/burning-bush.jpg", "/art/exodus-sea.jpg", "/art/daniel-babylon-window.jpg"}
+        for slug in ("vayeshev", "miketz"):
+            safe = set(srd.get_parasha_safe_gallery(slug))
+            self.assertFalse(safe & forbidden, f"Off-story paintings leaked into {slug}: {safe & forbidden}")
+            slides = [
+                {"kind": "banner", "title": f"Parashat {slug}", "en_text": "Joseph dreamed of sheaves and stars"},
+                {"kind": "verse", "ref": "Genesis 37:24", "title": "Genesis 37:24", "en_text": "They cast him into the empty pit", "commentary": "Rashi (Shabbat 22a): no water in it"},
+                {"kind": "verse", "ref": "Genesis 37:28", "title": "Genesis 37:28", "en_text": "They sold Joseph for twenty pieces of silver"},
+                {"kind": "verse", "ref": "Genesis 37:34", "title": "Genesis 37:34", "en_text": "Jacob tore his garments and mourned and wept"},
+            ]
+            srd.assign_unique_slide_illustrations(slides, parasha_key=slug, day_index=2, primary_art="/art/joseph-pit-caravan.jpg")
+            arts = {s.get("art") for s in slides}
+            self.assertFalse(arts & forbidden, f"Off-story painting assigned in {slug}: {arts & forbidden}")
+            self.assertEqual(slides[2]["art"], "/art/joseph-silver-coins-midianites.jpg")
+            self.assertEqual(slides[3]["art"], "/art/jacob-torn-coat-hebron.jpg")
+
 
 class TestBroadcastHub(unittest.TestCase):
     def test_omarchy_shul_mesh(self):

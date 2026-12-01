@@ -4867,7 +4867,42 @@ function getLivingOverlaySvg(artUrl) {
       ).join('')}
     </svg>`;
   }
-  if (a.includes('ruth-harvest')) {
+  if (a.includes('galilee-kinneret') || a.includes('jacob-camp-night') || a.includes('daniel-babylon')) {
+    return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
+      ${[[80,32,2.1,0],[155,46,1.7,0.6],[240,26,2.3,1.1],[325,38,1.9,1.7],[420,24,2.4,0.4],[505,42,1.8,1.4]].map(([x,y,r,d]) =>
+        `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff6d4" style="transform-origin:${x}px ${y}px;animation:starTwinkle ${2.3+(d%1.3)}s ease-in-out ${d}s infinite"/>`
+      ).join('')}
+      <ellipse cx="300" cy="195" rx="145" ry="26" fill="rgba(120,190,255,0.14)" style="transform-origin:300px 195px;animation:rayPulse 4.6s ease-in-out infinite"/>
+    </svg>`;
+  }
+  if (a.includes('jordan-valley') || a.includes('rachel-well') || a.includes('jonah-sea')) {
+    return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
+      <path d="M40 185 Q180 165 300 186 T560 180" fill="none" stroke="rgba(165,222,255,0.28)" stroke-width="3" style="animation:waveSwayL 4.8s ease-in-out infinite"/>
+      <path d="M80 208 Q220 192 360 210 T540 202" fill="none" stroke="rgba(255,236,178,0.26)" stroke-width="2.2" style="animation:waveSwayR 5.4s ease-in-out 0.6s infinite"/>
+      ${[[160,145,0],[300,130,1.2],[440,148,2.1]].map(([x,y,d]) =>
+        `<circle cx="${x}" cy="${y}" r="2.8" fill="#fff0be" style="animation:emberFloat 6.2s ease-out ${d}s infinite"/>`
+      ).join('')}
+    </svg>`;
+  }
+  if (a.includes('western-wall') || a.includes('nehemiah-walls') || a.includes('bethel-altar') || a.includes('hebron-oaks') || a.includes('shechem-valley') || a.includes('canaan-olive')) {
+    return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
+      <defs><linearGradient id="kotelDawn" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffecc2" stop-opacity="0.40"/><stop offset="70%" stop-color="#e4bc69" stop-opacity="0.10"/><stop offset="100%" stop-color="#e4bc69" stop-opacity="0"/></linearGradient></defs>
+      <polygon points="0,0 260,0 440,260 110,260" fill="url(#kotelDawn)" style="transform-origin:200px 90px;animation:rayPulse 5.8s ease-in-out infinite"/>
+      ${[[150,175,0],[275,150,1.1],[395,168,2.0],[485,158,0.7]].map(([x,y,d]) =>
+        `<circle cx="${x}" cy="${y}" r="2.9" fill="#ffe9a8" style="animation:emberFloat 6.4s ease-out ${d}s infinite"/>`
+      ).join('')}
+    </svg>`;
+  }
+  if (a.includes('torah-scribe') || a.includes('yom-kippur') || a.includes('rosh-hashanah') || a.includes('passover-seder') || a.includes('psalms-harp')) {
+    return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
+      <defs><radialGradient id="studyLamp"><stop offset="0%" stop-color="#fff6cf" stop-opacity="0.58"/><stop offset="55%" stop-color="#f5b942" stop-opacity="0.20"/><stop offset="100%" stop-color="#f5b942" stop-opacity="0"/></radialGradient></defs>
+      <ellipse cx="300" cy="86" rx="125" ry="58" fill="url(#studyLamp)" style="transform-origin:300px 86px;animation:flameDance 3.5s ease-in-out infinite"/>
+      ${[[210,165,0],[300,150,1.0],[390,168,2.0]].map(([x,y,d]) =>
+        `<circle cx="${x}" cy="${y}" r="2.9" fill="#ffe89c" style="animation:emberFloat 5.6s ease-out ${d}s infinite"/>`
+      ).join('')}
+    </svg>`;
+  }
+  if (a.includes('ruth-harvest') || a.includes('samson-wheat')) {
     return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
       ${[70,130,210,390,465,530].map((x, i) =>
         `<g style="transform-origin:${x}px 255px;animation:wheatSway ${3.8 + (i%3)*0.6}s ease-in-out ${i*0.3}s infinite">
