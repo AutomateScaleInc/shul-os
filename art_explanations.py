@@ -281,6 +281,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/jacob-camp-night.jpg": {
         "title": "Alone at the Jabbok Ford Beneath the Stars",
         "verse_anchor": "Genesis 32:23–25",
+        "hotspots": [
+            {"x": 46, "y": 68, "icon": "🌊", "label": "Midnight River Crossing", "detail": "The Jabbok ford where Jacob safely ferried his entire family across before facing the night alone."},
+            {"x": 26, "y": 54, "icon": "🏮", "label": "Lone Camp Lantern", "detail": "Rashi (Chullin 91a) notes Jacob returned even for small earthen jars — honoring every honest resource."},
+            {"x": 64, "y": 24, "icon": "🌌", "label": "Deep Starlit Watch", "detail": "Quiet inner composure beneath the stars right before life's defining spiritual breakthrough."},
+        ],
         "visual_details": [
             "Quiet glowing river crossing at midnight — the Jabbok ford where Jacob ferried his family across to safety first.",
             "Lone camp lantern under deep night sky — Rashi (Chullin 91a) notes Jacob went back even for small earthen jars (Pachim Ketanim).",
@@ -336,6 +341,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/bethel-altar-stones.jpg": {
         "title": "The Anointed Stone Pillar of Bethel Beneath the Oak",
         "verse_anchor": "Genesis 35:1–15",
+        "hotspots": [
+            {"x": 46, "y": 64, "icon": "🪨", "label": "Anointed Pillar (Matzevah)", "detail": "Jacob returned to Bethel to fulfill the exact vow he made twenty years earlier when fleeing empty-handed."},
+            {"x": 74, "y": 38, "icon": "🌳", "label": "Sheltering Ancient Oak", "detail": "Anchors living memory, covenant, and gratitude across generations."},
+            {"x": 32, "y": 24, "icon": "☀️", "label": "Golden Rays of Confirmation", "detail": "Marks G-d confirming the eternal name Israel anew upon Jacob."},
+        ],
         "visual_details": [
             "Stacked limestone altar & standing pillar (Matzevah) — Jacob fulfilled the vow he made twenty years earlier when fleeing empty-handed.",
             "Ancient sheltering oak tree — anchors memory and gratitude across generations.",
@@ -424,6 +434,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/shabbat-table-candles.jpg": {
         "title": "Shabbat Sanctuary Table — Crown of the Week",
         "verse_anchor": "Genesis 2:1–3",
+        "hotspots": [
+            {"x": 32, "y": 40, "icon": "🕯️", "label": "Twin Shabbat Candles", "detail": "Golden warmth across white linen welcoming Shabbat Kallah — peace and presence in the home."},
+            {"x": 62, "y": 66, "icon": "🍞", "label": "Braided Challah & Kiddush", "detail": "Transforms an ordinary Friday meal into a spiritual sanctuary of gratitude."},
+            {"x": 76, "y": 32, "icon": "✨", "label": "Unhurried Evening Glow", "detail": "Invites screens off, conversation open, and souls restored for one sacred day."},
+        ],
         "visual_details": [
             "Radiant twin candles casting golden warmth across white linen — welcomes Shabbat Kallah (the Shabbat Bride).",
             "Braided challah & kiddush cup — transforms physical nourishment into spiritual celebration.",
@@ -435,6 +450,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/chanukah-menorah.jpg": {
         "title": "The Golden Menorah — One Pure Cruse of Olive Oil",
         "verse_anchor": "Talmud Shabbat 21b",
+        "hotspots": [
+            {"x": 50, "y": 34, "icon": "🔥", "label": "Steady Ascending Flames", "detail": "Recalls the single sealed cruse of pure olive oil that burned eight miraculous days in the Temple."},
+            {"x": 28, "y": 54, "icon": "🕎", "label": "Hammered Golden Branches", "detail": "Symbolizes unwavering spiritual integrity shining brightly through every era of darkness."},
+            {"x": 74, "y": 60, "icon": "✨", "label": "The Pintele Yid Spark", "detail": "Chassidus teaches that one untouched drop of pure faith inside every soul can never be extinguished."},
+        ],
         "visual_details": [
             "Gleaming golden branches lit with steady flames — recalls the single sealed cruse of pure olive oil that burned eight miraculous days.",
             "Warm chiaroscuro contrast — symbolizes spiritual integrity triumphing over pressure to assimilate.",
@@ -457,6 +477,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/promised-land.jpg": {
         "title": "Eretz Yisrael — Land of Milk, Honey & Promise",
         "verse_anchor": "Deuteronomy 8:7–10",
+        "hotspots": [
+            {"x": 28, "y": 54, "icon": "🌄", "label": "Sunlit Judean Hills", "detail": "Evokes Moses gazing across the Jordan from Mount Nebo toward the Land of Promise."},
+            {"x": 58, "y": 66, "icon": "🌿", "label": "Orchards & Living Waters", "detail": "Fulfills the Torah's blessing of the Seven Species — wheat, barley, vines, figs, pomegranates, olives & dates."},
+            {"x": 74, "y": 26, "icon": "☀️", "label": "Eyes of Heaven Upon the Land", "detail": "Deuteronomy 11:12: 'A land that the eyes of G-d watch over from year's start to year's end.'"},
+        ],
         "visual_details": [
             "Sweeping hills, valleys, and sunlit golden orchards — evokes Moses gazing across the Jordan from Mount Nebo.",
             "Flowing waters & terraced land — fulfills the Torah's blessing of the Seven Species.",
@@ -501,6 +526,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/solomon-temple.jpg": {
         "title": "The Beit HaMikdash — House of Prayer for All Nations",
         "verse_anchor": "1 Kings 8:27–43 · Isaiah 56:7",
+        "hotspots": [
+            {"x": 46, "y": 54, "icon": "🏛️", "label": "Stones Dressed in Peace", "detail": "Built without iron weapons striking stone — reminding us that holiness is constructed through harmony, not force."},
+            {"x": 28, "y": 72, "icon": "🕊️", "label": "Broad Welcoming Steps", "detail": "King Solomon prayed that even the traveler from a distant land be welcomed and answered here."},
+            {"x": 72, "y": 28, "icon": "🌅", "label": "Dawn Over Mount Moriah", "detail": "Talmud Shabbat 119b teaches the world stands on the Torah voices of children and acts of Ahavat Chinam."},
+        ],
         "visual_details": [
             "Monumental sunlit Jerusalem limestone courts and golden sanctuary gates — built in peace without iron weapons striking stone.",
             "Broad welcoming steps — recalls King Solomon's prayer that even the stranger from a distant land be answered here.",
@@ -534,6 +564,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/sacred-symbols.jpg": {
         "title": "Sacred Emblems of Jewish Life — Menorah, Star & Scroll",
         "verse_anchor": "Exodus 25:31 · Proverbs 6:23",
+        "hotspots": [
+            {"x": 26, "y": 54, "icon": "🕎", "label": "Seven-Branched Menorah", "detail": "Wisdom and warmth radiating outward from the Sanctuary into the wider world."},
+            {"x": 52, "y": 32, "icon": "✡️", "label": "Star of David (Magen David)", "detail": "Two interlocking triangles uniting heaven reaching down and earthly deeds rising up."},
+            {"x": 74, "y": 62, "icon": "📜", "label": "Torah Scroll & Flame", "detail": "Proverbs 6:23: 'For a mitzvah is a candle, and Torah is living light.'"},
+        ],
         "visual_details": [
             "Seven-branched Menorah — light of wisdom radiating outward to the world.",
             "Star of David (Magen David) — two interlocking triangles joining heaven reaching down and earth reaching up.",
@@ -578,6 +613,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/canaan-olive-groves.jpg": {
         "title": "Olive Groves & Pomegranates of Judea",
         "verse_anchor": "Deuteronomy 8:8 · Song of Songs 4:3",
+        "hotspots": [
+            {"x": 32, "y": 54, "icon": "🫒", "label": "Ancient Olive Trees", "detail": "Talmud Menachot 53b compares Israel to the olive: pure oil emerges under pressure and always rises to the top."},
+            {"x": 66, "y": 66, "icon": "🍎", "label": "Ruby Pomegranates", "detail": "Mirroring the 613 mitzvot — even the quietest person is filled with hidden sweetness and merit."},
+            {"x": 54, "y": 28, "icon": "🏔️", "label": "Judean Stone Terraces", "detail": "Hand-built across generations — proof that patient stewardship endures for centuries."},
+        ],
         "visual_details": [
             "Ancient olive trees — Rashi & Talmud Menachot 53b compare Israel to the olive: just as pure oil emerges only when pressed, inner brilliance shines under challenge.",
             "Ruby pomegranates — traditionally said to mirror the 613 mitzvot filled with sweetness.",
@@ -600,6 +640,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/psalms-harp-jerusalem.jpg": {
         "title": "The Cedar Harp Overlooking Jerusalem at Twilight",
         "verse_anchor": "Psalm 137:5–6 · Psalm 122",
+        "hotspots": [
+            {"x": 32, "y": 60, "icon": "🎵", "label": "Carved Cedar Kinnor (Harp)", "detail": "Chassidus calls melody (Niggun) the 'pen of the soul' — reaching higher than spoken words alone."},
+            {"x": 68, "y": 46, "icon": "🏛️", "label": "Golden Jerusalem Skyline", "detail": "Echoes King David's timeless call in Psalm 122: 'Pray for the peace of Jerusalem.'"},
+            {"x": 52, "y": 24, "icon": "🌇", "label": "Twilight Clearing Into Gold", "detail": "A reminder that heartfelt song keeps hope alive through every season of exile."},
+        ],
         "visual_details": [
             "Carved cedar kinnor resting on warm Jerusalem limestone — bridges private devotion with the collective heartbeat of Zion.",
             "Golden Temple-era skyline glowing at dusk — echoes 'Pray for the peace of Jerusalem.'",
@@ -622,6 +667,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/nehemiah-walls-dawn.jpg": {
         "title": "Rebuilding the Walls of Jerusalem at Sunrise",
         "verse_anchor": "Nehemiah 4:11–17",
+        "hotspots": [
+            {"x": 30, "y": 64, "icon": "🧱", "label": "Freshly Dressed Limestone", "detail": "Nehemiah assigned every family to rebuild the exact section of wall right outside their own front door."},
+            {"x": 62, "y": 28, "icon": "🌅", "label": "Sunrise Over the Hills", "detail": "Celebrates resilience, teamwork, and turning ruin into renewed community life."},
+            {"x": 74, "y": 58, "icon": "🤝", "label": "Cornerstones Joined Together", "detail": "Lasting communities are built patiently stone by stone when each person tends their corner."},
+        ],
         "visual_details": [
             "Freshly dressed honey-colored limestone blocks & timber scaffolding — every family rebuilt the section right outside their own door.",
             "Morning sun breaking over the hills — celebrates resilience, teamwork, and renewal after destruction.",
@@ -666,6 +716,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/havdalah-braided-candle.jpg": {
         "title": "Havdalah — Braided Flame, Silver Cup & Spice Tower",
         "verse_anchor": "Pesachim 103b · Berachot 51b",
+        "hotspots": [
+            {"x": 32, "y": 36, "icon": "🔥", "label": "Multi-Wick Braided Torch", "detail": "Many individual wicks braided into one bright flame — symbolizing Jewish unity as we step into the new week."},
+            {"x": 54, "y": 62, "icon": "🌿", "label": "Silver Besamim Spice Tower", "detail": "Sweet fragrant spices comfort the soul as the extra Shabbat spirit gently departs."},
+            {"x": 76, "y": 56, "icon": "🍷", "label": "Overflowing Kiddush Cup", "detail": "Filled to the brim to invoke overflowing blessing for all six workdays ahead."},
+        ],
         "visual_details": [
             "Multi-wick braided candle — many individual strands united into one bright torch, symbolizing Jewish unity as we enter the week.",
             "Ornate silver Besamim (spice tower) — sweet fragrance comforts the soul as the extra Shabbat spirit departs.",
@@ -677,6 +732,11 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
     "/art/torah-scribe-sofer.jpg": {
         "title": "The Sofer's Desk — Blank Kosher Klaf & Quill",
         "verse_anchor": "Shabbat 133b · Kiddushin 30a",
+        "hotspots": [
+            {"x": 38, "y": 64, "icon": "🪶", "label": "Goose Quill & Kosher Klaf", "detail": "Every single letter of a Sefer Torah is handwritten with sacred intention (Lishmah) — never printed."},
+            {"x": 72, "y": 36, "icon": "🕯️", "label": "Warm Study Lamp", "detail": "Recalls 3,300 years of loving precision keeping every syllable unbroken across generations."},
+            {"x": 56, "y": 72, "icon": "📜", "label": "Fresh Parchment Waiting", "detail": "Just like a new morning waiting to be inscribed with honesty, learning, and mitzvot."},
+        ],
         "visual_details": [
             "Smooth ivory parchment (Klaf) & goose-feather quill — every single letter of a Torah scroll must be written by hand with sacred intention (Lishmah).",
             "Warm study lamp — recalls the care and love invested in preserving every syllable across 3,300 years.",
