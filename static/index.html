@@ -4935,10 +4935,10 @@ function _buildCalloutPopupHtml(spots, activeIdx) {
   const x = Math.max(12, Math.min(88, Number(sp.x || 50)));
   const y = Math.max(14, Math.min(82, Number(sp.y || 45)));
   const alignRight = x > 54;
-  const placeAbove = y > 54;
+  const placeAbove = y > 42;
   const posStyle = [
     alignRight ? `right:${Math.max(4, Math.min(62, 100 - x + 4))}%` : `left:${Math.max(4, Math.min(60, x + 4))}%`,
-    placeAbove ? `bottom:${Math.max(14, Math.min(64, 100 - y + 5))}%` : `top:${Math.max(8, Math.min(54, y + 6))}%`,
+    placeAbove ? `bottom:${Math.max(18, Math.min(58, 100 - y + 5))}%` : `top:${Math.max(8, Math.min(38, y + 6))}%`,
   ].join(';');
   const dots = spots.map((_, i) => `<span class="art-callout-dot ${i === activeIdx ? 'active' : ''}"></span>`).join('');
   return `
