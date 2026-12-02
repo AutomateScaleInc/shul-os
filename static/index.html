@@ -6066,10 +6066,21 @@ setInterval(() => {
 }, 250);
 
 // Auto-refresh daily portion every 30 minutes (so midnight / Shabbat transition flips automatically!)
+const _shulBootTs = Date.now();
 setInterval(() => {
   if (!dailyData || dailyData.selected_day_index === dailyData.today_index) {
     loadToday(null);
   }
+  // Gentle 04:00–04:35 AM Shabbat-safe memory & UI refresh so 24/7 kiosk stays lean for months
+  try {
+    const now = new Date();
+    const shabOpen = document.getElementById('shabbatSanctuaryOverlay')?.classList.contains('open');
+    const presOpen = document.getElementById('presModal')?.classList.contains('open');
+    const isShab = !!(dailyData && dailyData.celestial && (dailyData.celestial.is_shabbat || dailyData.celestial.shabbat_mode));
+    if (now.getHours() === 4 && !shabOpen && !presOpen && !isShab && currentViewName === 'today' && (Date.now() - _shulBootTs) > 7200000) {
+      location.reload();
+    }
+  } catch (e) {}
 }, 1800000);
 
 // Mode selector
