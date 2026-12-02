@@ -186,6 +186,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "The Lubavitcher Rebbe draws a living lesson from Miketz: during years of spiritual and material abundance, we intentionally store warmth, Torah, and kindness so we can nourish both ourselves and others during lean seasons.",
         "takeaway": "True wisdom turns a dream into a practical plan that feeds others.",
     },
+    "/art/joseph-granaries-famine.jpg": {
+        "title": "Joseph's Royal Granaries — Sustaining the World in Famine",
+        "verse_anchor": "Genesis 41:47–57",
+        "hotspots": [
+            {"x": 23, "y": 55, "icon": "⚖️", "label": "Royal Storehouses & Bronze Scales", "detail": "Joseph gathered one-fifth of every harvest across seven years of plenty, storing grain 'like the sand of the sea' (Gen 41:49) and weighing honest measures for every household."},
+            {"x": 61, "y": 37, "icon": "👑", "label": "Zaphenath-Paneah — Calm Stewardship", "detail": "Joseph overlooks the courtyard in fine linen and a gold collar — turning prophetic insight into disciplined daily service for millions."},
+            {"x": 86, "y": 52, "icon": "🐪", "label": "Caravans Arriving From Every Land", "detail": "'And all the earth came to Egypt to buy grain from Joseph' (Gen 41:57) — drawing Jacob's sons down the road that will heal the whole family."},
+        ],
+        "visual_details": [
+            "Sunlit limestone granaries overflowing with sheaves, sacks, and scribes weighing grain on bronze scales — shows careful stewardship during the seven years of plenty.",
+            "Joseph directing from the stone balcony in white linen — illustrates Torah leadership that prepares calmly before hardship arrives.",
+            "Caravans winding across the golden desert hills toward Egypt — fulfills Genesis 41:57 as hungry families from Canaan and beyond seek sustenance.",
+        ],
+        "torah_meaning": "Rashi explains that Joseph stored each city's grain in its own local soil so it would not rot — teaching that spiritual resilience grows best when anchored in the community and heritage right where we live.",
+        "takeaway": "Preparation in bright seasons is how we become a lifeline for others in lean ones.",
+    },
+    "/art/joseph-brothers-grain-sacks.jpg": {
+        "title": "The Brothers Bow in Egypt — Silver in the Grain Sacks",
+        "verse_anchor": "Genesis 42:6–28",
+        "hotspots": [
+            {"x": 18, "y": 49, "icon": "👑", "label": "Joseph Recognizes His Brothers", "detail": "'Joseph recognized his brothers, but they did not recognize him' (Gen 42:8) — he held back tears and tested whether their hearts had truly changed."},
+            {"x": 50, "y": 56, "icon": "🌾", "label": "The Dream of the Sheaves Fulfilled", "detail": "Bowing humbly before Egypt's viceroy, the brothers unknowingly fulfill Joseph's childhood dream — and confess their regret for how they once treated him (Gen 42:21)."},
+            {"x": 86, "y": 65, "icon": "🪙", "label": "Silver Coins in the Open Wheat Sack", "detail": "Joseph secretly returned every brother's silver into his grain sack (Gen 42:25), stirring their conscience toward complete honesty and teshuvah."},
+        ],
+        "visual_details": [
+            "Seated viceroy in white linen and gold chain of office — Joseph composed yet deeply moved as he beholds his brothers after twenty-two years.",
+            "Bearded shepherd brothers bowing in the sunlit stone court — fulfills the childhood dream of bowing sheaves while awakening quiet remorse.",
+            "Open burlap grain sacks on the steps revealing bright silver coins — marks the astonishing discovery that turns a grain errand into a moral awakening.",
+        ],
+        "torah_meaning": "Ramban explains that Joseph did not seek revenge; he orchestrated a careful spiritual mirror so his brothers could confront their past guilt, choose brotherhood over jealousy, and heal the Twelve Tribes forever.",
+        "takeaway": "True leadership doesn't punish yesterday's mistakes — it creates space for real growth and healing.",
+    },
+    "/art/benjamin-silver-goblet-sack.jpg": {
+        "title": "The Silver Goblet in Benjamin's Sack — Solidarity Tested",
+        "verse_anchor": "Genesis 44:1–17",
+        "hotspots": [
+            {"x": 21, "y": 31, "icon": "🌅", "label": "The Dawn Gates of Egypt", "detail": "'When the morning dawned, the men were sent away' (Gen 44:3) — barely past the city walls, the steward overtook them for the ultimate test of brotherhood."},
+            {"x": 52, "y": 53, "icon": "🏆", "label": "The Silver Goblet (Gavia)", "detail": "Discovered inside Benjamin's grain sack (Gen 44:12) — Joseph recreated the exact test of favoring Rachel's son to see if they would abandon him or defend him."},
+            {"x": 74, "y": 46, "icon": "🤝", "label": "Judah & the Brothers Stand United", "detail": "Not one brother walked away to save himself — Judah stepped forward and all tore their garments and returned together (Gen 44:13), proving complete teshuvah."},
+        ],
+        "visual_details": [
+            "Sandstone gates of Egypt silhouetted against a glowing sunrise road — marks the dramatic morning intercept right outside the city.",
+            "Kneeling royal steward lifting the embossed silver goblet from spilled golden wheat — the climactic turning point of Parashat Miketz.",
+            "Judah stepping protectively forward as the older brothers rally around young Benjamin — reverses the betrayal of Joseph with unbreakable unity.",
+        ],
+        "torah_meaning": "Maimonides (Hilchot Teshuvah 2:1) defines complete repentance as facing the exact same test again and choosing differently. Years earlier they abandoned Rachel's elder son; here every brother risks his own freedom for Rachel's youngest.",
+        "takeaway": "Real teshuvah isn't just regretting the past — it's standing up for each other when the same test returns.",
+    },
     "/art/joseph-egypt.jpg": {
         "title": "Joseph the Viceroy — Storing Grain & Wisdom in Egypt",
         "verse_anchor": "Genesis 41:41–49",

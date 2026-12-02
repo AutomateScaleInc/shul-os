@@ -2495,6 +2495,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/potiphar-house-integrity.jpg",
     "/art/joseph-prison-dreams.jpg",
     "/art/pharaoh-nile-grain-dreams.jpg",
+    "/art/joseph-granaries-famine.jpg",
+    "/art/joseph-brothers-grain-sacks.jpg",
+    "/art/benjamin-silver-goblet-sack.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2547,6 +2550,9 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/elijah-horeb.jpg": {"pinchas"},
     "/art/ruth-harvest.jpg": {"bamidbar", "shavuot"},
     "/art/sukkot-arba-minim.jpg": {"emor", "haazinu", "vezot-haberachah"},
+    "/art/joseph-granaries-famine.jpg": {"miketz", "vayigash"},
+    "/art/joseph-brothers-grain-sacks.jpg": {"miketz", "vayigash"},
+    "/art/benjamin-silver-goblet-sack.jpg": {"miketz", "vayigash"},
 }
 
 PARASHA_CURATED_EXTRAS = {
@@ -2569,16 +2575,22 @@ PARASHA_CURATED_EXTRAS = {
     "miketz": [
         "/art/pharaoh-nile-grain-dreams.jpg",
         "/art/joseph-egypt.jpg",
-        "/art/joseph-prison-dreams.jpg",
+        "/art/joseph-granaries-famine.jpg",
+        "/art/joseph-brothers-grain-sacks.jpg",
+        "/art/benjamin-silver-goblet-sack.jpg",
         "/art/chanukah-window-menorah.jpg",
         "/art/chanukah-menorah.jpg",
         "/art/vayeshev-sheaves-stars.jpg",
+        "/art/joseph-prison-dreams.jpg",
         "/art/joseph-silver-coins-midianites.jpg",
         "/art/jacob-torn-coat-hebron.jpg",
         "/art/potiphar-house-integrity.jpg",
         "/art/joseph-coat-shechem.jpg",
     ],
     "vayigash": [
+        "/art/benjamin-silver-goblet-sack.jpg",
+        "/art/joseph-brothers-grain-sacks.jpg",
+        "/art/joseph-granaries-famine.jpg",
         "/art/joseph-egypt.jpg",
         "/art/pharaoh-nile-grain-dreams.jpg",
         "/art/jacob-torn-coat-hebron.jpg",
@@ -2664,6 +2676,9 @@ ART_CAPTIONS = {
     "/art/potiphar-house-integrity.jpg": "The Cloak Left Behind — Choosing Integrity in Private · Vayeshev",
     "/art/joseph-prison-dreams.jpg": "Sunlight in the Dungeon — The Cupbearer's Vine & Baker's Baskets · Vayeshev",
     "/art/pharaoh-nile-grain-dreams.jpg": "Golden Harvest by the Nile — Foresight in Years of Abundance · Miketz",
+    "/art/joseph-granaries-famine.jpg": "Joseph's Royal Granaries — Sustaining the World in Famine · Miketz",
+    "/art/joseph-brothers-grain-sacks.jpg": "The Brothers Bow in Egypt — Silver in the Grain Sacks · Miketz",
+    "/art/benjamin-silver-goblet-sack.jpg": "The Silver Goblet in Benjamin's Sack — Solidarity Tested · Miketz",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -2712,13 +2727,13 @@ PARASHA_STORY_ARTS = {
         "/art/chanukah-window-menorah.jpg",          # Sat · 7th Aliyah / Pre-Chanukah Shabbat light
     ),
     "miketz": (
-        "/art/pharaoh-nile-grain-dreams.jpg",
-        "/art/joseph-egypt.jpg",
-        "/art/chanukah-window-menorah.jpg",
-        "/art/joseph-prison-dreams.jpg",
-        "/art/vayeshev-sheaves-stars.jpg",
-        "/art/chanukah-menorah.jpg",
-        "/art/shabbat-lights-peace.jpg",
+        "/art/pharaoh-nile-grain-dreams.jpg",        # Sun · 1st Aliyah: Pharaoh's dreams of cows & ears by the Nile
+        "/art/joseph-egypt.jpg",                     # Mon · 2nd Aliyah: Joseph interprets & receives Pharaoh's signet
+        "/art/joseph-granaries-famine.jpg",          # Tue · 3rd Aliyah: Royal granaries & famine caravans to Egypt
+        "/art/joseph-brothers-grain-sacks.jpg",      # Wed · 4th Aliyah: Brothers bow in Egypt & silver in grain sacks
+        "/art/chanukah-window-menorah.jpg",          # Thu · 5th Aliyah / Chanukah: Light in winter & Judah's pledge
+        "/art/chanukah-menorah.jpg",                 # Fri · 6th Aliyah / Erev Shabbat Chanukah: Returning with Benjamin
+        "/art/benjamin-silver-goblet-sack.jpg",      # Sat · 7th Aliyah: The silver goblet & brotherhood tested
     ),
     "shemot": ("/art/burning-bush.jpg", "/art/exodus-sea.jpg", "/art/passover-seder-table.jpg", "/art/sinai-tablets.jpg", "/art/mishkan-tabernacle.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
     "beshalach": ("/art/exodus-sea.jpg", "/art/burning-bush.jpg", "/art/passover-seder-table.jpg", "/art/sinai-tablets.jpg", "/art/mishkan-tabernacle.jpg", "/art/promised-land.jpg", "/art/shabbat-table-candles.jpg"),
@@ -2744,7 +2759,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("signet", "seal", "cord", "staff", "tamar", "more righteous", "perez", "zerah"), "/art/judah-tamar-signet-staff.jpg"),
         (("potiphar", "left his garment", "fled outside", "master's wife", "caught him by his garment", "sin against god"), "/art/potiphar-house-integrity.jpg"),
         (("cupbearer", "butler", "baker", "three branches", "grapevine", "baskets", "prison", "dungeon", "ward", "pharaoh's cup"), "/art/joseph-prison-dreams.jpg"),
-        (("nile", "seven ears", "seven cows", "kine", "seven years", "plenty", "famine", "granar", "storehouse"), "/art/pharaoh-nile-grain-dreams.jpg"),
+        (("goblet", "divining cup", "silver cup", "benjamin's sack", "youngest", "steward", "tore their clothes"), "/art/benjamin-silver-goblet-sack.jpg"),
+        (("spies", "bowed", "prostrated", "recognized his brothers", "money in his sack", "grain sack", "sack", "simeon", "honest men"), "/art/joseph-brothers-grain-sacks.jpg"),
+        (("storehouse", "granar", "stored up grain", "sand of the sea", "all the earth came", "buy grain", "famine", "plenty"), "/art/joseph-granaries-famine.jpg"),
+        (("nile", "seven ears", "seven cows", "kine", "seven years", "pharaoh dreamed"), "/art/pharaoh-nile-grain-dreams.jpg"),
         (("sheaf", "sheaves", "eleven stars", "sun and moon", "bowing down", "dreamed a dream"), "/art/vayeshev-sheaves-stars.jpg"),
         (("pit", "cistern", "ishmaelite", "spices", "balm", "myrrh", "caravan", "reuben"), "/art/joseph-pit-caravan.jpg"),
         (("coat", "tunic", "ornamented", "many colors", "dothan", "seek my brothers"), "/art/joseph-coat-shechem.jpg"),

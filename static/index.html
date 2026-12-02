@@ -4054,6 +4054,7 @@ function weaveLivingShow(d) {
     '/art/vayeshev-sheaves-stars.jpg', '/art/joseph-coat-shechem.jpg', '/art/joseph-pit-caravan.jpg',
     '/art/joseph-silver-coins-midianites.jpg', '/art/jacob-torn-coat-hebron.jpg', '/art/judah-tamar-signet-staff.jpg',
     '/art/potiphar-house-integrity.jpg', '/art/joseph-prison-dreams.jpg', '/art/pharaoh-nile-grain-dreams.jpg',
+    '/art/joseph-granaries-famine.jpg', '/art/joseph-brothers-grain-sacks.jpg', '/art/benjamin-silver-goblet-sack.jpg',
     '/art/joseph-egypt.jpg', '/art/chanukah-window-menorah.jpg', '/art/shabbat-lights-peace.jpg',
     '/art/hebron-oaks-mamre.jpg', '/art/shechem-valley-gates.jpg', '/art/jordan-valley-dawn.jpg',
     '/art/canaan-olive-groves.jpg', '/art/samson-wheat-fields.jpg', '/art/psalms-harp-jerusalem.jpg',
@@ -4849,7 +4850,7 @@ function getLivingOverlaySvg(artUrl) {
       ).join('')}
     </svg>`;
   }
-  if (a.includes('joseph-prison-dreams') || a.includes('potiphar-house-integrity') || a.includes('judah-tamar-signet')) {
+  if (a.includes('joseph-prison-dreams') || a.includes('potiphar-house-integrity') || a.includes('judah-tamar-signet') || a.includes('joseph-brothers-grain-sacks')) {
     return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
       <defs><linearGradient id="sunShaft" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fff5cc" stop-opacity="0.46"/><stop offset="65%" stop-color="#f3c96b" stop-opacity="0.14"/><stop offset="100%" stop-color="#f3c96b" stop-opacity="0"/></linearGradient></defs>
       <polygon points="85,0 245,0 475,260 220,260" fill="url(#sunShaft)" style="transform-origin:240px 100px;animation:rayPulse 5.4s ease-in-out infinite"/>
@@ -4858,7 +4859,7 @@ function getLivingOverlaySvg(artUrl) {
       ).join('')}
     </svg>`;
   }
-  if (a.includes('joseph-pit-caravan') || a.includes('joseph-silver-coins') || a.includes('pharaoh-nile-grain')) {
+  if (a.includes('joseph-pit-caravan') || a.includes('joseph-silver-coins') || a.includes('pharaoh-nile-grain') || a.includes('joseph-granaries-famine') || a.includes('benjamin-silver-goblet')) {
     return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
       <defs><linearGradient id="warmHorizon" x1="0" y1="0" x2="1" y2="0.6"><stop offset="0%" stop-color="#ffe9a6" stop-opacity="0.34"/><stop offset="100%" stop-color="#f3c96b" stop-opacity="0"/></linearGradient></defs>
       <ellipse cx="340" cy="88" rx="195" ry="62" fill="url(#warmHorizon)" style="transform-origin:340px 88px;animation:rayPulse 5.6s ease-in-out infinite"/>
