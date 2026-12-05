@@ -986,6 +986,70 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Even when the outer Temple walls fell, this quiet retaining wall endured for two millennia — teaching that what is built on faith and prayer outlasts every empire.",
         "takeaway": "Like green leaves blooming out of ancient stone, hope always finds a way to grow.",
     },
+    "/art/judah-pleads-before-joseph.jpg": {
+        "title": "Vayigash — Judah Steps Forward to Plead for Benjamin",
+        "verse_anchor": "Genesis 44:18–33 · Rashi & Rambam Hilchot Teshuvah 2:1",
+        "hotspots": [
+            {"x": 22, "y": 42, "icon": "👑", "label": "Viceroy Joseph Listening Intently", "detail": "Leaning forward with Pharaoh's gold signet ring — watching whether Judah has truly transformed since selling him twenty-two years earlier."},
+            {"x": 56, "y": 44, "icon": "🦁", "label": "Judah's Courageous Step (Vayigash)", "detail": "Rashi teaches Judah approached with diplomacy, prayer, and complete self-sacrifice: 'Take me as a servant instead of the lad!'"},
+            {"x": 76, "y": 50, "icon": "🛡️", "label": "Benjamin Sheltered by Brotherhood", "detail": "Rambam (Hilchot Teshuvah 2:1): Complete repentance is proven when tested in the exact same situation and choosing loyalty over betrayal."},
+        ],
+        "visual_details": [
+            "Judah stepping boldly forward before the sandstone dais with open palms — offering his own freedom so his younger brother Benjamin can return home to their elderly father.",
+            "The gleaming silver goblet (Gavia) resting on the carved stone table between them — the final test that united Rachel's and Leah's children forever.",
+            "Viceroy Joseph leaning forward on the throne in restrained emotion — seeing the brothers finally stand as one indivisible family.",
+        ],
+        "torah_meaning": "When Judah placed himself between danger and Benjamin, he repaired the ancient wound of Joseph's sale — earning kingship for his tribe forever.",
+        "takeaway": "True leadership is stepping forward when someone vulnerable needs a defender.",
+    },
+    "/art/joseph-reveals-ani-yosef.jpg": {
+        "title": "Ani Yosef — Joseph Reveals Himself & Forgives His Brothers",
+        "verse_anchor": "Genesis 45:1–15 · Rashi & Talmud Chagigah 4b",
+        "hotspots": [
+            {"x": 35, "y": 42, "icon": "💛", "label": "'Ani Yosef — I Am Joseph!'", "detail": "Genesis 45:3–5: Joseph steps down from his throne with open arms — 'Do not grieve! It was G-d who sent me ahead to preserve life!'"},
+            {"x": 22, "y": 32, "icon": "🏛️", "label": "The Emptied Courtyard (Sensitivity)", "detail": "Rashi on Gen 45:1: 'Send everyone out from before me!' — Joseph cleared every Egyptian guard so his brothers would never be shamed in public."},
+            {"x": 71, "y": 44, "icon": "🕊️", "label": "Brothers Awed in Silence", "detail": "Talmud Chagigah 4b: Two gentle words — 'I am Joseph' — dissolved twenty-two years of guilt into awe, tears, and healing."},
+        ],
+        "visual_details": [
+            "Joseph stepping down off his royal throne in white-and-gold linen with outstretched arms — choosing compassion over revenge at the height of his power.",
+            "Wide sunlit sandstone doorways opening onto a completely empty Egyptian courtyard — preserving his brothers' dignity in private.",
+            "Warm diagonal shafts of clerestory sunlight illuminating Benjamin stepping forward and the brothers standing in hushed wonder.",
+        ],
+        "torah_meaning": "Joseph didn't merely forgive his brothers; he reframed twenty-two years of suffering through Emunah (faith): 'You meant it for harm, yet G-d wove it for life.'",
+        "takeaway": "Real greatness protects another person's dignity even when you hold all the power.",
+    },
+    "/art/pharaoh-wagons-jacob-hebron.jpg": {
+        "title": "Pharaoh's Cedar Wagons (Agalot) — Jacob's Spirit Revives",
+        "verse_anchor": "Genesis 45:25–28 · Rashi on Eglah Arufah",
+        "hotspots": [
+            {"x": 22, "y": 38, "icon": "✨", "label": "Jacob's Prophetic Spirit Revives", "detail": "Genesis 45:27 ('VaTechi Ruach Yaakov'): Rashi explains the Shechinah had departed during 22 years of grief and instantly returned in joy!"},
+            {"x": 66, "y": 58, "icon": "🛞", "label": "Royal Wagons (Agalot · Secret Sign)", "detail": "Rashi's famous insight: Wagons (Agalot) hinted to Eglah Arufah — the exact Torah lesson Jacob and Joseph studied together before parting!"},
+            {"x": 74, "y": 24, "icon": "🌿", "label": "Sunlit Hills of Hebron", "detail": "Proves that a single shared Torah lesson remembered across decades can rekindle a parent's entire soul."},
+        ],
+        "visual_details": [
+            "Elderly Patriarch Jacob standing beneath the Hebron oak with hand over heart and eyes lifted heavenward — his spirit suddenly renewed.",
+            "Ox-drawn cedar wagons laden with grain, amphorae, and rich garments winding up the sunlit Judean ridge.",
+            "Two sons gesturing joyfully down the valley road as twenty-two years of sorrow give way to light.",
+        ],
+        "torah_meaning": "Jacob wasn't convinced by royal wealth alone; he believed Joseph was spiritually alive the moment he recognized their shared Torah study encoded in the wagons (Agalot).",
+        "takeaway": "The Torah we teach our children becomes the unbreakable sign that guides them home.",
+    },
+    "/art/jacob-joseph-reunion-goshen.jpg": {
+        "title": "Jacob & Joseph Reunited in Goshen — Reciting Shema in Joy",
+        "verse_anchor": "Genesis 46:28–30 · Rashi on Shema & Honor",
+        "hotspots": [
+            {"x": 42, "y": 36, "icon": "🤍", "label": "Tearful Embrace & Reciting Shema", "detail": "Rashi on Gen 46:29: While Joseph wept on his father's neck, Jacob recited Shema Yisrael — channeling his greatest joy straight to G-d!"},
+            {"x": 16, "y": 46, "icon": "🐎", "label": "Joseph Harnessed His Own Chariot", "detail": "Genesis 46:29: Though Viceroy of Egypt with countless servants, Joseph harnessed his own horses out of boundless honor (Kibbud Av)."},
+            {"x": 74, "y": 48, "icon": "🌴", "label": "Goshen — A Yeshivah First", "detail": "Rashi on Gen 46:28: Jacob sent Judah ahead to establish a House of Torah Study in Goshen before unpacking a single tent."},
+        ],
+        "visual_details": [
+            "Joseph bowing his head reverently onto elderly Jacob's shoulder in golden afternoon light after twenty-two years apart.",
+            "Joseph's bronze-and-cedar chariot and two white horses halted peacefully along the palm-lined Nile track.",
+            "The seventy souls of Jacob's household, wagons, flocks, and woven tents settling beside the lush green pasturelands of Goshen.",
+        ],
+        "torah_meaning": "Before entering exile in Egypt, Jacob built a House of Study in Goshen and greeted his son with the Shema — ensuring Jewish identity would shine unharmed.",
+        "takeaway": "When life reaches its brightest peak, dedicate that joy to G-d and build spaces of learning.",
+    },
 }
 
 

@@ -1637,11 +1637,11 @@ CHARACTER_SCENES = [
     },
     {
         "id": "scene-joseph-reveal",
-        "parashot": ["vayigash", "miketz", "vayishlach"],
+        "parashot": ["vayigash", "miketz"],
         "title": "Ani Yosef — I Am Your Brother Joseph!",
         "he_title": "אֲנִי יוֹסֵף הַעוֹד אָבִי חָי",
         "ref": "Genesis 45:1–8",
-        "art": "/art/joseph-egypt.jpg",
+        "art": "/art/joseph-reveals-ani-yosef.jpg",
         "left": {"name": "Joseph (Viceroy)", "he": "יוֹסֵף הַצַּדִּיק", "role": "Ruler of Egypt", "badge": "👑"},
         "right": {"name": "Judah & Brothers", "he": "יְהוּדָה וְאֶחָיו", "role": "Standing for Benjamin", "badge": "🛡"},
         "beats": [
@@ -2498,6 +2498,10 @@ ALL_ILLUMINATED_ARTS = [
     "/art/joseph-granaries-famine.jpg",
     "/art/joseph-brothers-grain-sacks.jpg",
     "/art/benjamin-silver-goblet-sack.jpg",
+    "/art/judah-pleads-before-joseph.jpg",
+    "/art/joseph-reveals-ani-yosef.jpg",
+    "/art/pharaoh-wagons-jacob-hebron.jpg",
+    "/art/jacob-joseph-reunion-goshen.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2553,6 +2557,11 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/joseph-granaries-famine.jpg": {"miketz", "vayigash"},
     "/art/joseph-brothers-grain-sacks.jpg": {"miketz", "vayigash"},
     "/art/benjamin-silver-goblet-sack.jpg": {"miketz", "vayigash"},
+    "/art/judah-pleads-before-joseph.jpg": {"vayigash"},
+    "/art/joseph-reveals-ani-yosef.jpg": {"vayigash"},
+    "/art/pharaoh-wagons-jacob-hebron.jpg": {"vayigash"},
+    "/art/jacob-joseph-reunion-goshen.jpg": {"vayigash"},
+    "/art/chanukah-window-menorah.jpg": {"vayeshev", "miketz"},
 }
 
 PARASHA_CURATED_EXTRAS = {
@@ -2588,11 +2597,15 @@ PARASHA_CURATED_EXTRAS = {
         "/art/joseph-coat-shechem.jpg",
     ],
     "vayigash": [
+        "/art/judah-pleads-before-joseph.jpg",
+        "/art/joseph-reveals-ani-yosef.jpg",
+        "/art/pharaoh-wagons-jacob-hebron.jpg",
+        "/art/jacob-joseph-reunion-goshen.jpg",
         "/art/benjamin-silver-goblet-sack.jpg",
         "/art/joseph-brothers-grain-sacks.jpg",
         "/art/joseph-granaries-famine.jpg",
         "/art/joseph-egypt.jpg",
-        "/art/pharaoh-nile-grain-dreams.jpg",
+        "/art/hebron-oaks-mamre.jpg",
         "/art/jacob-torn-coat-hebron.jpg",
         "/art/judah-tamar-signet-staff.jpg",
         "/art/vayeshev-sheaves-stars.jpg",
@@ -2679,6 +2692,10 @@ ART_CAPTIONS = {
     "/art/joseph-granaries-famine.jpg": "Joseph's Royal Granaries — Sustaining the World in Famine · Miketz",
     "/art/joseph-brothers-grain-sacks.jpg": "The Brothers Bow in Egypt — Silver in the Grain Sacks · Miketz",
     "/art/benjamin-silver-goblet-sack.jpg": "The Silver Goblet in Benjamin's Sack — Solidarity Tested · Miketz",
+    "/art/judah-pleads-before-joseph.jpg": "Vayigash — Judah Stepping Forward to Plead for Benjamin · Vayigash",
+    "/art/joseph-reveals-ani-yosef.jpg": "Ani Yosef — Joseph Reveals Himself & Forgives His Brothers · Vayigash",
+    "/art/pharaoh-wagons-jacob-hebron.jpg": "Pharaoh's Cedar Wagons (Agalot) — Jacob's Spirit Revives in Hebron · Vayigash",
+    "/art/jacob-joseph-reunion-goshen.jpg": "Jacob & Joseph Reunited in the Land of Goshen · Vayigash",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -2735,6 +2752,15 @@ PARASHA_STORY_ARTS = {
         "/art/chanukah-menorah.jpg",                 # Fri · 6th Aliyah / Erev Shabbat Chanukah: Returning with Benjamin
         "/art/benjamin-silver-goblet-sack.jpg",      # Sat · 7th Aliyah: The silver goblet & brotherhood tested
     ),
+    "vayigash": (
+        "/art/judah-pleads-before-joseph.jpg",       # Sun · 1st Aliyah: Judah steps forward to plead for Benjamin
+        "/art/joseph-reveals-ani-yosef.jpg",         # Mon · 2nd Aliyah: 'Ani Yosef!' Joseph reveals himself & forgives
+        "/art/pharaoh-wagons-jacob-hebron.jpg",      # Tue · 3rd Aliyah: Pharaoh's royal wagons (Agalot) revive Jacob
+        "/art/hebron-oaks-mamre.jpg",                # Wed · 4th Aliyah: Seventy souls depart Canaan for Egypt
+        "/art/jacob-joseph-reunion-goshen.jpg",      # Thu · 5th Aliyah: Joseph harnesses chariot & embraces Jacob in Goshen
+        "/art/joseph-granaries-famine.jpg",          # Fri · 6th Aliyah: Jacob blesses Pharaoh & Joseph sustains the world
+        "/art/shabbat-lights-peace.jpg",             # Sat · 7th Aliyah: Israel settles securely in Goshen & Shabbat peace
+    ),
     "shemot": ("/art/burning-bush.jpg", "/art/exodus-sea.jpg", "/art/passover-seder-table.jpg", "/art/sinai-tablets.jpg", "/art/mishkan-tabernacle.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
     "beshalach": ("/art/exodus-sea.jpg", "/art/burning-bush.jpg", "/art/passover-seder-table.jpg", "/art/sinai-tablets.jpg", "/art/mishkan-tabernacle.jpg", "/art/promised-land.jpg", "/art/shabbat-table-candles.jpg"),
     "yitro": ("/art/sinai-tablets.jpg", "/art/burning-bush.jpg", "/art/exodus-sea.jpg", "/art/mishkan-tabernacle.jpg", "/art/jerusalem-scroll.jpg", "/art/sacred-symbols.jpg", "/art/shabbat-table-candles.jpg"),
@@ -2751,8 +2777,13 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         str(slide.get(k) or "") for k in ("title", "ref", "kicker", "en_text")
     ).lower()
 
-    # Granular, story-accurate scene rules (specific Vayeshev/Miketz moments first!)
+    # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash moments first!)
     keyword_rules = [
+        # Parashat Vayigash — Judah's plea, Ani Yosef, Pharaoh's wagons, Goshen reunion
+        (("approached him", "judah drew near", "let your servant remain", "instead of the lad", "surety for the lad", "vayigash"), "/art/judah-pleads-before-joseph.jpg"),
+        (("i am joseph", "ani yosef", "is my father still alive", "send every man out", "preserve life", "could not restrain", "fell upon his brother benjamin"), "/art/joseph-reveals-ani-yosef.jpg"),
+        (("wagons", "carts", "agalot", "spirit of jacob", "revived", "joseph is still alive", "eglah arufah"), "/art/pharaoh-wagons-jacob-hebron.jpg"),
+        (("goshen", "harnessed his chariot", "made ready his chariot", "fell on his neck", "wept on his neck", "seventy souls", "now let me die"), "/art/jacob-joseph-reunion-goshen.jpg"),
         # Parashat Vayeshev & Miketz — exact chapter-by-chapter visual storytelling
         (("twenty", "silver", "midianite", "merchant", "sold joseph", "sold him"), "/art/joseph-silver-coins-midianites.jpg"),
         (("tore his", "rent his", "sackcloth", "mourned", "refused to be comforted", "wild beast", "dipped the tunic", "slaughtered a kid"), "/art/jacob-torn-coat-hebron.jpg"),
