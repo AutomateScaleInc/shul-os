@@ -3839,7 +3839,7 @@
       <div>
         <div style="display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;">
           <span class="shabbat-he-banner">שַׁבָּת שָׁלוֹם</span>
-          <span class="shabbat-en-banner">SHABBAT SHALOM · <span id="shabParashaTop">PARASHAT VAYISHLACH</span></span>
+          <span class="shabbat-en-banner">SHABBAT SHALOM · <span id="shabParashaTop">WEEKLY PARASHAH</span></span>
         </div>
         <div class="muted" style="font-size:0.84rem;margin-top:2px;" id="shabSubLine">The European Synagogue · Ohel Eliezer · Brussels</div>
       </div>
@@ -3877,7 +3877,7 @@
         <div style="position:relative;z-index:1;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;">
           <div>
             <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:#f7dc94;" id="shabRefLine">WEEKLY TORAH PORTION</div>
-            <div style="font-family:var(--serif);font-size:1.68rem;font-weight:700;color:#fff;" id="shabParashaTitle">Parashat Vayishlach</div>
+            <div style="font-family:var(--serif);font-size:1.68rem;font-weight:700;color:#fff;" id="shabParashaTitle">Weekly Parashah</div>
             <div style="font-size:0.88rem;color:#e8dfd0;margin-top:2px;" id="shabParashaSummary"></div>
           </div>
           <div style="font-family:var(--hebrew);font-size:2rem;color:#f7dc94;flex-shrink:0;" id="shabParashaHe"></div>
@@ -10707,7 +10707,7 @@ async function openShabbatSanctuaryMode(isPreview = true) {
     document.getElementById('shabParashaTitle').textContent = pName;
     document.getElementById('shabParashaHe').textContent = p.he_name || '';
     document.getElementById('shabParashaSummary').textContent = p.summary || '';
-    document.getElementById('shabRefLine').textContent = `WEEKLY TORAH PORTION · ${p.ref || p.ref_span || p.torah_ref || 'Genesis 32:4-36:43'} · HAFTARAH: ${p.live_haftarah || p.haftarah_ref || 'Obadiah 1:1-21'}`;
+    document.getElementById('shabRefLine').textContent = `WEEKLY TORAH PORTION · ${p.ref || p.ref_span || p.torah_ref || ''} · HAFTARAH: ${p.haftarah || p.live_haftarah || p.haftarah_ref || ''}`;
     document.getElementById('shabHeroImg').src = '/art/shabbat-table-candles.jpg';
 
     const heBadge = document.getElementById('shabHeDateBadge');
