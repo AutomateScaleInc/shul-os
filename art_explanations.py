@@ -1050,6 +1050,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Before entering exile in Egypt, Jacob built a House of Study in Goshen and greeted his son with the Shema — ensuring Jewish identity would shine unharmed.",
         "takeaway": "When life reaches its brightest peak, dedicate that joy to G-d and build spaces of learning.",
     },
+    "/art/jacob-blessing-ephraim-menashe.jpg": {
+        "title": "Vayechi — Jacob Blessing Ephraim & Menashe (Friday Night Blessing)",
+        "verse_anchor": "Genesis 48:13–20 · Rashi & Talmud Berachot 20a",
+        "hotspots": [
+            {"x": 38, "y": 38, "icon": "🤲", "label": "Jacob's Deliberate Blessing (Sikel Et Yadav)", "detail": "Genesis 48:14: Jacob intentionally honored younger Ephraim alongside elder Menashe — seeing each child's unique spiritual destiny."},
+            {"x": 56, "y": 54, "icon": "✨", "label": "Ephraim & Menashe — Timeless Friday Night Blessing", "detail": "For 3,500 years Jewish parents bless their sons every Shabbat eve: 'May G-d make you like Ephraim and Menashe' — the first brothers who never quarreled!"},
+            {"x": 80, "y": 42, "icon": "🕯️", "label": "Joseph Watching Beside the Oil Lamp", "detail": "Born and raised in Egyptian exile yet wholly faithful to their grandfather's Torah — proving Jewish identity can flourish anywhere."},
+        ],
+        "visual_details": [
+            "Elderly Patriarch Jacob seated on a woven cedar couch in Goshen laying his hands with serene love upon his two bowing grandsons.",
+            "Ephraim and Menashe kneeling in harmony side by side — the first brothers in Genesis who celebrate each other's blessing without envy.",
+            "Viceroy Joseph standing beside a glowing clay oil lamp — watching his Egyptian-born children become the eternal model for Jewish children everywhere.",
+        ],
+        "torah_meaning": "Why do parents bless their children to be like Ephraim and Menashe rather than Abraham or Isaac? Because Ephraim and Menashe grew up inside Egypt yet stayed proud, harmonious Jews.",
+        "takeaway": "The greatest legacy a family can build is siblings who lift one another up in harmony.",
+    },
+    "/art/jacob-blessing-twelve-tribes.jpg": {
+        "title": "Vayechi — Jacob Gathering All Twelve Tribes in Unity",
+        "verse_anchor": "Genesis 49:1–28 · Rashi & Talmud Pesachim 56a",
+        "hotspots": [
+            {"x": 22, "y": 42, "icon": "👑", "label": "Patriarch Jacob's Final Blessing", "detail": "Talmud Pesachim 56a: Before blessing them, all twelve sons answered Jacob in unison: 'Shema Yisrael!' — confirming one unbroken faith."},
+            {"x": 62, "y": 48, "icon": "🤝", "label": "Twelve Unique Tribes, One Family", "detail": "Genesis 49:28: Each son received a blessing tailored to his own gift (Judah's courage, Issachar's study, Zebulun's commerce, Joseph's resilience) — yet all shared in one collective blessing."},
+            {"x": 76, "y": 26, "icon": "🌴", "label": "Sunlit Horizon of Goshen", "detail": "Rashi explains 'Vayechi' ('And he lived'): Jacob's final seventeen years in Egypt were his most peaceful because his family was finally united."},
+        ],
+        "visual_details": [
+            "All twelve distinct Israelite sons gathered in a reverent semi-circle around Jacob's cedar couch under golden shafts of late-afternoon sunlight.",
+            "Joseph in noble white-and-gold linen kneeling beside crimson-cloaked Judah — the two pillars of Jewish leadership reconciled forever.",
+            "Tall arched window opening onto calm sunlit waters and date palms of Goshen — symbolizing peace after a lifetime of trials.",
+        ],
+        "torah_meaning": "Unity does not mean uniformity: Jacob gave every tribe its own distinct strength, yet blessed them together so every gift serves the entire community.",
+        "takeaway": "A community grows unbreakable when twelve different strengths stand together in one circle.",
+    },
+    "/art/hebron-machpelah-procession.jpg": {
+        "title": "Vayechi — Ascending to Hebron & the Cave of Machpelah (Chazak!)",
+        "verse_anchor": "Genesis 50:7–26 · Completion of Sefer Bereshit",
+        "hotspots": [
+            {"x": 76, "y": 38, "icon": "⛰️", "label": "Cave of Machpelah in Hebron", "detail": "Ancient resting place of Abraham & Sarah, Isaac & Rebecca, Jacob & Leah — anchoring Israel's eternal bond to the Land of Israel."},
+            {"x": 44, "y": 66, "icon": "🛞", "label": "Dignified Procession of All Twelve Brothers", "detail": "Genesis 50:12–13: All twelve sons carried their father home in quiet dignity, honoring his final wish without discord."},
+            {"x": 24, "y": 24, "icon": "🌅", "label": "Dawn of Eternal Promise (Chazak!)", "detail": "Genesis 50:24: Joseph concludes Sefer Bereshit with unwavering hope — 'G-d will surely remember you and bring you up to the Land!' Chazak Chazak VeNitchazek!"},
+        ],
+        "visual_details": [
+            "Monumental unadorned limestone entrance of the Cave of Machpelah framed by ancient gnarled olive trees on the sunlit hillside of Hebron.",
+            "All twelve brothers walking in solemn unity alongside draped cedar wagons and respectful Egyptian chariots up the stone-walled valley road.",
+            "Rose-gold Judean dawn breaking over terraced hills — marking the triumphant completion of the Book of Genesis.",
+        ],
+        "torah_meaning": "When finishing Sefer Bereshit, the entire synagogue rises and proclaims 'Chazak, Chazak, VeNitchazek!' — Be strong, be strong, and let us strengthen one another!",
+        "takeaway": "Every ending in Torah is the dawn of a stronger beginning.",
+    },
 }
 
 

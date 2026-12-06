@@ -147,6 +147,24 @@ class TestRichVisualAtlas(unittest.TestCase):
             self.assertEqual(slides[2]["art"], "/art/joseph-silver-coins-midianites.jpg")
             self.assertEqual(slides[3]["art"], "/art/jacob-torn-coat-hebron.jpg")
 
+    def test_all_54_parashiyot_zero_story_locked_leaks_and_zero_week_dupes(self):
+        slugs = sorted(set(list(srd.PARASHA_STORY_ARTS.keys()) + [
+            "bereshit","noach","lech-lecha","vayera","chayei-sarah","toldot","vayetzei","vayishlach","vayeshev","miketz","vayigash","vayechi",
+            "shemot","vaera","bo","beshalach","yitro","mishpatim","terumah","tetzaveh","ki-tisa","vayakhel","pekudei",
+            "vayikra","tzav","shemini","tazria","metzora","acharei-mot","kedoshim","emor","behar","bechukotai",
+            "bamidbar","naso","behaalotecha","shelach","korach","chukat","balak","pinchas","matot","masei",
+            "devarim","vaetchanan","eikev","reeh","shoftim","ki-teitzei","ki-tavo","nitzavim","vayeilech","haazinu","vezot-haberachah",
+        ]))
+        for slug in slugs:
+            week_arts = []
+            for d_idx in range(7):
+                art = srd.select_daily_visual_theme(parasha_key=slug, day_index=d_idx)["art"]
+                week_arts.append(art)
+                allowed = srd.STORY_LOCKED_PARASHA_ARTS.get(art)
+                if allowed:
+                    self.assertIn(slug, allowed, f"Story-locked {art} leaked into {slug} day {d_idx}")
+            self.assertEqual(len(set(week_arts)), 7, f"Duplicate hero painting in {slug}: {week_arts}")
+
 
 class TestBroadcastHub(unittest.TestCase):
     def test_omarchy_shul_mesh(self):

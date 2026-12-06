@@ -2502,6 +2502,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/joseph-reveals-ani-yosef.jpg",
     "/art/pharaoh-wagons-jacob-hebron.jpg",
     "/art/jacob-joseph-reunion-goshen.jpg",
+    "/art/jacob-blessing-ephraim-menashe.jpg",
+    "/art/jacob-blessing-twelve-tribes.jpg",
+    "/art/hebron-machpelah-procession.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2529,9 +2532,6 @@ UNIVERSAL_SANCTUARY_ARTS = [
     "/art/abraham-stars.jpg",
     "/art/rachel-well-haran.jpg",
     "/art/creation-shabbat.jpg",
-    "/art/shavuot-bikkurim-basket.jpg",
-    "/art/rosh-hashanah-shofar.jpg",
-    "/art/yom-kippur-white-ark.jpg",
 ]
 
 # Story-locked paintings that must ONLY appear in their matching Parashah / explicit narrative
@@ -2557,11 +2557,26 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/joseph-granaries-famine.jpg": {"miketz", "vayigash"},
     "/art/joseph-brothers-grain-sacks.jpg": {"miketz", "vayigash"},
     "/art/benjamin-silver-goblet-sack.jpg": {"miketz", "vayigash"},
+    "/art/vayeshev-sheaves-stars.jpg": {"vayeshev", "miketz", "vayigash"},
+    "/art/joseph-coat-shechem.jpg": {"vayeshev", "miketz"},
+    "/art/joseph-pit-caravan.jpg": {"vayeshev", "miketz"},
+    "/art/joseph-silver-coins-midianites.jpg": {"vayeshev", "miketz"},
+    "/art/jacob-torn-coat-hebron.jpg": {"vayeshev", "miketz", "vayigash"},
+    "/art/judah-tamar-signet-staff.jpg": {"vayeshev", "miketz", "vayigash"},
+    "/art/potiphar-house-integrity.jpg": {"vayeshev", "miketz"},
+    "/art/joseph-prison-dreams.jpg": {"vayeshev", "miketz"},
+    "/art/pharaoh-nile-grain-dreams.jpg": {"miketz"},
     "/art/judah-pleads-before-joseph.jpg": {"vayigash"},
     "/art/joseph-reveals-ani-yosef.jpg": {"vayigash"},
     "/art/pharaoh-wagons-jacob-hebron.jpg": {"vayigash"},
-    "/art/jacob-joseph-reunion-goshen.jpg": {"vayigash"},
+    "/art/jacob-joseph-reunion-goshen.jpg": {"vayigash", "vayechi"},
+    "/art/jacob-blessing-ephraim-menashe.jpg": {"vayechi"},
+    "/art/jacob-blessing-twelve-tribes.jpg": {"vayechi"},
+    "/art/hebron-machpelah-procession.jpg": {"vayechi"},
     "/art/chanukah-window-menorah.jpg": {"vayeshev", "miketz"},
+    "/art/shavuot-bikkurim-basket.jpg": {"bamidbar", "naso", "ki-tavo", "shavuot"},
+    "/art/rosh-hashanah-shofar.jpg": {"nitzavim", "vayeilech", "haazinu", "rosh-hashanah"},
+    "/art/yom-kippur-white-ark.jpg": {"acharei-mot", "haazinu", "yom-kippur"},
 }
 
 PARASHA_CURATED_EXTRAS = {
@@ -2609,6 +2624,17 @@ PARASHA_CURATED_EXTRAS = {
         "/art/jacob-torn-coat-hebron.jpg",
         "/art/judah-tamar-signet-staff.jpg",
         "/art/vayeshev-sheaves-stars.jpg",
+    ],
+    "vayechi": [
+        "/art/jacob-blessing-ephraim-menashe.jpg",
+        "/art/jacob-blessing-twelve-tribes.jpg",
+        "/art/hebron-machpelah-procession.jpg",
+        "/art/jacob-joseph-reunion-goshen.jpg",
+        "/art/joseph-egypt.jpg",
+        "/art/hebron-oaks-mamre.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/promised-land.jpg",
+        "/art/shabbat-lights-peace.jpg",
     ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
@@ -2696,6 +2722,9 @@ ART_CAPTIONS = {
     "/art/joseph-reveals-ani-yosef.jpg": "Ani Yosef — Joseph Reveals Himself & Forgives His Brothers · Vayigash",
     "/art/pharaoh-wagons-jacob-hebron.jpg": "Pharaoh's Cedar Wagons (Agalot) — Jacob's Spirit Revives in Hebron · Vayigash",
     "/art/jacob-joseph-reunion-goshen.jpg": "Jacob & Joseph Reunited in the Land of Goshen · Vayigash",
+    "/art/jacob-blessing-ephraim-menashe.jpg": "Jacob Crossing His Hands to Bless Ephraim & Menashe · Vayechi",
+    "/art/jacob-blessing-twelve-tribes.jpg": "Patriarch Jacob Gathering All Twelve Tribes in Unity · Vayechi",
+    "/art/hebron-machpelah-procession.jpg": "Ascending to Hebron & the Cave of Machpelah (Chazak!) · Vayechi",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -2720,11 +2749,11 @@ ART_CAPTIONS = {
 
 # Guaranteed 7 DISTINCT day-by-day story paintings for key Parashiyot (Sun=0 .. Sat=6)
 PARASHA_STORY_ARTS = {
-    "bereshit": ("/art/creation-shabbat.jpg", "/art/abraham-stars.jpg", "/art/promised-land.jpg", "/art/rachel-well-haran.jpg", "/art/noah-rainbow.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
-    "noach": ("/art/noah-rainbow.jpg", "/art/jonah-sea.jpg", "/art/creation-shabbat.jpg", "/art/abraham-stars.jpg", "/art/promised-land.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
-    "lech-lecha": ("/art/abraham-stars.jpg", "/art/promised-land.jpg", "/art/bethel-altar-stones.jpg", "/art/rachel-well-haran.jpg", "/art/jacob-gifts-caravan.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
-    "vayera": ("/art/akedah-moriah.jpg", "/art/abraham-stars.jpg", "/art/rachel-well-haran.jpg", "/art/bethel-altar-stones.jpg", "/art/promised-land.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
-    "vayetzei": ("/art/jacobs-ladder.jpg", "/art/rachel-well-haran.jpg", "/art/jacob-camp-night.jpg", "/art/bethel-altar-stones.jpg", "/art/jacob-gifts-caravan.jpg", "/art/rachel-road-bethlehem.jpg", "/art/shabbat-table-candles.jpg"),
+    "bereshit": ("/art/creation-shabbat.jpg", "/art/abraham-stars.jpg", "/art/promised-land.jpg", "/art/canaan-olive-groves.jpg", "/art/jordan-valley-dawn.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
+    "noach": ("/art/noah-rainbow.jpg", "/art/galilee-kinneret-stars.jpg", "/art/creation-shabbat.jpg", "/art/abraham-stars.jpg", "/art/promised-land.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
+    "lech-lecha": ("/art/abraham-stars.jpg", "/art/promised-land.jpg", "/art/bethel-altar-stones.jpg", "/art/hebron-oaks-mamre.jpg", "/art/canaan-olive-groves.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
+    "vayera": ("/art/akedah-moriah.jpg", "/art/abraham-stars.jpg", "/art/hebron-oaks-mamre.jpg", "/art/bethel-altar-stones.jpg", "/art/promised-land.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
+    "vayetzei": ("/art/jacobs-ladder.jpg", "/art/rachel-well-haran.jpg", "/art/jacob-camp-night.jpg", "/art/bethel-altar-stones.jpg", "/art/jordan-valley-dawn.jpg", "/art/canaan-olive-groves.jpg", "/art/shabbat-table-candles.jpg"),
     "vayishlach": (
         "/art/esau-riders-horizon.jpg",     # Sun · 1st Aliyah: Messengers & news of Esau approaching from Seir
         "/art/jacob-gifts-caravan.jpg",     # Mon · 2nd Aliyah: Caravan of gifts & crossing the Jabbok at night
@@ -2761,10 +2790,19 @@ PARASHA_STORY_ARTS = {
         "/art/joseph-granaries-famine.jpg",          # Fri · 6th Aliyah: Jacob blesses Pharaoh & Joseph sustains the world
         "/art/shabbat-lights-peace.jpg",             # Sat · 7th Aliyah: Israel settles securely in Goshen & Shabbat peace
     ),
-    "shemot": ("/art/burning-bush.jpg", "/art/exodus-sea.jpg", "/art/passover-seder-table.jpg", "/art/sinai-tablets.jpg", "/art/mishkan-tabernacle.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
-    "beshalach": ("/art/exodus-sea.jpg", "/art/burning-bush.jpg", "/art/passover-seder-table.jpg", "/art/sinai-tablets.jpg", "/art/mishkan-tabernacle.jpg", "/art/promised-land.jpg", "/art/shabbat-table-candles.jpg"),
-    "yitro": ("/art/sinai-tablets.jpg", "/art/burning-bush.jpg", "/art/exodus-sea.jpg", "/art/mishkan-tabernacle.jpg", "/art/jerusalem-scroll.jpg", "/art/sacred-symbols.jpg", "/art/shabbat-table-candles.jpg"),
-    "terumah": ("/art/mishkan-tabernacle.jpg", "/art/chanukah-menorah.jpg", "/art/sinai-tablets.jpg", "/art/solomon-temple.jpg", "/art/sacred-symbols.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
+    "vayechi": (
+        "/art/jacob-joseph-reunion-goshen.jpg",      # Sun · 1st Aliyah: Jacob's 17 serene years in Goshen & oath to Joseph
+        "/art/jacob-blessing-ephraim-menashe.jpg",   # Mon · 2nd Aliyah: Crossing hands to bless Ephraim & Menashe
+        "/art/jacob-blessing-twelve-tribes.jpg",     # Tue · 3rd Aliyah: Gathering all twelve sons & Judah's lion blessing
+        "/art/joseph-egypt.jpg",                     # Wed · 4th Aliyah: Blessings of Issachar, Zebulun & Ben Porat Yosef
+        "/art/hebron-oaks-mamre.jpg",                # Thu · 5th Aliyah: Benjamin's blessing & Jacob's oath for Hebron
+        "/art/hebron-machpelah-procession.jpg",      # Fri · 6th Aliyah: Solemn procession ascending to Cave of Machpelah
+        "/art/jerusalem-scroll.jpg",                 # Sat · 7th Aliyah: Chazak Chazak VeNitchazek — Completing Bereshit
+    ),
+    "shemot": ("/art/burning-bush.jpg", "/art/exodus-sea.jpg", "/art/negev-desert-pillars.jpg", "/art/jordan-valley-dawn.jpg", "/art/promised-land.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
+    "beshalach": ("/art/exodus-sea.jpg", "/art/negev-desert-pillars.jpg", "/art/passover-seder-table.jpg", "/art/jordan-valley-dawn.jpg", "/art/promised-land.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
+    "yitro": ("/art/sinai-tablets.jpg", "/art/negev-desert-pillars.jpg", "/art/torah-scribe-sofer.jpg", "/art/jerusalem-scroll.jpg", "/art/sacred-symbols.jpg", "/art/promised-land.jpg", "/art/shabbat-table-candles.jpg"),
+    "terumah": ("/art/mishkan-tabernacle.jpg", "/art/chanukah-menorah.jpg", "/art/solomon-temple.jpg", "/art/sacred-symbols.jpg", "/art/jerusalem-scroll.jpg", "/art/torah-scribe-sofer.jpg", "/art/shabbat-table-candles.jpg"),
 }
 
 
@@ -2777,8 +2815,12 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         str(slide.get(k) or "") for k in ("title", "ref", "kicker", "en_text")
     ).lower()
 
-    # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash moments first!)
+    # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Vayechi — Ephraim & Menashe, Twelve Tribes blessings, Hebron Machpelah
+        (("ephraim", "manasseh", "menashe", "crossed his hands", "right hand upon", "angel who redeemed"), "/art/jacob-blessing-ephraim-menashe.jpg"),
+        (("gather together", "assemble", "twelve tribes", "lion's whelp", "scepter shall not depart", "fruitful vine", "blessed them"), "/art/jacob-blessing-twelve-tribes.jpg"),
+        (("machpelah", "bury me with my fathers", "buried him in the cave", "carry my bones", "god will surely remember", "chazak"), "/art/hebron-machpelah-procession.jpg"),
         # Parashat Vayigash — Judah's plea, Ani Yosef, Pharaoh's wagons, Goshen reunion
         (("approached him", "judah drew near", "let your servant remain", "instead of the lad", "surety for the lad", "vayigash"), "/art/judah-pleads-before-joseph.jpg"),
         (("i am joseph", "ani yosef", "is my father still alive", "send every man out", "preserve life", "could not restrain", "fell upon his brother benjamin"), "/art/joseph-reveals-ani-yosef.jpg"),
@@ -2958,11 +3000,13 @@ def select_daily_visual_theme(parasha_key: str = "", day_index: int = 0, date_is
     elif d_idx == 6:
         chosen_art = shabbat_art
     else:
-        day0_art = primary_art if (primary_art in ALL_ILLUMINATED_ARTS and primary_art != shabbat_art) else ALL_ILLUMINATED_ARTS[week_seed % len(ALL_ILLUMINATED_ARTS)]
+        safe_pool = get_parasha_safe_gallery(slug) or ALL_ILLUMINATED_ARTS
+        day0_pool = [a for a in safe_pool if a != shabbat_art] or safe_pool
+        day0_art = primary_art if (primary_art in day0_pool) else day0_pool[week_seed % len(day0_pool)]
         if d_idx == 0:
             chosen_art = day0_art
         else:
-            mid_pool = [a for a in ALL_ILLUMINATED_ARTS if a not in (day0_art, shabbat_art)]
+            mid_pool = [a for a in safe_pool if a not in (day0_art, shabbat_art)]
             offset = week_seed % len(mid_pool)
             rotated = mid_pool[offset:] + mid_pool[:offset]
             chosen_art = rotated[(d_idx - 1) % len(rotated)]
