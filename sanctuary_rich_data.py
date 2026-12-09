@@ -2505,6 +2505,10 @@ ALL_ILLUMINATED_ARTS = [
     "/art/jacob-blessing-ephraim-menashe.jpg",
     "/art/jacob-blessing-twelve-tribes.jpg",
     "/art/hebron-machpelah-procession.jpg",
+    "/art/egypt-bondage-pithom-ramses.jpg",
+    "/art/moses-basket-nile-reeds.jpg",
+    "/art/moses-staff-serpent-horeb.jpg",
+    "/art/moses-aaron-before-pharaoh.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2542,7 +2546,11 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/jacob-gifts-caravan.jpg": {"vayishlach"},
     "/art/rachel-road-bethlehem.jpg": {"vayishlach"},
     "/art/burning-bush.jpg": {"shemot", "vaera"},
-    "/art/exodus-sea.jpg": {"beshalach", "bo", "shemot"},
+    "/art/exodus-sea.jpg": {"beshalach", "bo"},
+    "/art/egypt-bondage-pithom-ramses.jpg": {"shemot", "vaera"},
+    "/art/moses-basket-nile-reeds.jpg": {"shemot"},
+    "/art/moses-staff-serpent-horeb.jpg": {"shemot", "vaera"},
+    "/art/moses-aaron-before-pharaoh.jpg": {"shemot", "vaera", "bo"},
     "/art/passover-seder-table.jpg": {"bo", "beshalach", "tzav"},
     "/art/sinai-tablets.jpg": {"yitro", "mishpatim", "ki-tisa", "vaetchanan"},
     "/art/mishkan-tabernacle.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "vayikra"},
@@ -2636,6 +2644,17 @@ PARASHA_CURATED_EXTRAS = {
         "/art/promised-land.jpg",
         "/art/shabbat-lights-peace.jpg",
     ],
+    "shemot": [
+        "/art/egypt-bondage-pithom-ramses.jpg",
+        "/art/moses-basket-nile-reeds.jpg",
+        "/art/burning-bush.jpg",
+        "/art/moses-staff-serpent-horeb.jpg",
+        "/art/moses-aaron-before-pharaoh.jpg",
+        "/art/negev-desert-pillars.jpg",
+        "/art/jordan-valley-dawn.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/shabbat-table-candles.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -2725,6 +2744,10 @@ ART_CAPTIONS = {
     "/art/jacob-blessing-ephraim-menashe.jpg": "Jacob Crossing His Hands to Bless Ephraim & Menashe · Vayechi",
     "/art/jacob-blessing-twelve-tribes.jpg": "Patriarch Jacob Gathering All Twelve Tribes in Unity · Vayechi",
     "/art/hebron-machpelah-procession.jpg": "Ascending to Hebron & the Cave of Machpelah (Chazak!) · Vayechi",
+    "/art/egypt-bondage-pithom-ramses.jpg": "Pithom, Ramses & the Courage of Shifrah & Puah · Shemot",
+    "/art/moses-basket-nile-reeds.jpg": "Moses in the Basket of Reeds & Miriam's Watch · Shemot",
+    "/art/moses-staff-serpent-horeb.jpg": "The Shepherd's Staff Transformed at Mount Horeb · Shemot",
+    "/art/moses-aaron-before-pharaoh.jpg": "'Let My People Go!' — Moses & Aaron Before Pharaoh · Shemot",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -2799,7 +2822,15 @@ PARASHA_STORY_ARTS = {
         "/art/hebron-machpelah-procession.jpg",      # Fri · 6th Aliyah: Solemn procession ascending to Cave of Machpelah
         "/art/jerusalem-scroll.jpg",                 # Sat · 7th Aliyah: Chazak Chazak VeNitchazek — Completing Bereshit
     ),
-    "shemot": ("/art/burning-bush.jpg", "/art/exodus-sea.jpg", "/art/negev-desert-pillars.jpg", "/art/jordan-valley-dawn.jpg", "/art/promised-land.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
+    "shemot": (
+        "/art/egypt-bondage-pithom-ramses.jpg",      # Sun · 1st Aliyah: Bondage of Pithom & Ramses & midwives Shifrah & Puah
+        "/art/moses-basket-nile-reeds.jpg",          # Mon · 2nd Aliyah: Baby Moses in the papyrus basket & Miriam's watch
+        "/art/burning-bush.jpg",                     # Tue · 3rd Aliyah: Moses in Midian & the Burning Bush at Mount Horeb
+        "/art/moses-staff-serpent-horeb.jpg",        # Wed · 4th Aliyah: Divine commission & shepherd's staff turned serpent
+        "/art/negev-desert-pillars.jpg",             # Thu · 5th Aliyah: Return through the wilderness & reunion with Aaron
+        "/art/moses-aaron-before-pharaoh.jpg",       # Fri · 6th Aliyah: 'Let My People Go!' — Moses & Aaron before Pharaoh
+        "/art/shabbat-table-candles.jpg",            # Sat · 7th Aliyah: Shabbat Shemot — Promise of Redemption
+    ),
     "beshalach": ("/art/exodus-sea.jpg", "/art/negev-desert-pillars.jpg", "/art/passover-seder-table.jpg", "/art/jordan-valley-dawn.jpg", "/art/promised-land.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
     "yitro": ("/art/sinai-tablets.jpg", "/art/negev-desert-pillars.jpg", "/art/torah-scribe-sofer.jpg", "/art/jerusalem-scroll.jpg", "/art/sacred-symbols.jpg", "/art/promised-land.jpg", "/art/shabbat-table-candles.jpg"),
     "terumah": ("/art/mishkan-tabernacle.jpg", "/art/chanukah-menorah.jpg", "/art/solomon-temple.jpg", "/art/sacred-symbols.jpg", "/art/jerusalem-scroll.jpg", "/art/torah-scribe-sofer.jpg", "/art/shabbat-table-candles.jpg"),
@@ -2817,6 +2848,11 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Shemot — Pithom/Ramses & midwives, Moses in Nile reeds, Staff at Horeb, Before Pharaoh
+        (("pithom", "raamses", "ramses", "midwives", "shiphrah", "shifrah", "puah", "mortar and brick", "taskmasters", "new king arose"), "/art/egypt-bondage-pithom-ramses.jpg"),
+        (("papyrus", "bulrushes", "reeds", "wicker basket", "ark of", "his sister stood", "pharaoh's daughter", "drew him out", "batyah", "yocheved"), "/art/moses-basket-nile-reeds.jpg"),
+        (("cast it on the ground", "became a serpent", "snake", "put off your shoes", "remove your sandals", "holy ground", "i am that i am", "ehyeh"), "/art/moses-staff-serpent-horeb.jpg"),
+        (("let my people go", "shalach", "moses and aaron", "went in and told pharaoh", "who is the lord", "straw", "bricks", "spokesman"), "/art/moses-aaron-before-pharaoh.jpg"),
         # Parashat Vayechi — Ephraim & Menashe, Twelve Tribes blessings, Hebron Machpelah
         (("ephraim", "manasseh", "menashe", "crossed his hands", "right hand upon", "angel who redeemed"), "/art/jacob-blessing-ephraim-menashe.jpg"),
         (("gather together", "assemble", "twelve tribes", "lion's whelp", "scepter shall not depart", "fruitful vine", "blessed them"), "/art/jacob-blessing-twelve-tribes.jpg"),

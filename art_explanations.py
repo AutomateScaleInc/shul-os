@@ -1098,6 +1098,70 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "When finishing Sefer Bereshit, the entire synagogue rises and proclaims 'Chazak, Chazak, VeNitchazek!' — Be strong, be strong, and let us strengthen one another!",
         "takeaway": "Every ending in Torah is the dawn of a stronger beginning.",
     },
+    "/art/egypt-bondage-pithom-ramses.jpg": {
+        "title": "Shemot — Pithom, Ramses & the Courage of Shifrah & Puah",
+        "verse_anchor": "Exodus 1:8–17 · Rashi & Talmud Sotah 11b",
+        "hotspots": [
+            {"x": 20, "y": 58, "icon": "🧱", "label": "Storehouse Cities of Pithom & Ramses", "detail": "Exodus 1:11–12: Though Pharaoh imposed crushing mud-brick labor, 'the more they afflicted them, the more they multiplied and spread.'"},
+            {"x": 77, "y": 62, "icon": "🕊️", "label": "Midwives Shifrah & Puah (Yocheved & Miriam)", "detail": "Rashi & Sotah 11b: Defying Pharaoh's decree out of reverence for G-d, they risked their lives to cradle, nourish, and save every Hebrew newborn."},
+            {"x": 58, "y": 72, "icon": "🕯️", "label": "Lamp of Faith in Exile", "detail": "Talmud Sotah 11b: 'In the merit of the righteous women of that generation, Israel was redeemed from Egypt!'"},
+        ],
+        "visual_details": [
+            "Dignified Hebrew laborers carrying sun-baked mud bricks and woven baskets toward the sandstone storehouse walls of Pithom and Ramses under golden Egyptian dusk.",
+            "Shifrah and Puah (identified by Rashi as Yocheved and Miriam) sheltered beneath a stone Goshen archway, tenderly cradling a peaceful swaddled newborn beside a warm oil lamp.",
+            "Golden amber sunset clouds breaking over distant palms and the quiet Nile horizon — proclaiming that redemption begins in quiet acts of moral courage.",
+        ],
+        "torah_meaning": "The first recorded act of civil disobedience in human history belonged to two Hebrew midwives who answered a higher moral law than Pharaoh's throne.",
+        "takeaway": "One quiet act of compassion and courage can outshine an entire empire's cruelty.",
+    },
+    "/art/moses-basket-nile-reeds.jpg": {
+        "title": "Shemot — Moses in the Basket of Reeds & Miriam's Watch",
+        "verse_anchor": "Exodus 2:3–10 · Rashi & Talmud Sotah 12a–12b",
+        "hotspots": [
+            {"x": 38, "y": 73, "icon": "🧺", "label": "Papyrus Ark (Tevat Gome)", "detail": "Rashi on Ex 2:3: Yocheved waterproofed the basket with clay inside and pitch outside so baby Moses would not even smell harsh tar — tender care in every detail."},
+            {"x": 65, "y": 42, "icon": "👑", "label": "Batyah's Compassionate Reach", "detail": "Talmud Sotah 12b: Pharaoh's daughter Batyah ('Daughter of G-d') defied her father's decree to draw Moses from the water — earning the name 'Moshe' forever."},
+            {"x": 15, "y": 34, "icon": "🌿", "label": "Miriam Watching Faithfully From Afar", "detail": "Exodus 2:4: Young Miriam waited patiently among the Nile reeds to watch over her brother — and years later the entire nation waited for her in the wilderness (Sotah 11a)."},
+        ],
+        "visual_details": [
+            "A woven waterproof papyrus basket (Tevat Gome) floating calmly among blooming Nile water lilies, cradling sleeping baby Moses wrapped in soft cream linen.",
+            "Pharaoh's daughter Batyah stepping down sunlit riverside sandstone steps in modest royal robes, extending her hands tenderly toward the basket.",
+            "Young Miriam standing watchfully among tall riverside papyrus reeds on the left bank — ready to reunite Moses with his own mother Yocheved.",
+        ],
+        "torah_meaning": "Because Batyah reached out her hand even when the basket seemed impossibly far away, Heaven stretched her reach — teaching us never to hold back from doing good just because the goal seems out of reach.",
+        "takeaway": "Reach out with compassion even when the distance looks impossible — Heaven meets your outstretched hand.",
+    },
+    "/art/moses-staff-serpent-horeb.jpg": {
+        "title": "Shemot — The Shepherd's Staff Transformed at Mount Horeb",
+        "verse_anchor": "Exodus 3:5–4:3 · Rashi & Midrash Shemot Rabbah 2:2",
+        "hotspots": [
+            {"x": 27, "y": 44, "icon": "🏜️", "label": "Barefoot Shepherd on Holy Ground", "detail": "Exodus 3:5 & Midrash: G-d chose Moses after watching him tenderly carry a stray lamb on his shoulders — true leadership begins with humility and mercy."},
+            {"x": 53, "y": 79, "icon": "🪄", "label": "Staff Turned Serpent (Exodus 4:3)", "detail": "Rashi: The humble wooden staff becomes the Matteh HaElokim ('Staff of G-d') — proving that ordinary tools become miraculous when dedicated to freeing others."},
+            {"x": 76, "y": 45, "icon": "🔥", "label": "Unconsumed Burning Thornbush", "detail": "Midrash Shemot Rabbah 2:5: G-d appeared in a lowly thornbush — not a towering cedar — to show 'I am with Israel in their distress,' and their flame will never be extinguished."},
+        ],
+        "visual_details": [
+            "Humble eighty-year-old Moses standing barefoot on rocky Sinai stone with his leather sandals neatly set aside, hand pressed to his heart in awe.",
+            "His carved shepherd's staff transforming mid-length into a golden-brown coiled desert serpent across the warm stone floor.",
+            "A modest green desert thornbush blazing with living golden fire without charring a single leaf, while Moses' flock rests peacefully in the twilight valley.",
+        ],
+        "torah_meaning": "Moses first protested 'Who am I to go to Pharaoh?' — and precisely that humility made him the only shepherd worthy of leading Israel to Sinai.",
+        "takeaway": "What looks like an ordinary wooden staff in your hand can liberate a nation when offered in service of G-d.",
+    },
+    "/art/moses-aaron-before-pharaoh.jpg": {
+        "title": "Shemot — 'Let My People Go!' Moses & Aaron Before Pharaoh",
+        "verse_anchor": "Exodus 4:27–5:8 · Rashi & Midrash Shemot Rabbah 5:14",
+        "hotspots": [
+            {"x": 25, "y": 42, "icon": "🪄", "label": "Moses Bearing the Shepherd's Staff", "detail": "Exodus 5:1: Eighty-year-old Moses enters Pharaoh's palace armed only with a simple wooden staff and unshakable moral truth — 'Let My people go!'"},
+            {"x": 41, "y": 46, "icon": "🤝", "label": "Aaron — Brotherly Unity Without Jealousy", "detail": "Rashi on Ex 4:14: Though Aaron was older and Egypt's existing prophet, his heart rejoiced genuinely at Moses' mission — earning the Breastplate (Choshen) over his heart forever."},
+            {"x": 78, "y": 44, "icon": "🏛️", "label": "Pharaoh's Pride & Passing Power", "detail": "Exodus 5:2: Pharaoh sneered 'Who is Hashem?' — yet Egypt's stone throne turned to dust while the Torah spoken by two humble brothers endures eternally."},
+        ],
+        "visual_details": [
+            "Elderly Moses in a weathered shepherd's mantle gripping his upright wooden staff, standing beside older brother Aaron in dignified indigo-and-cream robes.",
+            "Pharaoh seated rigidly atop a three-step sandstone-and-gold throne flanked by silent royal advisors in shadow.",
+            "Golden diagonal Egyptian sunlight pouring through monumental unadorned sandstone columns directly onto Moses and Aaron.",
+        ],
+        "torah_meaning": "Where Cain and Abel clashed and Joseph's brothers envied one another, Moses and Aaron finally healed Jewish brotherhood — standing side by side with zero jealousy to redeem Israel.",
+        "takeaway": "When brothers stand together without ego, even the proudest throne on earth must eventually yield.",
+    },
 }
 
 
