@@ -2509,6 +2509,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/moses-basket-nile-reeds.jpg",
     "/art/moses-staff-serpent-horeb.jpg",
     "/art/moses-aaron-before-pharaoh.jpg",
+    "/art/vaera-nile-waters-blood.jpg",
+    "/art/vaera-goshen-light-distinction.jpg",
+    "/art/vaera-hail-fire-ice-egypt.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2551,6 +2554,10 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/moses-basket-nile-reeds.jpg": {"shemot"},
     "/art/moses-staff-serpent-horeb.jpg": {"shemot", "vaera"},
     "/art/moses-aaron-before-pharaoh.jpg": {"shemot", "vaera", "bo"},
+    "/art/vaera-nile-waters-blood.jpg": {"vaera"},
+    "/art/vaera-goshen-light-distinction.jpg": {"vaera", "bo"},
+    "/art/vaera-hail-fire-ice-egypt.jpg": {"vaera"},
+    "/art/chanukah-menorah.jpg": {"vayeshev", "miketz", "terumah", "tetzaveh", "behaalotecha"},
     "/art/passover-seder-table.jpg": {"bo", "beshalach", "tzav"},
     "/art/sinai-tablets.jpg": {"yitro", "mishpatim", "ki-tisa", "vaetchanan"},
     "/art/mishkan-tabernacle.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "vayikra"},
@@ -2655,6 +2662,17 @@ PARASHA_CURATED_EXTRAS = {
         "/art/jerusalem-scroll.jpg",
         "/art/shabbat-table-candles.jpg",
     ],
+    "vaera": [
+        "/art/vaera-nile-waters-blood.jpg",
+        "/art/vaera-goshen-light-distinction.jpg",
+        "/art/vaera-hail-fire-ice-egypt.jpg",
+        "/art/moses-aaron-before-pharaoh.jpg",
+        "/art/moses-staff-serpent-horeb.jpg",
+        "/art/egypt-bondage-pithom-ramses.jpg",
+        "/art/burning-bush.jpg",
+        "/art/negev-desert-pillars.jpg",
+        "/art/shabbat-table-candles.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -2748,6 +2766,9 @@ ART_CAPTIONS = {
     "/art/moses-basket-nile-reeds.jpg": "Moses in the Basket of Reeds & Miriam's Watch · Shemot",
     "/art/moses-staff-serpent-horeb.jpg": "The Shepherd's Staff Transformed at Mount Horeb · Shemot",
     "/art/moses-aaron-before-pharaoh.jpg": "'Let My People Go!' — Moses & Aaron Before Pharaoh · Shemot",
+    "/art/vaera-nile-waters-blood.jpg": "Aaron Strikes the Nile & Hakarat HaTov (Gratitude) · Vaera",
+    "/art/vaera-goshen-light-distinction.jpg": "The Miracle of Goshen Spared (Haflayah) · Vaera",
+    "/art/vaera-hail-fire-ice-egypt.jpg": "Fire Inside Ice — The Seventh Plague of Hail · Vaera",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -2831,6 +2852,15 @@ PARASHA_STORY_ARTS = {
         "/art/moses-aaron-before-pharaoh.jpg",       # Fri · 6th Aliyah: 'Let My People Go!' — Moses & Aaron before Pharaoh
         "/art/shabbat-table-candles.jpg",            # Sat · 7th Aliyah: Shabbat Shemot — Promise of Redemption
     ),
+    "vaera": (
+        "/art/egypt-bondage-pithom-ramses.jpg",      # Sun · 1st Aliyah: Four Expressions of Redemption & hearing Israel's cry
+        "/art/moses-aaron-before-pharaoh.jpg",       # Mon · 2nd Aliyah: Moses & Aaron commissioned before Pharaoh
+        "/art/vaera-nile-waters-blood.jpg",          # Tue · 3rd Aliyah: Aaron strikes the Nile — Blood & Hakarat HaTov
+        "/art/moses-staff-serpent-horeb.jpg",        # Wed · 4th Aliyah: Plagues of Frogs & Lice — 'Finger of G-d'
+        "/art/vaera-goshen-light-distinction.jpg",   # Thu · 5th Aliyah: Goshen spared (Haflayah) — Peace in the storm
+        "/art/negev-desert-pillars.jpg",             # Fri · 6th Aliyah: Sixth plague & warning before the great hail
+        "/art/vaera-hail-fire-ice-egypt.jpg",        # Sat · 7th Aliyah: Fire inside ice — Seventh Plague of Hail
+    ),
     "beshalach": ("/art/exodus-sea.jpg", "/art/negev-desert-pillars.jpg", "/art/passover-seder-table.jpg", "/art/jordan-valley-dawn.jpg", "/art/promised-land.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
     "yitro": ("/art/sinai-tablets.jpg", "/art/negev-desert-pillars.jpg", "/art/torah-scribe-sofer.jpg", "/art/jerusalem-scroll.jpg", "/art/sacred-symbols.jpg", "/art/promised-land.jpg", "/art/shabbat-table-candles.jpg"),
     "terumah": ("/art/mishkan-tabernacle.jpg", "/art/chanukah-menorah.jpg", "/art/solomon-temple.jpg", "/art/sacred-symbols.jpg", "/art/jerusalem-scroll.jpg", "/art/torah-scribe-sofer.jpg", "/art/shabbat-table-candles.jpg"),
@@ -2848,6 +2878,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Vaera — Nile turned to blood, Goshen distinction (Haflayah), Fire inside Hail
+        (("turned to blood", "into blood", "strike the waters", "nile shall", "stretch out your hand over the waters"), "/art/vaera-nile-waters-blood.jpg"),
+        (("set apart the land of goshen", "make a distinction", "distinction between my people", "finger of god", "swarms", "pestilence"), "/art/vaera-goshen-light-distinction.jpg"),
+        (("hail", "thunder and hail", "fire flashing", "flashing amidst the hail", "barad", "flax and the barley"), "/art/vaera-hail-fire-ice-egypt.jpg"),
         # Parashat Shemot — Pithom/Ramses & midwives, Moses in Nile reeds, Staff at Horeb, Before Pharaoh
         (("pithom", "raamses", "ramses", "midwives", "shiphrah", "shifrah", "puah", "mortar and brick", "taskmasters", "new king arose"), "/art/egypt-bondage-pithom-ramses.jpg"),
         (("papyrus", "bulrushes", "reeds", "wicker basket", "ark of", "his sister stood", "pharaoh's daughter", "drew him out", "batyah", "yocheved"), "/art/moses-basket-nile-reeds.jpg"),

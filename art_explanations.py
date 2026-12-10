@@ -1162,6 +1162,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Where Cain and Abel clashed and Joseph's brothers envied one another, Moses and Aaron finally healed Jewish brotherhood — standing side by side with zero jealousy to redeem Israel.",
         "takeaway": "When brothers stand together without ego, even the proudest throne on earth must eventually yield.",
     },
+    "/art/vaera-nile-waters-blood.jpg": {
+        "title": "Vaera — Aaron Strikes the Nile & the Lesson of Gratitude (Hakarat HaTov)",
+        "verse_anchor": "Exodus 7:19–25 · Rashi on Ex 7:19",
+        "hotspots": [
+            {"x": 28, "y": 42, "icon": "🪄", "label": "Aaron Stretches the Staff (Hakarat HaTov)", "detail": "Rashi on Ex 7:19: Moses did not strike the Nile himself because the river protected him as a baby in his basket — teaching gratitude even toward inanimate nature!"},
+            {"x": 58, "y": 82, "icon": "🌊", "label": "The Nile Turned Crimson (Dam)", "detail": "Exodus 7:20: Egypt worshipped the Nile as its source of wealth — the very first plague revealed that all sustenance flows from G-d alone."},
+            {"x": 85, "y": 40, "icon": "👑", "label": "Pharaoh's Stunned Witness", "detail": "Midrash Shemot Rabbah 9:9: Pharaoh slipped out to the Nile at dawn claiming divinity, yet stood helpless before the Creator of heaven and earth."},
+        ],
+        "visual_details": [
+            "Aaron stepping to the water's edge in indigo-and-cream robes extending the staff, while Moses stands humbly behind him with hands folded in quiet gratitude.",
+            "Swirling crimson-vermilion currents spreading across the teal-blue Nile waters beneath golden dawn clouds.",
+            "Pharaoh and two shaken attendants standing atop plain sandstone river steps gazing down at the transformed river.",
+        ],
+        "torah_meaning": "If the Torah commands us to show gratitude (Hakarat HaTov) even to river water that cannot feel, how much deeper must our gratitude be toward our parents, teachers, friends, and G-d!",
+        "takeaway": "Never forget who sheltered you when you were vulnerable — gratitude is the foundation of greatness.",
+    },
+    "/art/vaera-goshen-light-distinction.jpg": {
+        "title": "Vaera — The Miracle of Goshen Spared (Haflayah)",
+        "verse_anchor": "Exodus 8:18–9:4 · Midrash Shemot Rabbah 11:3",
+        "hotspots": [
+            {"x": 22, "y": 72, "icon": "🌿", "label": "Sunlit Pastures of Goshen", "detail": "Exodus 8:18: 'On that day I will set apart the land of Goshen where My people dwell' — calm golden peace and safe flocks amidst turmoil."},
+            {"x": 49, "y": 36, "icon": "✨", "label": "The Miracle of Distinction (Haflayah)", "detail": "Rashi explains the plagues stopped at an invisible spiritual border so Egypt would recognize Hashgachah Pratit — G-d's personal, loving care."},
+            {"x": 81, "y": 46, "icon": "🏛️", "label": "Shadowed Towers of Egypt", "detail": "Exodus 8:19: Even Egypt's own magicians were forced to admit, 'Etzba Elokim Hi — This is the finger of G-d!'"},
+        ],
+        "visual_details": [
+            "Sun-drenched green fields of Goshen where a Hebrew family stands peacefully outside their mud-brick home surrounded by calmly grazing sheep and olive trees.",
+            "A sharp atmospheric line over the Nile separating warm sunlit sky on the left from brooding slate-indigo storm clouds on the right.",
+            "Unadorned sandstone Egyptian fortress walls and colonnades cast in dark stormy shadow across the valley.",
+        ],
+        "torah_meaning": "Even in the heart of a turbulent world, a home filled with Torah, kindness, and Shabbat peace becomes its own sunlit Goshen.",
+        "takeaway": "External storms cannot dim the light inside a faithful home.",
+    },
+    "/art/vaera-hail-fire-ice-egypt.jpg": {
+        "title": "Vaera — Fire Inside Ice: The Seventh Plague of Hail",
+        "verse_anchor": "Exodus 9:23–26 · Rashi on Esh Mitlakachat",
+        "hotspots": [
+            {"x": 33, "y": 38, "icon": "🪄", "label": "Moses Raises the Staff Toward Heaven", "detail": "Exodus 9:23: Moses warned Egypt in advance so anyone who feared G-d could bring their servants and livestock indoors to safety."},
+            {"x": 79, "y": 30, "icon": "❄️", "label": "Fire Burning Inside Ice (Peace of Opposites)", "detail": "Rashi on Ex 9:24: Fire and water are natural opposites, yet both made peace inside every hailstone to fulfill the Creator's will!"},
+            {"x": 11, "y": 70, "icon": "🐑", "label": "Goshen Sheltered Beneath Sunbeams", "detail": "Exodus 9:26: 'Only in the land of Goshen, where the Children of Israel were, there was no hail.'"},
+        ],
+        "visual_details": [
+            "Elderly bearded Moses standing on a rocky ridge raising his carved wooden staff skyward as wind lifts his wool cloak.",
+            "Translucent crystalline hailstones streaking through dramatic thunderclouds with glowing golden fire visibly burning right inside the ice.",
+            "An untouched golden corner of Goshen in the far-left valley where white sheep graze calmly beneath warm sunbeams and olive trees.",
+        ],
+        "torah_meaning": "Chassidic masters teach: just as fire and water united inside the hail to serve G-d, our fiery passion and cool intellect achieve peace when united around a higher purpose.",
+        "takeaway": "When opposites unite for a higher purpose, even fire and ice make peace.",
+    },
 }
 
 
