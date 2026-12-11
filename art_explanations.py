@@ -1210,6 +1210,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Chassidic masters teach: just as fire and water united inside the hail to serve G-d, our fiery passion and cool intellect achieve peace when united around a higher purpose.",
         "takeaway": "When opposites unite for a higher purpose, even fire and ice make peace.",
     },
+    "/art/bo-darkness-light-goshen.jpg": {
+        "title": "Bo — The Ninth Plague of Darkness & Light in Every Israelite Dwelling",
+        "verse_anchor": "Exodus 10:21–23 · Chiddushei HaRim & Rashi",
+        "hotspots": [
+            {"x": 28, "y": 58, "icon": "🕯️", "label": "Light in Every Israelite Dwelling", "detail": "Exodus 10:23: 'Yet all the Children of Israel had light in their dwellings' — families calmly baking unleavened bread and packing travel bundles in warm unity."},
+            {"x": 53, "y": 42, "icon": "✨", "label": "Threshold of Light & Darkness", "detail": "Rashi explains the darkness was palpable and tangible — yet stopped cleanly at the doorway of every faithful Jewish home."},
+            {"x": 82, "y": 44, "icon": "🌑", "label": "Egypt's Palpable Darkness ('Could Not See His Brother')", "detail": "Chiddushei HaRim teaches: the deepest darkness is not lack of sunlight — it is when a person cannot see his brother's pain or rise from his own place to help!"},
+        ],
+        "visual_details": [
+            "A warmly illuminated mud-brick Goshen home glowing with terracotta oil lamps and hearth fire as father, mother, and children prepare linen travel bundles and flatbread together.",
+            "Plain weathered stone window and arched threshold framing the sharp supernatural boundary between interior golden warmth and midnight darkness outside.",
+            "Unadorned Egyptian sandstone palace towers across the dark Nile swallowed in velvety midnight-indigo silence.",
+        ],
+        "torah_meaning": "The Torah defines Egypt's darkness in relational terms: 'No person saw his brother.' Seeing one another with empathy is itself the light of redemption.",
+        "takeaway": "Real light begins the moment you truly see your neighbor and rise to help.",
+    },
+    "/art/bo-kiddush-hachodesh-new-moon.jpg": {
+        "title": "Bo — HaChodesh HaZeh Lachem: Sanctifying the New Moon of Nisan",
+        "verse_anchor": "Exodus 12:1–2 · Rashi & Sforno on Sacred Time",
+        "hotspots": [
+            {"x": 30, "y": 42, "icon": "🪄", "label": "Moses & Aaron Teaching the First National Mitzvah", "detail": "Rashi's very first comment on the entire Torah asks why Genesis wasn't skipped to start right here — because sanctifying the New Moon is the first mitzvah given to Israel as a nation!"},
+            {"x": 59, "y": 17, "icon": "🌙", "label": "Crescent New Moon of Nisan (Renewal)", "detail": "Sforno explains: a slave never owns his own clock — by entrusting Israel to sanctify each New Moon, G-d made us free partners in sanctifying time itself."},
+            {"x": 76, "y": 66, "icon": "🌿", "label": "Israel Gathered in Hope (Like the Moon)", "detail": "Midrash: Israel is compared to the moon — even when it wanes to a thin sliver in exile, it is destined to renew and shine in full brilliance."},
+        ],
+        "visual_details": [
+            "Moses holding his shepherd's staff beside Aaron on a Goshen hilltop, gesturing gently toward the evening western sky.",
+            "A delicate luminous silver crescent New Moon rising cleanly in a velvety sapphire twilight sky above a rose-gold horizon.",
+            "Multi-generational Israelite families and elders gathered peacefully among palms and olive trees beside the Nile, lifting their eyes in joyful renewal.",
+        ],
+        "torah_meaning": "Before Israel took a single step out of Egypt, they were given the mitzvah of Rosh Chodesh — teaching that freedom starts inside the mind when we claim ownership of our time.",
+        "takeaway": "Like the New Moon, no setback is final — every month invites a brand-new beginning.",
+    },
+    "/art/bo-exodus-egypt-dawn.jpg": {
+        "title": "Bo — Yetziat Mitzrayim: The Exodus From Egypt at Golden Dawn",
+        "verse_anchor": "Exodus 12:31–42 · Exodus 13:21",
+        "hotspots": [
+            {"x": 38, "y": 50, "icon": "🚶", "label": "Moses & Aaron Leading Israel With a High Hand", "detail": "Exodus 12:37 & 14:8: After 210 years of bondage, every generation — grandparents, parents, and children — marched out together with dignity and courage."},
+            {"x": 57, "y": 45, "icon": "🥖", "label": "Kneading Troughs & Unleavened Dough (Matzah)", "detail": "Exodus 12:34: They carried their dough wrapped in linen upon their shoulders before it could rise — trusting G-d enough to step into the desert without waiting."},
+            {"x": 78, "y": 28, "icon": "☁️", "label": "Sunlit Pillar of Cloud Ahead (Amud HeAnan)", "detail": "Exodus 13:21: A luminous cloud pillar guided Israel by day along the open road to Sinai, leaving Egypt's receding sandstone gates behind forever."},
+        ],
+        "visual_details": [
+            "Moses gripping his wooden staff beside Aaron leading multi-generational Israelite families and flocks forward along the golden morning road.",
+            "Young men carrying wooden kneading troughs wrapped in woven linen high on their shoulders — immortalized every Pesach in Matzah.",
+            "The unadorned fortress walls of Ramses receding into cool shadow on the left while a tall sunlit cloud pillar rises into golden sunrise on the right.",
+        ],
+        "torah_meaning": "Every single day in the Shema — morning and evening — we recall this dawn march out of Egypt, because freedom is not a one-time history lesson; it is a daily spiritual practice.",
+        "takeaway": "Step forward into the morning with faith, carrying every generation with you.",
+    },
 }
 
 

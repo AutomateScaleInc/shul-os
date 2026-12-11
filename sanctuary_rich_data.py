@@ -2512,6 +2512,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/vaera-nile-waters-blood.jpg",
     "/art/vaera-goshen-light-distinction.jpg",
     "/art/vaera-hail-fire-ice-egypt.jpg",
+    "/art/bo-darkness-light-goshen.jpg",
+    "/art/bo-kiddush-hachodesh-new-moon.jpg",
+    "/art/bo-exodus-egypt-dawn.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2557,6 +2560,9 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/vaera-nile-waters-blood.jpg": {"vaera"},
     "/art/vaera-goshen-light-distinction.jpg": {"vaera", "bo"},
     "/art/vaera-hail-fire-ice-egypt.jpg": {"vaera"},
+    "/art/bo-darkness-light-goshen.jpg": {"bo"},
+    "/art/bo-kiddush-hachodesh-new-moon.jpg": {"bo"},
+    "/art/bo-exodus-egypt-dawn.jpg": {"bo", "beshalach"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz", "terumah", "tetzaveh", "behaalotecha"},
     "/art/passover-seder-table.jpg": {"bo", "beshalach", "tzav"},
     "/art/sinai-tablets.jpg": {"yitro", "mishpatim", "ki-tisa", "vaetchanan"},
@@ -2673,6 +2679,17 @@ PARASHA_CURATED_EXTRAS = {
         "/art/negev-desert-pillars.jpg",
         "/art/shabbat-table-candles.jpg",
     ],
+    "bo": [
+        "/art/bo-darkness-light-goshen.jpg",
+        "/art/bo-kiddush-hachodesh-new-moon.jpg",
+        "/art/bo-exodus-egypt-dawn.jpg",
+        "/art/passover-seder-table.jpg",
+        "/art/moses-aaron-before-pharaoh.jpg",
+        "/art/vaera-goshen-light-distinction.jpg",
+        "/art/negev-desert-pillars.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/shabbat-table-candles.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -2769,6 +2786,9 @@ ART_CAPTIONS = {
     "/art/vaera-nile-waters-blood.jpg": "Aaron Strikes the Nile & Hakarat HaTov (Gratitude) · Vaera",
     "/art/vaera-goshen-light-distinction.jpg": "The Miracle of Goshen Spared (Haflayah) · Vaera",
     "/art/vaera-hail-fire-ice-egypt.jpg": "Fire Inside Ice — The Seventh Plague of Hail · Vaera",
+    "/art/bo-darkness-light-goshen.jpg": "The Ninth Plague of Darkness & Light in Every Dwelling · Bo",
+    "/art/bo-kiddush-hachodesh-new-moon.jpg": "HaChodesh HaZeh Lachem — Sanctifying the New Moon · Bo",
+    "/art/bo-exodus-egypt-dawn.jpg": "Yetziat Mitzrayim — The Exodus From Egypt at Golden Dawn · Bo",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -2861,6 +2881,15 @@ PARASHA_STORY_ARTS = {
         "/art/negev-desert-pillars.jpg",             # Fri · 6th Aliyah: Sixth plague & warning before the great hail
         "/art/vaera-hail-fire-ice-egypt.jpg",        # Sat · 7th Aliyah: Fire inside ice — Seventh Plague of Hail
     ),
+    "bo": (
+        "/art/moses-aaron-before-pharaoh.jpg",       # Sun · 1st Aliyah: 'Come to Pharaoh' — Warning of the Eighth Plague
+        "/art/bo-darkness-light-goshen.jpg",         # Mon · 2nd Aliyah: Ninth Plague of Darkness — Light in every dwelling
+        "/art/bo-kiddush-hachodesh-new-moon.jpg",    # Tue · 3rd Aliyah: 'This Month Shall Be for You' — First Mitzvah (New Moon)
+        "/art/passover-seder-table.jpg",             # Wed · 4th Aliyah: The Night of Watching — Pesach, Matzah & Maror
+        "/art/bo-exodus-egypt-dawn.jpg",             # Thu · 5th Aliyah: Yetziat Mitzrayim — Exodus from Egypt at dawn
+        "/art/vaera-goshen-light-distinction.jpg",   # Fri · 6th Aliyah: 'Night of Guarding for All Generations'
+        "/art/jerusalem-scroll.jpg",                 # Sat · 7th Aliyah: 'Tell Your Child on That Day' — Tefillin & Heritage
+    ),
     "beshalach": ("/art/exodus-sea.jpg", "/art/negev-desert-pillars.jpg", "/art/passover-seder-table.jpg", "/art/jordan-valley-dawn.jpg", "/art/promised-land.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
     "yitro": ("/art/sinai-tablets.jpg", "/art/negev-desert-pillars.jpg", "/art/torah-scribe-sofer.jpg", "/art/jerusalem-scroll.jpg", "/art/sacred-symbols.jpg", "/art/promised-land.jpg", "/art/shabbat-table-candles.jpg"),
     "terumah": ("/art/mishkan-tabernacle.jpg", "/art/chanukah-menorah.jpg", "/art/solomon-temple.jpg", "/art/sacred-symbols.jpg", "/art/jerusalem-scroll.jpg", "/art/torah-scribe-sofer.jpg", "/art/shabbat-table-candles.jpg"),
@@ -2878,6 +2907,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Bo — Darkness vs Light in Goshen, Sanctifying the New Moon, Exodus at Dawn
+        (("thick darkness", "darkness over", "light in their dwellings", "could not see one another", "three days of darkness"), "/art/bo-darkness-light-goshen.jpg"),
+        (("this month shall be", "beginning of months", "first month of the year", "hachodesh", "new moon", "rosh chodesh"), "/art/bo-kiddush-hachodesh-new-moon.jpg"),
+        (("kneading", "unleavened cakes", "went out of egypt", "departed from rameses", "brought out the children of israel", "journeyed from rameses", "high hand"), "/art/bo-exodus-egypt-dawn.jpg"),
         # Parashat Vaera — Nile turned to blood, Goshen distinction (Haflayah), Fire inside Hail
         (("turned to blood", "into blood", "strike the waters", "nile shall", "stretch out your hand over the waters"), "/art/vaera-nile-waters-blood.jpg"),
         (("set apart the land of goshen", "make a distinction", "distinction between my people", "finger of god", "swarms", "pestilence"), "/art/vaera-goshen-light-distinction.jpg"),

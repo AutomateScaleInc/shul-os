@@ -4059,6 +4059,7 @@ function weaveLivingShow(d) {
     '/art/jacob-blessing-ephraim-menashe.jpg', '/art/jacob-blessing-twelve-tribes.jpg', '/art/hebron-machpelah-procession.jpg',
     '/art/egypt-bondage-pithom-ramses.jpg', '/art/moses-basket-nile-reeds.jpg', '/art/moses-staff-serpent-horeb.jpg', '/art/moses-aaron-before-pharaoh.jpg',
     '/art/vaera-nile-waters-blood.jpg', '/art/vaera-goshen-light-distinction.jpg', '/art/vaera-hail-fire-ice-egypt.jpg',
+    '/art/bo-darkness-light-goshen.jpg', '/art/bo-kiddush-hachodesh-new-moon.jpg', '/art/bo-exodus-egypt-dawn.jpg',
     '/art/joseph-egypt.jpg', '/art/chanukah-window-menorah.jpg', '/art/shabbat-lights-peace.jpg',
     '/art/hebron-oaks-mamre.jpg', '/art/shechem-valley-gates.jpg', '/art/jordan-valley-dawn.jpg',
     '/art/canaan-olive-groves.jpg', '/art/samson-wheat-fields.jpg', '/art/psalms-harp-jerusalem.jpg',
@@ -4867,7 +4868,7 @@ function getLivingOverlaySvg(artUrl) {
       ).join('')}
     </svg>`;
   }
-  if (a.includes('chanukah') || a.includes('shabbat-lights') || a.includes('shabbat-table') || a.includes('havdalah')) {
+  if (a.includes('chanukah') || a.includes('shabbat-lights') || a.includes('shabbat-table') || a.includes('havdalah') || a.includes('bo-darkness-light-goshen')) {
     return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
       <defs><radialGradient id="candleHalo"><stop offset="0%" stop-color="#fff8d1" stop-opacity="0.65"/><stop offset="52%" stop-color="#f5b942" stop-opacity="0.24"/><stop offset="100%" stop-color="#f5b942" stop-opacity="0"/></radialGradient></defs>
       <ellipse cx="300" cy="110" rx="145" ry="68" fill="url(#candleHalo)" style="transform-origin:300px 110px;animation:flameDance 3.1s ease-in-out infinite"/>
@@ -4885,7 +4886,7 @@ function getLivingOverlaySvg(artUrl) {
       ).join('')}
     </svg>`;
   }
-  if (a.includes('joseph-pit-caravan') || a.includes('joseph-silver-coins') || a.includes('pharaoh-nile-grain') || a.includes('joseph-granaries-famine') || a.includes('benjamin-silver-goblet') || a.includes('pharaoh-wagons-jacob-hebron') || a.includes('jacob-joseph-reunion-goshen') || a.includes('hebron-machpelah-procession') || a.includes('egypt-bondage-pithom-ramses') || a.includes('vaera-goshen-light-distinction')) {
+  if (a.includes('joseph-pit-caravan') || a.includes('joseph-silver-coins') || a.includes('pharaoh-nile-grain') || a.includes('joseph-granaries-famine') || a.includes('benjamin-silver-goblet') || a.includes('pharaoh-wagons-jacob-hebron') || a.includes('jacob-joseph-reunion-goshen') || a.includes('hebron-machpelah-procession') || a.includes('egypt-bondage-pithom-ramses') || a.includes('vaera-goshen-light-distinction') || a.includes('bo-exodus-egypt-dawn')) {
     return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
       <defs><linearGradient id="warmHorizon" x1="0" y1="0" x2="1" y2="0.6"><stop offset="0%" stop-color="#ffe9a6" stop-opacity="0.34"/><stop offset="100%" stop-color="#f3c96b" stop-opacity="0"/></linearGradient></defs>
       <ellipse cx="340" cy="88" rx="195" ry="62" fill="url(#warmHorizon)" style="transform-origin:340px 88px;animation:rayPulse 5.6s ease-in-out infinite"/>
@@ -4894,7 +4895,7 @@ function getLivingOverlaySvg(artUrl) {
       ).join('')}
     </svg>`;
   }
-  if (a.includes('galilee-kinneret') || a.includes('jacob-camp-night') || a.includes('daniel-babylon')) {
+  if (a.includes('galilee-kinneret') || a.includes('jacob-camp-night') || a.includes('daniel-babylon') || a.includes('bo-kiddush-hachodesh-new-moon')) {
     return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
       ${[[80,32,2.1,0],[155,46,1.7,0.6],[240,26,2.3,1.1],[325,38,1.9,1.7],[420,24,2.4,0.4],[505,42,1.8,1.4]].map(([x,y,r,d]) =>
         `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff6d4" style="transform-origin:${x}px ${y}px;animation:starTwinkle ${2.3+(d%1.3)}s ease-in-out ${d}s infinite"/>`
