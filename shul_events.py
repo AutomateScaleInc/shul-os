@@ -122,8 +122,18 @@ DEFAULT_RECURRING_EVENTS = [
 ]
 
 
+class _ClosingConnection(sqlite3.Connection):
+    """SQLite connection whose context manager commits/rolls back AND closes FDs."""
+
+    def __exit__(self, exc_type, exc_val, exc_tb):
+        try:
+            return super().__exit__(exc_type, exc_val, exc_tb)
+        finally:
+            self.close()
+
+
 def get_conn() -> sqlite3.Connection:
-    conn = sqlite3.connect(str(DB_PATH))
+    conn = sqlite3.connect(str(DB_PATH), timeout=15.0, factory=_ClosingConnection)
     conn.row_factory = sqlite3.Row
     return conn
 

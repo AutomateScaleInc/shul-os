@@ -349,6 +349,16 @@ class TestDatabaseAndRAG(unittest.TestCase):
             self.assertGreaterEqual(len(h["prominent_celebrations"]), 2, f"Missing prominent stories in {h['slug']}")
             self.assertTrue((art_dir / h["art"].replace("/art/", "")).exists(), f"Missing holiday art {h['art']}")
 
+    def test_sqlite_context_managers_close_connections(self):
+        """Regression guard: exiting `with get_conn()` must close FDs so server.py never leaks memory or handles."""
+        import sqlite3
+        import torah_db, community_hub, shul_campaigns, shul_events
+        for mod in (torah_db, community_hub, shul_campaigns, shul_events):
+            with mod.get_conn() as conn:
+                self.assertEqual(conn.execute("SELECT 1").fetchone()[0], 1)
+            with self.assertRaises(sqlite3.ProgrammingError):
+                conn.execute("SELECT 1")
+
     def test_community_syndication_and_sponsorships(self):
         items = community_hub.list_sponsorship_items()
         self.assertGreaterEqual(len(items), 7)
