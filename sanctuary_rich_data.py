@@ -2515,6 +2515,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/bo-darkness-light-goshen.jpg",
     "/art/bo-kiddush-hachodesh-new-moon.jpg",
     "/art/bo-exodus-egypt-dawn.jpg",
+    "/art/beshalach-song-of-the-sea.jpg",
+    "/art/beshalach-manna-wilderness-dawn.jpg",
+    "/art/beshalach-water-from-rock-horeb.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2563,8 +2566,11 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/bo-darkness-light-goshen.jpg": {"bo"},
     "/art/bo-kiddush-hachodesh-new-moon.jpg": {"bo"},
     "/art/bo-exodus-egypt-dawn.jpg": {"bo", "beshalach"},
+    "/art/beshalach-song-of-the-sea.jpg": {"beshalach"},
+    "/art/beshalach-manna-wilderness-dawn.jpg": {"beshalach"},
+    "/art/beshalach-water-from-rock-horeb.jpg": {"beshalach"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz", "terumah", "tetzaveh", "behaalotecha"},
-    "/art/passover-seder-table.jpg": {"bo", "beshalach", "tzav"},
+    "/art/passover-seder-table.jpg": {"bo", "tzav"},
     "/art/sinai-tablets.jpg": {"yitro", "mishpatim", "ki-tisa", "vaetchanan"},
     "/art/mishkan-tabernacle.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "vayikra"},
     "/art/noah-rainbow.jpg": {"noach"},
@@ -2690,6 +2696,17 @@ PARASHA_CURATED_EXTRAS = {
         "/art/jerusalem-scroll.jpg",
         "/art/shabbat-table-candles.jpg",
     ],
+    "beshalach": [
+        "/art/bo-exodus-egypt-dawn.jpg",
+        "/art/exodus-sea.jpg",
+        "/art/beshalach-song-of-the-sea.jpg",
+        "/art/negev-desert-pillars.jpg",
+        "/art/beshalach-manna-wilderness-dawn.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/beshalach-water-from-rock-horeb.jpg",
+        "/art/jordan-valley-dawn.jpg",
+        "/art/jerusalem-scroll.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -2789,6 +2806,9 @@ ART_CAPTIONS = {
     "/art/bo-darkness-light-goshen.jpg": "The Ninth Plague of Darkness & Light in Every Dwelling · Bo",
     "/art/bo-kiddush-hachodesh-new-moon.jpg": "HaChodesh HaZeh Lachem — Sanctifying the New Moon · Bo",
     "/art/bo-exodus-egypt-dawn.jpg": "Yetziat Mitzrayim — The Exodus From Egypt at Golden Dawn · Bo",
+    "/art/beshalach-song-of-the-sea.jpg": "Shirat HaYam — Song of the Sea & Miriam's Timbrels · Beshalach",
+    "/art/beshalach-manna-wilderness-dawn.jpg": "Bread From Heaven — Gathering the Manna at Dawn · Beshalach",
+    "/art/beshalach-water-from-rock-horeb.jpg": "Living Water From the Rock at Horeb (Be'er Miriam) · Beshalach",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -2890,7 +2910,15 @@ PARASHA_STORY_ARTS = {
         "/art/vaera-goshen-light-distinction.jpg",   # Fri · 6th Aliyah: 'Night of Guarding for All Generations'
         "/art/jerusalem-scroll.jpg",                 # Sat · 7th Aliyah: 'Tell Your Child on That Day' — Tefillin & Heritage
     ),
-    "beshalach": ("/art/exodus-sea.jpg", "/art/negev-desert-pillars.jpg", "/art/passover-seder-table.jpg", "/art/jordan-valley-dawn.jpg", "/art/promised-land.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
+    "beshalach": (
+        "/art/bo-exodus-egypt-dawn.jpg",             # Sun · 1st Aliyah: Pillar of Cloud & Pillar of Fire leading Israel out
+        "/art/exodus-sea.jpg",                       # Mon · 2nd Aliyah: Splitting of the Sea of Reeds (Kriat Yam Suf)
+        "/art/beshalach-song-of-the-sea.jpg",        # Tue · 3rd Aliyah: Shirat HaYam — Song of the Sea & Miriam's Timbrels
+        "/art/negev-desert-pillars.jpg",             # Wed · 4th Aliyah: Wilderness journey to Marah & Elim's twelve springs
+        "/art/beshalach-manna-wilderness-dawn.jpg",  # Thu · 5th Aliyah: Bread from Heaven — Manna resting on morning dew
+        "/art/shabbat-table-candles.jpg",            # Fri · 6th Aliyah: Double portion of Manna & the Gift of Shabbat (Lechem Mishneh)
+        "/art/beshalach-water-from-rock-horeb.jpg",  # Sat · 7th Aliyah: Living Water from the Rock at Horeb & Shabbat Shirah
+    ),
     "yitro": ("/art/sinai-tablets.jpg", "/art/negev-desert-pillars.jpg", "/art/torah-scribe-sofer.jpg", "/art/jerusalem-scroll.jpg", "/art/sacred-symbols.jpg", "/art/promised-land.jpg", "/art/shabbat-table-candles.jpg"),
     "terumah": ("/art/mishkan-tabernacle.jpg", "/art/chanukah-menorah.jpg", "/art/solomon-temple.jpg", "/art/sacred-symbols.jpg", "/art/jerusalem-scroll.jpg", "/art/torah-scribe-sofer.jpg", "/art/shabbat-table-candles.jpg"),
 }
@@ -2907,6 +2935,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Beshalach — Song of the Sea & Miriam's Timbrels, Manna at Dawn, Water from Rock at Horeb
+        (("then sang moses", "az yashir", "song of the sea", "shirat hayam", "timbrel", "tambourine", "miriam the prophetess", "horse and its rider", "i will sing unto the lord"), "/art/beshalach-song-of-the-sea.jpg"),
+        (("manna", "man hu", "bread from heaven", "layer of dew", "omer", "coriander seed", "double portion", "quail"), "/art/beshalach-manna-wilderness-dawn.jpg"),
+        (("strike the rock", "water shall come out of it", "rephidim", "massah", "meribah", "thirsted there for water", "elders of israel", "well of miriam"), "/art/beshalach-water-from-rock-horeb.jpg"),
         # Parashat Bo — Darkness vs Light in Goshen, Sanctifying the New Moon, Exodus at Dawn
         (("thick darkness", "darkness over", "light in their dwellings", "could not see one another", "three days of darkness"), "/art/bo-darkness-light-goshen.jpg"),
         (("this month shall be", "beginning of months", "first month of the year", "hachodesh", "new moon", "rosh chodesh"), "/art/bo-kiddush-hachodesh-new-moon.jpg"),

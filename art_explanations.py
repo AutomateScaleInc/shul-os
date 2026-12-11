@@ -1258,6 +1258,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Every single day in the Shema — morning and evening — we recall this dawn march out of Egypt, because freedom is not a one-time history lesson; it is a daily spiritual practice.",
         "takeaway": "Step forward into the morning with faith, carrying every generation with you.",
     },
+    "/art/beshalach-song-of-the-sea.jpg": {
+        "title": "Beshalach — Shirat HaYam: The Song of the Sea & Miriam's Timbrels",
+        "verse_anchor": "Exodus 15:1–21 · Rashi & Mechilta on Faith-Filled Song",
+        "hotspots": [
+            {"x": 27, "y": 38, "icon": "🎶", "label": "Moses Leading Az Yashir Moshe", "detail": "Exodus 15:1: 'Then Moses and the Children of Israel will sing' — Rashi notes the future tense teaches that the Song of the Sea echoes through every generation of Jewish redemption."},
+            {"x": 63, "y": 42, "icon": "🥁", "label": "Miriam & the Women With Bronze Timbrels", "detail": "Exodus 15:20 & Rashi: Why did the women carry timbrels out of slavery? Because the righteous women of Israel were so certain of miracles that they packed musical instruments before leaving Egypt!"},
+            {"x": 75, "y": 24, "icon": "🌅", "label": "Calmed Waters of the Sea of Reeds at Dawn", "detail": "Exodus 14:30–31: Seeing the tranquil dawn waves behind them, Israel rose from raw survival to awe, gratitude, and collective song ('Zeh Keili VeAnveihu')."},
+        ],
+        "visual_details": [
+            "Moses holding his wooden shepherd's staff with arms raised in gratitude on the eastern shore as bearded Israelite elders join the chorus of praise.",
+            "Miriam and modestly robed Israelite women in terracotta, sapphire, and cream shawls lifting hammered bronze hand-drums (tupim) in joyous celebration.",
+            "The shimmering turquoise Sea of Reeds calm beneath a golden-amber sunrise and distant Sinai ridges.",
+        ],
+        "torah_meaning": "True faith packs its tambourine before the sea even splits — celebrating deliverance in advance with courage and song.",
+        "takeaway": "Bring gratitude and song into the journey before the miracle is even complete.",
+    },
+    "/art/beshalach-manna-wilderness-dawn.jpg": {
+        "title": "Beshalach — Bread From Heaven: Gathering the Manna at Dawn",
+        "verse_anchor": "Exodus 16:13–26 · Talmud Yoma 75a & Rashi",
+        "hotspots": [
+            {"x": 22, "y": 71, "icon": "❄️", "label": "Pearl-Like Manna Between Two Layers of Dew", "detail": "Exodus 16:14 & Rashi: Dew fell beneath and above the Manna, preserving each crystalline grain in purity like a precious jewel resting inside a velvet box."},
+            {"x": 58, "y": 73, "icon": "🧺", "label": "Daily Omer Baskets & Bitachon (Trust)", "detail": "Exodus 16:16–18: Every person gathered exactly one omer for that single day — training a newly freed nation in daily trust and introducing Shabbat's Friday double portion (Lechem Mishneh)."},
+            {"x": 70, "y": 24, "icon": "☁️", "label": "Pillar of Cloud Rising in Sinai Dawn", "detail": "Exodus 16:10: The luminous cloud above the wilderness camp reminded Israel that even in an arid desert, Divine providence sustains every soul."},
+        ],
+        "visual_details": [
+            "Glistening pearl-white flakes of Manna blanketing the Sinai sand as morning mist lifts in early golden sunlight.",
+            "Multi-generational Israelite families kneeling beside woven tents, carefully filling reed omer baskets and bronze bowls together.",
+            "A serene vertical mist rising toward the amber sunrise above rose-ochre Sinai sandstone cliffs.",
+        ],
+        "torah_meaning": "The Sages teach: 'Torah was given only to those who ate the Manna' — because serenity of heart comes from knowing sustenance is gifted day by day.",
+        "takeaway": "Focus fully on today's portion with gratitude; tomorrow's blessing is already prepared.",
+    },
+    "/art/beshalach-water-from-rock-horeb.jpg": {
+        "title": "Beshalach — Living Water From the Rock at Horeb (Be'er Miriam)",
+        "verse_anchor": "Exodus 17:3–7 · Rashi & Talmud Taanit 9a",
+        "hotspots": [
+            {"x": 31, "y": 38, "icon": "🪄", "label": "Moses Striking the Cliff Before the Elders", "detail": "Exodus 17:5–6 & Rashi: G-d told Moses to use the exact same staff that turned the Nile to blood — proving that the staff of judgment is equally an instrument of life and mercy."},
+            {"x": 46, "y": 45, "icon": "💧", "label": "Living Streams Bursting From Granite (Well of Miriam)", "detail": "Talmud Taanit 9a: In the merit of Miriam's song and faith, a miraculous traveling well of fresh water accompanied Israel through forty years in the desert."},
+            {"x": 77, "y": 73, "icon": "🏺", "label": "Families Drawing Fresh Water in Gratitude", "detail": "Exodus 17:6: Parched parents and children fill terracotta pitchers from the foaming desert stream — transforming anxious thirst into renewed trust."},
+        ],
+        "visual_details": [
+            "Moses standing beside the bearded Elders of Israel at Horeb, raising his shepherd's staff against the towering rose-ochre cliff.",
+            "A bright, foaming cascade of living water bursting cleanly out of the stone cleft and rushing over sun-baked boulders.",
+            "Relieved Israelite families in modest linen cloaks kneeling by the fresh rivulet, pouring water into clay pitchers and tending a thirsty child.",
+        ],
+        "torah_meaning": "Even the hardest stone in the driest canyon holds a hidden spring waiting for faithful leadership to unlock it.",
+        "takeaway": "Never mistake a dry season for an empty landscape — living water can burst from solid rock.",
+    },
 }
 
 
