@@ -2518,6 +2518,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/beshalach-song-of-the-sea.jpg",
     "/art/beshalach-manna-wilderness-dawn.jpg",
     "/art/beshalach-water-from-rock-horeb.jpg",
+    "/art/yitro-counsel-judges-tents.jpg",
+    "/art/yitro-encampment-mount-sinai.jpg",
+    "/art/yitro-matan-torah-sinai-shofar.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2569,6 +2572,9 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/beshalach-song-of-the-sea.jpg": {"beshalach"},
     "/art/beshalach-manna-wilderness-dawn.jpg": {"beshalach"},
     "/art/beshalach-water-from-rock-horeb.jpg": {"beshalach"},
+    "/art/yitro-counsel-judges-tents.jpg": {"yitro"},
+    "/art/yitro-encampment-mount-sinai.jpg": {"yitro", "bamidbar", "shavuot"},
+    "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "vaetchanan", "shavuot"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz", "terumah", "tetzaveh", "behaalotecha"},
     "/art/passover-seder-table.jpg": {"bo", "tzav"},
     "/art/sinai-tablets.jpg": {"yitro", "mishpatim", "ki-tisa", "vaetchanan"},
@@ -2707,6 +2713,17 @@ PARASHA_CURATED_EXTRAS = {
         "/art/jordan-valley-dawn.jpg",
         "/art/jerusalem-scroll.jpg",
     ],
+    "yitro": [
+        "/art/negev-desert-pillars.jpg",
+        "/art/yitro-counsel-judges-tents.jpg",
+        "/art/torah-scribe-sofer.jpg",
+        "/art/yitro-encampment-mount-sinai.jpg",
+        "/art/yitro-matan-torah-sinai-shofar.jpg",
+        "/art/sinai-tablets.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/sacred-symbols.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -2809,6 +2826,9 @@ ART_CAPTIONS = {
     "/art/beshalach-song-of-the-sea.jpg": "Shirat HaYam — Song of the Sea & Miriam's Timbrels · Beshalach",
     "/art/beshalach-manna-wilderness-dawn.jpg": "Bread From Heaven — Gathering the Manna at Dawn · Beshalach",
     "/art/beshalach-water-from-rock-horeb.jpg": "Living Water From the Rock at Horeb (Be'er Miriam) · Beshalach",
+    "/art/yitro-counsel-judges-tents.jpg": "Jethro's Wise Counsel — Sharing Leadership & Courts of Truth · Yitro",
+    "/art/yitro-encampment-mount-sinai.jpg": "K'Ish Echad B'Lev Echad — Israel Encamped in Unity at Sinai · Yitro",
+    "/art/yitro-matan-torah-sinai-shofar.jpg": "Matan Torah — Thunder, Shofar & National Revelation at Sinai · Yitro",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -2919,7 +2939,15 @@ PARASHA_STORY_ARTS = {
         "/art/shabbat-table-candles.jpg",            # Fri · 6th Aliyah: Double portion of Manna & the Gift of Shabbat (Lechem Mishneh)
         "/art/beshalach-water-from-rock-horeb.jpg",  # Sat · 7th Aliyah: Living Water from the Rock at Horeb & Shabbat Shirah
     ),
-    "yitro": ("/art/sinai-tablets.jpg", "/art/negev-desert-pillars.jpg", "/art/torah-scribe-sofer.jpg", "/art/jerusalem-scroll.jpg", "/art/sacred-symbols.jpg", "/art/promised-land.jpg", "/art/shabbat-table-candles.jpg"),
+    "yitro": (
+        "/art/negev-desert-pillars.jpg",             # Sun · 1st Aliyah: Jethro journeys through the wilderness to join Israel
+        "/art/yitro-counsel-judges-tents.jpg",       # Mon · 2nd Aliyah: Jethro's counsel — delegating courts of truth
+        "/art/torah-scribe-sofer.jpg",               # Tue · 3rd Aliyah: 'A Kingdom of Priests & a Holy Nation'
+        "/art/yitro-encampment-mount-sinai.jpg",     # Wed · 4th Aliyah: K'Ish Echad B'Lev Echad — Encamped in unity at Sinai
+        "/art/yitro-matan-torah-sinai-shofar.jpg",   # Thu · 5th Aliyah: Matan Torah — Thunder, Shofar & awe at Mount Sinai
+        "/art/sinai-tablets.jpg",                    # Fri · 6th Aliyah: The Ten Commandments (Aseret HaDibrot)
+        "/art/shabbat-table-candles.jpg",            # Sat · 7th Aliyah: 'Remember the Shabbat Day to Keep It Holy'
+    ),
     "terumah": ("/art/mishkan-tabernacle.jpg", "/art/chanukah-menorah.jpg", "/art/solomon-temple.jpg", "/art/sacred-symbols.jpg", "/art/jerusalem-scroll.jpg", "/art/torah-scribe-sofer.jpg", "/art/shabbat-table-candles.jpg"),
 }
 
@@ -2935,6 +2963,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Yitro — Jethro's Counsel of Judges, Encampment at Sinai (Unity), Matan Torah Thunder & Shofar
+        (("jethro", "yitro", "wear away", "morning until evening", "capable men", "men of truth", "chiefs of thousands", "judge the people"), "/art/yitro-counsel-judges-tents.jpg"),
+        (("encamped there before the mountain", "kingdom of priests", "holy nation", "wash their garments", "set bounds", "boundary", "third day", "one heart"), "/art/yitro-encampment-mount-sinai.jpg"),
+        (("thunders and lightnings", "thick cloud", "horn grew louder", "blast of the horn", "mountain was altogether in smoke", "matan torah", "i am the lord your god"), "/art/yitro-matan-torah-sinai-shofar.jpg"),
         # Parashat Beshalach — Song of the Sea & Miriam's Timbrels, Manna at Dawn, Water from Rock at Horeb
         (("then sang moses", "az yashir", "song of the sea", "shirat hayam", "timbrel", "tambourine", "miriam the prophetess", "horse and its rider", "i will sing unto the lord"), "/art/beshalach-song-of-the-sea.jpg"),
         (("manna", "man hu", "bread from heaven", "layer of dew", "omer", "coriander seed", "double portion", "quail"), "/art/beshalach-manna-wilderness-dawn.jpg"),

@@ -1306,6 +1306,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Even the hardest stone in the driest canyon holds a hidden spring waiting for faithful leadership to unlock it.",
         "takeaway": "Never mistake a dry season for an empty landscape — living water can burst from solid rock.",
     },
+    "/art/yitro-counsel-judges-tents.jpg": {
+        "title": "Yitro — Jethro's Wise Counsel: Sharing Leadership & Courts of Truth",
+        "verse_anchor": "Exodus 18:13–24 · Rashi & Pirkei Avot 4:1",
+        "hotspots": [
+            {"x": 34, "y": 54, "icon": "🤝", "label": "Moses Listening Humbly to Jethro", "detail": "Exodus 18:24 & Pirkei Avot 4:1: 'Who is wise? One who learns from every person.' Even the greatest prophet in history listened openly to his father-in-law's practical counsel."},
+            {"x": 63, "y": 50, "icon": "⏳", "label": "Israel Waiting From Morning Until Evening", "detail": "Exodus 18:13–18: Jethro saw the long line standing all day and warned, 'You will surely wear out — both you and this people.' Sustainable justice requires building systems, not solo heroism."},
+            {"x": 86, "y": 61, "icon": "⚖️", "label": "Circle of Truth-Seeking Elders (Judges)", "detail": "Exodus 18:21: Jethro's timeless four criteria for judges — capable, G-d-fearing people of truth who despise unjust gain, seated across every neighborhood to bring peace near to the people."},
+        ],
+        "visual_details": [
+            "Moses seated humbly beneath a shaded goat-hair tent awning listening intently as silver-bearded Jethro leans forward in wise counsel.",
+            "A patient, sunlit line of modestly dressed Israelite men and women carrying clay jars while awaiting guidance.",
+            "Bearded elders seated in a respectful circle beneath a neighboring desert canopy, symbolizing decentralized courts of justice.",
+        ],
+        "torah_meaning": "The Torah names the very portion of the Ten Commandments after Jethro — teaching that humility, hospitality, and wise counsel are the gateway to receiving Torah.",
+        "takeaway": "True leadership empowers others to share the weight of justice rather than carrying it alone.",
+    },
+    "/art/yitro-encampment-mount-sinai.jpg": {
+        "title": "Yitro — K'Ish Echad B'Lev Echad: Israel Encamped in Unity at Sinai",
+        "verse_anchor": "Exodus 19:1–12 · Rashi on Singular Unity",
+        "hotspots": [
+            {"x": 25, "y": 75, "icon": "🤍", "label": "Like One Person With One Heart (Unity)", "detail": "Exodus 19:2 & Rashi: At every earlier camp the Torah uses the plural 'they encamped'; only at Sinai does it switch to the singular 'Israel encamped' — like one person with one heart!"},
+            {"x": 58, "y": 55, "icon": "🪨", "label": "Stone Perimeter Boundary (Hagbalah)", "detail": "Exodus 19:12: Setting clear, respectful boundaries around the foot of Mount Sinai prepared the entire nation to approach holiness with mindfulness and awe."},
+            {"x": 71, "y": 28, "icon": "⛰️", "label": "Humble Mount Sinai in Golden Light", "detail": "Midrash Bereishit Rabbah: Lofty peaks competed to host the Torah, yet G-d chose modest Mount Sinai — teaching that wisdom rests only where humility lives."},
+        ],
+        "visual_details": [
+            "Unified Israelite families gathered outside goat-hair tents in warm fellowship, folding and preparing clean white linen garments for the third day.",
+            "An orderly crescent of desert tents stretching across the golden plain behind a neat stone perimeter line.",
+            "The rose-ochre granite ridge of Mount Sinai rising calmly against a clear late-afternoon amber and twilight-indigo sky.",
+        ],
+        "torah_meaning": "Unity was not an afterthought to receiving the Torah — it was the prerequisite. Only when all quarrels ceased did Israel become ready to hear Sinai's voice.",
+        "takeaway": "Peace and unity within a community create the vessel capable of receiving lasting wisdom.",
+    },
+    "/art/yitro-matan-torah-sinai-shofar.jpg": {
+        "title": "Yitro — Matan Torah: Thunder, Shofar & National Revelation at Sinai",
+        "verse_anchor": "Exodus 19:16–20:14 · Rambam & Kuzari on Public Revelation",
+        "hotspots": [
+            {"x": 31, "y": 25, "icon": "⚡", "label": "Clouds, Lightning & Ever-Growing Shofar", "detail": "Exodus 19:16–19 & Rashi: In nature a horn grows weaker as breath runs out, yet at Sinai the Shofar grew stronger and clearer — lifting every listener's heart into stillness and awe."},
+            {"x": 53, "y": 62, "icon": "🪄", "label": "Moses at the Sacred Boundary", "detail": "Exodus 19:17: 'Moses brought the people out of the camp toward G-d' — standing calmly at the stone line as faithful guide between heaven's call and humanity's ear."},
+            {"x": 78, "y": 74, "icon": "📜", "label": "Every Generation Standing as Eyewitness", "detail": "Kuzari & Talmud Shabbat 88b: Unlike private visions, Sinai took place before an entire nation — elders, parents, and children in clean white linen — answering 'Na'aseh VeNishma.'"},
+        ],
+        "visual_details": [
+            "Billowing deep-indigo storm clouds over Mount Sinai illuminated from within by warm golden-amber dawn fire and natural lightning streaks.",
+            "Moses gripping his wooden shepherd's staff beside the marked stone wall at the foot of the mountain.",
+            "Multi-generational Israelite families dressed in modest white and ochre linen standing shoulder to shoulder in hushed reverence.",
+        ],
+        "torah_meaning": "The Ten Commandments begin with 'I am Hashem your G-d' in the singular — because even among millions at Sinai, each individual heard the Torah speaking personally to their own soul.",
+        "takeaway": "Every generation stands at Sinai anew whenever we listen deeply and turn timeless values into action.",
+    },
 }
 
 
