@@ -1354,6 +1354,38 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "The Ten Commandments begin with 'I am Hashem your G-d' in the singular — because even among millions at Sinai, each individual heard the Torah speaking personally to their own soul.",
         "takeaway": "Every generation stands at Sinai anew whenever we listen deeply and turn timeless values into action.",
     },
+    "/art/mishpatim-compassion-cloak-sunset.jpg": {
+        "title": "Mishpatim — Returning a Neighbor's Cloak Before Sunset (Compassion in Law)",
+        "verse_anchor": "Exodus 22:24–26 · Rambam Hilchot Malveh VeLoveh 3:1",
+        "hotspots": [
+            {"x": 38, "y": 56, "icon": "🧥", "label": "Warm Wool Cloak Returned With Dignity", "detail": "Exodus 22:25–26: 'If you take your neighbor's garment as a pledge, before sunset you shall surely return it to him — for it is his only covering, in what shall he sleep?'"},
+            {"x": 53, "y": 74, "icon": "🕯️", "label": "Humble Home & Flickering Clay Oil Lamp", "detail": "Exodus 22:24 & Rashi: 'Do not act toward him as a harsh creditor' — Jewish civil law places human dignity and family warmth above cold financial leverage."},
+            {"x": 91, "y": 28, "icon": "🌇", "label": "Sun Setting Over Judean Olive Hills", "detail": "Rambam explains: the evening deadline ('Ad Bo HaShemesh') turns even a commercial loan into a daily act of empathy and awareness of another person's needs."},
+        ],
+        "visual_details": [
+            "A compassionate bearded lender standing in a limestone village doorway gently handing back a neatly folded cream-and-ochre wool cloak with both hands.",
+            "A grateful craftsman beside his modestly veiled wife, young child, and glowing clay oil lamp inside their humble stone home.",
+            "A crimson-amber sun sinking below terraced Judean hills framed cleanly through an arched stone opening.",
+        ],
+        "torah_meaning": "Parashat Mishpatim follows Mount Sinai immediately with everyday civil laws — teaching that holiness is measured by how tenderly we treat our neighbor when money is owed.",
+        "takeaway": "Never let what someone owes you eclipse their dignity as a fellow human being.",
+    },
+    "/art/mishpatim-helping-burdened-donkey.jpg": {
+        "title": "Mishpatim — Azov Ta'azov Imo: Helping Unload a Rival's Burdened Donkey",
+        "verse_anchor": "Exodus 23:4–5 · Talmud Bava Metzia 32a–b",
+        "hotspots": [
+            {"x": 34, "y": 64, "icon": "🫏", "label": "Overloaded Donkey & Tza'ar Ba'alei Chayim", "detail": "Exodus 23:5 & Talmud Bava Metzia 32a: Preventing animal suffering (Tza'ar Ba'alei Chayim) is a biblical obligation — when a creature collapses under its load, you stop and relieve it immediately."},
+            {"x": 57, "y": 46, "icon": "🤝", "label": "Working Shoulder-to-Shoulder With a Rival", "detail": "Talmud Bava Metzia 32b asks: if a friend and an enemy both need help with their animals at once, whom do you assist first? The enemy — to conquer resentment and turn rivalry into friendship!"},
+            {"x": 82, "y": 22, "icon": "🌿", "label": "Sunlit Judean Road & Shared Responsibility", "detail": "Exodus 23:4–5: A Torah community does not walk past trouble with indifference — stepping off the road to lighten another's burden heals both the load and the heart."},
+        ],
+        "visual_details": [
+            "A sturdy gray-brown donkey kneeling on a limestone Judean lane beneath heavy burlap grain sacks and terracotta amphorae.",
+            "Two bearded travelers in ochre and indigo tunics leaning together to untie ropes and lift a bulging grain sack side by side in quiet reconciliation.",
+            "Terraced olive groves, dry-stone walls, and a sunlit village path winding up toward limestone homes.",
+        ],
+        "torah_meaning": "The Torah does not wait for warm feelings before commanding kindness — it commands shared action ('surely help along with him'), knowing that working side by side melts animosity.",
+        "takeaway": "The fastest way to heal friction with someone is to help carry their heavy load.",
+    },
 }
 
 

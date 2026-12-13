@@ -2521,6 +2521,8 @@ ALL_ILLUMINATED_ARTS = [
     "/art/yitro-counsel-judges-tents.jpg",
     "/art/yitro-encampment-mount-sinai.jpg",
     "/art/yitro-matan-torah-sinai-shofar.jpg",
+    "/art/mishpatim-compassion-cloak-sunset.jpg",
+    "/art/mishpatim-helping-burdened-donkey.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2575,6 +2577,9 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/yitro-counsel-judges-tents.jpg": {"yitro"},
     "/art/yitro-encampment-mount-sinai.jpg": {"yitro", "bamidbar", "shavuot"},
     "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "vaetchanan", "shavuot"},
+    "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "ki-tetzei"},
+    "/art/mishpatim-helping-burdened-donkey.jpg": {"mishpatim", "ki-tetzei"},
+    "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz", "terumah", "tetzaveh", "behaalotecha"},
     "/art/passover-seder-table.jpg": {"bo", "tzav"},
     "/art/sinai-tablets.jpg": {"yitro", "mishpatim", "ki-tisa", "vaetchanan"},
@@ -2724,6 +2729,17 @@ PARASHA_CURATED_EXTRAS = {
         "/art/jerusalem-scroll.jpg",
         "/art/sacred-symbols.jpg",
     ],
+    "mishpatim": [
+        "/art/torah-scribe-sofer.jpg",
+        "/art/shechem-valley-gates.jpg",
+        "/art/samson-wheat-fields.jpg",
+        "/art/mishpatim-compassion-cloak-sunset.jpg",
+        "/art/mishpatim-helping-burdened-donkey.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/sinai-tablets.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/shabbat-table-candles.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -2829,6 +2845,8 @@ ART_CAPTIONS = {
     "/art/yitro-counsel-judges-tents.jpg": "Jethro's Wise Counsel — Sharing Leadership & Courts of Truth · Yitro",
     "/art/yitro-encampment-mount-sinai.jpg": "K'Ish Echad B'Lev Echad — Israel Encamped in Unity at Sinai · Yitro",
     "/art/yitro-matan-torah-sinai-shofar.jpg": "Matan Torah — Thunder, Shofar & National Revelation at Sinai · Yitro",
+    "/art/mishpatim-compassion-cloak-sunset.jpg": "Returning a Neighbor's Cloak Before Sunset — Compassion in Law · Mishpatim",
+    "/art/mishpatim-helping-burdened-donkey.jpg": "Azov Ta'azov Imo — Helping Unload a Rival's Burdened Donkey · Mishpatim",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -2948,6 +2966,15 @@ PARASHA_STORY_ARTS = {
         "/art/sinai-tablets.jpg",                    # Fri · 6th Aliyah: The Ten Commandments (Aseret HaDibrot)
         "/art/shabbat-table-candles.jpg",            # Sat · 7th Aliyah: 'Remember the Shabbat Day to Keep It Holy'
     ),
+    "mishpatim": (
+        "/art/torah-scribe-sofer.jpg",               # Sun · 1st Aliyah: Ethical laws of workers, dignity & honoring parents
+        "/art/shechem-valley-gates.jpg",             # Mon · 2nd Aliyah: Civil courts at the city gate & safeguarding life
+        "/art/samson-wheat-fields.jpg",              # Tue · 3rd Aliyah: Agricultural stewardship, property & honest guardianship
+        "/art/mishpatim-compassion-cloak-sunset.jpg",# Wed · 4th Aliyah: Compassion for stranger/widow & returning a cloak before sunset
+        "/art/mishpatim-helping-burdened-donkey.jpg",# Thu · 5th Aliyah: Helping unload even a rival's donkey & pursuing truth
+        "/art/canaan-olive-groves.jpg",              # Fri · 6th Aliyah: Sabbatical rest, first fruits & blessing the land
+        "/art/sinai-tablets.jpg",                    # Sat · 7th Aliyah: Na'aseh VeNishma — Covenant at Mount Sinai
+    ),
     "terumah": ("/art/mishkan-tabernacle.jpg", "/art/chanukah-menorah.jpg", "/art/solomon-temple.jpg", "/art/sacred-symbols.jpg", "/art/jerusalem-scroll.jpg", "/art/torah-scribe-sofer.jpg", "/art/shabbat-table-candles.jpg"),
 }
 
@@ -2963,6 +2990,9 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Mishpatim — Compassion in civil law (returning cloak before sunset), helping unload a rival's donkey
+        (("garment as a pledge", "by sunset", "sun goes down", "widow or orphan", "oppress a stranger", "creditor", "lend money"), "/art/mishpatim-compassion-cloak-sunset.jpg"),
+        (("donkey of him who hates", "lying under its burden", "surely help", "stray ox", "enemy's ox", "azov ta'azov", "bribe"), "/art/mishpatim-helping-burdened-donkey.jpg"),
         # Parashat Yitro — Jethro's Counsel of Judges, Encampment at Sinai (Unity), Matan Torah Thunder & Shofar
         (("jethro", "yitro", "wear away", "morning until evening", "capable men", "men of truth", "chiefs of thousands", "judge the people"), "/art/yitro-counsel-judges-tents.jpg"),
         (("encamped there before the mountain", "kingdom of priests", "holy nation", "wash their garments", "set bounds", "boundary", "third day", "one heart"), "/art/yitro-encampment-mount-sinai.jpg"),
