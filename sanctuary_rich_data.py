@@ -2538,6 +2538,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/vayikra-humble-call-ohel-moed.jpg",
     "/art/vayikra-humble-minchah-flour-offering.jpg",
     "/art/vayikra-children-learning-torat-kohanim.jpg",
+    "/art/tzav-perpetual-fire-esh-tamid.jpg",
+    "/art/tzav-todah-thanksgiving-forty-loaves.jpg",
+    "/art/purim-megillah-mishloach-manot-joy.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2609,15 +2612,18 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/vayikra-humble-call-ohel-moed.jpg": {"vayikra", "tzav", "shemini"},
     "/art/vayikra-humble-minchah-flour-offering.jpg": {"vayikra", "tzav"},
     "/art/vayikra-children-learning-torat-kohanim.jpg": {"vayikra", "vaetchanan", "shavuot"},
+    "/art/tzav-perpetual-fire-esh-tamid.jpg": {"tzav", "shemini"},
+    "/art/tzav-todah-thanksgiving-forty-loaves.jpg": {"tzav", "emor"},
+    "/art/purim-megillah-mishloach-manot-joy.jpg": {"tetzaveh", "ki-tisa", "vayikra", "tzav", "purim"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav"},
     "/art/sinai-tablets.jpg": {"yitro", "mishpatim", "ki-tisa", "vaetchanan"},
-    "/art/mishkan-tabernacle.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "vayikra"},
+    "/art/mishkan-tabernacle.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "vayikra", "tzav"},
     "/art/noah-rainbow.jpg": {"noach"},
     "/art/akedah-moriah.jpg": {"vayera"},
     "/art/jonah-sea.jpg": {"yom-kippur", "haazinu"},
-    "/art/esther-shushan.jpg": {"tetzaveh", "ki-tisa", "purim"},
+    "/art/esther-shushan.jpg": {"tetzaveh", "ki-tisa", "vayikra", "tzav", "purim"},
     "/art/daniel-babylon-window.jpg": {"daniel"},
     "/art/elijah-horeb.jpg": {"pinchas"},
     "/art/ruth-harvest.jpg": {"bamidbar", "shavuot"},
@@ -2836,6 +2842,17 @@ PARASHA_CURATED_EXTRAS = {
         "/art/jerusalem-scroll.jpg",
         "/art/sacred-symbols.jpg",
     ],
+    "tzav": [
+        "/art/tzav-perpetual-fire-esh-tamid.jpg",
+        "/art/esther-shushan.jpg",
+        "/art/purim-megillah-mishloach-manot-joy.jpg",
+        "/art/tzav-todah-thanksgiving-forty-loaves.jpg",
+        "/art/vayikra-humble-minchah-flour-offering.jpg",
+        "/art/tetzaveh-choshen-breastplate-vestments.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/mishkan-tabernacle.jpg",
+        "/art/solomon-temple.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -2958,6 +2975,9 @@ ART_CAPTIONS = {
     "/art/vayikra-humble-call-ohel-moed.jpg": "Vayikra — The Affectionate Call & Small Aleph of Humility · Vayikra",
     "/art/vayikra-humble-minchah-flour-offering.jpg": "The Poor Person's Flour Offering (Minchah) & Covenant of Salt · Vayikra",
     "/art/vayikra-children-learning-torat-kohanim.jpg": "'Let the Pure Study Purity' — Young Children & Sweet Honey · Vayikra",
+    "/art/tzav-perpetual-fire-esh-tamid.jpg": "Esh Tamid — The Perpetual Altar Fire & Morning Service of Humility · Tzav",
+    "/art/tzav-todah-thanksgiving-forty-loaves.jpg": "Korban Todah — The Thanksgiving Feast of Forty Loaves Shared in Joy · Tzav",
+    "/art/purim-megillah-mishloach-manot-joy.jpg": "Purim Sameach — Megillat Esther, Mishloach Manot & Matanot LaEvyonim · Purim",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3140,6 +3160,15 @@ PARASHA_STORY_ARTS = {
         "/art/shabbat-table-candles.jpg",                        # Fri · 6th Aliyah: Honest testimony, restitution & peace between neighbors
         "/art/vayikra-children-learning-torat-kohanim.jpg",      # Sat · 7th Aliyah: 'Let the Pure Study Purity' — Teaching children from Vayikra
     ),
+    "tzav": (
+        "/art/tzav-perpetual-fire-esh-tamid.jpg",                # Sun · 1st Aliyah: Esh Tamid — Perpetual Altar Fire & Terumat HaDeshen
+        "/art/esther-shushan.jpg",                               # Mon · 2nd Aliyah (Fast of Esther / Erev Purim): Queen Esther's courage & devotion
+        "/art/purim-megillah-mishloach-manot-joy.jpg",           # Tue · 3rd Aliyah (PURIM 5787): Megillah, Mishloach Manot & Matanot LaEvyonim
+        "/art/tzav-todah-thanksgiving-forty-loaves.jpg",         # Wed · 4th Aliyah (Shushan Purim): Korban Todah — Thanksgiving Feast of Forty Loaves
+        "/art/vayikra-humble-minchah-flour-offering.jpg",        # Thu · 5th Aliyah: Daily Minchah offerings & honoring every sincere gift
+        "/art/tetzaveh-choshen-breastplate-vestments.jpg",       # Fri · 6th Aliyah: Inauguration of Aaron & Sons (Miluim) in Sacred Vestments
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Seven Days of Dedication & Sanctuary Peace · Shabbat Tzav
+    ),
 }
 
 
@@ -3154,6 +3183,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Tzav & Purim — Perpetual Altar Fire (Esh Tamid), Thanksgiving 40 Loaves (Todah), Purim Four Mitzvot
+        (("perpetual fire", "continual fire", "never go out", "esh tamid", "take up the ashes", "terumat hadeshen", "fire on the altar"), "/art/tzav-perpetual-fire-esh-tamid.jpg"),
+        (("thanksgiving", "korban todah", "todah", "unleavened cakes", "leavened bread", "forty loaves", "eaten on the day"), "/art/tzav-todah-thanksgiving-forty-loaves.jpg"),
+        (("purim", "megillah", "megillat esther", "mishloach manot", "matanot laevyonim", "hamantaschen", "mordechai", "shushan", "v'nahafoch"), "/art/purim-megillah-mishloach-manot-joy.jpg"),
         # Parashat Vayikra — Affectionate Call From Ohel Moed, Poor Person's Flour Minchah & Salt, Pure Children Learning
         (("called to moses", "called unto moses", "out of the tent of meeting", "small aleph", "vayikra"), "/art/vayikra-humble-call-ohel-moed.jpg"),
         (("meal offering", "grain offering", "fine flour", "minchah", "season with salt", "covenant of salt", "frankincense", "handful of fine"), "/art/vayikra-humble-minchah-flour-offering.jpg"),

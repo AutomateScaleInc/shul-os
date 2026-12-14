@@ -1626,6 +1626,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Even when the physical Temple no longer stands, the Talmud teaches that the pure breath of young children learning Torah sustains the entire world and rebuilds the Sanctuary in every generation.",
         "takeaway": "Make learning warm, joyful, and sweet as honey — every child's curiosity keeps the Sanctuary alive.",
     },
+    "/art/tzav-perpetual-fire-esh-tamid.jpg": {
+        "title": "Tzav — Esh Tamid: The Perpetual Fire & Humble Morning Service",
+        "verse_anchor": "Leviticus 6:1–6 · Talmud Yoma 21b & Chassidus",
+        "hotspots": [
+            {"x": 41, "y": 35, "icon": "🔥", "label": "Esh Tamid — The Perpetual Flame (Lev 6:6)", "detail": "Leviticus 6:6: 'A continual fire shall burn upon the altar; it shall never go out' — even though fire descended from Heaven, the Torah commands human beings to add wood daily, pairing Divine inspiration with steady personal effort."},
+            {"x": 53, "y": 64, "icon": "🏛️", "label": "Gentle Ascending Altar Ramp (Kevesh)", "detail": "Exodus 20:23: The Altar was approached via a smooth bronze ramp rather than stairs, honoring modesty, reverence, and unhurried presence before Heaven."},
+            {"x": 77, "y": 62, "icon": "🕊️", "label": "Barefoot Kohen Clearing Ashes (Terumat HaDeshen)", "detail": "Leviticus 6:3: Wearing crisp white linen and standing barefoot on holy ground, the Kohen began every single day before dawn by gently lifting ashes — proving even the humblest maintenance chore is exalted service."},
+        ],
+        "visual_details": [
+            "A steady golden cedar-wood flame (Esh Tamid) burning cleanly atop the square hammered bronze courtyard Altar with four corner horns.",
+            "The broad, smooth bronze ascending ramp (Kevesh) glowing in amber firelight under a starry pre-dawn Sinai sky.",
+            "A barefoot bearded Kohen in pure white linen respectfully lifting white wood-ash with a hammered copper shovel beside white courtyard hangings.",
+        ],
+        "torah_meaning": "Chassidus teaches that every Jewish heart is an altar: even on cold or quiet mornings, adding one small mitzvah keeps the Esh Tamid — our inner fire of purpose and warmth — glowing forever.",
+        "takeaway": "Great spiritual life isn't built only on rare fireworks — it is sustained by humble, faithful daily tending.",
+    },
+    "/art/tzav-todah-thanksgiving-forty-loaves.jpg": {
+        "title": "Tzav — Korban Todah: The Thanksgiving Feast of Forty Loaves",
+        "verse_anchor": "Leviticus 7:11–15 · Midrash Vayikra Rabbah 9:7",
+        "hotspots": [
+            {"x": 30, "y": 38, "icon": "🥂", "label": "Raising the Cup of Gratitude (Birkat HaGomel)", "detail": "Psalm 107 & Talmud Berachot 54b: Four people brought a Korban Todah — travelers who crossed sea or desert, those healed from illness, or those freed from danger — our timeless origin of Birkat HaGomel."},
+            {"x": 51, "y": 75, "icon": "🍞", "label": "Forty Loaves — Leavened Breads & Unleavened Wafers", "detail": "Leviticus 7:12–15: Why did the Thanksgiving Offering require FORTY loaves that had to be finished by midnight? Because no single family could eat them alone — forcing gratitude to become a public feast!"},
+            {"x": 71, "y": 62, "icon": "🤝", "label": "Sharing Joy With Neighbors & Guests", "detail": "Midrash Vayikra Rabbah 9:7: 'In the World to Come, all other offerings will cease, yet the Thanksgiving Offering (Todah) and songs of gratitude will endure forever!'"},
+        ],
+        "visual_details": [
+            "A smiling father standing beside sunlit Jerusalem limestone arches, raising a modest cup in heartfelt blessing and gratitude.",
+            "A long wooden courtyard table brimming with woven baskets of golden leavened loaves and stacked crisp olive-oil matzah wafers alongside pomegranates and figs.",
+            "A joyful mother passing a full basket of warm bread directly to an elderly neighbor as children and friends celebrate together at golden hour.",
+        ],
+        "torah_meaning": "The Hebrew word 'Yehudi' (Jew) comes from the exact same root as 'Todah' (gratitude). Real thankfulness overflows the table until neighbors, friends, and strangers are lifted up too.",
+        "takeaway": "Gratitude is meant to be shared: when blessings arrive, set a wider table and invite others in.",
+    },
+    "/art/purim-megillah-mishloach-manot-joy.jpg": {
+        "title": "Purim — The Four Mitzvot: Megillah, Mishloach Manot & Matanot LaEvyonim",
+        "verse_anchor": "Esther 9:22 · Rambam Hilchot Megillah 2:17",
+        "hotspots": [
+            {"x": 36, "y": 68, "icon": "📜", "label": "Single-Roller Megillat Esther (Mikra Megillah)", "detail": "Esther 9:20–22: Mounted on a single wooden roller like a royal letter (Iggeret) — though G-d's Name never appears once in Megillat Esther, His hidden hand orchestrates every 'coincidence' into salvation (V'Nahafoch Hu!)."},
+            {"x": 61, "y": 42, "icon": "🧺", "label": "Mishloach Manot, Hamantaschen & Festive Wine", "detail": "Esther 9:22: Sending baskets of delicious foods to friends directly counters Haman's charge that Israel was 'scattered and divided' — proving Jewish unity and friendship are invincible."},
+            {"x": 70, "y": 82, "icon": "🪙", "label": "Matanot LaEvyonim (Gifts to the Poor) & Gragger", "detail": "Rambam (Hilchot Megillah 2:17): Better to spend more on gifts to the poor than on one's own banquet — 'for there is no greater or more glorious joy than gladdening the hearts of the poor, widows, and strangers!'"},
+        ],
+        "visual_details": [
+            "An open uninscribed ivory parchment Megillat Esther scroll with delicate golden floral borders mounted on a traditional single carved wooden roller.",
+            "A braided wicker Mishloach Manot basket lined in royal blue overflowing with triangular poppy-seed and fruit-jam Hamantaschen, figs, pomegranates, and almonds beside crimson wine and a silver goblet.",
+            "A burgundy velvet charity pouch spilling gleaming silver coins (Matanot LaEvyonim) beside an antique carved wooden Purim gragger beneath twin brass candlesticks.",
+        ],
+        "torah_meaning": "Purim celebrates 'V'Nahafoch Hu' — everything turning upside-down for the good. Even when Divine light feels hidden behind ordinary politics and history, courage, unity, and generosity turn sorrow into everlasting joy.",
+        "takeaway": "True Purim joy shines brightest when we strengthen friendships and make sure nobody in need is forgotten.",
+    },
 }
 
 
