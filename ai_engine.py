@@ -258,6 +258,28 @@ def build_rag_context(question: str, mode: str = "all", compact: bool = False, c
     if briefing:
         parts.append(briefing[:620 if compact else 1200])
 
+    # Surface authoritative live Synagogue / Brussels Zmanim / Chabad.org source cards whenever asked!
+    q_low = (question or "").lower()
+    is_live_shul_q = any(
+        kw in q_low
+        for kw in (
+            "candle lighting", "candle-lighting", "shabbat time", "shabbos time", "havdalah", "zmanim",
+            "brussels", "rabbi michoel", "michoel", "rosenblum", "european synagogue", "theshul", "the shul",
+            "shul event", "upcoming event", "chabad", "minyan", "froissart", "service time",
+        )
+    )
+    if is_live_shul_q:
+        syn_name = cfg.get("synagogue_name") or "The European Synagogue (theshul.eu)"
+        rabbi_name = cfg.get("rabbi_name") or "Rabbi Michoel Rosenblum"
+        sources["documents"].append({
+            "slug": "live-theshul-eu-chabad-brussels",
+            "category": "live_shul",
+            "title": f"{syn_name} · {rabbi_name} & Chabad.org Brussels Zmanim",
+            "he_title": "בית הכנסת האירופאי · בריסל",
+            "subtitle": "Live verified Brussels Shabbat times, synagogue schedule & Chabad.org RSS",
+            "refs": "theshul.eu · Chabad.org (locationId=86 · Brussels)",
+        })
+
     v_max = 3 if compact else 6
     c_max = 4 if compact else 6
     c_snip = 260 if compact else 550

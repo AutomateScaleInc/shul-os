@@ -241,6 +241,36 @@ class TestDatabaseAndRAG(unittest.TestCase):
         _ctx_j, src_j = ai_engine.build_rag_context("Tell me about the Book of Jonah", mode="all", compact=True)
         self.assertNotIn("Bo", [p["en_name"] for p in src_j["parashiyot"]])
 
+    def test_rag_precision_real_congregation_queries(self):
+        """Regression guard: Ask AI RAG must pull on-topic verses, commentaries & live Shul sources with zero off-story leaks."""
+        # 1. Parashat Terumah + Menorah must hit Exodus 25:31+ (NOT Genesis 9/41 or Noah's Ark!)
+        _c1, s1 = ai_engine.build_rag_context("Explain the seven-branched Menorah in Parashat Terumah", mode="all", compact=False)
+        v1 = [v["ref"] for v in s1["verses"]]
+        self.assertTrue(any(r.startswith("Exodus 25:3") for r in v1), f"Expected Exodus 25:3x Menorah verses, got {v1}")
+        self.assertFalse(any(r.startswith("Genesis") for r in v1), f"Off-story Genesis leak on Terumah: {v1}")
+        self.assertFalse(any("Noah" in d["title"] for d in s1["documents"]), f"Off-story Noah doc on Terumah: {s1['documents']}")
+
+        # 2. Judah pleading for Benjamin must hit Genesis 44 (NOT Nehemiah/Chronicles or Noah's Ark!)
+        _c2, s2 = ai_engine.build_rag_context("What does Rashi say about Judah pleading for Benjamin?", mode="all", compact=False)
+        v2 = [v["ref"] for v in s2["verses"]]
+        self.assertTrue(any(r.startswith("Genesis 44:") for r in v2), f"Expected Genesis 44 verses, got {v2}")
+        self.assertTrue(any(c["commentator"] == "Rashi" for c in s2["commentaries"]), f"Expected Rashi commentary, got {s2['commentaries']}")
+        self.assertFalse(any("Noah" in d["title"] for d in s2["documents"]))
+
+        # 3. Brussels Shabbat candle lighting & Rabbi Michoel must surface authoritative live theshul.eu / Chabad source cards
+        _c3, s3 = ai_engine.build_rag_context("What time is Shabbat candle lighting in Brussels?", mode="all", compact=False)
+        self.assertTrue(any(d.get("category") == "live_shul" for d in s3["documents"]), f"Expected live_shul source card, got {s3['documents']}")
+
+        # 4. Chanukah lighting must NOT pull random Psalms 119 verses
+        _c4, s4 = ai_engine.build_rag_context("What are the laws of Chanukah menorah lighting?", mode="all", compact=False)
+        v4 = [v["ref"] for v in s4["verses"]]
+        self.assertFalse(any(r.startswith("Psalms 119") for r in v4), f"Off-topic Psalms 119 leak on Chanukah: {v4}")
+        self.assertTrue(any("Festival" in d["title"] for d in s4["documents"]), f"Expected Festival dossier, got {s4['documents']}")
+
+        # 5. Pesach Seder must surface Complete Passover Haggadah
+        _c5, s5 = ai_engine.build_rag_context("When is Pesach 5787 and what are the Seder mitzvot?", mode="all", compact=False)
+        self.assertTrue(any("Haggadah" in d["title"] for d in s5["documents"]), f"Expected Haggadah dossier, got {s5['documents']}")
+
     def test_weekly_shul_mailing(self):
         m = shul_events.generate_weekly_mailing()
         for needle in (

@@ -70,15 +70,46 @@ REF_RE = re.compile(
 
 STOPWORDS = {
     "the", "and", "for", "that", "this", "with", "from", "what", "whats", "when", "where", "who", "why", "how",
-    "does", "did", "about", "into", "your", "their", "have", "has", "had", "was", "were", "are", "is",
-    "tell", "story", "explain", "mean", "meaning", "say", "says", "teach", "torah", "bible", "old",
-    "testament", "verse", "chapter", "book", "please", "can", "you", "me", "give", "show", "interpret",
+    "does", "did", "about", "into", "onto", "your", "their", "have", "has", "had", "was", "were", "are", "is",
+    "will", "would", "could", "should", "there", "these", "those", "which", "also", "just", "very", "like",
+    "more", "most", "some", "such", "than", "then", "them", "they", "been", "being", "make", "makes", "made",
+    "tell", "story", "stories", "explain", "mean", "means", "meaning", "say", "says", "teach", "torah", "bible", "old",
+    "testament", "verse", "verses", "chapter", "book", "please", "can", "you", "me", "give", "show", "interpret",
     "interpretation", "commentary", "rashi", "ramban", "midrash", "sforno", "ibn", "ezra", "chaim",
-    "hachaim", "yakar", "chizkuni", "rashbam", "parasha", "parashat", "parshah", "parsha", "today", "todays",
+    "hachaim", "yakar", "chizkuni", "rashbam", "parasha", "parashah", "parashat", "parshah", "parsha", "today", "todays",
     "terms", "apply", "applying", "aliyah", "reading", "weekly", "week", "weeks", "portion", "families",
     "warmly", "time", "times", "current", "upcoming", "right", "source", "sources", "survey", "surveys",
-    "shul", "synagogue", "rabbi", "brussels", "find", "pull", "pulling", "list", "help", "much", "many",
+    "shul", "synagogue", "rabbi", "brussels", "european", "michoel", "rosenblum", "chabad",
+    "find", "pull", "pulling", "list", "help", "much", "many",
+    "law", "laws", "rule", "rules", "mitzvah", "mitzvot", "seven", "eight", "twelve", "first", "second", "third",
+    "branched", "branch", "branches", "plead", "pleads", "pleading",
     "candle", "lighting", "shabbat", "shabbos", "havdalah", "schedule", "event", "events", "program", "programs",
+    "5785", "5786", "5787", "5788", "5789",
+}
+
+# Hebrew / Jewish concept -> canonical English Scripture terms so FTS5 retrieves the exact verses & commentaries
+SCRIPTURE_SYNONYMS = {
+    "menorah": ("menorah", "lampstand", "candlestick"),
+    "chanukah": ("chanukah", "hanukkah", "dedication", "lampstand"),
+    "hanukkah": ("hanukkah", "chanukah", "dedication", "lampstand"),
+    "pesach": ("passover", "pesach", "unleavened", "seder"),
+    "passover": ("passover", "pesach", "unleavened", "seder"),
+    "seder": ("seder", "passover", "haggadah", "unleavened"),
+    "mishkan": ("tabernacle", "sanctuary", "mishkan"),
+    "ketoret": ("incense", "spices"),
+    "choshen": ("breastplate", "breastpiece", "ephod"),
+    "machatzit": ("shekel", "ransom", "census"),
+    "shekel": ("shekel", "ransom"),
+    "luchot": ("tablets", "tables"),
+    "kashrut": ("clean", "unclean", "scales", "fins"),
+    "kosher": ("clean", "unclean", "scales", "fins"),
+    "purim": ("esther", "mordechai", "shushan", "purim"),
+    "megillah": ("esther", "mordechai", "shushan", "scroll"),
+    "sukkot": ("booths", "tabernacles", "sukkot"),
+    "shavuot": ("weeks", "sinai", "firstfruits", "shavuot"),
+    "tefillin": ("frontlets", "phylacteries", "tefillin"),
+    "mezuzah": ("doorposts", "mezuzah"),
+    "tzedakah": ("charity", "righteousness", "poor"),
 }
 
 COMMENTATOR_HINTS = [
@@ -174,9 +205,10 @@ def get_conn() -> sqlite3.Connection:
     return conn
 
 
-def _fts_tokens(raw: str) -> list[str]:
+def _fts_tokens(raw: str, exclude: set[str] | None = None) -> list[str]:
+    excl = exclude or set()
     tokens = re.findall(r"[\w\u0590-\u05FF']+", raw.lower())
-    clean = [t.strip("'") for t in tokens if len(t.strip("'")) >= 3 and t.strip("'") not in STOPWORDS]
+    clean = [t.strip("'") for t in tokens if len(t.strip("'")) >= 3 and t.strip("'") not in STOPWORDS and t.strip("'") not in excl]
     # Deduplicate preserving order
     seen = set()
     out = []
@@ -187,18 +219,25 @@ def _fts_tokens(raw: str) -> list[str]:
     return out
 
 
-def _fts_query(raw: str) -> str:
-    clean = _fts_tokens(raw)
+def _fts_term_group(token: str) -> str:
+    syns = SCRIPTURE_SYNONYMS.get(token)
+    if syns:
+        return "(" + " OR ".join(f'"{s}"' for s in syns) + ")"
+    return f'"{token}"'
+
+
+def _fts_query(raw: str, exclude: set[str] | None = None) -> str:
+    clean = _fts_tokens(raw, exclude=exclude)
     if not clean:
         return ""
-    return " OR ".join(f'"{t}"' for t in clean[:8])
+    return " OR ".join(_fts_term_group(t) for t in clean[:8])
 
 
-def _fts_query_and(raw: str) -> str:
-    clean = _fts_tokens(raw)
+def _fts_query_and(raw: str, exclude: set[str] | None = None) -> str:
+    clean = _fts_tokens(raw, exclude=exclude)
     if len(clean) < 2:
         return ""
-    return " AND ".join(f'"{t}"' for t in clean[:5])
+    return " AND ".join(_fts_term_group(t) for t in clean[:5])
 
 
 def parse_refs(text: str):
@@ -379,6 +418,12 @@ def search_all(query: str, limit_verses: int = 8, limit_comm: int = 6, limit_doc
             except Exception:
                 pass
         if not paras:
+            # Recognize unmistakable Torah narrative queries even when the Parashah name isn't typed explicitly
+            if "judah" in q_low and ("benjamin" in q_low or "plead" in q_low or "joseph" in q_low):
+                p_row = conn.execute("SELECT * FROM parashiyot WHERE slug = 'vayigash'").fetchone()
+                if p_row:
+                    paras.append(dict(p_row))
+        if not paras:
             like_q = f"%{q}%"
             p_rows = conn.execute(
                 "SELECT * FROM parashiyot WHERE lower(en_name) LIKE lower(?) OR he_name LIKE ? OR lower(summary) LIKE lower(?) ORDER BY order_num LIMIT 3",
@@ -407,41 +452,73 @@ def search_all(query: str, limit_verses: int = 8, limit_comm: int = 6, limit_doc
                     ).fetchall()
                     comm_pool.extend(dict(r) for r in pc_rows)
 
-        # 3. Auto-boost matching Living Scribe (Mini-Orca) Parashah & Tanakh Book study sheets!
+        # 3. Auto-boost matching Living Scribe (Mini-Orca) Parashah, Holiday & Tanakh Book study sheets!
         seen_doc_slugs = set()
-        for p in paras[:2]:
-            s_slug = f"scribe-parasha-{p['slug']}"
+
+        def _boost_doc(slug_to_fetch: str):
+            if slug_to_fetch in seen_doc_slugs:
+                return
             row = conn.execute(
                 "SELECT slug, category, title, he_title, subtitle, refs, kid_story, adult_analysis, commentators_note, discussion_questions, body_md FROM documents WHERE slug = ?",
-                (s_slug,),
+                (slug_to_fetch,),
             ).fetchone()
-            if row and row["slug"] not in seen_doc_slugs:
+            if row:
                 docs.append(dict(row))
                 seen_doc_slugs.add(row["slug"])
+
+        for p in paras[:2]:
+            _boost_doc(f"scribe-parasha-{p['slug']}")
+
+        # Direct holiday / ritual / story boosts so Haggadah, Festivals & Siddur always rank #1 for their topics
+        if any(k in q_low for k in ("pesach", "passover", "seder", "haggadah", "matzah", "afikoman")):
+            _boost_doc("offline-passover-haggadah-complete")
+            _boost_doc("08-exodus-passover-and-sea")
+            _boost_doc("04-hebrew-calendar-and-festivals")
+        if any(k in q_low for k in ("chanukah", "hanukkah", "sukkot", "sukkah", "rosh hashanah", "yom kippur", "shavuot", "purim")):
+            _boost_doc("04-hebrew-calendar-and-festivals")
+            if any(k in q_low for k in ("purim", "esther", "mordechai", "megillah", "shushan")):
+                _boost_doc("16-esther-jonah-daniel")
+        if any(k in q_low for k in ("siddur", "shema", "amidah", "birkat", "kiddush", "havdalah", "blessing", "berachah", "candle lighting")):
+            _boost_doc("offline-siddur-essential-blessings")
+        if any(k in q_low for k in ("judah", "joseph", "benjamin")) and ("judah" in q_low or "joseph" in q_low) and ("benjamin" in q_low or "brothers" in q_low or "coat" in q_low):
+            _boost_doc("06-joseph-and-his-brothers")
+
         for alias, book_title in BOOK_ALIASES.items():
             if len(alias) >= 4 and re.search(rf"\b{re.escape(alias)}\b", q_low):
-                b_slug = f"scribe-book-{book_title.lower().replace(' ', '-')}"
-                row = conn.execute(
-                    "SELECT slug, category, title, he_title, subtitle, refs, kid_story, adult_analysis, commentators_note, discussion_questions, body_md FROM documents WHERE slug = ?",
-                    (b_slug,),
-                ).fetchone()
-                if row and row["slug"] not in seen_doc_slugs:
-                    docs.append(dict(row))
-                    seen_doc_slugs.add(row["slug"])
-                    break
+                _boost_doc(f"scribe-book-{book_title.lower().replace(' ', '-')}")
+                break
 
-        if fts_q:
+        # Build refined FTS queries excluding matched Parashah name tokens (which don't appear in English Bible verses!)
+        para_exclude = set()
+        for p in paras[:2]:
+            for tok in re.findall(r"[a-z]{3,}", f"{p.get('en_name', '')} {p.get('slug', '')}".lower()):
+                para_exclude.add(tok)
+        content_tokens = _fts_tokens(q, exclude=para_exclude)
+        fts_q_scoped = _fts_query(q, exclude=para_exclude) or fts_q
+        fts_q_and_scoped = _fts_query_and(q, exclude=para_exclude) or fts_q_and
+
+        # Check if user explicitly named a Nevi'im / Ketuvim book; if not, prioritize Torah (Chumash) over Chronicles/Nehemiah!
+        explicit_non_torah = any(
+            len(alias) >= 4 and re.search(rf"\b{re.escape(alias)}\b", q_low) and bk not in ("Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy")
+            for alias, bk in BOOK_ALIASES.items()
+        )
+        section_order = "bm25(verses_fts)" if explicit_non_torah else "CASE WHEN v.section = 'Torah' THEN 0 ELSE 1 END, bm25(verses_fts)"
+
+        # Suppress noisy Tanakh verse FTS for pure post-biblical Chanukah lighting queries (keeps Chanukah grounded in Festivals/Menorah commentaries, not Psalms 119!)
+        is_post_biblical_holiday = any(k in q_low for k in ("chanukah", "hanukkah")) and not exact_verses
+
+        if fts_q_scoped:
             # Precision-first: try strict AND query before widening to OR so unrelated single-word matches don't pollute sources!
-            def _run_fts(sql_tpl: str, extra_params: tuple, lim: int):
+            def _run_fts(sql_tpl: str, extra_params: tuple, lim: int, fq_and: str = fts_q_and_scoped, fq_or: str = fts_q_scoped):
                 rows = []
-                if fts_q_and:
+                if fq_and:
                     try:
-                        rows = conn.execute(sql_tpl, (fts_q_and, *extra_params, lim)).fetchall()
+                        rows = conn.execute(sql_tpl, (fq_and, *extra_params, lim)).fetchall()
                     except sqlite3.OperationalError:
                         rows = []
-                if len(rows) < 2:
+                if len(rows) < 2 and fq_or:
                     try:
-                        or_rows = conn.execute(sql_tpl, (fts_q, *extra_params, lim)).fetchall()
+                        or_rows = conn.execute(sql_tpl, (fq_or, *extra_params, lim)).fetchall()
                         seen_ids = {tuple(r) for r in rows}
                         for r in or_rows:
                             if tuple(r) not in seen_ids:
@@ -453,23 +530,59 @@ def search_all(query: str, limit_verses: int = 8, limit_comm: int = 6, limit_doc
                         pass
                 return [dict(r) for r in rows[:lim]]
 
-            verses = _run_fts(
-                """
-                SELECT v.ref, v.book_title, v.he_book_title, v.section, v.chapter, v.verse, v.en_text, v.he_text
-                FROM verses_fts f
-                JOIN verses v ON v.id = f.rowid
-                WHERE verses_fts MATCH ?
-                ORDER BY bm25(verses_fts)
-                LIMIT ?
-                """,
-                (),
-                limit_verses,
-            )
+            # If a Parashah matched AND user asked about a specific topic inside it (e.g. "Menorah in Parashat Terumah"),
+            # search strictly inside that Parashah's book & chapter range FIRST so Exodus 25:31 beats Genesis 9:19!
+            parasha_scoped_verses = []
+            if paras and content_tokens and not is_post_biblical_holiday:
+                p0 = paras[0]
+                p_bk = p0.get("book_slug")
+                c1, c2 = p0.get("start_ch"), p0.get("end_ch")
+                if p_bk and c1 and c2:
+                    parasha_scoped_verses = _run_fts(
+                        """
+                        SELECT v.ref, v.book_title, v.he_book_title, v.section, v.chapter, v.verse, v.en_text, v.he_text
+                        FROM verses_fts f
+                        JOIN verses v ON v.id = f.rowid
+                        WHERE verses_fts MATCH ? AND v.book_slug = ? AND v.chapter BETWEEN ? AND ?
+                        ORDER BY bm25(verses_fts)
+                        LIMIT ?
+                        """,
+                        (p_bk, int(c1), int(c2)),
+                        limit_verses,
+                    )
+                    if parasha_scoped_verses:
+                        # Put topic-matched Parashah verses AHEAD of generic opening verses & fetch their exact commentaries!
+                        exact_verses = parasha_scoped_verses[:4] + [ev for ev in exact_verses if ev["ref"] not in {x["ref"] for x in parasha_scoped_verses[:4]}][:2]
+                        top_v = parasha_scoped_verses[0]
+                        top_bk_slug = top_v["book_title"].replace(" ", "_")
+                        sc_rows = conn.execute(
+                            "SELECT commentator, ref, target_ref, en_text, he_text FROM commentaries WHERE target_book = ? AND chapter = ? AND verse = ? ORDER BY comment_idx LIMIT ?",
+                            (top_bk_slug, top_v["chapter"], top_v["verse"], limit_comm * 2),
+                        ).fetchall()
+                        comm_pool = [dict(r) for r in sc_rows] + comm_pool
+
+            if parasha_scoped_verses:
+                verses = parasha_scoped_verses
+            elif not is_post_biblical_holiday:
+                verses = _run_fts(
+                    f"""
+                    SELECT v.ref, v.book_title, v.he_book_title, v.section, v.chapter, v.verse, v.en_text, v.he_text
+                    FROM verses_fts f
+                    JOIN verses v ON v.id = f.rowid
+                    WHERE verses_fts MATCH ?
+                    ORDER BY {section_order}
+                    LIMIT ?
+                    """,
+                    (),
+                    limit_verses,
+                )
 
             # Pull FTS commentaries (including explicit commentator boost if requested!)
             if req_comms:
                 like_clauses = " OR ".join("lower(c.commentator) LIKE ?" for _ in req_comms)
                 like_params = tuple(f"%{rc.lower()}%" for rc in req_comms)
+                # Prefer Torah commentaries for Chumash narrative queries unless another book was named
+                c_sec_order = "bm25(commentaries_fts)" if explicit_non_torah else "CASE WHEN c.target_book IN ('Genesis','Exodus','Leviticus','Numbers','Deuteronomy') THEN 0 ELSE 1 END, bm25(commentaries_fts)"
                 comm_pool.extend(
                     _run_fts(
                         f"""
@@ -477,7 +590,7 @@ def search_all(query: str, limit_verses: int = 8, limit_comm: int = 6, limit_doc
                         FROM commentaries_fts f
                         JOIN commentaries c ON c.id = f.rowid
                         WHERE commentaries_fts MATCH ? AND ({like_clauses})
-                        ORDER BY bm25(commentaries_fts)
+                        ORDER BY {c_sec_order}
                         LIMIT ?
                         """,
                         like_params,
@@ -500,7 +613,8 @@ def search_all(query: str, limit_verses: int = 8, limit_comm: int = 6, limit_doc
                 )
             )
 
-            for d in _run_fts(
+            # Relevance guard on FTS documents: avoid dragging unrelated Torah stories (e.g. Noah's Ark on Terumah!)
+            doc_candidates = _run_fts(
                 """
                 SELECT d.slug, d.category, d.title, d.he_title, d.subtitle, d.refs, d.kid_story, d.adult_analysis, d.commentators_note, d.discussion_questions, d.body_md
                 FROM documents_fts f
@@ -510,9 +624,23 @@ def search_all(query: str, limit_verses: int = 8, limit_comm: int = 6, limit_doc
                 LIMIT ?
                 """,
                 (),
-                limit_docs + 2,
-            ):
-                if d["slug"] not in seen_doc_slugs:
+                limit_docs + 4,
+            )
+            min_groups = 2 if len(content_tokens) >= 2 else 1
+            for d in doc_candidates:
+                if d["slug"] in seen_doc_slugs:
+                    continue
+                d_blob = f"{d.get('title', '')} {d.get('subtitle', '')} {d.get('refs', '')} {(d.get('body_md') or '')[:1200]}".lower()
+                matched_groups = 0
+                for tok in content_tokens[:6]:
+                    syns = SCRIPTURE_SYNONYMS.get(tok, (tok,))
+                    if any(re.search(rf"\b{re.escape(s)}", d_blob) for s in syns):
+                        matched_groups += 1
+                title_hit = any(
+                    any(re.search(rf"\b{re.escape(s)}", (d.get("title") or "").lower()) for s in SCRIPTURE_SYNONYMS.get(tok, (tok,)))
+                    for tok in content_tokens[:6]
+                )
+                if matched_groups >= min_groups or title_hit:
                     docs.append(d)
                     seen_doc_slugs.add(d["slug"])
 

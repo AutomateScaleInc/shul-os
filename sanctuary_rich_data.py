@@ -2603,7 +2603,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/terumah-seven-branch-menorah.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "behaalotecha"},
     "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg": {"tetzaveh", "emor", "behaalotecha"},
     "/art/tetzaveh-choshen-breastplate-vestments.jpg": {"tetzaveh", "pekudei", "tzav"},
-    "/art/tetzaveh-golden-incense-altar-ketoret.jpg": {"tetzaveh", "ki-tisa", "vayakhel", "pekudei", "shmini", "shemini", "acharei-mot"},
+    "/art/tetzaveh-golden-incense-altar-ketoret.jpg": {"tetzaveh", "ki-tisa", "vayakhel", "pekudei", "shmini", "shemini", "achrei-mot", "acharei-mot"},
     "/art/ki-tisa-half-shekel-equal-unity.jpg": {"ki-tisa", "vayakhel", "pekudei"},
     "/art/ki-tisa-copper-laver-mirrors.jpg": {"ki-tisa", "vayakhel", "pekudei"},
     "/art/ki-tisa-second-tablets-thirteen-attributes.jpg": {"ki-tisa", "ekev", "yom-kippur"},
@@ -2652,7 +2652,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/chanukah-window-menorah.jpg": {"vayeshev", "miketz"},
     "/art/shavuot-bikkurim-basket.jpg": {"bamidbar", "naso", "ki-tavo", "shavuot"},
     "/art/rosh-hashanah-shofar.jpg": {"nitzavim", "vayeilech", "haazinu", "rosh-hashanah"},
-    "/art/yom-kippur-white-ark.jpg": {"acharei-mot", "haazinu", "yom-kippur"},
+    "/art/yom-kippur-white-ark.jpg": {"achrei-mot", "acharei-mot", "haazinu", "yom-kippur"},
 }
 
 PARASHA_CURATED_EXTRAS = {
