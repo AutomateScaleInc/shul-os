@@ -2138,6 +2138,70 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Vayeilech ('And Moses Went') teaches that true spiritual vitality never stops moving forward: assemble every generation in unity (Hakhel), and hand the quill directly to our children!",
         "takeaway": "Keep growing forward at every age, welcome every child into the warmth of community, and write your own chapter in Torah.",
     },
+    "/art/haazinu-song-of-heaven-earth-rain-dew.jpg": {
+        "title": "Ha'Azinu — Moses's Song of Heaven & Earth: Rain, Dew & the Watchful Eagle",
+        "verse_anchor": "Deuteronomy 32:1–2, 32:11 & 32:44 · Rashi on Gentle Teaching",
+        "hotspots": [
+            {"x": 24, "y": 36, "icon": "🎶", "label": "Moses & Joshua Singing Ha'Azinu (Deut 32:1, 44)", "detail": "Moses calls heaven and earth as eternal witnesses and shares the podium humbly with Joshua — teaching that authentic leadership passes the song smoothly to the next generation."},
+            {"x": 75, "y": 15, "icon": "🦅", "label": "Like an Eagle Carrying Its Young (KeNesher · Deut 32:11)", "detail": "Rashi (Deut 32:11): Unlike other birds, an eagle carries its chicks gently ON TOP of its own wings to shield them from every arrow below — Torah's tender portrait of G-d's protective love across history!"},
+            {"x": 64, "y": 74, "icon": "🌧️", "label": "Torah Like Gentle Rain & Morning Dew (Deut 32:2)", "detail": "Deuteronomy 32:2: 'May my teaching drop like rain, my speech distill like dew' — true Torah wisdom never overwhelms or crushes; it refreshes every soul gently like morning dew on wildflowers."},
+        ],
+        "visual_details": [
+            "Humble silver-bearded Moses lifting open palms in serene poetic praise beside faithful Joshua on a sunlit limestone ridge.",
+            "A majestic eagle gliding gently above two eaglets in a high cliffside nest bathed in golden sunrise rays.",
+            "Modest Israelite families and children seated peacefully amid blooming wildflower grass and olive groves in gentle morning mist.",
+        ],
+        "torah_meaning": "Parashat Ha'Azinu turns Israel's entire history into a timeless poem of faith and resilience — reminding us that even after storms, Heaven's love hovers over us like an eagle's wings.",
+        "takeaway": "Speak truth gently like morning dew — and trust that you are carried on eagle's wings through every season.",
+    },
+    "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg": {
+        "title": "V'Zot HaBerachah & Simchat Torah — Dancing in Joy & Rolling Back to Genesis!",
+        "verse_anchor": "Deuteronomy 33:4 & 34:12 · Chassidus on Hakafot & Kol HaNe'arim",
+        "hotspots": [
+            {"x": 50, "y": 50, "icon": "💃", "label": "Hakafot: Dancing With Closed Torah Scrolls (Deut 33:4)", "detail": "Why dance with the Torah closed in its velvet mantle? Chassidus explains: when open, scholars and beginners differ — when closed and hugged in joyous dance, EVERY Jew is an equal heir ('Morashah Kehilat Yaakov')!"},
+            {"x": 73, "y": 63, "icon": "🍎", "label": "Children's Simchat Torah Flags & Red Apples (Kol HaNe'arim)", "detail": "On Simchat Torah every single child is called up together beneath a giant Tallit ('Kol HaNe'arim') — celebrating that the joy of Torah belongs right in our children's hands!"},
+            {"x": 31, "y": 34, "icon": "♾️", "label": "Unbroken Circle: Finishing Deuteronomy & Starting Genesis!", "detail": "The very moment we read Deuteronomy's final words ('before the eyes of all Israel' — Deut 34:12), we immediately roll back to Genesis 1:1 ('Bereshit') — proving Jewish learning never ends!"},
+        ],
+        "visual_details": [
+            "A joyful silver-bearded Rabbi and smiling father in festive Tallitot dancing arm-in-arm cradling royal sapphire and burgundy velvet Torah scrolls with gleaming silver crowns.",
+            "Delighted Jewish boys and girls waving colorful uninscribed silk celebration flags topped with shiny red apples around the Hakafot circle.",
+            "An open candlelit wooden Holy Ark glowing warmly inside an ancient Jerusalem limestone courtyard surrounded by clapping elders and smiling women.",
+        ],
+        "torah_meaning": "V'Zot HaBerachah crowns all Five Books of Moses with Moses's individual blessing for every single tribe — and Simchat Torah turns that completion into an eternal circle of joy!",
+        "takeaway": "Celebrate Torah with pure joy and zero barriers — finishing one chapter always opens the door to begin again!",
+    },
+    "/art/chayei-sara-rebecca-kindness-well-camels.jpg": {
+        "title": "Chayei Sara — Rebecca's Extraordinary Kindness (Chesed) at the Well",
+        "verse_anchor": "Genesis 24:15–21 & 24:67 · Rashi on Sarah's Continuing Light",
+        "hotspots": [
+            {"x": 50, "y": 69, "icon": "💧", "label": "Rebecca's Unprompted Kindness (Chesed · Gen 24:18–20)", "detail": "Eliezer asked only for a sip for himself — Rebecca joyfully ran back and forth drawing hundreds of gallons for all ten thirsty camels, showing true greatness lives in unrequested generosity!"},
+            {"x": 75, "y": 67, "icon": "🐪", "label": "Compassion for All Creatures (Tza'ar Ba'alei Chaim)", "detail": "The Sages marvel that Abraham's home tested its future Matriarch NOT by wealth or lineage, but by how tenderly she cared for a dusty stranger and silent thirsty animals!"},
+            {"x": 16, "y": 42, "icon": "🕯️", "label": "Eliezer's Quiet Wonder & Sarah's Returning Miracles (Gen 24:67)", "detail": "When Isaac brought Rebecca into Sarah's tent, Sarah's three miracles immediately returned: her Shabbat candles burned week to week, blessing filled the bread, and the Cloud of Glory rested over the home!"},
+        ],
+        "visual_details": [
+            "Modest sapphire-robed Rebecca tilting a heavy terracotta pitcher to pour sparkling water into a carved stone watering trough at golden sunset.",
+            "Ten gentle desert camels resting and drinking eagerly beside the ancient circular limestone well outside the walls of Aram Naharaim.",
+            "Silver-bearded Eliezer watching in quiet awe with his hand over his heart.",
+        ],
+        "torah_meaning": "Parashat Chayei Sara ('The Life of Sarah') teaches that a truly righteous life never ends — Sarah's legacy of Shabbat light, hospitality, and Chesed lives on the moment Rebecca opens her heart at the well.",
+        "takeaway": "Go one step beyond what is asked — unprompted kindness to strangers and animals reveals the noblest soul.",
+    },
+    "/art/toldot-isaac-wells-of-peace-rechovot.jpg": {
+        "title": "Toldot — Patriarch Isaac Reopening Abraham's Wells & Choosing Peace (Rechovot)",
+        "verse_anchor": "Genesis 26:12 & 26:18–22 · Ramban & Choosing Peace Over Strife",
+        "hotspots": [
+            {"x": 38, "y": 50, "icon": "💧", "label": "Reopening Abraham's Wells (Gen 26:18)", "detail": "Instead of abandoning his father's legacy, Isaac patiently cleared away the earth blocking Abraham's old wells and kept their original names — teaching us to uncover the living water inside our heritage!"},
+            {"x": 59, "y": 53, "icon": "🕊️", "label": "'Rechovot' — Choosing Peace Over Quarreling (Gen 26:20–22)", "detail": "Twice rivals quarreled over Isaac's wells (Esek & Sitnah); twice Isaac walked away calmly without fighting and dug anew until reaching Rechovot ('Wide Open Spaces — Now G-d Has Made Room for Us!')."},
+            {"x": 84, "y": 69, "icon": "🌾", "label": "Hundredfold Blessing & Quiet Steadfastness (Gen 26:12)", "detail": "Surrounded by golden wheat and peaceful flocks drinking at the stone trough, Isaac's quiet perseverance shows that patient integrity outlasts every quarrel and makes the land flourish!"},
+        ],
+        "visual_details": [
+            "Gentle bearded Patriarch Isaac kneeling gratefully beside a restored circular limestone well cupping crystal-clear spring water in his hands.",
+            "Two faithful shepherds drawing a brimming wooden bucket on a woven rope beneath sturdy acacia timbers.",
+            "Peaceful sheep drinking from the stone trough amid sunlit golden wheat fields and olive hills.",
+        ],
+        "torah_meaning": "Parashat Toldot ('Generations') celebrates quiet strength: Isaac didn't need dramatic headlines — by faithfully reopening ancestral wells and refusing to sink into petty strife, he built space where everyone could flourish.",
+        "takeaway": "Honor your roots by uncovering the living water beneath them — and walk away from pointless quarrels toward wide-open peace.",
+    },
 }
 
 
