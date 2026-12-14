@@ -1674,6 +1674,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Purim celebrates 'V'Nahafoch Hu' — everything turning upside-down for the good. Even when Divine light feels hidden behind ordinary politics and history, courage, unity, and generosity turn sorrow into everlasting joy.",
         "takeaway": "True Purim joy shines brightest when we strengthen friendships and make sure nobody in need is forgotten.",
     },
+    "/art/shemini-aaron-moses-blessing-israel.jpg": {
+        "title": "Shemini — The Eighth Day: Aaron & Moses Blessing Israel",
+        "verse_anchor": "Leviticus 9:22–23 · Rashi & Midrash Sifra",
+        "hotspots": [
+            {"x": 29, "y": 35, "icon": "🙌", "label": "Aaron Raising Both Hands (Birkat Kohanim)", "detail": "Leviticus 9:22 & Rashi: Completing the inaugural service of the Eighth Day, Aaron lifted his hands over the entire nation and blessed them with the timeless Priestly Blessing: 'May the Lord bless you and guard you!'"},
+            {"x": 43, "y": 42, "icon": "🤝", "label": "Moses & Aaron Blessing Together in Unity", "detail": "Leviticus 9:23: Moses and Aaron entered the Tent of Meeting together and emerged side by side to bless Israel — teaching that humble partnership in leadership invites the Shechinah to dwell among the people."},
+            {"x": 73, "y": 67, "icon": "👨‍👩‍👧‍👦", "label": "Israel Rejoicing on the Eighth Day (Yom HaShemini)", "detail": "Midrash Sifra: Seven represents the complete cycle of nature; Eight (Shemini) represents rising above nature into enduring holiness — celebrated together by men, women, and children on Rosh Chodesh Nisan."},
+        ],
+        "visual_details": [
+            "Aaron the High Priest dressed in his sky-blue Me'il with bells and pomegranates, woven Efod, twelve-stone Choshen, white turban, and blank gold Tzitz lifting both hands in Birkat Kohanim.",
+            "Moses standing humbly beside his brother Aaron with his shepherd's staff beneath gilded acacia pillars and tekhelet, argaman, and crimson Mishkan curtains.",
+            "Multigenerational Israelite families gathered attentively in warm golden morning sunlight under the Sinai cliffs.",
+        ],
+        "torah_meaning": "Rashi teaches that the Divine Presence finally rested upon the Mishkan only when Moses and Aaron prayed and blessed the people together — proving unity is the vessel that holds blessing.",
+        "takeaway": "When leaders lift others up together in humility and love, blessing overflows to the entire community.",
+    },
 }
 
 

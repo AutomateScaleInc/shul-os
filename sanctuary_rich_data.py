@@ -2541,6 +2541,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/tzav-perpetual-fire-esh-tamid.jpg",
     "/art/tzav-todah-thanksgiving-forty-loaves.jpg",
     "/art/purim-megillah-mishloach-manot-joy.jpg",
+    "/art/shemini-aaron-moses-blessing-israel.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2602,24 +2603,25 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/terumah-seven-branch-menorah.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "behaalotecha"},
     "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg": {"tetzaveh", "emor", "behaalotecha"},
     "/art/tetzaveh-choshen-breastplate-vestments.jpg": {"tetzaveh", "pekudei", "tzav"},
-    "/art/tetzaveh-golden-incense-altar-ketoret.jpg": {"tetzaveh", "ki-tisa", "vayakhel", "pekudei", "acharei-mot"},
+    "/art/tetzaveh-golden-incense-altar-ketoret.jpg": {"tetzaveh", "ki-tisa", "vayakhel", "pekudei", "shmini", "shemini", "acharei-mot"},
     "/art/ki-tisa-half-shekel-equal-unity.jpg": {"ki-tisa", "vayakhel", "pekudei"},
     "/art/ki-tisa-copper-laver-mirrors.jpg": {"ki-tisa", "vayakhel", "pekudei"},
     "/art/ki-tisa-second-tablets-thirteen-attributes.jpg": {"ki-tisa", "ekev", "yom-kippur"},
     "/art/vayakhel-wise-hearted-artisans-weaving.jpg": {"vayakhel", "pekudei"},
     "/art/pekudei-mishkan-accounting-moses-blessing.jpg": {"pekudei", "vayakhel"},
     "/art/pekudei-cloud-of-glory-mishkan-completion.jpg": {"pekudei", "naso", "behaalotecha"},
-    "/art/vayikra-humble-call-ohel-moed.jpg": {"vayikra", "tzav", "shemini"},
+    "/art/vayikra-humble-call-ohel-moed.jpg": {"vayikra", "tzav", "shmini", "shemini"},
     "/art/vayikra-humble-minchah-flour-offering.jpg": {"vayikra", "tzav"},
     "/art/vayikra-children-learning-torat-kohanim.jpg": {"vayikra", "vaetchanan", "shavuot"},
-    "/art/tzav-perpetual-fire-esh-tamid.jpg": {"tzav", "shemini"},
+    "/art/tzav-perpetual-fire-esh-tamid.jpg": {"tzav", "shmini", "shemini"},
     "/art/tzav-todah-thanksgiving-forty-loaves.jpg": {"tzav", "emor"},
     "/art/purim-megillah-mishloach-manot-joy.jpg": {"tetzaveh", "ki-tisa", "vayikra", "tzav", "purim"},
+    "/art/shemini-aaron-moses-blessing-israel.jpg": {"shmini", "shemini", "naso"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav"},
     "/art/sinai-tablets.jpg": {"yitro", "mishpatim", "ki-tisa", "vaetchanan"},
-    "/art/mishkan-tabernacle.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "vayikra", "tzav"},
+    "/art/mishkan-tabernacle.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "vayikra", "tzav", "shmini", "shemini"},
     "/art/noah-rainbow.jpg": {"noach"},
     "/art/akedah-moriah.jpg": {"vayera"},
     "/art/jonah-sea.jpg": {"yom-kippur", "haazinu"},
@@ -2853,6 +2855,28 @@ PARASHA_CURATED_EXTRAS = {
         "/art/mishkan-tabernacle.jpg",
         "/art/solomon-temple.jpg",
     ],
+    "shmini": [
+        "/art/shemini-aaron-moses-blessing-israel.jpg",
+        "/art/tzav-perpetual-fire-esh-tamid.jpg",
+        "/art/vayikra-humble-call-ohel-moed.jpg",
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
+        "/art/mishkan-tabernacle.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/sacred-symbols.jpg",
+    ],
+    "shemini": [
+        "/art/shemini-aaron-moses-blessing-israel.jpg",
+        "/art/tzav-perpetual-fire-esh-tamid.jpg",
+        "/art/vayikra-humble-call-ohel-moed.jpg",
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
+        "/art/mishkan-tabernacle.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/sacred-symbols.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -2978,6 +3002,7 @@ ART_CAPTIONS = {
     "/art/tzav-perpetual-fire-esh-tamid.jpg": "Esh Tamid — The Perpetual Altar Fire & Morning Service of Humility · Tzav",
     "/art/tzav-todah-thanksgiving-forty-loaves.jpg": "Korban Todah — The Thanksgiving Feast of Forty Loaves Shared in Joy · Tzav",
     "/art/purim-megillah-mishloach-manot-joy.jpg": "Purim Sameach — Megillat Esther, Mishloach Manot & Matanot LaEvyonim · Purim",
+    "/art/shemini-aaron-moses-blessing-israel.jpg": "Yom HaShemini — Aaron & Moses Blessing Israel (Birkat Kohanim) · Shemini",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3169,6 +3194,24 @@ PARASHA_STORY_ARTS = {
         "/art/tetzaveh-choshen-breastplate-vestments.jpg",       # Fri · 6th Aliyah: Inauguration of Aaron & Sons (Miluim) in Sacred Vestments
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Seven Days of Dedication & Sanctuary Peace · Shabbat Tzav
     ),
+    "shmini": (
+        "/art/shemini-aaron-moses-blessing-israel.jpg",          # Sun · 1st Aliyah: Yom HaShemini — Eighth Day & Aaron and Moses blessing Israel
+        "/art/tzav-perpetual-fire-esh-tamid.jpg",                # Mon · 2nd Aliyah: Inaugural offerings & Heavenly fire upon the Altar
+        "/art/vayikra-humble-call-ohel-moed.jpg",                # Tue · 3rd Aliyah: Reverence in the Sanctuary & Vayidom Aharon (Dignified Silence)
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",        # Wed · 4th Aliyah: Distinguishing between sacred & ordinary (Lehavdil)
+        "/art/mishkan-tabernacle.jpg",                           # Thu · 5th Aliyah: Moses honoring Aaron's wisdom & humility in Halachah
+        "/art/canaan-olive-groves.jpg",                          # Fri · 6th Aliyah: Kashrut — Sanctifying nourishment & conscious daily living
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'Sanctify Yourselves and Be Holy' · Shabbat Parashat Shemini
+    ),
+    "shemini": (
+        "/art/shemini-aaron-moses-blessing-israel.jpg",
+        "/art/tzav-perpetual-fire-esh-tamid.jpg",
+        "/art/vayikra-humble-call-ohel-moed.jpg",
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
+        "/art/mishkan-tabernacle.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/shabbat-table-candles.jpg",
+    ),
 }
 
 
@@ -3183,6 +3226,8 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Shmini / Shemini — Eighth Day Priestly Blessing (Aaron & Moses Blessing Israel)
+        (("eighth day", "lifted up his hands toward the people", "blessed the people", "glory of the lord appeared to all", "birkat kohanim", "shemini", "shmini"), "/art/shemini-aaron-moses-blessing-israel.jpg"),
         # Parashat Tzav & Purim — Perpetual Altar Fire (Esh Tamid), Thanksgiving 40 Loaves (Todah), Purim Four Mitzvot
         (("perpetual fire", "continual fire", "never go out", "esh tamid", "take up the ashes", "terumat hadeshen", "fire on the altar"), "/art/tzav-perpetual-fire-esh-tamid.jpg"),
         (("thanksgiving", "korban todah", "todah", "unleavened cakes", "leavened bread", "forty loaves", "eaten on the day"), "/art/tzav-todah-thanksgiving-forty-loaves.jpg"),
