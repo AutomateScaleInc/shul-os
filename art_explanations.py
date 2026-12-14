@@ -1834,6 +1834,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Even after warning of hard trials, Sefer Vayikra closes with an unbreakable promise of eternal love: 'Yet for all that, I will not reject them nor break My covenant with them' (Lev 26:44). Chazak, Chazak, VeNitchazek!",
         "takeaway": "Peace is the vessel that holds every other blessing — keep walking forward in Torah, and blessing meets every step.",
     },
+    "/art/bamidbar-twelve-tribal-banners-encampment.jpg": {
+        "title": "Bamidbar — Ish Al Diglo: Twelve Tribal Banners Around the Mishkan",
+        "verse_anchor": "Numbers 1:2 & 2:1–34 · Midrash Bamidbar Rabbah 2:7",
+        "hotspots": [
+            {"x": 14, "y": 42, "icon": "🚩", "label": "Jewel-Toned Tribal Banners (Ish Al Diglo · Num 2:2)", "detail": "Midrash Bamidbar Rabbah 2:7: Each tribe flew a banner matching the exact gemstone color on the High Priest's Choshen — honoring unique family identity while marching together in unity."},
+            {"x": 53, "y": 54, "icon": "🏛️", "label": "The Mishkan at the Exact Center of the Camp", "detail": "Numbers 2:2: Every tribe's tent faced inward toward the Sanctuary — teaching that holiness, Torah, and community sit at the heart of every Jewish home."},
+            {"x": 73, "y": 82, "icon": "💎", "label": "Every Soul Counted With Love (Se'u Et Rosh · Num 1:2)", "detail": "Rashi (Num 1:1): Because Israel is so precious to G-d, He counts them again and again — just as someone lovingly counts their most treasured jewels one by one, leaving nobody overlooked."},
+        ],
+        "visual_details": [
+            "Rippling woven linen tribal banners in sapphire blue, crimson, emerald, amethyst, and gold embroidered with subtle geometric borders along carved acacia poles.",
+            "The complete four-quadrant Israelite encampment arranged in tranquil symmetry around the white-linen Mishkan courtyard and rising morning incense.",
+            "Modest biblical families gathered calmly outside their desert tents beneath sunlit rose-ochre Sinai mountain cliffs.",
+        ],
+        "torah_meaning": "Parashat Bamidbar is always read just before Shavuot: Torah was given in an open wilderness (Bamidbar) so anyone who makes themselves humble and open like a desert can receive its wisdom freely.",
+        "takeaway": "Celebrate your unique banner while keeping Torah and community at the center — every single person counts.",
+    },
+    "/art/naso-birkat-kohanim-priestly-blessing.jpg": {
+        "title": "Nasso — Birkat Kohanim: The Threefold Priestly Blessing of Peace",
+        "verse_anchor": "Numbers 6:22–27 · Talmud Sotah 38b & Rashi",
+        "hotspots": [
+            {"x": 36, "y": 46, "icon": "🙏", "label": "Kohanim Veiled in Tallitot on the Duchan (Num 6:23)", "detail": "Numbers 6:23 & Blessing Before Duchaning: Standing barefoot/in socks with faces and raised hands veiled beneath ivory Tallitot, the Kohanim bless 'with love' (B'Ahavah) as humble channels of Heaven's blessing."},
+            {"x": 71, "y": 73, "icon": "👨‍👧‍👦", "label": "Father Sheltering Children Under His Tallit", "detail": "One of Judaism's most tender traditions: parents draw their children beneath their Tallit during Birkat Kohanim, whispering the timeless Friday-night blessing that shelters every generation."},
+            {"x": 24, "y": 28, "icon": "🕊️", "label": "Threefold Blessing Culminating in Shalom (Num 6:24–26)", "detail": "Three verses of 3, 5, and 7 words rise toward their final crown — SHALOM (Peace). The Mishnah (Uktzin 3:12) declares: 'G-d found no vessel capable of holding blessing for Israel except Peace!'"},
+        ],
+        "visual_details": [
+            "Three Orthodox Kohanim on the raised Duchan before a burgundy velvet Ark curtain, completely draped beneath flowing ivory-and-blue-striped wool Tallitot.",
+            "A loving father wrapping his Tallit gently around his two peaceful, eyes-closed young children amidst a bowed multigenerational congregation.",
+            "Warm diagonal golden afternoon sunlight streaming through arched Jerusalem limestone windows across the hushed sanctuary.",
+        ],
+        "torah_meaning": "The Torah concludes Birkat Kohanim with 'And I [G-d] will bless them' (Num 6:27) — reminding both Kohen and congregation that human kindness opens the channel, and Heaven fills it with peace.",
+        "takeaway": "Speak words of blessing with love and humility — peace (Shalom) is the vessel that holds every gift.",
+    },
+    "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg": {
+        "title": "Beha'alotcha — Kindling the 7-Branch Menorah & Two Silver Trumpets",
+        "verse_anchor": "Numbers 8:1–4 & 10:1–10 · Rashi & Ramban",
+        "hotspots": [
+            {"x": 36, "y": 45, "icon": "🕯️", "label": "Aaron Kindling the 7-Branch Menorah (Beha'alotcha)", "detail": "Rashi (Num 8:2): Why does the Torah say 'When you cause the lamps to RISE (Beha'alotcha)' rather than 'light'? Because a true teacher holds the flame until the other person's light rises independently on its own!"},
+            {"x": 67, "y": 31, "icon": "🎺", "label": "Two Pure-Silver Trumpets (Chatzotzrot · Num 10:2)", "detail": "Numbers 10:2–10: Hammered from pure silver to summon the entire community in harmony, signal every journey forward, and rejoice on Rosh Chodesh and the Festivals."},
+            {"x": 19, "y": 54, "icon": "📜", "label": "'Vayehi Binsoa Ha'Aron' — Opening the Torah Ark (Num 10:35)", "detail": "Beha'alotcha gives us the two verses framed by inverted Hebrew Nuns that we sing every Shabbat and Monday/Thursday whenever the Torah Ark opens in synagogues worldwide."},
+        ],
+        "visual_details": [
+            "Aaron on the three-stepped stone pedestal inside the parted tekhelet and argaman sanctuary doorway gently kindling the exact seven-branched pure-gold Menorah.",
+            "Two white-linen Kohanim in the sunlit Mishkan courtyard sounding two long straight hammered silver ceremonial trumpets (Chatzotzrot).",
+            "White woven courtyard hangings glowing against sunlit Sinai sandstone cliffs under warm dawn clouds.",
+        ],
+        "torah_meaning": "Rashi notes that Aaron never grew tired or bored of lighting the exact same Menorah every single day for decades ('And Aaron did so' — Num 8:3): daily consistency performed with fresh love never fades.",
+        "takeaway": "True leadership empowers others until their own flame rises independently — and stays faithful in daily light.",
+    },
 }
 
 

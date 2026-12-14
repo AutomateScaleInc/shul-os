@@ -2551,6 +2551,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/emor-sacred-festivals-omer-counting.jpg",
     "/art/behar-shemittah-yovel-shofar-liberty.jpg",
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg",
+    "/art/bamidbar-twelve-tribal-banners-encampment.jpg",
+    "/art/naso-birkat-kohanim-priestly-blessing.jpg",
+    "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2604,28 +2607,28 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/beshalach-water-from-rock-horeb.jpg": {"beshalach"},
     "/art/yitro-counsel-judges-tents.jpg": {"yitro"},
     "/art/yitro-encampment-mount-sinai.jpg": {"yitro", "bamidbar", "shavuot"},
-    "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "vaetchanan", "shavuot"},
+    "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "beha'alotcha", "behaalotecha", "vaetchanan", "shavuot"},
     "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "kedoshim", "behar", "ki-tetzei"},
     "/art/mishpatim-helping-burdened-donkey.jpg": {"mishpatim", "ki-tetzei"},
-    "/art/terumah-willing-heart-gifts.jpg": {"terumah", "vayakhel", "pekudei"},
-    "/art/terumah-golden-ark-shulchan.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei"},
-    "/art/terumah-seven-branch-menorah.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "behaalotecha"},
-    "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg": {"tetzaveh", "emor", "behaalotecha"},
+    "/art/terumah-willing-heart-gifts.jpg": {"terumah", "vayakhel", "pekudei", "nasso", "naso"},
+    "/art/terumah-golden-ark-shulchan.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "nasso", "naso"},
+    "/art/terumah-seven-branch-menorah.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "beha'alotcha", "behaalotecha"},
+    "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg": {"tetzaveh", "emor", "beha'alotcha", "behaalotecha"},
     "/art/tetzaveh-choshen-breastplate-vestments.jpg": {"tetzaveh", "pekudei", "tzav"},
     "/art/tetzaveh-golden-incense-altar-ketoret.jpg": {"tetzaveh", "ki-tisa", "vayakhel", "pekudei", "shmini", "shemini", "achrei-mot", "acharei-mot"},
-    "/art/ki-tisa-half-shekel-equal-unity.jpg": {"ki-tisa", "vayakhel", "pekudei"},
+    "/art/ki-tisa-half-shekel-equal-unity.jpg": {"ki-tisa", "vayakhel", "pekudei", "bamidbar"},
     "/art/ki-tisa-copper-laver-mirrors.jpg": {"ki-tisa", "vayakhel", "pekudei", "metzora"},
     "/art/ki-tisa-second-tablets-thirteen-attributes.jpg": {"ki-tisa", "ekev", "yom-kippur"},
     "/art/vayakhel-wise-hearted-artisans-weaving.jpg": {"vayakhel", "pekudei"},
-    "/art/pekudei-mishkan-accounting-moses-blessing.jpg": {"pekudei", "vayakhel"},
-    "/art/pekudei-cloud-of-glory-mishkan-completion.jpg": {"pekudei", "naso", "behaalotecha"},
+    "/art/pekudei-mishkan-accounting-moses-blessing.jpg": {"pekudei", "vayakhel", "bamidbar"},
+    "/art/pekudei-cloud-of-glory-mishkan-completion.jpg": {"pekudei", "nasso", "naso", "beha'alotcha", "behaalotecha"},
     "/art/vayikra-humble-call-ohel-moed.jpg": {"vayikra", "tzav", "shmini", "shemini"},
     "/art/vayikra-humble-minchah-flour-offering.jpg": {"vayikra", "tzav", "metzora"},
     "/art/vayikra-children-learning-torat-kohanim.jpg": {"vayikra", "tazria", "vaetchanan", "shavuot"},
     "/art/tzav-perpetual-fire-esh-tamid.jpg": {"tzav", "shmini", "shemini"},
-    "/art/tzav-todah-thanksgiving-forty-loaves.jpg": {"tzav", "emor"},
+    "/art/tzav-todah-thanksgiving-forty-loaves.jpg": {"tzav", "emor", "beha'alotcha", "behaalotecha"},
     "/art/purim-megillah-mishloach-manot-joy.jpg": {"tetzaveh", "ki-tisa", "vayikra", "tzav", "purim"},
-    "/art/shemini-aaron-moses-blessing-israel.jpg": {"shmini", "shemini", "tazria", "emor", "naso"},
+    "/art/shemini-aaron-moses-blessing-israel.jpg": {"shmini", "shemini", "tazria", "emor", "nasso", "naso"},
     "/art/shemini-kosher-table-holiness-daily-life.jpg": {"shmini", "shemini", "metzora", "kedoshim", "reeh"},
     "/art/tazria-brit-milah-joyful-welcome.jpg": {"tazria", "lech-lecha"},
     "/art/metzora-guarding-speech-clean-words.jpg": {"tazria", "metzora"},
@@ -2635,6 +2638,9 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/emor-sacred-festivals-omer-counting.jpg": {"emor", "pinchas", "reeh"},
     "/art/behar-shemittah-yovel-shofar-liberty.jpg": {"behar", "bechukotai", "reeh"},
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": {"bechukotai", "behar", "ekev"},
+    "/art/bamidbar-twelve-tribal-banners-encampment.jpg": {"bamidbar", "nasso", "naso", "beha'alotcha", "behaalotecha", "balak"},
+    "/art/naso-birkat-kohanim-priestly-blessing.jpg": {"nasso", "naso", "bamidbar"},
+    "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg": {"beha'alotcha", "behaalotecha", "pinchas"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav", "achrei-mot", "acharei-mot"},
@@ -2668,7 +2674,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/jacob-blessing-twelve-tribes.jpg": {"vayechi"},
     "/art/hebron-machpelah-procession.jpg": {"vayechi"},
     "/art/chanukah-window-menorah.jpg": {"vayeshev", "miketz"},
-    "/art/shavuot-bikkurim-basket.jpg": {"emor", "bamidbar", "naso", "ki-tavo", "shavuot"},
+    "/art/shavuot-bikkurim-basket.jpg": {"emor", "bamidbar", "nasso", "naso", "beha'alotcha", "behaalotecha", "ki-tavo", "shavuot"},
     "/art/rosh-hashanah-shofar.jpg": {"nitzavim", "vayeilech", "haazinu", "rosh-hashanah"},
     "/art/yom-kippur-white-ark.jpg": {"achrei-mot", "acharei-mot", "haazinu", "yom-kippur"},
 }
@@ -2983,6 +2989,61 @@ PARASHA_CURATED_EXTRAS = {
         "/art/canaan-olive-groves.jpg",
         "/art/promised-land.jpg",
     ],
+    "bamidbar": [
+        "/art/bamidbar-twelve-tribal-banners-encampment.jpg",
+        "/art/ki-tisa-half-shekel-equal-unity.jpg",
+        "/art/yitro-encampment-mount-sinai.jpg",
+        "/art/pekudei-mishkan-accounting-moses-blessing.jpg",
+        "/art/negev-desert-pillars.jpg",
+        "/art/ruth-harvest.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/shavuot-bikkurim-basket.jpg",
+        "/art/jerusalem-scroll.jpg",
+    ],
+    "nasso": [
+        "/art/naso-birkat-kohanim-priestly-blessing.jpg",
+        "/art/terumah-golden-ark-shulchan.jpg",
+        "/art/shabbat-lights-peace.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/terumah-willing-heart-gifts.jpg",
+        "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/bamidbar-twelve-tribal-banners-encampment.jpg",
+        "/art/shavuot-bikkurim-basket.jpg",
+    ],
+    "naso": [
+        "/art/naso-birkat-kohanim-priestly-blessing.jpg",
+        "/art/terumah-golden-ark-shulchan.jpg",
+        "/art/shabbat-lights-peace.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/terumah-willing-heart-gifts.jpg",
+        "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/bamidbar-twelve-tribal-banners-encampment.jpg",
+        "/art/shavuot-bikkurim-basket.jpg",
+    ],
+    "beha'alotcha": [
+        "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg",
+        "/art/terumah-seven-branch-menorah.jpg",
+        "/art/tzav-todah-thanksgiving-forty-loaves.jpg",
+        "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",
+        "/art/yitro-matan-torah-sinai-shofar.jpg",
+        "/art/shavuot-bikkurim-basket.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg",
+        "/art/negev-desert-pillars.jpg",
+    ],
+    "behaalotecha": [
+        "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg",
+        "/art/terumah-seven-branch-menorah.jpg",
+        "/art/tzav-todah-thanksgiving-forty-loaves.jpg",
+        "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",
+        "/art/yitro-matan-torah-sinai-shofar.jpg",
+        "/art/shavuot-bikkurim-basket.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg",
+        "/art/negev-desert-pillars.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -3118,6 +3179,9 @@ ART_CAPTIONS = {
     "/art/emor-sacred-festivals-omer-counting.jpg": "Mo'adei Hashem — Sacred Festivals, Omer Counting & Four Species · Emor",
     "/art/behar-shemittah-yovel-shofar-liberty.jpg": "Shemittah & Yovel — Sabbath of the Land & Jubilee Shofar of Liberty · Behar",
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": "Im Bechukotai Telechu — Gentle Rain & Peace in the Land · Chazak Sefer Vayikra",
+    "/art/bamidbar-twelve-tribal-banners-encampment.jpg": "Ish Al Diglo — Twelve Tribal Banners Encamped Around the Mishkan · Bamidbar",
+    "/art/naso-birkat-kohanim-priestly-blessing.jpg": "Birkat Kohanim — The Threefold Priestly Blessing of Peace (Shalom) · Nasso",
+    "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg": "Beha'alotcha — Aaron Kindling the 7-Branch Menorah & Two Silver Trumpets · Beha'alotcha",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3399,6 +3463,51 @@ PARASHA_STORY_ARTS = {
         "/art/sacred-symbols.jpg",                               # Fri · 6th Aliyah: Erchin — Intrinsic sacred value of every single human being (Lev 27)
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Chazak, Chazak, VeNitchazek! — Completing Sefer Vayikra
     ),
+    "bamidbar": (
+        "/art/bamidbar-twelve-tribal-banners-encampment.jpg",    # Sun · 1st Aliyah: Ish Al Diglo — Twelve tribal banners around the Mishkan
+        "/art/ki-tisa-half-shekel-equal-unity.jpg",              # Mon · 2nd Aliyah: Se'u Et Rosh — Counting every soul with love & dignity
+        "/art/yitro-encampment-mount-sinai.jpg",                 # Tue · 3rd Aliyah: Four quadrants arrayed in harmony facing the Sanctuary
+        "/art/pekudei-mishkan-accounting-moses-blessing.jpg",    # Wed · 4th Aliyah: Levite families safeguarding & carrying the sacred vessels
+        "/art/negev-desert-pillars.jpg",                         # Thu · 5th Aliyah: Ownerless wilderness — Torah belongs to every open heart
+        "/art/ruth-harvest.jpg",                                 # Fri · 6th Aliyah: Preparing for Shavuot & Megillat Ruth's fields of kindness
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Carrying Holiness Wherever We Journey · Shabbat Bamidbar
+    ),
+    "nasso": (
+        "/art/naso-birkat-kohanim-priestly-blessing.jpg",        # Sun · 1st Aliyah: Birkat Kohanim — Threefold Priestly Blessing of Peace (Shalom)
+        "/art/terumah-golden-ark-shulchan.jpg",                  # Mon · 2nd Aliyah: Gershon & Merari carrying the Mishkan curtains & beams
+        "/art/shabbat-lights-peace.jpg",                         # Tue · 3rd Aliyah: Shalom Bayit — Peace in the Jewish home above all
+        "/art/canaan-olive-groves.jpg",                          # Wed · 4th Aliyah: The Nazirite vow & sacred balance in daily life
+        "/art/terumah-willing-heart-gifts.jpg",                  # Thu · 5th Aliyah: Twelve Tribal Princes presenting identical dedication offerings
+        "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",    # Fri · 6th Aliyah: Gentle Voice speaking from above the Ark (Num 7:89)
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'May the Lord Grant You Peace' · Shabbat Parashat Nasso
+    ),
+    "naso": (
+        "/art/naso-birkat-kohanim-priestly-blessing.jpg",
+        "/art/terumah-golden-ark-shulchan.jpg",
+        "/art/shabbat-lights-peace.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/terumah-willing-heart-gifts.jpg",
+        "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",
+        "/art/shabbat-table-candles.jpg",
+    ),
+    "beha'alotcha": (
+        "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg",  # Sun · 1st Aliyah: Aaron kindling the 7-branch Menorah & Two Pure-Silver Trumpets
+        "/art/terumah-seven-branch-menorah.jpg",                 # Mon · 2nd Aliyah: Hammered from one solid block of pure gold (Mikshah Achat)
+        "/art/tzav-todah-thanksgiving-forty-loaves.jpg",         # Tue · 3rd Aliyah: Pesach Sheni ('Why should we be left out?' — Second chances!)
+        "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",    # Wed · 4th Aliyah: Pillar of Cloud & Fire guiding every journey of Israel
+        "/art/yitro-matan-torah-sinai-shofar.jpg",               # Thu · 5th Aliyah (Erev Shavuot 5787): Standing anew at Mount Sinai
+        "/art/shavuot-bikkurim-basket.jpg",                      # Fri · 6th Aliyah (SHAVUOT 5787 · 6 Sivan): First Fruits (Bikkurim) & Matan Torah
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah (2nd Day Shavuot): Seventy Elders, Humility of Moses & Shabbat
+    ),
+    "behaalotecha": (
+        "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg",
+        "/art/terumah-seven-branch-menorah.jpg",
+        "/art/tzav-todah-thanksgiving-forty-loaves.jpg",
+        "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",
+        "/art/yitro-matan-torah-sinai-shofar.jpg",
+        "/art/shavuot-bikkurim-basket.jpg",
+        "/art/shabbat-table-candles.jpg",
+    ),
 }
 
 
@@ -3413,6 +3522,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Sefer Bamidbar — Twelve Tribal Banners, Birkat Kohanim, Aaron Kindling Menorah & Two Silver Trumpets
+        (("by his standard", "ensigns", "tribal banners", "ish al diglo", "encamp around", "wilderness of sinai", "bamidbar"), "/art/bamidbar-twelve-tribal-banners-encampment.jpg"),
+        (("bless you and keep you", "bless you and guard you", "make his face shine", "grant you peace", "birkat kohanim", "priestly blessing", "nasso", "naso"), "/art/naso-birkat-kohanim-priestly-blessing.jpg"),
+        (("two silver trumpets", "trumpets of silver", "chatzotzrot", "when you set up the lamps", "light the lamps", "beha'alotcha", "behaalotecha", "rise up, o lord"), "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg"),
         # Parashat Emor, Behar & Bechukotai — Sacred Festivals & Omer, Shemittah & Jubilee Liberty, Gentle Rain & Peace
         (("appointed times", "mo'adei", "count seven", "sefirat haomer", "sheaf of the wave", "citron", "boughs of leafy", "emor"), "/art/emor-sacred-festivals-omer-counting.jpg"),
         (("proclaim liberty", "jubilee", "yovel", "fiftieth year", "sabbath for the land", "shemittah", "seventh year shall be a sabbath", "behar"), "/art/behar-shemittah-yovel-shofar-liberty.jpg"),
