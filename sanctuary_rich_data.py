@@ -116,7 +116,7 @@ SYMBOLS = [
         "name": "Mezuzah (Doorpost Scroll)",
         "he_name": "מְזוּזָה",
         "source_ref": "Deuteronomy 6:9 · Deuteronomy 11:20",
-        "art": "/art/jerusalem-scroll.jpg",
+        "art": "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg",
         "meaning": "Handwritten parchment of the Shema placed slanted on the doorpost — sanctifying the threshold between private home and public world.",
         "classical": "Why slanted? A loving compromise between Rashi (vertical) and his grandson Rabbeinu Tam (horizontal) — teaching that peaceful harmony in a home outweighs winning every argument!",
         "today": "Touching the Mezuzah as you cross your doorway is a daily mindfulness reset: carry integrity and compassion from home out into the workplace, and leave stress at the door when returning to family.",
@@ -138,7 +138,7 @@ SYMBOLS = [
         "name": "Tallit & Tzitzit (Fringes)",
         "he_name": "טַלִּית וְצִיצִית",
         "source_ref": "Numbers 15:37-41",
-        "art": "/art/sinai-tablets.jpg",
+        "art": "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg",
         "meaning": "Knotted fringes on the four corners of a garment — a visual reminder of the 613 mitzvot (gematria of Tzitzit 600 + 8 strings + 5 knots = 613) and moral clarity.",
         "classical": "The Talmud (Menachot 43b) notes the thread of tekhelet (sky-blue) recalls the sea, which recalls the sky, which recalls the Throne of Glory — lifting our eyes above impulse.",
         "today": "Like tying a string around your finger for what truly counts, Tzitzit teaches habit design: put visible reminders of your core values right in your line of sight before you make tough choices.",
@@ -440,7 +440,7 @@ STORY_ENRICHMENT = {
         ],
     },
     "12-shema-and-moses-farewell": {
-        "art": "/art/jerusalem-scroll.jpg",
+        "art": "/art/devarim-moses-farewell-teaching-jordan.jpg",
         "characters": ["moses", "joshua-caleb"],
         "symbols": ["mezuzah", "sefer-torah", "etz-chaim"],
         "today_title": "'It Is Not in Heaven' — Living Torah Every Day",
@@ -2561,6 +2561,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/pinchas-daughters-zelophehad-justice.jpg",
     "/art/matot-sacred-word-keeping-promises.jpg",
     "/art/masei-forty-two-journeys-cities-of-refuge.jpg",
+    "/art/devarim-moses-farewell-teaching-jordan.jpg",
+    "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg",
+    "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2610,13 +2613,13 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/bo-kiddush-hachodesh-new-moon.jpg": {"bo"},
     "/art/bo-exodus-egypt-dawn.jpg": {"bo", "beshalach", "achrei-mot", "acharei-mot"},
     "/art/beshalach-song-of-the-sea.jpg": {"beshalach"},
-    "/art/beshalach-manna-wilderness-dawn.jpg": {"beshalach"},
+    "/art/beshalach-manna-wilderness-dawn.jpg": {"beshalach", "eikev", "ekev"},
     "/art/beshalach-water-from-rock-horeb.jpg": {"beshalach", "chukat", "chukas"},
-    "/art/yitro-counsel-judges-tents.jpg": {"yitro", "pinchas"},
+    "/art/yitro-counsel-judges-tents.jpg": {"yitro", "pinchas", "devarim"},
     "/art/yitro-encampment-mount-sinai.jpg": {"yitro", "bamidbar", "shavuot"},
     "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "beha'alotcha", "behaalotecha", "vaetchanan", "shavuot"},
-    "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "kedoshim", "behar", "ki-tetzei"},
-    "/art/mishpatim-helping-burdened-donkey.jpg": {"mishpatim", "ki-tetzei"},
+    "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "kedoshim", "behar", "ki-tetzei", "ki-teitzei"},
+    "/art/mishpatim-helping-burdened-donkey.jpg": {"mishpatim", "ki-tetzei", "ki-teitzei"},
     "/art/terumah-willing-heart-gifts.jpg": {"terumah", "vayakhel", "pekudei", "nasso", "naso"},
     "/art/terumah-golden-ark-shulchan.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "nasso", "naso"},
     "/art/terumah-seven-branch-menorah.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "beha'alotcha", "behaalotecha"},
@@ -2625,7 +2628,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/tetzaveh-golden-incense-altar-ketoret.jpg": {"tetzaveh", "ki-tisa", "vayakhel", "pekudei", "shmini", "shemini", "achrei-mot", "acharei-mot", "korach"},
     "/art/ki-tisa-half-shekel-equal-unity.jpg": {"ki-tisa", "vayakhel", "pekudei", "bamidbar"},
     "/art/ki-tisa-copper-laver-mirrors.jpg": {"ki-tisa", "vayakhel", "pekudei", "metzora", "chukat", "chukas"},
-    "/art/ki-tisa-second-tablets-thirteen-attributes.jpg": {"ki-tisa", "ekev", "yom-kippur"},
+    "/art/ki-tisa-second-tablets-thirteen-attributes.jpg": {"ki-tisa", "eikev", "ekev", "yom-kippur"},
     "/art/vayakhel-wise-hearted-artisans-weaving.jpg": {"vayakhel", "pekudei"},
     "/art/pekudei-mishkan-accounting-moses-blessing.jpg": {"pekudei", "vayakhel", "bamidbar", "korach"},
     "/art/pekudei-cloud-of-glory-mishkan-completion.jpg": {"pekudei", "nasso", "naso", "beha'alotcha", "behaalotecha"},
@@ -2655,6 +2658,9 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/pinchas-daughters-zelophehad-justice.jpg": {"pinchas", "masei", "matot-masei"},
     "/art/matot-sacred-word-keeping-promises.jpg": {"matot", "matot-masei"},
     "/art/masei-forty-two-journeys-cities-of-refuge.jpg": {"masei", "matot-masei"},
+    "/art/devarim-moses-farewell-teaching-jordan.jpg": {"devarim", "vaetchanan", "nitzavim", "vayeilech", "ha'azinu", "haazinu", "v'zot-haberachah", "vezot-haberachah"},
+    "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg": {"vaetchanan", "eikev", "ekev"},
+    "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg": {"eikev", "ekev", "ki-tavo"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav", "achrei-mot", "acharei-mot"},
@@ -3179,6 +3185,50 @@ PARASHA_CURATED_EXTRAS = {
         "/art/negev-desert-pillars.jpg",
         "/art/jerusalem-scroll.jpg",
     ],
+    "devarim": [
+        "/art/devarim-moses-farewell-teaching-jordan.jpg",
+        "/art/yitro-counsel-judges-tents.jpg",
+        "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg",
+        "/art/negev-desert-pillars.jpg",
+        "/art/jordan-valley-dawn.jpg",
+        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/promised-land.jpg",
+        "/art/jerusalem-scroll.jpg",
+    ],
+    "vaetchanan": [
+        "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg",
+        "/art/devarim-moses-farewell-teaching-jordan.jpg",
+        "/art/yitro-matan-torah-sinai-shofar.jpg",
+        "/art/sinai-tablets.jpg",
+        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/vayikra-children-learning-torat-kohanim.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/shabbat-lights-peace.jpg",
+        "/art/jerusalem-scroll.jpg",
+    ],
+    "eikev": [
+        "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg",
+        "/art/beshalach-manna-wilderness-dawn.jpg",
+        "/art/ki-tisa-second-tablets-thirteen-attributes.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg",
+        "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/samson-wheat-fields.jpg",
+        "/art/promised-land.jpg",
+    ],
+    "ekev": [
+        "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg",
+        "/art/beshalach-manna-wilderness-dawn.jpg",
+        "/art/ki-tisa-second-tablets-thirteen-attributes.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg",
+        "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/samson-wheat-fields.jpg",
+        "/art/promised-land.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -3324,6 +3374,9 @@ ART_CAPTIONS = {
     "/art/pinchas-daughters-zelophehad-justice.jpg": "Ken Benot Tzelofchad Dovrot — Five Wise Sisters Advocating for Eretz Yisrael · Pinchas",
     "/art/matot-sacred-word-keeping-promises.jpg": "Lo Yachel Devaro — Keeping One's Sacred Word & Mutual Responsibility (Arvut) · Matot",
     "/art/masei-forty-two-journeys-cities-of-refuge.jpg": "Eleh Masei — Forty-Two Journeys & the Welcoming City of Refuge · Chazak Sefer Bamidbar",
+    "/art/devarim-moses-farewell-teaching-jordan.jpg": "Eleh HaDevarim — Moses's Loving Farewell Discourse Overlooking the Jordan · Devarim",
+    "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg": "Shema Yisrael — Tefillin, Slanted Mezuzah & Teaching Our Children · Vaetchanan",
+    "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg": "Shivat HaMinim & Birkat HaMazon — Seven Species & Grace After Meals · Eikev",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3749,6 +3802,42 @@ PARASHA_STORY_ARTS = {
         "/art/promised-land.jpg",
         "/art/shabbat-table-candles.jpg",
     ),
+    "devarim": (
+        "/art/devarim-moses-farewell-teaching-jordan.jpg",        # Sun · 1st Aliyah: Eleh HaDevarim — Moses's loving farewell discourse by the Jordan
+        "/art/yitro-counsel-judges-tents.jpg",                   # Mon · 2nd Aliyah: Impartial courts — 'Listen equally to small and great' (Deut 1:17)
+        "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg",   # Tue · 3rd Aliyah: Remembering the spies & choosing courage over fear (Deut 1:25)
+        "/art/negev-desert-pillars.jpg",                         # Wed · 4th Aliyah: Forty years carried 'as a father carries his child' (Deut 1:31–2)
+        "/art/jordan-valley-dawn.jpg",                           # Thu · 5th Aliyah: Standing at the Jordan threshold overlooking Eretz Yisrael
+        "/art/jerusalem-western-wall-dawn.jpg",                  # Fri · 6th Aliyah (Erev Shabbat Chazon): Yearning for Jerusalem & rebuilding in love
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah (Shabbat Chazon): Vision of the Rebuilt Sanctuary & Peace
+    ),
+    "vaetchanan": (
+        "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg",   # Sun · 1st Aliyah: Shema Yisrael, Tefillin, Slanted Mezuzah & Teaching Our Children
+        "/art/devarim-moses-farewell-teaching-jordan.jpg",       # Mon · 2nd Aliyah: Vaetchanan — Moses's heartfelt prayer & love for Eretz Yisrael
+        "/art/yitro-matan-torah-sinai-shofar.jpg",               # Tue · 3rd Aliyah: Standing anew at Mount Sinai — Revelation & National Memory
+        "/art/sinai-tablets.jpg",                                # Wed · 4th Aliyah: Aseret HaDibrot — Ten Commandments & 'Guard the Shabbat' (Shamor)
+        "/art/jerusalem-western-wall-dawn.jpg",                  # Thu · 5th Aliyah (TISHA B'AV 5787 · 9 Av): Tears & Eternal Hope at the Kotel
+        "/art/vayikra-children-learning-torat-kohanim.jpg",      # Fri · 6th Aliyah: 'VeShinantam LeVanecha' — Passing Torah across every generation
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah (SHABBAT NACHAMU): 'Comfort, Comfort My People!' · Shabbat Peace
+    ),
+    "eikev": (
+        "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg", # Sun · 1st Aliyah: Seven Species of Eretz Yisrael & Birkat HaMazon (Grace After Meals)
+        "/art/beshalach-manna-wilderness-dawn.jpg",              # Mon · 2nd Aliyah: 'Not by bread alone does humanity live' (Deut 8:3)
+        "/art/ki-tisa-second-tablets-thirteen-attributes.jpg",   # Tue · 3rd Aliyah: Carving the Second Tablets & Covenant of Forgiveness (Deut 10)
+        "/art/canaan-olive-groves.jpg",                          # Wed · 4th Aliyah (TU B'AV 5787 · 15 Av): Day of Joy, Unity & Vineyards of Judea
+        "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg",   # Thu · 5th Aliyah: Second Paragraph of Shema (Vehayah Im Shamoa · Deut 11:13–21)
+        "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg", # Fri · 6th Aliyah: Seasonal rain & 'A Land G-d's Eyes Rest Upon Always' (Deut 11:12)
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'And You Shall Eat, Be Satisfied, and Bless' · Shabbat Eikev
+    ),
+    "ekev": (
+        "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg",
+        "/art/beshalach-manna-wilderness-dawn.jpg",
+        "/art/ki-tisa-second-tablets-thirteen-attributes.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg",
+        "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg",
+        "/art/shabbat-table-candles.jpg",
+    ),
 }
 
 
@@ -3763,6 +3852,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Sefer Devarim Launch — Devarim (Moses's Farewell), Vaetchanan (Shema/Tefillin/Mezuzah), Eikev (Seven Species & Birkat HaMazon)
+        (("these are the words", "eleh hadevarim", "small and great", "father carries his son", "devarim", "beyond the jordan"), "/art/devarim-moses-farewell-teaching-jordan.jpg"),
+        (("hear, o israel", "shema yisrael", "teach them diligently", "veshinantam", "sign upon your hand", "frontlets", "doorposts of your house", "mezuzah", "tefillin", "vaetchanan", "comfort ye", "nachamu"), "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg"),
+        (("land of wheat", "seven species", "shivat haminim", "eat and be satisfied", "birkat hamazon", "grace after meals", "not by bread alone", "eikev", "ekev"), "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg"),
         # Completing Sefer Bamidbar — Balak (Mah Tovu), Pinchas (Daughters of Zelophehad), Matot (Sacred Word & Arvut), Masei (42 Journeys & Cities of Refuge)
         (("how goodly are your tents", "mah tovu", "your tents, o jacob", "cedar trees beside", "winding brooks", "balak", "balaam"), "/art/balak-mah-tovu-tents-of-jacob.jpg"),
         (("zelophehad", "tzelofchad", "speak rightly", "mahlah", "tirzah", "daughters of", "inheritance among", "covenant of peace", "brit shalom", "pinchas"), "/art/pinchas-daughters-zelophehad-justice.jpg"),

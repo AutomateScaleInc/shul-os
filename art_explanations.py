@@ -1994,6 +1994,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Sefer Bamidbar closes by retracing all forty-two journeys right at the threshold of the Promised Land — teaching that no honest step of our journey is ever wasted. Chazak, Chazak, VeNitchazek!",
         "takeaway": "Every stage of your journey builds strength — keep the roads of compassion wide open, and go from strength to strength!",
     },
+    "/art/devarim-moses-farewell-teaching-jordan.jpg": {
+        "title": "Devarim — Moses's Loving Farewell Discourse Overlooking the Jordan",
+        "verse_anchor": "Deuteronomy 1:1–5, 1:17 & 1:31 · Rashi on Gentle Guidance",
+        "hotspots": [
+            {"x": 34, "y": 40, "icon": "🗣️", "label": "Moses's Gentle Farewell Words (Eleh HaDevarim · Deut 1:1)", "detail": "Rashi (Deut 1:1): Moses hinted gently at past mistakes using quiet place names rather than embarrassing anyone — proving real leadership corrects with dignity, privacy, and deep love."},
+            {"x": 72, "y": 66, "icon": "👨‍👧", "label": "'As a Father Carries His Child' & Equal Justice (Deut 1:17, 31)", "detail": "Deuteronomy 1:31 recalls G-d carrying Israel gently like a parent cradling a child, paired with 1:17's timeless courtroom ethic: 'Listen equally to small and great alike; fear no human face!'"},
+            {"x": 61, "y": 44, "icon": "🏞️", "label": "Threshold of the Jordan & Promised Land (Deut 1:8)", "detail": "Standing on the sunlit plains of Moab right across the Jordan River, Moses turns forty years of memory into clarity and courage for a new generation entering Eretz Yisrael."},
+        ],
+        "visual_details": [
+            "Humble silver-bearded Moses beneath a gnarled ancient acacia tree gesturing warmly with open welcoming palms.",
+            "A rapt multigenerational Israelite assembly — elders, mothers in sapphire headscarves, and fathers holding young children tenderly on their knees.",
+            "The winding blue-silver Jordan River curving across golden sunlit hills toward the Promised Land.",
+        ],
+        "torah_meaning": "Sefer Devarim ('Words') opens the final five weeks of Moses's life: his parting gift is not commands shouted from afar, but heartfelt storytelling, memory, and love spoken eye-to-eye.",
+        "takeaway": "Offer guidance with dignity and love — and remember how far you have already been carried.",
+    },
+    "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg": {
+        "title": "Vaetchanan — Shema Yisrael: Tefillin, Slanted Mezuzah & Teaching Children",
+        "verse_anchor": "Deuteronomy 6:4–9 · Talmud Menachot 33a & Rashi",
+        "hotspots": [
+            {"x": 41, "y": 58, "icon": "🖤", "label": "Tefillin of Arm & Mind (Shel Yad & Shel Rosh · Deut 6:8)", "detail": "Deuteronomy 6:8: 'Bind them as a sign upon your hand and between your eyes' — aligning heart (left arm), mind (head), and daily actions in wholehearted love of G-d."},
+            {"x": 87, "y": 31, "icon": "🚪", "label": "Slanted Silver Mezuzah on the Doorpost (Deut 6:9)", "detail": "Mounted diagonally on the right-hand doorpost — a loving Halachic compromise between Rashi (vertical) and Rabbeinu Tam (horizontal) teaching that Shalom Bayit (home harmony) outweighs winning arguments!"},
+            {"x": 50, "y": 82, "icon": "📜", "label": "'VeShinantam LeVanecha' — Teaching Our Children (Deut 6:7)", "detail": "Immediately after proclaiming 'Shema Yisrael', the Torah commands teaching Torah warmly across generations — turning ordinary afternoons into living Jewish continuity."},
+        ],
+        "visual_details": [
+            "A loving bearded father in dark kippah and striped Tallit tenderly helping his smiling Bar-Mitzvah-age son wrap black leather Tefillin on his left arm and forehead.",
+            "A smiling modest mother in earthen-rose linen lifting her joyful young daughter to touch a gleaming slanted silver Mezuzah on the right stone doorpost.",
+            "A completely unrolled blank cream parchment scroll beside a carved wooden pointer on a cedar courtyard bench bathed in golden Jerusalem sunlight.",
+        ],
+        "torah_meaning": "Parashat Vaetchanan (read every year on Shabbat Nachamu, the Shabbat of Comfort) gives Judaism its eternal heartbeat: Shema Yisrael — Listen deeply, love wholeheartedly, and pass the warmth to your children.",
+        "takeaway": "Love, harmony, and daily presence turn a doorway into a sanctuary and a home into an eternal classroom.",
+    },
+    "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg": {
+        "title": "Eikev — The Seven Species of Israel & Birkat HaMazon (Grace After Meals)",
+        "verse_anchor": "Deuteronomy 8:7–10 & 8:3 · Talmud Berakhot 48b",
+        "hotspots": [
+            {"x": 53, "y": 67, "icon": "🍞", "label": "Birkat HaMazon — Grace After Meals (Deut 8:10)", "detail": "Deuteronomy 8:10: 'And you shall eat, be satisfied, and bless the Lord your G-d for the good land He has given you' — Judaism's unique Torah command to thank G-d AFTER we are already full, when gratitude is hardest to remember!"},
+            {"x": 64, "y": 77, "icon": "🍇", "label": "All Seven Species of Eretz Yisrael (Shivat HaMinim · Deut 8:8)", "detail": "Wheat, barley, grapes, figs, pomegranates, olive oil, and date honey — all seven classic blessings of the Land of Israel, celebrating nourishment, joy, wisdom, and sweetness."},
+            {"x": 34, "y": 46, "icon": "🙏", "label": "Three Generations of Humility & Gratitude (Deut 8:3, 17)", "detail": "Guarding against saying 'My own power and might earned me this wealth' — remembering around the family table that 'humanity does not live by bread alone' keeps every blessing sweet."},
+        ],
+        "visual_details": [
+            "Three joyful generations (bearded grandfather, smiling parents, and two bright-eyed children) gathered in warm thanksgiving around a carved cedar table on a sunlit Judean limestone veranda.",
+            "Two freshly baked braided bread loaves beside all Seven Species in crisp clarity: wheat, bearded barley, deep-purple grapes, halved figs, ruby pomegranates, a glass cruse of olive oil with olive branches, and amber date-honey with Medjool dates.",
+            "Sunlit terraced olive hills and cypress trees stretching peacefully across Judea beyond the limestone arches.",
+        ],
+        "torah_meaning": "Anyone can pray when hungry; Parashat Eikev asks us to pause and bless when we are completely full — turning everyday meals into moments of awe, humility, and family joy.",
+        "takeaway": "Pause to say thank you when life is abundant — gratitude turns every meal and every small blessing into joy.",
+    },
 }
 
 
