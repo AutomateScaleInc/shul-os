@@ -1530,6 +1530,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Chassidus notes that the Second Tablets — carved by human hands after failure and teshuvah — endured unbroken forever, teaching that repair and return reach even higher than untouched perfection.",
         "takeaway": "No mistake is final: sincere teshuvah turns brokenness into a stronger, enduring covenant.",
     },
+    "/art/vayakhel-wise-hearted-artisans-weaving.jpg": {
+        "title": "Vayakhel — Wise-Hearted Artisans & Women Weaving the Mishkan",
+        "verse_anchor": "Exodus 35:25–36:7 · Rashi & Talmud Shabbat 74b",
+        "hotspots": [
+            {"x": 18, "y": 56, "icon": "🧵", "label": "Wise-Hearted Women Weaving Tekhelet (Chachmat Lev)", "detail": "Exodus 35:25–26: Every wise-hearted woman spun and wove sky-blue, royal purple, crimson, and fine linen by hand — transforming everyday craft into an act of sacred devotion."},
+            {"x": 63, "y": 80, "icon": "✨", "label": "Overflowing Gifts — 'Enough, Bring No More!' (Dayam)", "detail": "Exodus 36:5–7: Morning after morning the people brought so generously that Bezalel told Moses 'The people are bringing far more than enough!' — the only fundraising campaign in history halted for too much giving!"},
+            {"x": 77, "y": 42, "icon": "🛠️", "label": "Bezalel & Oholiab — Wisdom, Understanding & Craft", "detail": "Exodus 35:30–35: Bezalel (Tribe of Judah, royal prominence) partnered with Oholiab (Tribe of Dan, the humblest tribe) — proving great sanctuaries are built when leadership unites every walk of life."},
+        ],
+        "visual_details": [
+            "Two modest wise-hearted Israelite women spinning and weaving sky-blue tekhelet, royal purple argaman, crimson, and gold thread on an upright wooden loom.",
+            "Woven baskets of vibrant dyed wool and a carved cedar chest brimming over with gleaming gold vessels, silver bowls, and uncut gemstones.",
+            "Master craftsmen Bezalel and Oholiab inspecting a chased golden clasp and measuring freshly planed acacia beams on their workshop table.",
+        ],
+        "torah_meaning": "Parashat Vayakhel places the laws of Shabbat immediately BEFORE building the Mishkan — teaching that even building G-d's home pauses for Shabbat, because sacred time comes before sacred space.",
+        "takeaway": "When a community gives with a whole heart and unites every talent, there is always more than enough.",
+    },
+    "/art/pekudei-mishkan-accounting-moses-blessing.jpg": {
+        "title": "Pekudei — Transparent Accounting (Eleh Pekudei) & Moses's Blessing",
+        "verse_anchor": "Exodus 38:21–39:43 · Midrash Tanchuma & Psalm 90:17",
+        "hotspots": [
+            {"x": 25, "y": 56, "icon": "📜", "label": "Itamar's Public Accounting Scroll (Eleh Pekudei)", "detail": "Exodus 38:21 & Midrash Tanchuma: Even though Moses was the most trusted prophet in history, he ordered a complete, public line-by-line audit of every ounce of gold, silver, and copper — setting the eternal Jewish standard for communal transparency."},
+            {"x": 26, "y": 77, "icon": "🪙", "label": "Silver Foundation Sockets (Adanim) & Gold Clasps", "detail": "Exodus 38:27: One hundred massive silver sockets forged from every Jew's equal half-shekel anchored the entire Sanctuary walls — proving integrity and accountability hold up the House of G-d."},
+            {"x": 66, "y": 46, "icon": "🙌", "label": "Moses Blessing the Builders (Vayivarech Otam Moshe)", "detail": "Exodus 39:43 & Rashi: Seeing all their faithful craftsmanship completed, Moses blessed the entire people: 'May it be G-d's will that the Shechinah rest in the work of your hands!' (Psalm 90:17)."},
+        ],
+        "visual_details": [
+            "Itamar the Levite treasurer holding an open uninscribed accounting parchment scroll before the gilded acacia walls of the completed Mishkan.",
+            "Rows of gleaming hammered silver foundation sockets (adanim), golden clasps, and burnished bronze vessels laid out openly on a courtyard table.",
+            "Moses extending both hands in heartfelt blessing over the humble Hebrew builders and young apprentice gathered before him.",
+        ],
+        "torah_meaning": "Why does the Torah devote an entire closing portion to an itemized financial ledger? Because in Judaism, honest stewardship of community funds is just as holy as prayer and sacrifice.",
+        "takeaway": "Radical integrity and transparency invite Heaven's blessing to rest upon everything your hands build.",
+    },
+    "/art/pekudei-cloud-of-glory-mishkan-completion.jpg": {
+        "title": "Pekudei — The Cloud of Glory Fills the Mishkan (Chazak, Chazak!)",
+        "verse_anchor": "Exodus 40:34–38 · Ramban & Completing Sefer Shemot",
+        "hotspots": [
+            {"x": 44, "y": 31, "icon": "☁️", "label": "Pillar of Cloud by Day & Fire by Night (Anan Hashem)", "detail": "Exodus 40:38: 'For the Cloud of the Lord was upon the Tabernacle by day, and fire was in it by night, before the eyes of the entire House of Israel throughout all their journeys.'"},
+            {"x": 46, "y": 67, "icon": "🏛️", "label": "The Completed Mishkan Courtyard & Sanctuary", "detail": "Exodus 40:17 & 34: Erected on Rosh Chodesh Nisan, the outer altar, copper laver, and sanctuary tent stood complete — transforming the Book of Exile (Shemot) into the Book of Divine Indwelling."},
+            {"x": 82, "y": 79, "icon": "🏕️", "label": "Twelve Tribes Encamped in Peace (Chazak!)", "detail": "Ramban: Exodus begins with Israel enslaved in Egypt and ends with G-d's Presence dwelling peacefully in their midst — as we proclaim together: Chazak, Chazak, VeNitchazek ('Be strong, be strong, and let us be strengthened!')."},
+        ],
+        "visual_details": [
+            "A majestic pillar of luminous white cloud warmed from within by twilight amber fire ascending straight from the completed Mishkan into the dusk sky.",
+            "Exact courtyard layout enclosed by white linen hangings: eastern woven gate, bronze altar, copper laver, and the golden-glowing Sanctuary Tent.",
+            "Concentric rows of peaceful Israelite family tents glowing softly with evening hearth lanterns beneath the Sinai mountain ridges.",
+        ],
+        "torah_meaning": "The Book of Exodus is not complete when Israel merely leaves Egypt — true redemption is achieved only when a free people build a sanctuary of kindness, honesty, and holiness where G-d dwells among them.",
+        "takeaway": "Freedom finds its highest purpose when we build a dwelling of light and peace for everyone around us. Chazak, Chazak, VeNitchazek!",
+    },
 }
 
 

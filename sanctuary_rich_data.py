@@ -2532,6 +2532,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/ki-tisa-half-shekel-equal-unity.jpg",
     "/art/ki-tisa-copper-laver-mirrors.jpg",
     "/art/ki-tisa-second-tablets-thirteen-attributes.jpg",
+    "/art/vayakhel-wise-hearted-artisans-weaving.jpg",
+    "/art/pekudei-mishkan-accounting-moses-blessing.jpg",
+    "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2597,6 +2600,9 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/ki-tisa-half-shekel-equal-unity.jpg": {"ki-tisa", "vayakhel", "pekudei"},
     "/art/ki-tisa-copper-laver-mirrors.jpg": {"ki-tisa", "vayakhel", "pekudei"},
     "/art/ki-tisa-second-tablets-thirteen-attributes.jpg": {"ki-tisa", "ekev", "yom-kippur"},
+    "/art/vayakhel-wise-hearted-artisans-weaving.jpg": {"vayakhel", "pekudei"},
+    "/art/pekudei-mishkan-accounting-moses-blessing.jpg": {"pekudei", "vayakhel"},
+    "/art/pekudei-cloud-of-glory-mishkan-completion.jpg": {"pekudei", "naso", "behaalotecha"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav"},
@@ -2791,6 +2797,28 @@ PARASHA_CURATED_EXTRAS = {
         "/art/jerusalem-scroll.jpg",
         "/art/torah-scribe-sofer.jpg",
     ],
+    "vayakhel": [
+        "/art/shabbat-table-candles.jpg",
+        "/art/terumah-willing-heart-gifts.jpg",
+        "/art/vayakhel-wise-hearted-artisans-weaving.jpg",
+        "/art/terumah-golden-ark-shulchan.jpg",
+        "/art/terumah-seven-branch-menorah.jpg",
+        "/art/ki-tisa-copper-laver-mirrors.jpg",
+        "/art/mishkan-tabernacle.jpg",
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
+        "/art/solomon-temple.jpg",
+    ],
+    "pekudei": [
+        "/art/pekudei-mishkan-accounting-moses-blessing.jpg",
+        "/art/tetzaveh-choshen-breastplate-vestments.jpg",
+        "/art/terumah-willing-heart-gifts.jpg",
+        "/art/mishkan-tabernacle.jpg",
+        "/art/terumah-golden-ark-shulchan.jpg",
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
+        "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",
+        "/art/terumah-seven-branch-menorah.jpg",
+        "/art/ki-tisa-copper-laver-mirrors.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -2907,6 +2935,9 @@ ART_CAPTIONS = {
     "/art/ki-tisa-half-shekel-equal-unity.jpg": "Machatzit HaShekel — The Silver Half-Shekel & Equal Dignity · Ki Tisa",
     "/art/ki-tisa-copper-laver-mirrors.jpg": "The Bronze Laver (Kiyor) Crafted From the Righteous Women's Mirrors · Ki Tisa",
     "/art/ki-tisa-second-tablets-thirteen-attributes.jpg": "The Second Tablets (Luchot Sheniyot) & Thirteen Attributes of Mercy · Ki Tisa",
+    "/art/vayakhel-wise-hearted-artisans-weaving.jpg": "Wise-Hearted Artisans & Women Weaving the Mishkan ('Dayam!') · Vayakhel",
+    "/art/pekudei-mishkan-accounting-moses-blessing.jpg": "Eleh Pekudei — Transparent Accounting & Moses Blessing the Builders · Pekudei",
+    "/art/pekudei-cloud-of-glory-mishkan-completion.jpg": "The Cloud of Glory Fills the Completed Mishkan · Chazak Sefer Shemot",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3062,6 +3093,24 @@ PARASHA_STORY_ARTS = {
         "/art/sinai-tablets.jpg",                                # Fri · 6th Aliyah: Ascending Sinai anew & the Covenant of Torah
         "/art/ki-tisa-second-tablets-thirteen-attributes.jpg",   # Sat · 7th Aliyah: Second Tablets (Luchot Sheniyot) & Thirteen Attributes of Mercy
     ),
+    "vayakhel": (
+        "/art/shabbat-table-candles.jpg",                        # Sun · 1st Aliyah: Assembling Israel & Primacy of Shabbat before building
+        "/art/terumah-willing-heart-gifts.jpg",                  # Mon · 2nd Aliyah: Every generous heart brings gold, tekhelet & acacia
+        "/art/vayakhel-wise-hearted-artisans-weaving.jpg",       # Tue · 3rd Aliyah: Wise-hearted women weaving & 'More Than Enough!' (Dayam)
+        "/art/terumah-golden-ark-shulchan.jpg",                  # Wed · 4th Aliyah: Bezalel crafts the Ark of the Covenant & Table of Showbread
+        "/art/terumah-seven-branch-menorah.jpg",                 # Thu · 5th Aliyah: Hammering the Seven-Branched Menorah & Golden Incense Altar
+        "/art/ki-tisa-copper-laver-mirrors.jpg",                 # Fri · 6th Aliyah: Bronze Courtyard Altar & Copper Laver from women's mirrors
+        "/art/mishkan-tabernacle.jpg",                           # Sat · 7th Aliyah: Courtyard linen hangings & sacred vessels complete · Shabbat Vayakhel
+    ),
+    "pekudei": (
+        "/art/pekudei-mishkan-accounting-moses-blessing.jpg",    # Sun · 1st Aliyah: Eleh Pekudei — Transparent public audit & 100 silver sockets
+        "/art/tetzaveh-choshen-breastplate-vestments.jpg",       # Mon · 2nd Aliyah: Crafting the High Priest's Efod & 12-gemstone Choshen
+        "/art/terumah-willing-heart-gifts.jpg",                  # Tue · 3rd Aliyah: Robe of Tekhelet with bells & pomegranates & pure-gold Tzitz
+        "/art/mishkan-tabernacle.jpg",                           # Wed · 4th Aliyah: Presenting all completed work to Moses & Moses's blessing
+        "/art/terumah-golden-ark-shulchan.jpg",                  # Thu · 5th Aliyah: Erecting the Mishkan on Rosh Chodesh Nisan & placing the Ark
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",        # Fri · 6th Aliyah: Kindling the perpetual Menorah & fragrant Ketoret incense
+        "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",    # Sat · 7th Aliyah: Cloud of Glory fills the Mishkan — Chazak Chazak VeNitchazek!
+    ),
 }
 
 
@@ -3076,6 +3125,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Vayakhel & Pekudei — Wise-Hearted Weaving, Transparent Accounting & Blessing, Cloud of Glory Finale
+        (("wise-hearted", "women who were wise", "spun with their hands", "bring much more than enough", "restrained from bringing", "oholiab", "vayakhel"), "/art/vayakhel-wise-hearted-artisans-weaving.jpg"),
+        (("these are the accounts", "reckoning", "ithamar", "itamar", "hundred sockets", "silver sockets", "moses blessed them", "pekudei"), "/art/pekudei-mishkan-accounting-moses-blessing.jpg"),
+        (("cloud covered the tent", "glory of the lord filled", "cloud was taken up", "fire was in it by night", "throughout all their journeys", "first day of the first month"), "/art/pekudei-cloud-of-glory-mishkan-completion.jpg"),
         # Parashat Ki Tisa — Half-Shekel Equal Unity, Bronze Laver & Mirrors, Second Tablets & Thirteen Attributes of Mercy
         (("half a shekel", "half-shekel", "machatzit", "rich shall not give more", "poor shall not give less", "census", "twenty gerahs", "ransom for his soul"), "/art/ki-tisa-half-shekel-equal-unity.jpg"),
         (("laver of bronze", "copper laver", "kiyor", "wash their hands and their feet", "mirrors of the", "anointing oil"), "/art/ki-tisa-copper-laver-mirrors.jpg"),
