@@ -1482,6 +1482,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "While the outer bronze altar stood in the courtyard, the small Golden Incense Altar stood inside the hushed sanctuary — teaching that quiet, unseen devotion holds the sweetest fragrance.",
         "takeaway": "True community unity, like the eleven spices of the Ketoret, welcomes every unique soul to the table.",
     },
+    "/art/ki-tisa-half-shekel-equal-unity.jpg": {
+        "title": "Ki Tisa — Machatzit HaShekel: The Silver Half-Shekel & Equal Dignity",
+        "verse_anchor": "Exodus 30:11–16 · Talmud Megillah 13b & Chassidus",
+        "hotspots": [
+            {"x": 31, "y": 42, "icon": "🤝", "label": "Rich & Poor Giving Equally", "detail": "Exodus 30:15: 'The rich shall not give more, and the poor shall not give less' — before Heaven, every single Jew holds equal worth and an irreplaceable share in the community."},
+            {"x": 48, "y": 76, "icon": "🪙", "label": "Silver Half-Shekels (Machatzit HaShekel)", "detail": "Why only a HALF-shekel? To teach that no individual is complete alone — only when joined with a fellow Jew do two halves form a whole Sanctuary."},
+            {"x": 57, "y": 57, "icon": "⚖️", "label": "Balance Scales & Foundation Sockets (Adanim)", "detail": "Exodus 30:16 & 38:27: The half-shekels were melted into the silver sockets anchoring the Mishkan's walls — proving community equality is the literal foundation of holiness."},
+        ],
+        "visual_details": [
+            "A wealthy elder in embroidered burgundy robes and a humble shepherd in coarse wool standing side by side, each dropping one identical silver coin.",
+            "A burnished bronze basin shimmering with identical silver half-shekels on an acacia census table.",
+            "A white-linen Levite balancing brass hanging scales against stone weights beneath woven Mishkan curtains and Sinai cliffs.",
+        ],
+        "torah_meaning": "The Torah commands 'When you lift the head (Ki Tisa) of the children of Israel' — counting people through their giving rather than raw numbers uplifts every soul.",
+        "takeaway": "Each of us is a half-shekel: we become truly whole when we link arms with our community.",
+    },
+    "/art/ki-tisa-copper-laver-mirrors.jpg": {
+        "title": "Ki Tisa — The Bronze Laver (Kiyor) & Righteous Women's Mirrors",
+        "verse_anchor": "Exodus 30:17–21 · Exodus 38:8 & Rashi",
+        "hotspots": [
+            {"x": 42, "y": 36, "icon": "💧", "label": "Shimmering Waters of the Copper Laver (Kiyor)", "detail": "Exodus 30:18–21: Positioned between the Tent of Meeting and the Altar — Kohanim washed hands and feet before every service, symbolizing inner purity and fresh intention."},
+            {"x": 25, "y": 64, "icon": "🌊", "label": "Living Streams for Purification & Renewal", "detail": "Talmud Zevachim 22a: Flowing water from the Kiyor prepared the priests to enter sacred service with humility, gratitude, and clean hands."},
+            {"x": 80, "y": 66, "icon": "🪞", "label": "Copper Mirrors of the Righteous Women (Mar'ot)", "detail": "Rashi (Ex 38:8): Moses initially hesitated to accept vanity mirrors, until G-d declared: 'Accept them! They are dearer to Me than all else — through them, Israel's women preserved love and built generations in Egypt!'"},
+        ],
+        "visual_details": [
+            "The burnished hammered copper Laver (Kiyor) standing on its octagonal pedestal, brimming with sunlit turquoise-clear water.",
+            "Dual delicate spouts pouring glistening streams of water into a carved stone courtyard catch-basin.",
+            "Three antique hand-held burnished copper mirrors resting respectfully on folded linen over an acacia bench beside Mishkan hangings.",
+        ],
+        "torah_meaning": "G-d treasured the women's copper mirrors above gold and silver because they nurtured family love and hope even during bitter slavery — turning ordinary devotion into the sanctuary's vessel of peace.",
+        "takeaway": "Nothing used with love to uplift family and build peace is ever mundane — Heaven treasures it most.",
+    },
+    "/art/ki-tisa-second-tablets-thirteen-attributes.jpg": {
+        "title": "Ki Tisa — The Second Tablets (Luchot Sheniyot) & Dawn of Forgiveness",
+        "verse_anchor": "Exodus 34:1–29 · Talmud Rosh Hashanah 17b & Yom Kippur",
+        "hotspots": [
+            {"x": 46, "y": 56, "icon": "📜", "label": "Two Freshly Hewn Sapphire Tablets (Luchot Sheniyot)", "detail": "Exodus 34:1 & Rashi: After the first Tablets shattered, G-d told Moses 'Carve for yourself two stone tablets like the first' — proving brokenness is never the end of the story."},
+            {"x": 63, "y": 25, "icon": "🌅", "label": "Cleft of Sinai & Thirteen Attributes of Mercy", "detail": "Exodus 34:6–7 & Talmud Rosh Hashanah 17b: G-d wrapped Himself as a prayer leader and taught Moses the Thirteen Attributes of Mercy — an eternal covenant that sincere repentance always opens Heaven's gates."},
+            {"x": 87, "y": 79, "icon": "🕊️", "label": "Israel's Camp Awakening to Yom Kippur Dawn", "detail": "On the 10th of Tishrei (the very first Yom Kippur), Moses descended Sinai with complete forgiveness and the Second Tablets — accompanied by the joyful richness of the Oral Torah."},
+        ],
+        "visual_details": [
+            "Moses walking calmly along the rocky Sinai mountain trail cradling two smooth, freshly carved pale-sapphire stone tablets.",
+            "Dramatic rose-gold sunrise beams pouring through parting dawn clouds and the rocky cleft of Mount Sinai.",
+            "Far below in the sunlit wilderness valley, the peaceful tents of Israel awaiting reconciliation and a new beginning.",
+        ],
+        "torah_meaning": "Chassidus notes that the Second Tablets — carved by human hands after failure and teshuvah — endured unbroken forever, teaching that repair and return reach even higher than untouched perfection.",
+        "takeaway": "No mistake is final: sincere teshuvah turns brokenness into a stronger, enduring covenant.",
+    },
 }
 
 

@@ -2529,6 +2529,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg",
     "/art/tetzaveh-choshen-breastplate-vestments.jpg",
     "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
+    "/art/ki-tisa-half-shekel-equal-unity.jpg",
+    "/art/ki-tisa-copper-laver-mirrors.jpg",
+    "/art/ki-tisa-second-tablets-thirteen-attributes.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2591,6 +2594,9 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg": {"tetzaveh", "emor", "behaalotecha"},
     "/art/tetzaveh-choshen-breastplate-vestments.jpg": {"tetzaveh", "pekudei", "tzav"},
     "/art/tetzaveh-golden-incense-altar-ketoret.jpg": {"tetzaveh", "ki-tisa", "vayakhel", "pekudei", "acharei-mot"},
+    "/art/ki-tisa-half-shekel-equal-unity.jpg": {"ki-tisa", "vayakhel", "pekudei"},
+    "/art/ki-tisa-copper-laver-mirrors.jpg": {"ki-tisa", "vayakhel", "pekudei"},
+    "/art/ki-tisa-second-tablets-thirteen-attributes.jpg": {"ki-tisa", "ekev", "yom-kippur"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav"},
@@ -2774,6 +2780,17 @@ PARASHA_CURATED_EXTRAS = {
         "/art/solomon-temple.jpg",
         "/art/sacred-symbols.jpg",
     ],
+    "ki-tisa": [
+        "/art/ki-tisa-half-shekel-equal-unity.jpg",
+        "/art/ki-tisa-copper-laver-mirrors.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
+        "/art/negev-desert-pillars.jpg",
+        "/art/sinai-tablets.jpg",
+        "/art/ki-tisa-second-tablets-thirteen-attributes.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/torah-scribe-sofer.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -2887,6 +2904,9 @@ ART_CAPTIONS = {
     "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg": "Pure Pressed Olive Oil for the Perpetual Flame (Ner Tamid) · Tetzaveh",
     "/art/tetzaveh-choshen-breastplate-vestments.jpg": "The Choshen of Twelve Gemstones & Robe of Tekhelet (Bigdei Kehunah) · Tetzaveh",
     "/art/tetzaveh-golden-incense-altar-ketoret.jpg": "The Golden Incense Altar (Mizbeach HaKetoret) & Ascending Prayer · Tetzaveh",
+    "/art/ki-tisa-half-shekel-equal-unity.jpg": "Machatzit HaShekel — The Silver Half-Shekel & Equal Dignity · Ki Tisa",
+    "/art/ki-tisa-copper-laver-mirrors.jpg": "The Bronze Laver (Kiyor) Crafted From the Righteous Women's Mirrors · Ki Tisa",
+    "/art/ki-tisa-second-tablets-thirteen-attributes.jpg": "The Second Tablets (Luchot Sheniyot) & Thirteen Attributes of Mercy · Ki Tisa",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3033,6 +3053,15 @@ PARASHA_STORY_ARTS = {
         "/art/shabbat-table-candles.jpg",                 # Fri · 6th Aliyah: Daily Tamid offerings & preparing the Sanctuary for Shabbat
         "/art/tetzaveh-golden-incense-altar-ketoret.jpg", # Sat · 7th Aliyah: The Golden Incense Altar (Mizbeach HaKetoret) & fragrant prayer
     ),
+    "ki-tisa": (
+        "/art/ki-tisa-half-shekel-equal-unity.jpg",              # Sun · 1st Aliyah: Machatzit HaShekel — Equal silver half-shekel census
+        "/art/ki-tisa-copper-laver-mirrors.jpg",                 # Mon · 2nd Aliyah: Bronze Laver (Kiyor), anointing oil & Bezalel's wisdom
+        "/art/shabbat-table-candles.jpg",                        # Tue · 3rd Aliyah: VeShamru — Keeping Shabbat as an eternal sign of the Covenant
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",        # Wed · 4th Aliyah: Sacred incense spices & Moses interceding for Israel
+        "/art/negev-desert-pillars.jpg",                         # Thu · 5th Aliyah: Pitching the Tent of Meeting & seeking Divine Presence
+        "/art/sinai-tablets.jpg",                                # Fri · 6th Aliyah: Ascending Sinai anew & the Covenant of Torah
+        "/art/ki-tisa-second-tablets-thirteen-attributes.jpg",   # Sat · 7th Aliyah: Second Tablets (Luchot Sheniyot) & Thirteen Attributes of Mercy
+    ),
 }
 
 
@@ -3047,6 +3076,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Ki Tisa — Half-Shekel Equal Unity, Bronze Laver & Mirrors, Second Tablets & Thirteen Attributes of Mercy
+        (("half a shekel", "half-shekel", "machatzit", "rich shall not give more", "poor shall not give less", "census", "twenty gerahs", "ransom for his soul"), "/art/ki-tisa-half-shekel-equal-unity.jpg"),
+        (("laver of bronze", "copper laver", "kiyor", "wash their hands and their feet", "mirrors of the", "anointing oil"), "/art/ki-tisa-copper-laver-mirrors.jpg"),
+        (("hew two tablets", "carve two tablets", "second tablets", "luchot sheniyot", "cleft of the rock", "thirteen attributes", "merciful and gracious", "slow to anger", "skin of his face shone"), "/art/ki-tisa-second-tablets-thirteen-attributes.jpg"),
         # Parashat Tetzaveh — Pure Pressed Olive Oil, Choshen of Twelve Gemstones & Robe of Tekhelet, Golden Incense Altar
         (("clear oil", "pressed olives", "beaten olive", "continual lamp", "perpetual lamp", "ner tamid", "katit", "tetzaveh"), "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg"),
         (("breastplate", "choshen", "ephod", "efod", "urim and thummim", "twelve stones", "four rows", "bells of gold", "pomegranates", "robe of the ephod", "me'il", "tzitz", "turban", "priestly garments", "sacred vestments"), "/art/tetzaveh-choshen-breastplate-vestments.jpg"),
