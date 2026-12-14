@@ -2526,6 +2526,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/terumah-willing-heart-gifts.jpg",
     "/art/terumah-golden-ark-shulchan.jpg",
     "/art/terumah-seven-branch-menorah.jpg",
+    "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg",
+    "/art/tetzaveh-choshen-breastplate-vestments.jpg",
+    "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2583,8 +2586,11 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "ki-tetzei"},
     "/art/mishpatim-helping-burdened-donkey.jpg": {"mishpatim", "ki-tetzei"},
     "/art/terumah-willing-heart-gifts.jpg": {"terumah", "vayakhel", "pekudei"},
-    "/art/terumah-golden-ark-shulchan.jpg": {"terumah", "vayakhel", "pekudei"},
+    "/art/terumah-golden-ark-shulchan.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei"},
     "/art/terumah-seven-branch-menorah.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "behaalotecha"},
+    "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg": {"tetzaveh", "emor", "behaalotecha"},
+    "/art/tetzaveh-choshen-breastplate-vestments.jpg": {"tetzaveh", "pekudei", "tzav"},
+    "/art/tetzaveh-golden-incense-altar-ketoret.jpg": {"tetzaveh", "ki-tisa", "vayakhel", "pekudei", "acharei-mot"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav"},
@@ -2757,6 +2763,17 @@ PARASHA_CURATED_EXTRAS = {
         "/art/jerusalem-scroll.jpg",
         "/art/torah-scribe-sofer.jpg",
     ],
+    "tetzaveh": [
+        "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg",
+        "/art/terumah-seven-branch-menorah.jpg",
+        "/art/tetzaveh-choshen-breastplate-vestments.jpg",
+        "/art/mishkan-tabernacle.jpg",
+        "/art/terumah-golden-ark-shulchan.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
+        "/art/solomon-temple.jpg",
+        "/art/sacred-symbols.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -2867,6 +2884,9 @@ ART_CAPTIONS = {
     "/art/terumah-willing-heart-gifts.jpg": "Gifts of a Willing Heart (Nediv Libo) — Building the Mishkan · Terumah",
     "/art/terumah-golden-ark-shulchan.jpg": "The Golden Ark (Aron HaBrit) & Table of Twelve Showbreads · Terumah",
     "/art/terumah-seven-branch-menorah.jpg": "The Seven-Branched Pure-Gold Menorah (Mikshah Achat) · Terumah",
+    "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg": "Pure Pressed Olive Oil for the Perpetual Flame (Ner Tamid) · Tetzaveh",
+    "/art/tetzaveh-choshen-breastplate-vestments.jpg": "The Choshen of Twelve Gemstones & Robe of Tekhelet (Bigdei Kehunah) · Tetzaveh",
+    "/art/tetzaveh-golden-incense-altar-ketoret.jpg": "The Golden Incense Altar (Mizbeach HaKetoret) & Ascending Prayer · Tetzaveh",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3004,6 +3024,15 @@ PARASHA_STORY_ARTS = {
         "/art/sacred-symbols.jpg",                  # Fri · 6th Aliyah: Courtyard Altar, Linen Hangings & Sacred Vessels
         "/art/shabbat-table-candles.jpg",           # Sat · 7th Aliyah: 'Make Me a Sanctuary That I May Dwell Within Them' · Shabbat Terumah
     ),
+    "tetzaveh": (
+        "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg",     # Sun · 1st Aliyah: Pure pressed olive oil (Shemen Zayit Zach) for the Perpetual Flame
+        "/art/terumah-seven-branch-menorah.jpg",          # Mon · 2nd Aliyah: Aaron & his sons kindling the Ner Tamid from evening to morning
+        "/art/tetzaveh-choshen-breastplate-vestments.jpg",# Tue · 3rd Aliyah: Sacred Vestments — Choshen of 12 Gemstones, Efod, Tzitz & Me'il
+        "/art/mishkan-tabernacle.jpg",                    # Wed · 4th Aliyah: Linen tunics, sash & sanctifying the Kohanim in the Mishkan
+        "/art/terumah-golden-ark-shulchan.jpg",           # Thu · 5th Aliyah: Seven days of inauguration (Miluim) & dwelling of the Shechinah
+        "/art/shabbat-table-candles.jpg",                 # Fri · 6th Aliyah: Daily Tamid offerings & preparing the Sanctuary for Shabbat
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg", # Sat · 7th Aliyah: The Golden Incense Altar (Mizbeach HaKetoret) & fragrant prayer
+    ),
 }
 
 
@@ -3018,6 +3047,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Tetzaveh — Pure Pressed Olive Oil, Choshen of Twelve Gemstones & Robe of Tekhelet, Golden Incense Altar
+        (("clear oil", "pressed olives", "beaten olive", "continual lamp", "perpetual lamp", "ner tamid", "katit", "tetzaveh"), "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg"),
+        (("breastplate", "choshen", "ephod", "efod", "urim and thummim", "twelve stones", "four rows", "bells of gold", "pomegranates", "robe of the ephod", "me'il", "tzitz", "turban", "priestly garments", "sacred vestments"), "/art/tetzaveh-choshen-breastplate-vestments.jpg"),
+        (("altar to burn incense", "incense altar", "sweet incense", "ketoret", "fragrant incense", "burn incense", "golden altar", "horns of it", "mizbeach haketoret"), "/art/tetzaveh-golden-incense-altar-ketoret.jpg"),
         # Parashat Terumah — Gifts of a Willing Heart, Golden Ark & Twelve Showbreads, Authentic Seven-Branched Menorah
         (("willing heart", "heart prompts", "terumah", "contribution", "acacia wood", "blue, purple", "crimson yarn", "dolphin skins", "bezalel", "sanctuary that i may dwell", "dwell among them"), "/art/terumah-willing-heart-gifts.jpg"),
         (("ark of acacia", "make an ark", "poles of acacia", "rings of gold", "mercy seat", "kaporet", "table of acacia", "bread of the presence", "showbread", "lechem hapanim", "frankincense"), "/art/terumah-golden-ark-shulchan.jpg"),

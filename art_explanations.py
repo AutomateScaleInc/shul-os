@@ -1434,6 +1434,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "G-d does not need the Menorah's light — it shines outward through narrow-inside, wide-outside sanctuary windows so Israel can illuminate the entire world.",
         "takeaway": "Seven unique branches from one solid gold block: our different strengths shine brightest in unity.",
     },
+    "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg": {
+        "title": "Tetzaveh — Pure Pressed Olive Oil for the Perpetual Flame (Ner Tamid)",
+        "verse_anchor": "Exodus 27:20–21 · Talmud Menachot 86a & Rashi",
+        "hotspots": [
+            {"x": 33, "y": 72, "icon": "🫒", "label": "Hand-Pressed Stone Mortar (Katit LaMaor)", "detail": "Exodus 27:20 & Rashi: Olives were gently pounded in a stone mortar rather than crushed under heavy millstones so only pure, crystal-clear first-drop oil rose for the Menorah."},
+            {"x": 55, "y": 67, "icon": "🏺", "label": "First-Drop Pure Olive Oil (Shemen Zayit Zach)", "detail": "Talmud Menachot 53b: Like the olive that yields its finest light only when pressed, Israel discovers its purest resilience and spiritual clarity through life's pressures."},
+            {"x": 80, "y": 42, "icon": "🕯️", "label": "Perpetual Seven-Branched Flame (Ner Tamid)", "detail": "Exodus 27:20: 'To kindle a continual lamp' — Aaron kindled the flame 'until it ascends on its own,' teaching every leader to empower others to shine independently."},
+        ],
+        "visual_details": [
+            "Two modest biblical artisans in a sunlit dawn stone courtyard gently pounding hand-picked green olives in a carved stone mortar with a stone pestle.",
+            "Luminous golden first-drop olive oil streaming delicately through fine woven linen into an earthenware cruse flanked by sealed clay jugs and olive bowls.",
+            "Parted tekhelet and argaman sanctuary curtains revealing the warm glow of the authentic seven-branched Temple Menorah burning steadily inside the Mishkan.",
+        ],
+        "torah_meaning": "Parashat Tetzaveh is the only Torah portion from Exodus onward without Moses's name — opening with 'V'atah Tetzaveh' ('And YOU shall command'), connecting Moshe directly to eternal light.",
+        "takeaway": "Gentle, patient care brings out our purest light — and true leadership helps others shine on their own.",
+    },
+    "/art/tetzaveh-choshen-breastplate-vestments.jpg": {
+        "title": "Tetzaveh — The Choshen of Twelve Gemstones & Robe of Tekhelet",
+        "verse_anchor": "Exodus 28:15–35 · Talmud Zevachim 88b & Rashi",
+        "hotspots": [
+            {"x": 36, "y": 54, "icon": "💎", "label": "Twelve Tribal Gemstones (Choshen Mishpat)", "detail": "Exodus 28:17–21 & 29: Four neat rows of three luminous gemstones — Aaron carried all Twelve Tribes directly over his heart whenever entering the sanctuary, leaving no soul behind."},
+            {"x": 41, "y": 85, "icon": "👑", "label": "Golden Tzitz & White Linen Turban (Mitznefet)", "detail": "Exodus 28:36–39 & Talmud Zevachim 88b: The pure-gold Tzitz forehead plate and folded white linen Mitznefet crowned the High Priest with humility, consecration, and dignity."},
+            {"x": 77, "y": 79, "icon": "🔔", "label": "Robe of Tekhelet With Bells & Pomegranates", "detail": "Exodus 28:33–34: Alternating golden bells and woven pomegranates (Pa'amon veRimon) hemmed the sky-blue Me'il — teaching derech eretz (courtesy): announce your arrival with respect and warmth."},
+        ],
+        "visual_details": [
+            "The woven Choshen Mishpat displaying exactly twelve distinct cabochon gemstones in a symmetrical 4×3 grid linked by braided golden chains to two shoulder onyx stones on the Efod.",
+            "The polished golden Tzitz headband embossed with delicate botanical filigree resting beside the folded white linen Mitznefet turban in warm gallery light.",
+            "The sky-blue woven wool Me'il robe hung on a timber stand, edged with alternating hammered golden bells and blue, purple, and crimson woven pomegranates.",
+        ],
+        "torah_meaning": "The Torah calls the High Priest's vestments 'for honor and for splendor' (Ex 28:2) — Talmud Zevachim 88b teaches every garment atoned for a distinct human flaw, turning dignity into service.",
+        "takeaway": "Carry every member of your community over your heart, and enter every room with courtesy and grace.",
+    },
+    "/art/tetzaveh-golden-incense-altar-ketoret.jpg": {
+        "title": "Tetzaveh — The Golden Incense Altar (Mizbeach HaKetoret)",
+        "verse_anchor": "Exodus 30:1–10 · Talmud Keritot 6b & Zohar",
+        "hotspots": [
+            {"x": 50, "y": 31, "icon": "🌫️", "label": "Ascending Pillar of Ketoret Incense", "detail": "Exodus 30:7–8: Offered morning and afternoon as the Menorah was tended — the word Ketoret (binding) symbolizes heartfelt prayer rising straight to Heaven and uniting Creator and creation."},
+            {"x": 46, "y": 58, "icon": "✨", "label": "Golden Crown (Zer Zahav), Horns & Carrying Poles", "detail": "Exodus 30:3–5: Overlaid in pure gold with a decorative crown rim (the Crown of Priesthood), four corner horns, and acacia-gold poles ready to travel wherever Israel journeys."},
+            {"x": 81, "y": 79, "icon": "🌿", "label": "Eleven Aromatic Spices (Unity of Every Soul)", "detail": "Talmud Keritot 6b: Even bitter galbanum (chelbenah) was indispensable among the eleven spices — teaching that a community's prayer is incomplete unless every single Jew is included."},
+        ],
+        "visual_details": [
+            "The upright square Golden Incense Altar (1×1×2 cubits) with pure-gold crown molding, four corner horns, botanical relief panels, and parallel golden carrying poles.",
+            "A glowing shallow firepan sending a graceful silver-gold column of fragrant Ketoret smoke upward through a diagonal beam of warm twilight light.",
+            "A carved stone side-stand holding golden bowls of frankincense tears, myrrh, and cinnamon bark beside a golden censer spoon before deep tekhelet and argaman curtains.",
+        ],
+        "torah_meaning": "While the outer bronze altar stood in the courtyard, the small Golden Incense Altar stood inside the hushed sanctuary — teaching that quiet, unseen devotion holds the sweetest fragrance.",
+        "takeaway": "True community unity, like the eleven spices of the Ketoret, welcomes every unique soul to the table.",
+    },
 }
 
 
