@@ -2542,6 +2542,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/tzav-todah-thanksgiving-forty-loaves.jpg",
     "/art/purim-megillah-mishloach-manot-joy.jpg",
     "/art/shemini-aaron-moses-blessing-israel.jpg",
+    "/art/shemini-kosher-table-holiness-daily-life.jpg",
+    "/art/tazria-brit-milah-joyful-welcome.jpg",
+    "/art/metzora-guarding-speech-clean-words.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2605,18 +2608,21 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/tetzaveh-choshen-breastplate-vestments.jpg": {"tetzaveh", "pekudei", "tzav"},
     "/art/tetzaveh-golden-incense-altar-ketoret.jpg": {"tetzaveh", "ki-tisa", "vayakhel", "pekudei", "shmini", "shemini", "achrei-mot", "acharei-mot"},
     "/art/ki-tisa-half-shekel-equal-unity.jpg": {"ki-tisa", "vayakhel", "pekudei"},
-    "/art/ki-tisa-copper-laver-mirrors.jpg": {"ki-tisa", "vayakhel", "pekudei"},
+    "/art/ki-tisa-copper-laver-mirrors.jpg": {"ki-tisa", "vayakhel", "pekudei", "metzora"},
     "/art/ki-tisa-second-tablets-thirteen-attributes.jpg": {"ki-tisa", "ekev", "yom-kippur"},
     "/art/vayakhel-wise-hearted-artisans-weaving.jpg": {"vayakhel", "pekudei"},
     "/art/pekudei-mishkan-accounting-moses-blessing.jpg": {"pekudei", "vayakhel"},
     "/art/pekudei-cloud-of-glory-mishkan-completion.jpg": {"pekudei", "naso", "behaalotecha"},
     "/art/vayikra-humble-call-ohel-moed.jpg": {"vayikra", "tzav", "shmini", "shemini"},
-    "/art/vayikra-humble-minchah-flour-offering.jpg": {"vayikra", "tzav"},
-    "/art/vayikra-children-learning-torat-kohanim.jpg": {"vayikra", "vaetchanan", "shavuot"},
+    "/art/vayikra-humble-minchah-flour-offering.jpg": {"vayikra", "tzav", "metzora"},
+    "/art/vayikra-children-learning-torat-kohanim.jpg": {"vayikra", "tazria", "vaetchanan", "shavuot"},
     "/art/tzav-perpetual-fire-esh-tamid.jpg": {"tzav", "shmini", "shemini"},
     "/art/tzav-todah-thanksgiving-forty-loaves.jpg": {"tzav", "emor"},
     "/art/purim-megillah-mishloach-manot-joy.jpg": {"tetzaveh", "ki-tisa", "vayikra", "tzav", "purim"},
-    "/art/shemini-aaron-moses-blessing-israel.jpg": {"shmini", "shemini", "naso"},
+    "/art/shemini-aaron-moses-blessing-israel.jpg": {"shmini", "shemini", "tazria", "naso"},
+    "/art/shemini-kosher-table-holiness-daily-life.jpg": {"shmini", "shemini", "metzora", "reeh"},
+    "/art/tazria-brit-milah-joyful-welcome.jpg": {"tazria", "lech-lecha"},
+    "/art/metzora-guarding-speech-clean-words.jpg": {"tazria", "metzora"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav"},
@@ -2861,7 +2867,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/vayikra-humble-call-ohel-moed.jpg",
         "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
         "/art/mishkan-tabernacle.jpg",
-        "/art/canaan-olive-groves.jpg",
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/jerusalem-scroll.jpg",
         "/art/sacred-symbols.jpg",
@@ -2872,7 +2878,29 @@ PARASHA_CURATED_EXTRAS = {
         "/art/vayikra-humble-call-ohel-moed.jpg",
         "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
         "/art/mishkan-tabernacle.jpg",
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/sacred-symbols.jpg",
+    ],
+    "tazria": [
+        "/art/tazria-brit-milah-joyful-welcome.jpg",
+        "/art/vayikra-children-learning-torat-kohanim.jpg",
+        "/art/shemini-aaron-moses-blessing-israel.jpg",
+        "/art/metzora-guarding-speech-clean-words.jpg",
+        "/art/torah-scribe-sofer.jpg",
+        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/shabbat-lights-peace.jpg",
+    ],
+    "metzora": [
+        "/art/metzora-guarding-speech-clean-words.jpg",
+        "/art/ki-tisa-copper-laver-mirrors.jpg",
+        "/art/vayikra-humble-minchah-flour-offering.jpg",
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",
         "/art/canaan-olive-groves.jpg",
+        "/art/shabbat-lights-peace.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/jerusalem-scroll.jpg",
         "/art/sacred-symbols.jpg",
@@ -3003,6 +3031,9 @@ ART_CAPTIONS = {
     "/art/tzav-todah-thanksgiving-forty-loaves.jpg": "Korban Todah — The Thanksgiving Feast of Forty Loaves Shared in Joy · Tzav",
     "/art/purim-megillah-mishloach-manot-joy.jpg": "Purim Sameach — Megillat Esther, Mishloach Manot & Matanot LaEvyonim · Purim",
     "/art/shemini-aaron-moses-blessing-israel.jpg": "Yom HaShemini — Aaron & Moses Blessing Israel (Birkat Kohanim) · Shemini",
+    "/art/shemini-kosher-table-holiness-daily-life.jpg": "Kashrut & Sanctifying Daily Life — Fins, Scales & Netilat Yadayim · Shemini",
+    "/art/tazria-brit-milah-joyful-welcome.jpg": "Welcoming New Life — The Joyful Eighth-Day Covenant (Brit Milah) · Tazria",
+    "/art/metzora-guarding-speech-clean-words.jpg": "Shmirat HaLashon — Guarding Speech, Songbird Set Free & Hyssop · Metzora",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3200,7 +3231,7 @@ PARASHA_STORY_ARTS = {
         "/art/vayikra-humble-call-ohel-moed.jpg",                # Tue · 3rd Aliyah: Reverence in the Sanctuary & Vayidom Aharon (Dignified Silence)
         "/art/tetzaveh-golden-incense-altar-ketoret.jpg",        # Wed · 4th Aliyah: Distinguishing between sacred & ordinary (Lehavdil)
         "/art/mishkan-tabernacle.jpg",                           # Thu · 5th Aliyah: Moses honoring Aaron's wisdom & humility in Halachah
-        "/art/canaan-olive-groves.jpg",                          # Fri · 6th Aliyah: Kashrut — Sanctifying nourishment & conscious daily living
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",     # Fri · 6th Aliyah: Kashrut — Fins & Scales, Netilat Yadayim & Sanctifying Every Meal
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'Sanctify Yourselves and Be Holy' · Shabbat Parashat Shemini
     ),
     "shemini": (
@@ -3209,8 +3240,26 @@ PARASHA_STORY_ARTS = {
         "/art/vayikra-humble-call-ohel-moed.jpg",
         "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
         "/art/mishkan-tabernacle.jpg",
-        "/art/canaan-olive-groves.jpg",
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",
         "/art/shabbat-table-candles.jpg",
+    ),
+    "tazria": (
+        "/art/tazria-brit-milah-joyful-welcome.jpg",             # Sun · 1st Aliyah: Welcoming new life & Eighth-Day Covenant (Brit Milah)
+        "/art/vayikra-children-learning-torat-kohanim.jpg",      # Mon · 2nd Aliyah: Nurturing pure children & generations of Torah
+        "/art/shemini-aaron-moses-blessing-israel.jpg",          # Tue · 3rd Aliyah: Priestly care, compassion & judging favorably
+        "/art/metzora-guarding-speech-clean-words.jpg",          # Wed · 4th Aliyah: Shmirat HaLashon — Guarding kind speech protects community
+        "/art/torah-scribe-sofer.jpg",                           # Thu · 5th Aliyah: Honest self-reflection & gentle spiritual healing
+        "/art/jerusalem-western-wall-dawn.jpg",                  # Fri · 6th Aliyah: Restoring dignity, empathy & belonging
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Peaceful Home (Shalom Bayit) · Shabbat Parashat Tazria
+    ),
+    "metzora": (
+        "/art/metzora-guarding-speech-clean-words.jpg",          # Sun · 1st Aliyah: Songbird set free, cedar & humble hyssop (Shmirat HaLashon)
+        "/art/ki-tisa-copper-laver-mirrors.jpg",                 # Mon · 2nd Aliyah: Living waters (Mayim Chayim) & fresh spiritual beginnings
+        "/art/vayikra-humble-minchah-flour-offering.jpg",        # Tue · 3rd Aliyah: Scaled offering within one's means — equal dignity for all
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",     # Wed · 4th Aliyah: Sanctifying daily life & making our home a sanctuary
+        "/art/canaan-olive-groves.jpg",                          # Thu · 5th Aliyah: Entering the Land & hidden treasures in Israel's stones
+        "/art/shabbat-lights-peace.jpg",                         # Fri · 6th Aliyah: Shalom Bayit — Harmony & kindness in every home
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Renewed purity & joyful return · Shabbat Parashat Metzora
     ),
 }
 
@@ -3226,6 +3275,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Shemini Kashrut, Tazria Covenant Welcome & Metzora Guarding Speech
+        (("fins and scales", "snapir", "kaskeset", "sanctify yourselves", "be holy, for i am holy", "kashrut", "kosher", "clean and the unclean"), "/art/shemini-kosher-table-holiness-daily-life.jpg"),
+        (("on the eighth day", "brit milah", "covenant of abraham", "newborn", "sandak", "tazria"), "/art/tazria-brit-milah-joyful-welcome.jpg"),
+        (("cedar wood", "hyssop", "scarlet yarn", "living birds", "running water", "spring water", "shmirat halashon", "lashon hara", "metzora"), "/art/metzora-guarding-speech-clean-words.jpg"),
         # Parashat Shmini / Shemini — Eighth Day Priestly Blessing (Aaron & Moses Blessing Israel)
         (("eighth day", "lifted up his hands toward the people", "blessed the people", "glory of the lord appeared to all", "birkat kohanim", "shemini", "shmini"), "/art/shemini-aaron-moses-blessing-israel.jpg"),
         # Parashat Tzav & Purim — Perpetual Altar Fire (Esh Tamid), Thanksgiving 40 Loaves (Todah), Purim Four Mitzvot

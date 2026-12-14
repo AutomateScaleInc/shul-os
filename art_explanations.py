@@ -1690,6 +1690,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Rashi teaches that the Divine Presence finally rested upon the Mishkan only when Moses and Aaron prayed and blessed the people together — proving unity is the vessel that holds blessing.",
         "takeaway": "When leaders lift others up together in humility and love, blessing overflows to the entire community.",
     },
+    "/art/shemini-kosher-table-holiness-daily-life.jpg": {
+        "title": "Shemini — Kashrut & Sanctifying Daily Life: Every Table an Altar",
+        "verse_anchor": "Leviticus 11:9 & 11:44 · Talmud Chagigah 27a",
+        "hotspots": [
+            {"x": 21, "y": 67, "icon": "🏺", "label": "Two-Handled Copper Netilat Yadayim Cup & Towel", "detail": "Talmud Chagigah 27a: Since the Temple's Altar no longer stands, a Jewish home's dining table takes its place — washing hands before bread turns every ordinary meal into sacred service."},
+            {"x": 51, "y": 65, "icon": "🐟", "label": "Gleaming Fins & Scales (Snapir veKaskeset · Lev 11:9)", "detail": "Leviticus 11:9 & Chassidus: Fins propel a fish forward against the current; scales shield it from harm — teaching us to move boldly in the world while keeping our spiritual integrity protected."},
+            {"x": 80, "y": 73, "icon": "🍞", "label": "Braided Bread, Sea Salt & Seven Species", "detail": "Leviticus 11:44: 'Sanctify yourselves and be holy' — Judaism doesn't ask us to flee physical enjoyment, but to elevate food, gratitude, and hospitality into holiness."},
+        ],
+        "visual_details": [
+            "A hammered two-handled copper Netilat Yadayim washing cup resting beside an embroidered white linen towel and clear water carafe in sunlit morning rays.",
+            "A whole gleaming silver Kosher fish displaying unmistakable overlapping scales and fins on a blue-and-white ceramic platter garnished with lemons and herbs.",
+            "A golden braided bread loaf on olive wood beside sparkling white sea salt, ruby pomegranates, golden grapes, and amber olive oil.",
+        ],
+        "torah_meaning": "Kashrut trains daily mindfulness: before even a single bite, we pause to ask where our nourishment comes from, bless the Creator, and share our table generously.",
+        "takeaway": "Like fins and scales, carry forward momentum paired with strong values — and make every table a sanctuary.",
+    },
+    "/art/tazria-brit-milah-joyful-welcome.jpg": {
+        "title": "Tazria — Welcoming New Life: The Eighth-Day Covenant (Brit Milah)",
+        "verse_anchor": "Leviticus 12:3 · Midrash Tanchuma & Talmud Shabbat 130a",
+        "hotspots": [
+            {"x": 49, "y": 64, "icon": "👶", "label": "Newborn & Grandfather (Sandak) on Chair of Elijah", "detail": "Leviticus 12:3: Welcoming a newborn on the eighth day into the eternal Covenant of Abraham — bridging grandparents, parents, and children in one unbroken chain across 3,800 years."},
+            {"x": 34, "y": 42, "icon": "👨‍👩‍👦", "label": "Joyful Parents Celebrating the Gift of New Life", "detail": "Midrash Tanchuma (Tazria 5): Every newborn enters the world as a partner with Heaven in perfecting creation — met with tears of joy, blessing, and communal embrace."},
+            {"x": 73, "y": 56, "icon": "🍷", "label": "Kiddush Goblet, Candlelight & Myrtle — 'Torah, Chuppah & Good Deeds'", "detail": "Over a brimming cup of wine and warm candlelight, the entire community proclaims the timeless blessing: 'Just as this child has entered the Covenant, may he enter Torah, Chuppah (marriage), and a life of good deeds!'"},
+        ],
+        "visual_details": [
+            "A beaming elderly grandfather (Sandak) wrapped in a traditional white Tallit seated in a carved walnut Chair of Elijah, cradling a peacefully sleeping swaddled newborn.",
+            "The smiling modest mother and proud father leaning tenderly beside the baby in golden Jerusalem synagogue sunlight.",
+            "A family elder raising a chased silver Kiddush cup beside glowing twin brass candlesticks and fresh green myrtle on crimson velvet.",
+        ],
+        "torah_meaning": "Talmud Shabbat 130a marvels that every mitzvah Israel accepted with joy — above all welcoming new life into the Covenant — is still celebrated with boundless warmth in every generation.",
+        "takeaway": "Every new life is a sacred promise: surround the next generation with love, blessing, and community.",
+    },
+    "/art/metzora-guarding-speech-clean-words.jpg": {
+        "title": "Metzora — Shmirat HaLashon: Guarding Speech, Songbird & Hyssop",
+        "verse_anchor": "Leviticus 14:1–7 · Rashi & Talmud Arachin 15b",
+        "hotspots": [
+            {"x": 55, "y": 20, "icon": "🕊️", "label": "Songbird Set Free (Shmirat HaLashon — Pure Speech)", "detail": "Talmud Arachin 15b & Rashi: Metzora hints at 'Motzi Shem Ra' (harmful gossip). Just as a songbird chirps freely, our words fly out and can never be taken back — healing begins when we use our voice only to lift others up!"},
+            {"x": 55, "y": 76, "icon": "🌿", "label": "Tall Cedar, Humble Hyssop & Crimson Wool (Lev 14:4)", "detail": "Rashi (Lev 14:4): Why pair the tallest tree (cedar) with the humblest low plant (hyssop)? Because arrogant pride fuels careless speech; lowering ourselves like humble hyssop restores inner peace and harmony."},
+            {"x": 77, "y": 76, "icon": "💧", "label": "Vessel of Living Spring Water (Mayim Chayim)", "detail": "Leviticus 14:5–6: Clear flowing spring water symbolizes spiritual renewal — reminding us that honest humility and kind speech wash away past division and open a clean fresh chapter."},
+        ],
+        "visual_details": [
+            "A gentle elderly Jewish sage lifting open palms in a sunlit Judean stone courtyard as a white songbird soars freely into the golden sky.",
+            "A green cedar branch laid beside a humble low hyssop sprig bound with crimson wool on a carved stone garden bench.",
+            "A simple terracotta bowl brimming with shimmering spring water beside a sparkling stone courtyard fountain and olive trees.",
+        ],
+        "torah_meaning": "The Chofetz Chaim taught that guarding one's tongue (Shmirat HaLashon) is the cornerstone of peace — every single kind, truthful word builds a home for the Shechinah.",
+        "takeaway": "Let humility soften pride and let your words fly free only to heal, encourage, and unite.",
+    },
 }
 
 
