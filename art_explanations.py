@@ -1738,6 +1738,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "The Chofetz Chaim taught that guarding one's tongue (Shmirat HaLashon) is the cornerstone of peace — every single kind, truthful word builds a home for the Shechinah.",
         "takeaway": "Let humility soften pride and let your words fly free only to heal, encourage, and unite.",
     },
+    "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": {
+        "title": "Achrei Mot — Yom Kippur Service: Pure White Linen (Bigdei Lavan)",
+        "verse_anchor": "Leviticus 16:4 & 16:12–13 · Talmud Rosh Hashanah 26a",
+        "hotspots": [
+            {"x": 31, "y": 45, "icon": "🤍", "label": "Pure White Linen Robes (Bigdei Lavan · Lev 16:4)", "detail": "Talmud Rosh Hashanah 26a: To enter the Holy of Holies on Yom Kippur, the High Priest removed his gold vestments and wore humble white linen — teaching that before Heaven, sincerity and humility outweigh all outward splendor."},
+            {"x": 42, "y": 58, "icon": "🌫️", "label": "Golden Firepan, Ladle & Fragrant Ketoret Cloud", "detail": "Leviticus 16:12–13: Carrying glowing embers and fine incense spices in hushed stillness, the Kohen Gadol prayed for peace, sustenance, and forgiveness for the entire House of Israel."},
+            {"x": 79, "y": 48, "icon": "🏛️", "label": "Veil of the Holy of Holies (Parochet)", "detail": "Leviticus 16:30: 'For on this day atonement shall be made for you, to purify you from all your errors; before the Lord you shall be pure!' — reminding every soul that a clean slate is always possible."},
+        ],
+        "visual_details": [
+            "Aaron the High Priest walking barefoot across sanctuary stones in pure, unadorned white linen robes (Bigdei Lavan) and white linen turban.",
+            "A hammered golden firepan of glowing embers and a delicate golden ladle lifting a ribbon of fragrant silver-white Ketoret incense into a diagonal sunbeam.",
+            "The tall woven tekhelet, argaman, and crimson Parochet curtain framed by shadowed gilded acacia sanctuary columns.",
+        ],
+        "torah_meaning": "Achrei Mot also proclaims 'VeChai Bahem — You shall LIVE by the mitzvot' (Lev 18:5): saving a single human life overrides nearly every commandment, proving how infinitely precious every life is to Heaven.",
+        "takeaway": "Leave vanity at the door: pure humility and heartfelt prayer open the innermost gates of renewal.",
+    },
+    "/art/kedoshim-peah-corner-harvest-chesed.jpg": {
+        "title": "Kedoshim — Pe'ah & Leket: Leaving the Corner of the Field in Dignity",
+        "verse_anchor": "Leviticus 19:9–10 · Mishnah Pe'ah 1:1 & Rambam",
+        "hotspots": [
+            {"x": 14, "y": 72, "icon": "🌾", "label": "Untouched Golden Corner of Wheat (Pe'ah · Lev 19:9)", "detail": "Leviticus 19:9 & Mishnah Pe'ah 1:1: Farmers left the corner of every field unharvested so those in need could gather with full independence — one of the mitzvot with 'no upper limit' whose reward endures forever."},
+            {"x": 36, "y": 42, "icon": "🤝", "label": "Farmer Stepping Back With Lowered Sickle", "detail": "Rashi (Lev 19:10): 'You shall leave them for the poor and the stranger' — the farmer steps back quietly without demanding thanks or spotlight, remembering that all abundance is a gift from G-d."},
+            {"x": 68, "y": 64, "icon": "🧺", "label": "Widow, Child & Stranger Gleaning in Dignity (Leket)", "detail": "Rambam (Hilchot Matnot Aniyim 10:7): The highest forms of Tzedakah preserve the recipient's dignity and self-reliance — letting every neighbor harvest with their head held high."},
+        ],
+        "visual_details": [
+            "A lush untouched golden corner of ripe standing wheat and fallen sheaves glowing in warm Judean sunset light.",
+            "A kind bearded Israelite farmer lowering his sickle and gesturing welcomingly from beside ancient olive trees.",
+            "A modest widow, her smiling young child, and an elderly traveler gathering golden stalks into woven harvest baskets.",
+        ],
+        "torah_meaning": "In Judaism, charity is called 'Tzedakah' (justice) — not mere pity. Leaving the corner of our harvest reminds us that sharing with the vulnerable is woven right into the fabric of a holy society.",
+        "takeaway": "Real generosity protects dignity: share your abundance quietly so others can stand tall.",
+    },
+    "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": {
+        "title": "Kedoshim — 'Love Your Neighbor as Yourself': Elders & Honest Scales",
+        "verse_anchor": "Leviticus 19:18, 19:32 & 19:36 · Talmud Kiddushin 32b",
+        "hotspots": [
+            {"x": 33, "y": 50, "icon": "🙌", "label": "Rising Before the Elderly (Mipnei Seivah Takum)", "detail": "Leviticus 19:32 & Talmud Kiddushin 32b: 'You shall rise before the aged and honor the face of the elder' — honoring the wisdom, resilience, and dignity of every generation."},
+            {"x": 75, "y": 49, "icon": "⚖️", "label": "Honest Scales & Stone Weights (Moznei Tzedek)", "detail": "Leviticus 19:35–36 & Talmud Shabbat 31a: The very first question asked of a soul in Heaven is 'Did you conduct your business with complete honesty?' Holiness begins at the marketplace counter!"},
+            {"x": 63, "y": 56, "icon": "💛", "label": "'Love Your Neighbor as Yourself' (VeAhavta · Lev 19:18)", "detail": "Rabbi Akiva declared 'VeAhavta LeRe'acha Kamocha' the great overarching principle of the entire Torah — and Hillel taught: 'What is hateful to you, do not do to your fellow; the rest is commentary — now go and learn!'"},
+        ],
+        "visual_details": [
+            "A respectful young Jewish man rising from a carved stone bench to offer his seat and steadying arm to a silver-haired elderly sage with a wooden staff.",
+            "An honest marketplace merchant beneath a striped linen awning holding level gleaming brass hanging scales weighted with smooth stones.",
+            "Warm smiling neighbors exchanging grain, figs, and goodwill across a sunlit ancient Jerusalem limestone courtyard.",
+        ],
+        "torah_meaning": "Parashat Kedoshim ('Be Holy!') teaches a revolutionary truth: holiness is not locked away on a mountaintop — it lives in honest weights, rising for elders, guarding speech, and loving your neighbor.",
+        "takeaway": "Holiness happens in ordinary moments: honest business, rising for an elder, and treating every neighbor with love.",
+    },
 }
 
 

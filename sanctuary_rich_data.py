@@ -2545,6 +2545,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/shemini-kosher-table-holiness-daily-life.jpg",
     "/art/tazria-brit-milah-joyful-welcome.jpg",
     "/art/metzora-guarding-speech-clean-words.jpg",
+    "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
+    "/art/kedoshim-peah-corner-harvest-chesed.jpg",
+    "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2582,7 +2585,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/jacob-gifts-caravan.jpg": {"vayishlach"},
     "/art/rachel-road-bethlehem.jpg": {"vayishlach"},
     "/art/burning-bush.jpg": {"shemot", "vaera"},
-    "/art/exodus-sea.jpg": {"beshalach", "bo"},
+    "/art/exodus-sea.jpg": {"beshalach", "bo", "achrei-mot", "acharei-mot"},
     "/art/egypt-bondage-pithom-ramses.jpg": {"shemot", "vaera"},
     "/art/moses-basket-nile-reeds.jpg": {"shemot"},
     "/art/moses-staff-serpent-horeb.jpg": {"shemot", "vaera"},
@@ -2592,14 +2595,14 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/vaera-hail-fire-ice-egypt.jpg": {"vaera"},
     "/art/bo-darkness-light-goshen.jpg": {"bo"},
     "/art/bo-kiddush-hachodesh-new-moon.jpg": {"bo"},
-    "/art/bo-exodus-egypt-dawn.jpg": {"bo", "beshalach"},
+    "/art/bo-exodus-egypt-dawn.jpg": {"bo", "beshalach", "achrei-mot", "acharei-mot"},
     "/art/beshalach-song-of-the-sea.jpg": {"beshalach"},
     "/art/beshalach-manna-wilderness-dawn.jpg": {"beshalach"},
     "/art/beshalach-water-from-rock-horeb.jpg": {"beshalach"},
     "/art/yitro-counsel-judges-tents.jpg": {"yitro"},
     "/art/yitro-encampment-mount-sinai.jpg": {"yitro", "bamidbar", "shavuot"},
     "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "vaetchanan", "shavuot"},
-    "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "ki-tetzei"},
+    "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "kedoshim", "ki-tetzei"},
     "/art/mishpatim-helping-burdened-donkey.jpg": {"mishpatim", "ki-tetzei"},
     "/art/terumah-willing-heart-gifts.jpg": {"terumah", "vayakhel", "pekudei"},
     "/art/terumah-golden-ark-shulchan.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei"},
@@ -2620,12 +2623,15 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/tzav-todah-thanksgiving-forty-loaves.jpg": {"tzav", "emor"},
     "/art/purim-megillah-mishloach-manot-joy.jpg": {"tetzaveh", "ki-tisa", "vayikra", "tzav", "purim"},
     "/art/shemini-aaron-moses-blessing-israel.jpg": {"shmini", "shemini", "tazria", "naso"},
-    "/art/shemini-kosher-table-holiness-daily-life.jpg": {"shmini", "shemini", "metzora", "reeh"},
+    "/art/shemini-kosher-table-holiness-daily-life.jpg": {"shmini", "shemini", "metzora", "kedoshim", "reeh"},
     "/art/tazria-brit-milah-joyful-welcome.jpg": {"tazria", "lech-lecha"},
     "/art/metzora-guarding-speech-clean-words.jpg": {"tazria", "metzora"},
+    "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": {"achrei-mot", "acharei-mot", "yom-kippur"},
+    "/art/kedoshim-peah-corner-harvest-chesed.jpg": {"kedoshim", "emor", "ki-tetzei"},
+    "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": {"kedoshim", "shoftim", "ki-tetzei"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
-    "/art/passover-seder-table.jpg": {"bo", "tzav"},
+    "/art/passover-seder-table.jpg": {"bo", "tzav", "achrei-mot", "acharei-mot"},
     "/art/sinai-tablets.jpg": {"yitro", "mishpatim", "ki-tisa", "vaetchanan"},
     "/art/mishkan-tabernacle.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "vayikra", "tzav", "shmini", "shemini"},
     "/art/noah-rainbow.jpg": {"noach"},
@@ -2905,6 +2911,39 @@ PARASHA_CURATED_EXTRAS = {
         "/art/jerusalem-scroll.jpg",
         "/art/sacred-symbols.jpg",
     ],
+    "achrei-mot": [
+        "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
+        "/art/yom-kippur-white-ark.jpg",
+        "/art/bo-exodus-egypt-dawn.jpg",
+        "/art/passover-seder-table.jpg",
+        "/art/exodus-sea.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/sacred-symbols.jpg",
+    ],
+    "acharei-mot": [
+        "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
+        "/art/yom-kippur-white-ark.jpg",
+        "/art/bo-exodus-egypt-dawn.jpg",
+        "/art/passover-seder-table.jpg",
+        "/art/exodus-sea.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/sacred-symbols.jpg",
+    ],
+    "kedoshim": [
+        "/art/kedoshim-peah-corner-harvest-chesed.jpg",
+        "/art/shabbat-lights-peace.jpg",
+        "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg",
+        "/art/mishpatim-compassion-cloak-sunset.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/torah-scribe-sofer.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -3034,6 +3073,9 @@ ART_CAPTIONS = {
     "/art/shemini-kosher-table-holiness-daily-life.jpg": "Kashrut & Sanctifying Daily Life — Fins, Scales & Netilat Yadayim · Shemini",
     "/art/tazria-brit-milah-joyful-welcome.jpg": "Welcoming New Life — The Joyful Eighth-Day Covenant (Brit Milah) · Tazria",
     "/art/metzora-guarding-speech-clean-words.jpg": "Shmirat HaLashon — Guarding Speech, Songbird Set Free & Hyssop · Metzora",
+    "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": "Yom Kippur Service — Pure White Linen (Bigdei Lavan) & Ketoret · Achrei Mot",
+    "/art/kedoshim-peah-corner-harvest-chesed.jpg": "Pe'ah & Leket — Leaving the Corner of the Golden Harvest in Dignity · Kedoshim",
+    "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": "'Love Your Neighbor as Yourself' — Honoring Elders & Honest Scales · Kedoshim",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3261,6 +3303,33 @@ PARASHA_STORY_ARTS = {
         "/art/shabbat-lights-peace.jpg",                         # Fri · 6th Aliyah: Shalom Bayit — Harmony & kindness in every home
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Renewed purity & joyful return · Shabbat Parashat Metzora
     ),
+    "achrei-mot": (
+        "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",    # Sun · 1st Aliyah: Yom Kippur service — High Priest in pure white linen (Bigdei Lavan)
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",        # Mon · 2nd Aliyah: Fragrant Ketoret incense & heartfelt prayer for Israel
+        "/art/yom-kippur-white-ark.jpg",                         # Tue · 3rd Aliyah: 'Before G-d You Shall Be Pure' — Complete Yom Kippur atonement
+        "/art/bo-exodus-egypt-dawn.jpg",                         # Wed · 4th Aliyah (Erev Pesach 5787): Preparing for the Festival of Freedom
+        "/art/passover-seder-table.jpg",                         # Thu · 5th Aliyah (1st Day Pesach 5787 · 15 Nisan): Illuminated Seder Table & Four Cups
+        "/art/exodus-sea.jpg",                                   # Fri · 6th Aliyah (2nd Day Pesach): Crossing the Sea & Songs of Redemption
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah (Shabbat Chol HaMoed): 'You Shall Live By Them' (VeChai Bahem)
+    ),
+    "acharei-mot": (
+        "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
+        "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
+        "/art/yom-kippur-white-ark.jpg",
+        "/art/bo-exodus-egypt-dawn.jpg",
+        "/art/passover-seder-table.jpg",
+        "/art/exodus-sea.jpg",
+        "/art/shabbat-table-candles.jpg",
+    ),
+    "kedoshim": (
+        "/art/kedoshim-peah-corner-harvest-chesed.jpg",          # Sun · 1st Aliyah: Pe'ah & Leket — Leaving the golden corner of the field in dignity
+        "/art/shabbat-lights-peace.jpg",                         # Mon · 2nd Aliyah: Revering mother & father and keeping Shabbat (Lev 19:3)
+        "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg", # Tue · 3rd Aliyah: 'Love Your Neighbor as Yourself', Rising for Elders & Just Scales
+        "/art/mishpatim-compassion-cloak-sunset.jpg",            # Wed · 4th Aliyah: Fair wages before sunset, protecting the vulnerable & honesty
+        "/art/canaan-olive-groves.jpg",                          # Thu · 5th Aliyah: Planting fruit trees in Israel (Orlah & Neta Revai)
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",     # Fri · 6th Aliyah: 'You Shall Be Holy' — Turning everyday ethics into a sanctuary
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'You Shall Be Holy, For I Am Holy' · Shabbat Parashat Kedoshim
+    ),
 }
 
 
@@ -3275,6 +3344,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Achrei Mot & Kedoshim — Yom Kippur White Linen, Pe'ah Harvest Chesed, VeAhavta & Honest Scales
+        (("holy linen tunic", "white linen", "bigdei lavan", "day of atonement", "censer full of coals", "cloud of the incense", "achrei mot", "acharei mot"), "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg"),
+        (("corner of your field", "gleanings", "pe'ah", "leket", "leave them for the poor", "poor and the stranger"), "/art/kedoshim-peah-corner-harvest-chesed.jpg"),
+        (("love your neighbor", "veahavta", "rise before the aged", "hoary head", "honor the face of the old", "just balances", "just weights", "honest scales", "kedoshim"), "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg"),
         # Parashat Shemini Kashrut, Tazria Covenant Welcome & Metzora Guarding Speech
         (("fins and scales", "snapir", "kaskeset", "sanctify yourselves", "be holy, for i am holy", "kashrut", "kosher", "clean and the unclean"), "/art/shemini-kosher-table-holiness-daily-life.jpg"),
         (("on the eighth day", "brit milah", "covenant of abraham", "newborn", "sandak", "tazria"), "/art/tazria-brit-milah-joyful-welcome.jpg"),
