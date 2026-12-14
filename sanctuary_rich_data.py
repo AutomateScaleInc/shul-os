@@ -2535,6 +2535,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/vayakhel-wise-hearted-artisans-weaving.jpg",
     "/art/pekudei-mishkan-accounting-moses-blessing.jpg",
     "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",
+    "/art/vayikra-humble-call-ohel-moed.jpg",
+    "/art/vayikra-humble-minchah-flour-offering.jpg",
+    "/art/vayikra-children-learning-torat-kohanim.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2603,6 +2606,9 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/vayakhel-wise-hearted-artisans-weaving.jpg": {"vayakhel", "pekudei"},
     "/art/pekudei-mishkan-accounting-moses-blessing.jpg": {"pekudei", "vayakhel"},
     "/art/pekudei-cloud-of-glory-mishkan-completion.jpg": {"pekudei", "naso", "behaalotecha"},
+    "/art/vayikra-humble-call-ohel-moed.jpg": {"vayikra", "tzav", "shemini"},
+    "/art/vayikra-humble-minchah-flour-offering.jpg": {"vayikra", "tzav"},
+    "/art/vayikra-children-learning-torat-kohanim.jpg": {"vayikra", "vaetchanan", "shavuot"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav"},
@@ -2819,6 +2825,17 @@ PARASHA_CURATED_EXTRAS = {
         "/art/terumah-seven-branch-menorah.jpg",
         "/art/ki-tisa-copper-laver-mirrors.jpg",
     ],
+    "vayikra": [
+        "/art/vayikra-humble-call-ohel-moed.jpg",
+        "/art/mishkan-tabernacle.jpg",
+        "/art/vayikra-humble-minchah-flour-offering.jpg",
+        "/art/solomon-temple.jpg",
+        "/art/torah-scribe-sofer.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/vayikra-children-learning-torat-kohanim.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/sacred-symbols.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -2938,6 +2955,9 @@ ART_CAPTIONS = {
     "/art/vayakhel-wise-hearted-artisans-weaving.jpg": "Wise-Hearted Artisans & Women Weaving the Mishkan ('Dayam!') · Vayakhel",
     "/art/pekudei-mishkan-accounting-moses-blessing.jpg": "Eleh Pekudei — Transparent Accounting & Moses Blessing the Builders · Pekudei",
     "/art/pekudei-cloud-of-glory-mishkan-completion.jpg": "The Cloud of Glory Fills the Completed Mishkan · Chazak Sefer Shemot",
+    "/art/vayikra-humble-call-ohel-moed.jpg": "Vayikra — The Affectionate Call & Small Aleph of Humility · Vayikra",
+    "/art/vayikra-humble-minchah-flour-offering.jpg": "The Poor Person's Flour Offering (Minchah) & Covenant of Salt · Vayikra",
+    "/art/vayikra-children-learning-torat-kohanim.jpg": "'Let the Pure Study Purity' — Young Children & Sweet Honey · Vayikra",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3111,6 +3131,15 @@ PARASHA_STORY_ARTS = {
         "/art/tetzaveh-golden-incense-altar-ketoret.jpg",        # Fri · 6th Aliyah: Kindling the perpetual Menorah & fragrant Ketoret incense
         "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",    # Sat · 7th Aliyah: Cloud of Glory fills the Mishkan — Chazak Chazak VeNitchazek!
     ),
+    "vayikra": (
+        "/art/vayikra-humble-call-ohel-moed.jpg",                # Sun · 1st Aliyah: Vayikra — Affectionate call & Small Aleph of humility
+        "/art/mishkan-tabernacle.jpg",                           # Mon · 2nd Aliyah: Voluntary Olah offerings & drawing close (LeHakriv)
+        "/art/vayikra-humble-minchah-flour-offering.jpg",        # Tue · 3rd Aliyah: Poor person's flour offering (Minchah) & Covenant of Salt
+        "/art/solomon-temple.jpg",                               # Wed · 4th Aliyah: Peace offerings (Shelamim) & rejoicing together
+        "/art/torah-scribe-sofer.jpg",                           # Thu · 5th Aliyah: Accountability of leaders & sincere introspection (Chatat)
+        "/art/shabbat-table-candles.jpg",                        # Fri · 6th Aliyah: Honest testimony, restitution & peace between neighbors
+        "/art/vayikra-children-learning-torat-kohanim.jpg",      # Sat · 7th Aliyah: 'Let the Pure Study Purity' — Teaching children from Vayikra
+    ),
 }
 
 
@@ -3125,6 +3154,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Vayikra — Affectionate Call From Ohel Moed, Poor Person's Flour Minchah & Salt, Pure Children Learning
+        (("called to moses", "called unto moses", "out of the tent of meeting", "small aleph", "vayikra"), "/art/vayikra-humble-call-ohel-moed.jpg"),
+        (("meal offering", "grain offering", "fine flour", "minchah", "season with salt", "covenant of salt", "frankincense", "handful of fine"), "/art/vayikra-humble-minchah-flour-offering.jpg"),
+        (("torat kohanim", "let the pure", "children", "sweeter than honey", "melamed"), "/art/vayikra-children-learning-torat-kohanim.jpg"),
         # Parashat Vayakhel & Pekudei — Wise-Hearted Weaving, Transparent Accounting & Blessing, Cloud of Glory Finale
         (("wise-hearted", "women who were wise", "spun with their hands", "bring much more than enough", "restrained from bringing", "oholiab", "vayakhel"), "/art/vayakhel-wise-hearted-artisans-weaving.jpg"),
         (("these are the accounts", "reckoning", "ithamar", "itamar", "hundred sockets", "silver sockets", "moses blessed them", "pekudei"), "/art/pekudei-mishkan-accounting-moses-blessing.jpg"),

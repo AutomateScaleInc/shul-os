@@ -1578,6 +1578,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "The Book of Exodus is not complete when Israel merely leaves Egypt — true redemption is achieved only when a free people build a sanctuary of kindness, honesty, and holiness where G-d dwells among them.",
         "takeaway": "Freedom finds its highest purpose when we build a dwelling of light and peace for everyone around us. Chazak, Chazak, VeNitchazek!",
     },
+    "/art/vayikra-humble-call-ohel-moed.jpg": {
+        "title": "Vayikra — The Affectionate Call From the Tent of Meeting",
+        "verse_anchor": "Leviticus 1:1 · Rashi & Baal HaTurim (Small Aleph)",
+        "hotspots": [
+            {"x": 36, "y": 42, "icon": "🙏", "label": "Moses Waiting Humbly Outside (Derech Eretz)", "detail": "Rashi (Lev 1:1): Even after Moses erected the entire Mishkan, he paused respectfully outside the curtain and did not step inside until G-d lovingly called him by name."},
+            {"x": 69, "y": 50, "icon": "🏛️", "label": "Parted Entrance of the Tent of Meeting (Ohel Moed)", "detail": "Leviticus 1:1: Every Divine communication in the Sanctuary began with 'Vayikra' — an affectionate expression of closeness and invitation, never harsh command."},
+            {"x": 58, "y": 79, "icon": "✨", "label": "The Small Aleph of Humility (Aleph Ze'ira)", "detail": "Baal HaTurim: In every Torah scroll, the final Aleph of Vayikra is written smaller — Moses wanted to omit it out of humility, teaching that true greatness always wears modesty."},
+        ],
+        "visual_details": [
+            "Moses standing peacefully with folded hands outside the threshold of the Tent of Meeting, listening with quiet humility.",
+            "Heavy woven tekhelet, argaman, and crimson sanctuary curtains parted between gilded acacia timber pillars.",
+            "Warm natural morning light pouring gently across the courtyard stones beneath rose-gold Sinai cliffs.",
+        ],
+        "torah_meaning": "The Hebrew word Korban ('offering') comes from the root Karov — 'to draw close.' Sefer Vayikra is the manual of drawing close to Heaven through humility, courtesy, and devotion.",
+        "takeaway": "True greatness waits politely at the threshold — humility opens every door to sacred closeness.",
+    },
+    "/art/vayikra-humble-minchah-flour-offering.jpg": {
+        "title": "Vayikra — The Poor Person's Flour Offering (Minchah) & Salt",
+        "verse_anchor": "Leviticus 2:1–13 · Talmud Menachot 104b",
+        "hotspots": [
+            {"x": 46, "y": 76, "icon": "🌾", "label": "Humble Bowl of Fine Flour (Nefesh Ki Takriv)", "detail": "Leviticus 2:1 & Talmud Menachot 104b: Only for the inexpensive flour offering does the Torah say 'When a SOUL (Nefesh) brings an offering' — because to a poor person, sharing even a handful of flour is like offering their very soul!"},
+            {"x": 62, "y": 85, "icon": "🧂", "label": "Olive Oil, Frankincense & Covenant of Salt (Brit Melach)", "detail": "Leviticus 2:13: 'On all your offerings you shall offer salt' — salt never spoils, symbolizing an enduring, incorruptible covenant of loyalty and why we still dip our Shabbat challah in salt today."},
+            {"x": 73, "y": 38, "icon": "🤲", "label": "Kohen Receiving With Warmth & Equal Honor", "detail": "Talmud Menachot 110a: Whether one brings much or brings little, both are equally beloved before Heaven as long as the heart is directed toward G-d."},
+        ],
+        "visual_details": [
+            "An elderly humble Israelite villager gently placing a terracotta bowl of snowy-white fine wheat flour (solet) on a courtyard acacia table.",
+            "A vial of luminous golden olive oil, fragrant frankincense resin tears, and a dish of sparkling white sea salt resting beside the flour.",
+            "A kind white-linen Kohen leaning forward with open palms and warm reverence to receive the humble gift.",
+        ],
+        "torah_meaning": "Heaven never evaluates a gift by its monetary size — a sincere handful of flour given with love outweighs the grandest display given without heart.",
+        "takeaway": "Never underestimate a modest act of kindness: Heaven measures the sincerity of the heart, not the price tag.",
+    },
+    "/art/vayikra-children-learning-torat-kohanim.jpg": {
+        "title": "Vayikra — 'Let the Pure Study Purity': Children & Sweet Honey",
+        "verse_anchor": "Midrash Vayikra Rabbah 7:3 · Psalm 19:11",
+        "hotspots": [
+            {"x": 32, "y": 38, "icon": "📖", "label": "Gentle Melamed Passing Down Mesorah", "detail": "For two millennia, Jewish teachers have gently guided young children's very first Torah lessons with love, warmth, and patience — ensuring every child feels cherished in the Beit Midrash."},
+            {"x": 53, "y": 50, "icon": "🧒", "label": "Children Starting With Sefer Vayikra", "detail": "Midrash Vayikra Rabbah 7:3: Why do we start young children with Leviticus rather than Genesis? Because children are pure and the Sanctuary offerings teach purity — 'Let the pure come and study the laws of purity!'"},
+            {"x": 73, "y": 84, "icon": "🍯", "label": "Golden Honey & Sweet Cakes (Psalm 19:11)", "detail": "Traditional Jewish custom places a drop of honey on a child's first learning day — so the lifelong memory of Torah study is forever 'sweeter than honey and the drippings of the honeycomb.'"},
+        ],
+        "visual_details": [
+            "A gentle elderly bearded Melamed guiding a wooden reading pointer across a clean ivory parchment scroll on dark velvet.",
+            "Three joyful young Jewish boys in modest linen tunics and kippot smiling eagerly together in sunlit Rembrandt warmth.",
+            "A small ceramic bowl of golden honey with a wooden dipper, sweet round honey-cakes, and a softly glowing brass oil lamp.",
+        ],
+        "torah_meaning": "Even when the physical Temple no longer stands, the Talmud teaches that the pure breath of young children learning Torah sustains the entire world and rebuilds the Sanctuary in every generation.",
+        "takeaway": "Make learning warm, joyful, and sweet as honey — every child's curiosity keeps the Sanctuary alive.",
+    },
 }
 
 
