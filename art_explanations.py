@@ -1386,6 +1386,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "The Torah does not wait for warm feelings before commanding kindness — it commands shared action ('surely help along with him'), knowing that working side by side melts animosity.",
         "takeaway": "The fastest way to heal friction with someone is to help carry their heavy load.",
     },
+    "/art/terumah-willing-heart-gifts.jpg": {
+        "title": "Terumah — Gifts of a Willing Heart: Building a Home for Holiness",
+        "verse_anchor": "Exodus 25:1–9 · Tanya Ch. 36 & Midrash Tanchuma",
+        "hotspots": [
+            {"x": 26, "y": 54, "icon": "💛", "label": "Generous Gifts of a Willing Heart (Nediv Libo)", "detail": "Exodus 25:2 & Rashi: Every person gave freely according to their heart — even the polished copper mirrors of the righteous women were prized above gold by G-d!"},
+            {"x": 55, "y": 79, "icon": "🧶", "label": "Tekhelet, Argaman, Crimson Wool & Gemstones", "detail": "Exodus 25:3–7: Fifteen distinct earthly materials — dyed wools, olive oil, spices, metals, and precious stones — elevated together into a dwelling for Divine presence."},
+            {"x": 79, "y": 58, "icon": "🪵", "label": "Bezalel & Artisans Shaping Acacia Beams", "detail": "Midrash Bereishit Rabbah: Patriarch Jacob planted acacia saplings in Egypt generations earlier, knowing his children would one day build G-d's Sanctuary in the desert."},
+        ],
+        "visual_details": [
+            "Joyful Israelite families approaching in woven desert robes carrying gold rings, a copper mirror, pure olive oil, and folded white linen.",
+            "A sunlit artisan workbench brimming with sky-blue (tekhelet), royal-purple (argaman), and crimson wool skeins, bronze bowls, and gemstones.",
+            "Master builder Bezalel and bearded Hebrew craftsmen measuring long golden-brown acacia timber beams beneath a shaded workshop canopy.",
+        ],
+        "torah_meaning": "'Make Me a Sanctuary and I will dwell within THEM' (Ex 25:8) — not merely within 'it,' teaching that every generous heart becomes a living sanctuary.",
+        "takeaway": "Holiness begins whenever you offer your best gifts freely to lift up your community.",
+    },
+    "/art/terumah-golden-ark-shulchan.jpg": {
+        "title": "Terumah — The Golden Ark of the Covenant & Table of Showbread",
+        "verse_anchor": "Exodus 25:10–30 · Talmud Yoma 72b & Menachot 96b",
+        "hotspots": [
+            {"x": 30, "y": 58, "icon": "👑", "label": "Golden Ark & Permanent Carrying Poles", "detail": "Exodus 25:15: 'The poles shall remain in the rings of the Ark; they shall never be removed' — teaching that Torah travels with Israel everywhere, never confined to one building."},
+            {"x": 76, "y": 42, "icon": "🍞", "label": "Twelve Loaves of Showbread (Lechem HaPanim)", "detail": "Exodus 25:30 & Talmud Menachot 96b: Two golden racks holding six warm loaves each — twelve loaves for the Twelve Tribes, channeling Divine blessing into daily sustenance."},
+            {"x": 53, "y": 24, "icon": "🏛️", "label": "Woven Tekhelet, Argaman & Crimson Tapestries", "detail": "Exodus 26:1: Sky-blue, royal purple, crimson, and twisted white linen draped behind the sacred vessels, weaving heaven and earth into hushed stillness."},
+        ],
+        "visual_details": [
+            "The pure-gold overlaid Ark of the Covenant adorned with its chased golden crown molding (zer zahav) and permanent golden carrying poles.",
+            "The Golden Shulchan (Table) displaying twelve freshly baked golden loaves in two symmetrical six-tier racks flanked by two pure-gold frankincense bowls.",
+            "Richly draped Mishkan tapestries glowing softly beneath rising ribbons of fragrant incense smoke.",
+        ],
+        "torah_meaning": "The Talmud notes the Ark was overlaid with gold 'inside and out' (Ex 25:11) — teaching that a true Torah scholar's inner character must match their outer conduct.",
+        "takeaway": "Align your inner integrity with your outer actions, and carry sacred wisdom wherever you go.",
+    },
+    "/art/terumah-seven-branch-menorah.jpg": {
+        "title": "Terumah — The Seven-Branched Pure-Gold Menorah (Mikshah Achat)",
+        "verse_anchor": "Exodus 25:31–40 · Talmud Menachot 86b & Rashi",
+        "hotspots": [
+            {"x": 50, "y": 18, "icon": "🕯️", "label": "Seven Pure Olive-Oil Flames (Ner Ma'aravi)", "detail": "Talmud Menachot 86b: The six outer lamps angled inward toward the central shaft, whose western flame burned miraculously as testimony that Divine light dwells within Israel."},
+            {"x": 50, "y": 58, "icon": "✨", "label": "Hammered From One Solid Block of Gold (Mikshah)", "detail": "Exodus 25:31–36: Seven distinct branches with almond-blossom cups, knobs, and petals hammered out of one single undivided talent of pure gold — unity in diversity!"},
+            {"x": 84, "y": 73, "icon": "🫒", "label": "Three-Stepped Stone, Gold Tongs & Pure Olive Oil", "detail": "Exodus 25:38 & 27:20: Pure hand-pressed olive oil (Shemen Zayit Zach), golden wick tongs (Melkachayim), and ash scoop (Machtah) prepared daily to kindle lasting light."},
+        ],
+        "visual_details": [
+            "Exactly seven steady golden olive-oil flames (three left, one center, three right) casting warm Rembrandt light across the sanctuary.",
+            "A solid pure-gold seven-branched Temple Menorah sculpted with almond-blossom cups (gevi'im), knobs (kaftorim), and flowers (perachim) on a stepped base.",
+            "A three-stepped stone pedestal holding pure-gold wick tongs, ash scoop, and a sealed cruse of pressed olive oil before deep blue, purple, and crimson curtains.",
+        ],
+        "torah_meaning": "G-d does not need the Menorah's light — it shines outward through narrow-inside, wide-outside sanctuary windows so Israel can illuminate the entire world.",
+        "takeaway": "Seven unique branches from one solid gold block: our different strengths shine brightest in unity.",
+    },
 }
 
 

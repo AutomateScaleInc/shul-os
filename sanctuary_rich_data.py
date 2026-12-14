@@ -28,7 +28,7 @@ SYMBOLS = [
         "name": "Seven-Branched Menorah",
         "he_name": "מְנוֹרָה",
         "source_ref": "Exodus 25:31-40 · Zechariah 4:6",
-        "art": "/art/chanukah-menorah.jpg",
+        "art": "/art/terumah-seven-branch-menorah.jpg",
         "meaning": "Hammered from a single solid piece of pure gold in the Mishkan and Temple, its seven branches radiate outward from one central shaft — light spreading from unity into the world.",
         "classical": "The Talmud (Shabbat 22b) notes God does not need physical light; rather, the Menorah is testimony to all humanity that Divine wisdom dwells among people who kindle light for others.",
         "today": "Notice the Menorah's windows in the Temple were narrow inside and wide outside — designed to shine light OUT into the world. Real leadership and faith don't hoard warmth; they brighten dark rooms.",
@@ -2523,6 +2523,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/yitro-matan-torah-sinai-shofar.jpg",
     "/art/mishpatim-compassion-cloak-sunset.jpg",
     "/art/mishpatim-helping-burdened-donkey.jpg",
+    "/art/terumah-willing-heart-gifts.jpg",
+    "/art/terumah-golden-ark-shulchan.jpg",
+    "/art/terumah-seven-branch-menorah.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2579,8 +2582,11 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "vaetchanan", "shavuot"},
     "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "ki-tetzei"},
     "/art/mishpatim-helping-burdened-donkey.jpg": {"mishpatim", "ki-tetzei"},
+    "/art/terumah-willing-heart-gifts.jpg": {"terumah", "vayakhel", "pekudei"},
+    "/art/terumah-golden-ark-shulchan.jpg": {"terumah", "vayakhel", "pekudei"},
+    "/art/terumah-seven-branch-menorah.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "behaalotecha"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
-    "/art/chanukah-menorah.jpg": {"vayeshev", "miketz", "terumah", "tetzaveh", "behaalotecha"},
+    "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav"},
     "/art/sinai-tablets.jpg": {"yitro", "mishpatim", "ki-tisa", "vaetchanan"},
     "/art/mishkan-tabernacle.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "vayikra"},
@@ -2740,6 +2746,17 @@ PARASHA_CURATED_EXTRAS = {
         "/art/jerusalem-scroll.jpg",
         "/art/shabbat-table-candles.jpg",
     ],
+    "terumah": [
+        "/art/terumah-willing-heart-gifts.jpg",
+        "/art/terumah-golden-ark-shulchan.jpg",
+        "/art/terumah-seven-branch-menorah.jpg",
+        "/art/mishkan-tabernacle.jpg",
+        "/art/solomon-temple.jpg",
+        "/art/sacred-symbols.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/torah-scribe-sofer.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -2847,6 +2864,9 @@ ART_CAPTIONS = {
     "/art/yitro-matan-torah-sinai-shofar.jpg": "Matan Torah — Thunder, Shofar & National Revelation at Sinai · Yitro",
     "/art/mishpatim-compassion-cloak-sunset.jpg": "Returning a Neighbor's Cloak Before Sunset — Compassion in Law · Mishpatim",
     "/art/mishpatim-helping-burdened-donkey.jpg": "Azov Ta'azov Imo — Helping Unload a Rival's Burdened Donkey · Mishpatim",
+    "/art/terumah-willing-heart-gifts.jpg": "Gifts of a Willing Heart (Nediv Libo) — Building the Mishkan · Terumah",
+    "/art/terumah-golden-ark-shulchan.jpg": "The Golden Ark (Aron HaBrit) & Table of Twelve Showbreads · Terumah",
+    "/art/terumah-seven-branch-menorah.jpg": "The Seven-Branched Pure-Gold Menorah (Mikshah Achat) · Terumah",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -2975,7 +2995,15 @@ PARASHA_STORY_ARTS = {
         "/art/canaan-olive-groves.jpg",              # Fri · 6th Aliyah: Sabbatical rest, first fruits & blessing the land
         "/art/sinai-tablets.jpg",                    # Sat · 7th Aliyah: Na'aseh VeNishma — Covenant at Mount Sinai
     ),
-    "terumah": ("/art/mishkan-tabernacle.jpg", "/art/chanukah-menorah.jpg", "/art/solomon-temple.jpg", "/art/sacred-symbols.jpg", "/art/jerusalem-scroll.jpg", "/art/torah-scribe-sofer.jpg", "/art/shabbat-table-candles.jpg"),
+    "terumah": (
+        "/art/terumah-willing-heart-gifts.jpg",     # Sun · 1st Aliyah: Gifts of a willing heart — gold, tekhelet, crimson & acacia
+        "/art/terumah-golden-ark-shulchan.jpg",     # Mon · 2nd Aliyah: The Golden Ark of the Covenant & Table of Twelve Showbreads
+        "/art/terumah-seven-branch-menorah.jpg",    # Tue · 3rd Aliyah: The Seven-Branched Pure-Gold Menorah hammered from one ingot
+        "/art/mishkan-tabernacle.jpg",              # Wed · 4th Aliyah: Woven Tapestries & Acacia Beams of the Desert Mishkan
+        "/art/solomon-temple.jpg",                  # Thu · 5th Aliyah: The Eternal Sanctuary Blueprint — From Mishkan to Jerusalem
+        "/art/sacred-symbols.jpg",                  # Fri · 6th Aliyah: Courtyard Altar, Linen Hangings & Sacred Vessels
+        "/art/shabbat-table-candles.jpg",           # Sat · 7th Aliyah: 'Make Me a Sanctuary That I May Dwell Within Them' · Shabbat Terumah
+    ),
 }
 
 
@@ -2990,6 +3018,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Terumah — Gifts of a Willing Heart, Golden Ark & Twelve Showbreads, Authentic Seven-Branched Menorah
+        (("willing heart", "heart prompts", "terumah", "contribution", "acacia wood", "blue, purple", "crimson yarn", "dolphin skins", "bezalel", "sanctuary that i may dwell", "dwell among them"), "/art/terumah-willing-heart-gifts.jpg"),
+        (("ark of acacia", "make an ark", "poles of acacia", "rings of gold", "mercy seat", "kaporet", "table of acacia", "bread of the presence", "showbread", "lechem hapanim", "frankincense"), "/art/terumah-golden-ark-shulchan.jpg"),
+        (("seven lamps", "lampstand", "candlestick", "menorah of pure gold", "pure gold", "almond blossoms", "hammered work", "six branches", "three branches", "ner hama'aravi"), "/art/terumah-seven-branch-menorah.jpg"),
         # Parashat Mishpatim — Compassion in civil law (returning cloak before sunset), helping unload a rival's donkey
         (("garment as a pledge", "by sunset", "sun goes down", "widow or orphan", "oppress a stranger", "creditor", "lend money"), "/art/mishpatim-compassion-cloak-sunset.jpg"),
         (("donkey of him who hates", "lying under its burden", "surely help", "stray ox", "enemy's ox", "azov ta'azov", "bribe"), "/art/mishpatim-helping-burdened-donkey.jpg"),
