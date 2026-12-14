@@ -2567,6 +2567,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/reeh-open-hand-tzedakah-festival-joy.jpg",
     "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg",
     "/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg",
+    "/art/ki-tavo-bikkurim-joyful-procession-jerusalem.jpg",
+    "/art/nitzavim-all-israel-standing-together-choose-life.jpg",
+    "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2618,7 +2621,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/beshalach-song-of-the-sea.jpg": {"beshalach"},
     "/art/beshalach-manna-wilderness-dawn.jpg": {"beshalach", "eikev", "ekev"},
     "/art/beshalach-water-from-rock-horeb.jpg": {"beshalach", "chukat", "chukas"},
-    "/art/yitro-counsel-judges-tents.jpg": {"yitro", "pinchas", "devarim", "shoftim"},
+    "/art/yitro-counsel-judges-tents.jpg": {"yitro", "pinchas", "devarim", "shoftim", "vayeilech", "nitzavim-vayeilech"},
     "/art/yitro-encampment-mount-sinai.jpg": {"yitro", "bamidbar", "shavuot"},
     "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "beha'alotcha", "behaalotecha", "vaetchanan", "shavuot"},
     "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "kedoshim", "behar", "ki-tetzei", "ki-teitzei"},
@@ -2661,12 +2664,15 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/pinchas-daughters-zelophehad-justice.jpg": {"pinchas", "masei", "matot-masei"},
     "/art/matot-sacred-word-keeping-promises.jpg": {"matot", "matot-masei"},
     "/art/masei-forty-two-journeys-cities-of-refuge.jpg": {"masei", "matot-masei", "shoftim"},
-    "/art/devarim-moses-farewell-teaching-jordan.jpg": {"devarim", "vaetchanan", "nitzavim", "vayeilech", "ha'azinu", "haazinu", "v'zot-haberachah", "vezot-haberachah"},
+    "/art/devarim-moses-farewell-teaching-jordan.jpg": {"devarim", "vaetchanan", "nitzavim", "vayeilech", "nitzavim-vayeilech", "ha'azinu", "haazinu", "v'zot-haberachah", "vezot-haberachah"},
     "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg": {"vaetchanan", "eikev", "ekev"},
     "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg": {"eikev", "ekev", "ki-tavo"},
-    "/art/reeh-open-hand-tzedakah-festival-joy.jpg": {"re'eh", "reeh", "ki-teitzei", "ki-tetzei"},
+    "/art/reeh-open-hand-tzedakah-festival-joy.jpg": {"re'eh", "reeh", "ki-teitzei", "ki-tetzei", "ki-tavo"},
     "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg": {"shoftim"},
     "/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg": {"ki-teitzei", "ki-tetzei"},
+    "/art/ki-tavo-bikkurim-joyful-procession-jerusalem.jpg": {"ki-tavo", "shavuot"},
+    "/art/nitzavim-all-israel-standing-together-choose-life.jpg": {"nitzavim", "nitzavim-vayeilech"},
+    "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg": {"vayeilech", "nitzavim-vayeilech"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav", "achrei-mot", "acharei-mot"},
@@ -2701,7 +2707,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/hebron-machpelah-procession.jpg": {"vayechi"},
     "/art/chanukah-window-menorah.jpg": {"vayeshev", "miketz"},
     "/art/shavuot-bikkurim-basket.jpg": {"emor", "bamidbar", "nasso", "naso", "beha'alotcha", "behaalotecha", "ki-tavo", "shavuot"},
-    "/art/rosh-hashanah-shofar.jpg": {"nitzavim", "vayeilech", "haazinu", "rosh-hashanah"},
+    "/art/rosh-hashanah-shofar.jpg": {"nitzavim", "vayeilech", "nitzavim-vayeilech", "haazinu", "ha'azinu", "rosh-hashanah"},
     "/art/yom-kippur-white-ark.jpg": {"achrei-mot", "acharei-mot", "haazinu", "yom-kippur"},
 }
 
@@ -3290,6 +3296,50 @@ PARASHA_CURATED_EXTRAS = {
         "/art/canaan-olive-groves.jpg",
         "/art/shabbat-lights-peace.jpg",
     ],
+    "ki-tavo": [
+        "/art/ki-tavo-bikkurim-joyful-procession-jerusalem.jpg",
+        "/art/shavuot-bikkurim-basket.jpg",
+        "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg",
+        "/art/reeh-open-hand-tzedakah-festival-joy.jpg",
+        "/art/shechem-valley-gates.jpg",
+        "/art/torah-scribe-sofer.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/jerusalem-scroll.jpg",
+    ],
+    "nitzavim": [
+        "/art/nitzavim-all-israel-standing-together-choose-life.jpg",
+        "/art/devarim-moses-farewell-teaching-jordan.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/abraham-stars.jpg",
+        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/rosh-hashanah-shofar.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/shabbat-lights-peace.jpg",
+        "/art/promised-land.jpg",
+    ],
+    "vayeilech": [
+        "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg",
+        "/art/devarim-moses-farewell-teaching-jordan.jpg",
+        "/art/yitro-counsel-judges-tents.jpg",
+        "/art/torah-scribe-sofer.jpg",
+        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/shabbat-lights-peace.jpg",
+        "/art/rosh-hashanah-shofar.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/jerusalem-scroll.jpg",
+    ],
+    "nitzavim-vayeilech": [
+        "/art/nitzavim-all-israel-standing-together-choose-life.jpg",
+        "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg",
+        "/art/devarim-moses-farewell-teaching-jordan.jpg",
+        "/art/torah-scribe-sofer.jpg",
+        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/rosh-hashanah-shofar.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/shabbat-lights-peace.jpg",
+        "/art/jerusalem-scroll.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -3441,6 +3491,9 @@ ART_CAPTIONS = {
     "/art/reeh-open-hand-tzedakah-festival-joy.jpg": "Patoach Tiftach — Open-Handed Tzedakah & Shared Festival Joy · Re'eh",
     "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg": "Tzedek, Tzedek Tirdof — Impartial Courts of Justice at Every City Gate · Shoftim",
     "/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg": "Hashavat Aveidah — Returning a Lost Lamb, Mother Bird & Roof Parapet · Ki Teitzei",
+    "/art/ki-tavo-bikkurim-joyful-procession-jerusalem.jpg": "Mitzvat Bikkurim — Joyful First-Fruits Procession Ascending to Jerusalem · Ki Tavo",
+    "/art/nitzavim-all-israel-standing-together-choose-life.jpg": "Atem Nitzavim Hayom Kulchem — All Israel Standing United & 'Choose Life!' · Nitzavim",
+    "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg": "Hakhel & the 613th Mitzvah — Assembling Every Generation & Writing a Sefer Torah · Vayeilech",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3947,6 +4000,42 @@ PARASHA_STORY_ARTS = {
         "/art/reeh-open-hand-tzedakah-festival-joy.jpg",
         "/art/shabbat-table-candles.jpg",
     ),
+    "ki-tavo": (
+        "/art/ki-tavo-bikkurim-joyful-procession-jerusalem.jpg",   # Sun · 1st Aliyah: Mitzvat Bikkurim — Joyful First-Fruits Procession to Jerusalem
+        "/art/shavuot-bikkurim-basket.jpg",                      # Mon · 2nd Aliyah: Woven Basket of Seven Species & Mikra Bikkurim gratitude (Deut 26:5)
+        "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg", # Tue · 3rd Aliyah: 'VeSamachta BeChol HaTov' — Rejoicing in all the good G-d gives
+        "/art/reeh-open-hand-tzedakah-festival-joy.jpg",         # Wed · 4th Aliyah: Vidui Ma'aser — Sharing tithes with Levite, stranger, orphan & widow
+        "/art/shechem-valley-gates.jpg",                         # Thu · 5th Aliyah: Mount Gerizim & Mount Ebal — Covenant of Mutual Blessing (Deut 27)
+        "/art/torah-scribe-sofer.jpg",                           # Fri · 6th Aliyah: Inscribing the Torah clearly in 70 languages upon stones (Deut 27:8)
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'Walk in His Ways' — Preparing the Heart in Elul · Shabbat Ki Tavo
+    ),
+    "nitzavim": (
+        "/art/nitzavim-all-israel-standing-together-choose-life.jpg", # Sun · 1st Aliyah: Atem Nitzavim Hayom Kulchem — All ranks standing united & Choose Life!
+        "/art/devarim-moses-farewell-teaching-jordan.jpg",       # Mon · 2nd Aliyah: Covenant uniting present & all future generations (Deut 29:14)
+        "/art/jerusalem-scroll.jpg",                             # Tue · 3rd Aliyah: 'Lo BaShamayim Hi' — Torah is not in heaven; it is very near! (Deut 30:12)
+        "/art/abraham-stars.jpg",                                # Wed · 4th Aliyah: Eternal promise of Teshuvah & ingathering of Israel (Deut 30:3–5)
+        "/art/jerusalem-western-wall-dawn.jpg",                  # Thu · 5th Aliyah: Selichot Dawn — Opening our hearts in Teshuvah during Elul
+        "/art/rosh-hashanah-shofar.jpg",                         # Fri · 6th Aliyah: Elul Shofar — Awakening the soul right before Rosh Hashanah
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'Therefore Choose Life!' · Shabbat Parashat Nitzavim
+    ),
+    "vayeilech": (
+        "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg", # Sun · 1st Aliyah: Mitzvat Hakhel & 613th Mitzvah — Writing a Sefer Torah across generations
+        "/art/devarim-moses-farewell-teaching-jordan.jpg",       # Mon · 2nd Aliyah: 'Vayeilech Moshe' — Walking forward in growth at 120 (Deut 31:1)
+        "/art/yitro-counsel-judges-tents.jpg",                   # Tue · 3rd Aliyah: 'Chazak VeEmatz' — Moses empowering Joshua with courage (Deut 31:7)
+        "/art/torah-scribe-sofer.jpg",                           # Wed · 4th Aliyah: Every Jew's share in authoring a living Torah scroll (Deut 31:19)
+        "/art/jerusalem-western-wall-dawn.jpg",                  # Thu · 5th Aliyah: Selichot & Final Days of Elul — Seeking peace & forgiveness
+        "/art/shabbat-lights-peace.jpg",                         # Fri · 6th Aliyah (EREV ROSH HASHANAH 5788 · 29 Elul): Welcoming the New Year in peace
+        "/art/rosh-hashanah-shofar.jpg",                         # Sat · 7th Aliyah (1ST DAY ROSH HASHANAH 5788 · 1 Tishrei): Shanah Tovah U'Metukah!
+    ),
+    "nitzavim-vayeilech": (
+        "/art/nitzavim-all-israel-standing-together-choose-life.jpg",
+        "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg",
+        "/art/devarim-moses-farewell-teaching-jordan.jpg",
+        "/art/torah-scribe-sofer.jpg",
+        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/rosh-hashanah-shofar.jpg",
+        "/art/shabbat-table-candles.jpg",
+    ),
 }
 
 
@@ -3961,6 +4050,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Ki Tavo, Nitzavim & Vayeilech — Bikkurim Procession, Standing United & Choose Life, Hakhel & Writing Torah
+        (("first of all the fruit", "bikkurim", "put it in a basket", "rejoice in all the good", "ki tavo", "gerizim", "wandering aramean"), "/art/ki-tavo-bikkurim-joyful-procession-jerusalem.jpg"),
+        (("stand this day all of you", "atem nitzavim", "woodchopper", "water-drawer", "not in heaven", "lo bashamayim", "choose life", "nitzavim"), "/art/nitzavim-all-israel-standing-together-choose-life.jpg"),
+        (("assemble the people", "hakhel", "write for yourselves this song", "vayeilech", "hundred and twenty years", "be strong and of good courage", "chazak ve'ematz"), "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg"),
         # Parashat Re'eh, Shoftim & Ki Teitzei — Open-Handed Tzedakah, Tzedek City Gates, Hashavat Aveidah & Ma'akeh
         (("open your hand", "patoach tiftach", "rejoice in your feast", "vesamachta", "blessing and a curse", "re'eh", "reeh", "poor will never cease"), "/art/reeh-open-hand-tzedakah-festival-joy.jpg"),
         (("judges and officers", "justice, justice", "tzedek, tzedek", "all your gates", "not take a bribe", "shoftim", "bal tashchit", "tree of the field"), "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg"),

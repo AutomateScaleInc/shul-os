@@ -2090,6 +2090,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Ki Teitzei contains 74 mitzvot — more than any other portion — proving that holiness is woven into everyday care: returning lost items, preventing hazards, paying workers on time, and kindness to animals.",
         "takeaway": "Never look away when you can help — return what is lost, keep spaces safe, and show compassion to every living creature.",
     },
+    "/art/ki-tavo-bikkurim-joyful-procession-jerusalem.jpg": {
+        "title": "Ki Tavo — Mitzvat Bikkurim: The Joyful First-Fruits Procession to Jerusalem",
+        "verse_anchor": "Deuteronomy 26:1–11 · Mishnah Bikkurim 3:2–4",
+        "hotspots": [
+            {"x": 41, "y": 61, "icon": "🧺", "label": "First-Fruits Baskets (Mitzvat Bikkurim · Deut 26:2–11)", "detail": "Deuteronomy 26:2–11: Farmers tied a ribbon around the very first ripe fruit and carried it in a woven basket to Jerusalem, declaring gratitude ('Hakarat HaTov') and rejoicing in all the good G-d has given!"},
+            {"x": 50, "y": 50, "icon": "🎶", "label": "The Flute Leading the Pilgrims (Chalil · Mishnah Bikkurim 3:3)", "detail": "Mishnah Bikkurim 3:3: Whole villages walked together behind a wooden reed flute all the way up to Jerusalem — proving that gratitude becomes doubly joyful when celebrated as a community."},
+            {"x": 82, "y": 57, "icon": "🙌", "label": "Jerusalem's Artisans Rising in Welcome (Mishnah Bikkurim 3:3)", "detail": "Even busy craftsmen stood up from their workbenches to greet every pilgrim: 'Our brothers, welcome in peace!' — honoring simple gratitude and hospitality above social rank."},
+        ],
+        "visual_details": [
+            "Joyful Israelite farmers, smiling mothers, and delighted children ascending a sunlit stone highway carrying woven wicker baskets overflowing with grapes, pomegranates, figs, and wheat sheaves.",
+            "A cheerful bearded musician playing a wooden reed flute (Chalil) at the head of the festive procession.",
+            "Welcoming Jerusalem elders and artisans stepping out from sunlit stone workshops beneath the distant golden Temple walls.",
+        ],
+        "torah_meaning": "Parashat Ki Tavo teaches that gratitude is not passive — it is an active celebration! Naming our blessings out loud turns ordinary harvests into lasting joy ('VeSamachta BeChol HaTov').",
+        "takeaway": "Celebrate your blessings out loud with joy, and always stand up to welcome others in peace.",
+    },
+    "/art/nitzavim-all-israel-standing-together-choose-life.jpg": {
+        "title": "Nitzavim — 'Atem Nitzavim Hayom Kulchem': All Israel United & 'Choose Life!'",
+        "verse_anchor": "Deuteronomy 29:9–14 & 30:11–19 · Rashi & Pre-Rosh Hashanah Unity",
+        "hotspots": [
+            {"x": 34, "y": 41, "icon": "📜", "label": "'It Is Not in Heaven' & 'Choose Life!' (Deut 30:12–19)", "detail": "Deuteronomy 30:12–19: Torah and Teshuvah (return) are never locked far away in heaven or across the sea — 'it is very near to you, in your mouth and in your heart, to do it — therefore CHOOSE LIFE!'"},
+            {"x": 61, "y": 66, "icon": "👨‍👩‍👧‍👦", "label": "All Generations Standing Together (Atem Nitzavim · Deut 29:9–14)", "detail": "Always read right before Rosh Hashanah: elders, judges, parents, babies, and future souls yet unborn stand together as one indivisible family — unity (Achdut) is our greatest merit entering the New Year."},
+            {"x": 84, "y": 74, "icon": "🪵", "label": "From Woodchopper to Water-Drawer (Deut 29:10)", "detail": "Deuteronomy 29:10 explicitly names humble wood-gatherers and water-carriers right beside tribal leaders — proving every single person in the community holds equal sacred dignity!"},
+        ],
+        "visual_details": [
+            "Humble silver-bearded Moses standing on a sunlit limestone rock holding a completely blank cream parchment scroll close to his chest while gesturing warmly toward the people.",
+            "All ten ranks of Israel standing shoulder-to-shoulder at golden sunrise — elders, mothers cradling infants and toddlers, craftsmen, wood-gatherer with tied twigs, and smiling water-carrier with clay jug.",
+            "A radiant rose-gold dawn illuminating a lush green olive valley and winding river beyond.",
+        ],
+        "torah_meaning": "Parashat Nitzavim reminds us every year on the threshold of Rosh Hashanah that nobody is ever too far to return, every single person matters equally, and every morning we hold the power to choose life.",
+        "takeaway": "Stand united with equal dignity for every neighbor — and remember that growth and choosing life are always within reach.",
+    },
+    "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg": {
+        "title": "Vayeilech — Mitzvat Hakhel & the 613th Mitzvah: Writing a Sefer Torah",
+        "verse_anchor": "Deuteronomy 31:10–13 & 31:19 · Mishnah Sotah 7:8 & Talmud Chagigah 3a",
+        "hotspots": [
+            {"x": 42, "y": 47, "icon": "📜", "label": "Mitzvat Hakhel: Public Torah Assembly (Deut 31:10–12)", "detail": "Once every seven years on Sukkot after Shemittah, all Israel gathered around a wooden Bimah in Jerusalem (Mishnah Sotah 7:8) to hear Torah read aloud together — renewing national unity and awe."},
+            {"x": 68, "y": 55, "icon": "👨‍👩‍👧", "label": "Men, Women & Little Children Together (Chagigah 3a)", "detail": "Talmud Chagigah 3a asks: why bring tiny children who cannot yet understand every word? To reward those who bring them and plant the warmth, melody, and belonging of Torah in their souls from infancy!"},
+            {"x": 73, "y": 78, "icon": "🪶", "label": "613th Mitzvah: Writing a Sefer Torah (Deut 31:19)", "detail": "The final mitzvah of all 613 commands every Jew to write (or own a share in) a Torah scroll — ensuring Torah is never a museum relic, but freshly handwritten by every living generation."},
+        ],
+        "visual_details": [
+            "A humble silver-bearded elder standing on a sapphire-draped cedar Bimah beside a grand open blank Torah scroll bathed in golden courtyard sunbeams.",
+            "Men, modest mothers holding babies, and bright-eyed children gathered closely in attentive joy around the sunlit Jerusalem stone arches.",
+            "A kind bearded scribe (Sofer) in the right foreground gently guiding a smiling boy's hand holding a white goose-feather quill over a fresh blank parchment scroll.",
+        ],
+        "torah_meaning": "Parashat Vayeilech ('And Moses Went') teaches that true spiritual vitality never stops moving forward: assemble every generation in unity (Hakhel), and hand the quill directly to our children!",
+        "takeaway": "Keep growing forward at every age, welcome every child into the warmth of community, and write your own chapter in Torah.",
+    },
 }
 
 
