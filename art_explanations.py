@@ -1786,6 +1786,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Kedoshim ('Be Holy!') teaches a revolutionary truth: holiness is not locked away on a mountaintop — it lives in honest weights, rising for elders, guarding speech, and loving your neighbor.",
         "takeaway": "Holiness happens in ordinary moments: honest business, rising for an elder, and treating every neighbor with love.",
     },
+    "/art/emor-sacred-festivals-omer-counting.jpg": {
+        "title": "Emor — Mo'adei Hashem: Sacred Festivals, Omer & Four Species",
+        "verse_anchor": "Leviticus 23:1–44 · Sefer HaChinuch & Chassidus",
+        "hotspots": [
+            {"x": 22, "y": 76, "icon": "🌾", "label": "Tied Barley Sheaf (Sefirat HaOmer · Lev 23:15)", "detail": "Leviticus 23:15: Counting forty-nine days from Pesach's freedom to Shavuot's Torah — teaching that spiritual growth happens step by step when we make every single day count."},
+            {"x": 53, "y": 73, "icon": "🎺", "label": "Shmurah Matzah, Kiddush Cup & Curved Shofar", "detail": "Leviticus 23:5–32: From the unleavened bread of Exodus freedom to the awakening call of the Rosh Hashanah Shofar and Yom Kippur renewal — the Jewish calendar weaves eternal meaning into every season."},
+            {"x": 84, "y": 68, "icon": "🍋", "label": "Golden Etrog & Bound Lulav (Arba Minim · Lev 23:40)", "detail": "Midrash Vayikra Rabbah 30:12: Etrog (taste & fragrance), Lulav (taste), Myrtle (fragrance), and Willow (neither) represent four kinds of Jews — held tightly together as one bundle, because every single Jew is indispensable."},
+        ],
+        "visual_details": [
+            "A freshly cut golden-green sheaf of barley tied with twine beside a softly burning antique brass oil lamp.",
+            "Handmade round speckled Shmurah Matzah stacked on embroidered linen beside a silver Kiddush goblet and curved ram's horn Shofar.",
+            "A bright golden Etrog on a silver dish next to an upright braided Lulav bound with myrtle and willow beneath leafy Sukkah boughs before twilight Judean hills.",
+        ],
+        "torah_meaning": "Leviticus 23 calls the festivals 'Mikra'ei Kodesh' — sacred convocations that Israel sanctifies through its calendar, proving that human communities partner with Heaven to make time holy.",
+        "takeaway": "Don't just count the days — make each day count toward growth, joy, and unity.",
+    },
+    "/art/behar-shemittah-yovel-shofar-liberty.jpg": {
+        "title": "Behar — Shemittah & Yovel: Sabbath of the Land & Proclaiming Liberty",
+        "verse_anchor": "Leviticus 25:1–10 · Rashi & Liberty Bell Inscription",
+        "hotspots": [
+            {"x": 36, "y": 23, "icon": "📯", "label": "Jubilee Shofar Proclaiming Liberty (Yovel · Lev 25:10)", "detail": "Leviticus 25:10: 'Proclaim liberty throughout the land unto all its inhabitants!' — sounded on Yom Kippur of the 50th year, restoring ancestral homes and freeing every servant, and later cast onto America's Liberty Bell."},
+            {"x": 19, "y": 56, "icon": "🌿", "label": "Resting Olive Terraces & Vineyards (Shemittah)", "detail": "Leviticus 25:4–6: Just as people rest every seventh day on Shabbat, the Land of Israel rests every seventh year — teaching humility, ecology, and deep trust in Divine providence."},
+            {"x": 77, "y": 54, "icon": "🍇", "label": "Wide-Open Gate & Shared Harvest (Chesed & Gemach)", "detail": "Leviticus 25:6 & 35: During Shemittah, fences came down so neighbors and travelers shared freely — paired with Behar's command to lift up a struggling neighbor with an interest-free loan before they fall!"},
+        ],
+        "visual_details": [
+            "An elderly bearded Israelite elder standing atop a sunlit limestone wall sounding the curved Jubilee ram's horn Shofar across the dawn hills of Judea.",
+            "Lush resting olive groves and terraced vineyards bathed in peaceful morning sunlight with zero plows or labor.",
+            "A wooden vineyard gate swung wide open beneath hanging purple grapes as a smiling family shares baskets of grapes and figs with a traveler.",
+        ],
+        "torah_meaning": "Rashi asks why Shemittah was explicitly revealed at Mount Sinai ('Behar Sinai'): to teach that even our land, finances, and economics belong to G-d and exist to foster freedom and compassion.",
+        "takeaway": "Open your gates generously and help a neighbor stand tall before they fall — true wealth is measured in kindness.",
+    },
+    "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": {
+        "title": "Bechukotai — Gentle Rain & Peace in the Land (Chazak Sefer Vayikra!)",
+        "verse_anchor": "Leviticus 26:3–13 & 26:44 · Rashi & Completing Leviticus",
+        "hotspots": [
+            {"x": 18, "y": 22, "icon": "🌧️", "label": "Gentle Seasonal Rain & Sun (Gishmei Brachah · Lev 26:4)", "detail": "Leviticus 26:4 & Rashi: 'I will give your rains in their due season' — blessing arrives gently, on Shabbat nights when people rest indoors, so fields flourish without disrupting daily life."},
+            {"x": 29, "y": 58, "icon": "🌾", "label": "Abundant Vineyards, Olives & Wheat Terraces (Lev 26:5)", "detail": "Leviticus 26:5: 'Your threshing shall reach the grape harvest' — symbolizing overflowing abundance born when a community walks steadily forward ('Im Bechukotai Telechu') in Torah learning and kindness."},
+            {"x": 71, "y": 64, "icon": "🕊️", "label": "Three Generations in Peace (Shalom Ba'Aretz · Chazak!)", "detail": "Leviticus 26:6 & Rashi: 'I will grant PEACE in the land' — Rashi notes that without peace, all wealth and harvest mean nothing; peace is the vessel that holds every blessing. Chazak, Chazak, VeNitchazek!"},
+        ],
+        "visual_details": [
+            "Parting golden-amber sunset clouds pouring a gentle shimmering veil of seasonal blessing rain onto sunlit Judean hills.",
+            "Flourishing hillside vineyards, olive groves, and golden wheat terraces glowing peacefully across the valley.",
+            "Three joyful generations of a Jewish family gathered serenely beneath an ancient fruiting fig tree and grapevine trellis sharing figs, grapes, pomegranates, and bread.",
+        ],
+        "torah_meaning": "Even after warning of hard trials, Sefer Vayikra closes with an unbreakable promise of eternal love: 'Yet for all that, I will not reject them nor break My covenant with them' (Lev 26:44). Chazak, Chazak, VeNitchazek!",
+        "takeaway": "Peace is the vessel that holds every other blessing — keep walking forward in Torah, and blessing meets every step.",
+    },
 }
 
 

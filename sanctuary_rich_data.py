@@ -2548,6 +2548,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
     "/art/kedoshim-peah-corner-harvest-chesed.jpg",
     "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg",
+    "/art/emor-sacred-festivals-omer-counting.jpg",
+    "/art/behar-shemittah-yovel-shofar-liberty.jpg",
+    "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2602,7 +2605,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/yitro-counsel-judges-tents.jpg": {"yitro"},
     "/art/yitro-encampment-mount-sinai.jpg": {"yitro", "bamidbar", "shavuot"},
     "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "vaetchanan", "shavuot"},
-    "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "kedoshim", "ki-tetzei"},
+    "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "kedoshim", "behar", "ki-tetzei"},
     "/art/mishpatim-helping-burdened-donkey.jpg": {"mishpatim", "ki-tetzei"},
     "/art/terumah-willing-heart-gifts.jpg": {"terumah", "vayakhel", "pekudei"},
     "/art/terumah-golden-ark-shulchan.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei"},
@@ -2622,13 +2625,16 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/tzav-perpetual-fire-esh-tamid.jpg": {"tzav", "shmini", "shemini"},
     "/art/tzav-todah-thanksgiving-forty-loaves.jpg": {"tzav", "emor"},
     "/art/purim-megillah-mishloach-manot-joy.jpg": {"tetzaveh", "ki-tisa", "vayikra", "tzav", "purim"},
-    "/art/shemini-aaron-moses-blessing-israel.jpg": {"shmini", "shemini", "tazria", "naso"},
+    "/art/shemini-aaron-moses-blessing-israel.jpg": {"shmini", "shemini", "tazria", "emor", "naso"},
     "/art/shemini-kosher-table-holiness-daily-life.jpg": {"shmini", "shemini", "metzora", "kedoshim", "reeh"},
     "/art/tazria-brit-milah-joyful-welcome.jpg": {"tazria", "lech-lecha"},
     "/art/metzora-guarding-speech-clean-words.jpg": {"tazria", "metzora"},
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": {"achrei-mot", "acharei-mot", "yom-kippur"},
-    "/art/kedoshim-peah-corner-harvest-chesed.jpg": {"kedoshim", "emor", "ki-tetzei"},
-    "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": {"kedoshim", "shoftim", "ki-tetzei"},
+    "/art/kedoshim-peah-corner-harvest-chesed.jpg": {"kedoshim", "emor", "behar", "ki-tetzei"},
+    "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": {"kedoshim", "behar", "shoftim", "ki-tetzei"},
+    "/art/emor-sacred-festivals-omer-counting.jpg": {"emor", "pinchas", "reeh"},
+    "/art/behar-shemittah-yovel-shofar-liberty.jpg": {"behar", "bechukotai", "reeh"},
+    "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": {"bechukotai", "behar", "ekev"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav", "achrei-mot", "acharei-mot"},
@@ -2662,7 +2668,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/jacob-blessing-twelve-tribes.jpg": {"vayechi"},
     "/art/hebron-machpelah-procession.jpg": {"vayechi"},
     "/art/chanukah-window-menorah.jpg": {"vayeshev", "miketz"},
-    "/art/shavuot-bikkurim-basket.jpg": {"bamidbar", "naso", "ki-tavo", "shavuot"},
+    "/art/shavuot-bikkurim-basket.jpg": {"emor", "bamidbar", "naso", "ki-tavo", "shavuot"},
     "/art/rosh-hashanah-shofar.jpg": {"nitzavim", "vayeilech", "haazinu", "rosh-hashanah"},
     "/art/yom-kippur-white-ark.jpg": {"achrei-mot", "acharei-mot", "haazinu", "yom-kippur"},
 }
@@ -2944,6 +2950,39 @@ PARASHA_CURATED_EXTRAS = {
         "/art/jerusalem-scroll.jpg",
         "/art/torah-scribe-sofer.jpg",
     ],
+    "emor": [
+        "/art/shemini-aaron-moses-blessing-israel.jpg",
+        "/art/tzav-todah-thanksgiving-forty-loaves.jpg",
+        "/art/emor-sacred-festivals-omer-counting.jpg",
+        "/art/shavuot-bikkurim-basket.jpg",
+        "/art/sukkot-arba-minim.jpg",
+        "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/sacred-symbols.jpg",
+    ],
+    "behar": [
+        "/art/behar-shemittah-yovel-shofar-liberty.jpg",
+        "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/kedoshim-peah-corner-harvest-chesed.jpg",
+        "/art/mishpatim-compassion-cloak-sunset.jpg",
+        "/art/torah-scribe-sofer.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/promised-land.jpg",
+    ],
+    "bechukotai": [
+        "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg",
+        "/art/samson-wheat-fields.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/abraham-stars.jpg",
+        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/sacred-symbols.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/promised-land.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -3076,6 +3115,9 @@ ART_CAPTIONS = {
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": "Yom Kippur Service — Pure White Linen (Bigdei Lavan) & Ketoret · Achrei Mot",
     "/art/kedoshim-peah-corner-harvest-chesed.jpg": "Pe'ah & Leket — Leaving the Corner of the Golden Harvest in Dignity · Kedoshim",
     "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": "'Love Your Neighbor as Yourself' — Honoring Elders & Honest Scales · Kedoshim",
+    "/art/emor-sacred-festivals-omer-counting.jpg": "Mo'adei Hashem — Sacred Festivals, Omer Counting & Four Species · Emor",
+    "/art/behar-shemittah-yovel-shofar-liberty.jpg": "Shemittah & Yovel — Sabbath of the Land & Jubilee Shofar of Liberty · Behar",
+    "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": "Im Bechukotai Telechu — Gentle Rain & Peace in the Land · Chazak Sefer Vayikra",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3330,6 +3372,33 @@ PARASHA_STORY_ARTS = {
         "/art/shemini-kosher-table-holiness-daily-life.jpg",     # Fri · 6th Aliyah: 'You Shall Be Holy' — Turning everyday ethics into a sanctuary
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'You Shall Be Holy, For I Am Holy' · Shabbat Parashat Kedoshim
     ),
+    "emor": (
+        "/art/shemini-aaron-moses-blessing-israel.jpg",          # Sun · 1st Aliyah: Holiness & leadership standards of the Kohanim (Lev 21)
+        "/art/tzav-todah-thanksgiving-forty-loaves.jpg",         # Mon · 2nd Aliyah: Compassion for creatures, gratitude & Kiddush Hashem (Lev 22)
+        "/art/emor-sacred-festivals-omer-counting.jpg",          # Tue · 3rd Aliyah: Mo'adei Hashem — The complete festival cycle & Counting the Omer
+        "/art/shavuot-bikkurim-basket.jpg",                      # Wed · 4th Aliyah: Counting 49 days from Pesach to Shavuot (Sefirat HaOmer)
+        "/art/sukkot-arba-minim.jpg",                            # Thu · 5th Aliyah: Dwelling in the Sukkah & unity of the Four Species (Arba Minim)
+        "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg",            # Fri · 6th Aliyah: Pure pressed olive oil for the Ner Tamid & Twelve Showbreads (Lev 24)
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Shabbat — Crown of all Sacred Festivals · Shabbat Emor
+    ),
+    "behar": (
+        "/art/behar-shemittah-yovel-shofar-liberty.jpg",         # Sun · 1st Aliyah: Shemittah & Yovel — Sabbath of the Land & Jubilee Shofar of Liberty
+        "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg", # Mon · 2nd Aliyah: Honest commerce & never hurting another with words (Ona'at Devarim)
+        "/art/canaan-olive-groves.jpg",                          # Tue · 3rd Aliyah: Sixth-year triple harvest & trusting Heaven in the Land of Israel
+        "/art/kedoshim-peah-corner-harvest-chesed.jpg",          # Wed · 4th Aliyah: Redeeming ancestral heritage & lifting up struggling families
+        "/art/mishpatim-compassion-cloak-sunset.jpg",            # Thu · 5th Aliyah: Interest-free loans (Gemach) & strengthening a neighbor before they fall
+        "/art/torah-scribe-sofer.jpg",                           # Fri · 6th Aliyah: 'For Unto Me Are Israel Servants' — True spiritual liberty
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Keeping Shabbat & revering the Sanctuary · Shabbat Behar
+    ),
+    "bechukotai": (
+        "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg", # Sun · 1st Aliyah: Im Bechukotai Telechu — Gentle seasonal rain & peace in the land
+        "/art/samson-wheat-fields.jpg",                          # Mon · 2nd Aliyah: 'Your threshing shall reach the grape harvest' — Blessing of effort
+        "/art/jerusalem-scroll.jpg",                             # Tue · 3rd Aliyah: Walking daily in Torah study & steadfast devotion
+        "/art/abraham-stars.jpg",                                # Wed · 4th Aliyah: Remembering the eternal Covenant with Jacob, Isaac & Abraham
+        "/art/jerusalem-western-wall-dawn.jpg",                  # Thu · 5th Aliyah: 'I will never reject them nor break My covenant' (Lev 26:44)
+        "/art/sacred-symbols.jpg",                               # Fri · 6th Aliyah: Erchin — Intrinsic sacred value of every single human being (Lev 27)
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Chazak, Chazak, VeNitchazek! — Completing Sefer Vayikra
+    ),
 }
 
 
@@ -3344,6 +3413,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Emor, Behar & Bechukotai — Sacred Festivals & Omer, Shemittah & Jubilee Liberty, Gentle Rain & Peace
+        (("appointed times", "mo'adei", "count seven", "sefirat haomer", "sheaf of the wave", "citron", "boughs of leafy", "emor"), "/art/emor-sacred-festivals-omer-counting.jpg"),
+        (("proclaim liberty", "jubilee", "yovel", "fiftieth year", "sabbath for the land", "shemittah", "seventh year shall be a sabbath", "behar"), "/art/behar-shemittah-yovel-shofar-liberty.jpg"),
+        (("walk in my statutes", "rains in their season", "grant peace in the land", "none shall make you afraid", "threshing shall reach", "bechukotai"), "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg"),
         # Parashat Achrei Mot & Kedoshim — Yom Kippur White Linen, Pe'ah Harvest Chesed, VeAhavta & Honest Scales
         (("holy linen tunic", "white linen", "bigdei lavan", "day of atonement", "censer full of coals", "cloud of the incense", "achrei mot", "acharei mot"), "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg"),
         (("corner of your field", "gleanings", "pe'ah", "leket", "leave them for the poor", "poor and the stranger"), "/art/kedoshim-peah-corner-harvest-chesed.jpg"),
