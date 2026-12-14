@@ -1882,6 +1882,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Rashi notes that Aaron never grew tired or bored of lighting the exact same Menorah every single day for decades ('And Aaron did so' — Num 8:3): daily consistency performed with fresh love never fades.",
         "takeaway": "True leadership empowers others until their own flame rises independently — and stays faithful in daily light.",
     },
+    "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg": {
+        "title": "Sh'lach — Caleb & Joshua Carrying the Grapes of Eshkol & Sky-Blue Tzitzit",
+        "verse_anchor": "Numbers 13:23, 14:7 & 15:38–39 · Rashi & Talmud Sotah 34a",
+        "hotspots": [
+            {"x": 51, "y": 48, "icon": "🍇", "label": "Giant Cluster of Eshkol (Nachal Eshkol · Num 13:23)", "detail": "Numbers 13:23: A single enormous grape cluster borne on a pole between two carriers — proving that the exact same reality can spark either paralyzed fear or joyful faith, depending on how we choose to see."},
+            {"x": 31, "y": 76, "icon": "🧵", "label": "White & Sky-Blue Tekhelet Tzitzit (Num 15:38–39)", "detail": "Numbers 15:38–39 closes Parashat Sh'lach right after the spies' failure of vision: 'Do not stray after your heart and your eyes' — the sky-blue thread echoes sea, sky, and Heaven, anchoring our sight in Torah truth."},
+            {"x": 81, "y": 44, "icon": "🌿", "label": "'The Land Is Exceedingly Good!' (Tovah Ha'Aretz Me'od Me'od)", "detail": "Numbers 14:7–9: Amid ten fearful voices, Caleb and Joshua stood firm with pomegranates and figs in hand, declaring 'Aloh Na'aleh — We can surely go up and prevail!'"},
+        ],
+        "visual_details": [
+            "Caleb and Joshua striding calmly down a sunlit terraced Judean vineyard trail bearing a massive purple grape cluster suspended from a wooden pole.",
+            "Visible knotted white and sky-blue Tekhelet Tzitzit fringes hanging from the corners of Caleb's cream-linen four-cornered cloak.",
+            "A companion carrying a woven wicker basket brimming with crimson pomegranates and ripe figs amidst olive groves.",
+        ],
+        "torah_meaning": "Parashat Sh'lach pairs the story of the Twelve Spies with the mitzvah of Tzitzit ('You shall SEE it and remember'): courage begins with training our eyes to notice G-d's promise rather than shrinking into a 'grasshopper mindset.'",
+        "takeaway": "Don't shrink into fear of giants — train your eyes on possibility and speak with the courage of Caleb and Joshua.",
+    },
+    "/art/korach-aarons-blossoming-almond-staff.jpg": {
+        "title": "Korach — Aaron's Blossoming Almond Staff in the Tent of Meeting",
+        "verse_anchor": "Numbers 17:16–25 · Rashi & Pirkei Avot 1:12, 5:17",
+        "hotspots": [
+            {"x": 61, "y": 61, "icon": "🌸", "label": "Buds, White Blossoms & Ripe Almonds Overnight (Num 17:23)", "detail": "Numbers 17:23: Overnight, Aaron's dry wooden staff simultaneously sprouted buds, white five-petaled almond blossoms, and ripe almonds — showing that authentic spiritual leadership blossoms peacefully from humble service."},
+            {"x": 22, "y": 40, "icon": "🕊️", "label": "Aaron's Quiet Humility (Ohev Shalom VeRodef Shalom)", "detail": "Pirkei Avot 1:12 praises Aaron as 'loving peace and pursuing peace, loving people and drawing them close to Torah' — he never fought for office, yet Heaven quietly confirmed his calling."},
+            {"x": 64, "y": 74, "icon": "🪵", "label": "Tribal Staffs Before the Parochet (Machloket LeShem Shamayim)", "detail": "Pirkei Avot 5:17 contrasts Korach's divisive strife with Hillel and Shammai's respectful debate 'for the sake of Heaven': healthy disagreement listens and builds unity instead of tearing communities apart."},
+        ],
+        "visual_details": [
+            "Plain seasoned wooden tribal staffs resting peacefully on a sky-blue and cream linen-draped cedar bench inside the Tent of Meeting before a geometric woven Parochet.",
+            "Aaron's central staff miraculously bursting with fresh green buds, white almond flowers, and ripe almonds bathed in a warm golden morning sunbeam.",
+            "Humble bearded elder Aaron in cream linen tunic and white turban standing quietly in reverent awe.",
+        ],
+        "torah_meaning": "The almond tree (Shaked) is the first tree in Israel to bloom each spring — symbolizing swift, gentle devotion. True leadership never grabs power through division; it serves humbly and bears lasting fruit.",
+        "takeaway": "Choose respectful dialogue that builds peace over ego-driven strife — real leadership proves itself through quiet fruitfulness.",
+    },
+    "/art/chukat-song-of-the-well-miriam-spring.jpg": {
+        "title": "Chukat — 'Ali Be'er!' The Song of the Well & Miriam's Desert Spring",
+        "verse_anchor": "Numbers 21:16–18 · Rashi & Talmud Taanit 9a",
+        "hotspots": [
+            {"x": 42, "y": 68, "icon": "💧", "label": "Miriam's Traveling Well-Spring (Be'er Miriam · Num 21:17)", "detail": "Talmud Taanit 9a: For forty years in the arid wilderness, crystal-clear living water bubbled from this traveling rock in the merit of Miriam — teaching us never to overlook the quiet miracles sustaining us daily."},
+            {"x": 17, "y": 42, "icon": "🪵", "label": "Princes & Elders Channeling Blessing With Staffs (Num 21:18)", "detail": "Numbers 21:18 & Rashi: 'The well that the princes dug with their staffs' — true leaders trace channels of Torah and kindness directly into every family's home."},
+            {"x": 72, "y": 69, "icon": "🎶", "label": "Singing 'Ali Be'er!' — Gratitude in Every Generation", "detail": "Numbers 21:17: 'Spring up, O Well! Sing unto it!' — Israel sang not only for splitting seas, but for simple cool drinking water, proving that gratitude (Hakarat HaTov) turns ordinary moments into song."},
+        ],
+        "visual_details": [
+            "A rounded Sinai limestone boulder overflowing with sparkling turquoise-and-silver spring water cascading into a lush reed-fringed desert pool.",
+            "Dignified bearded Israelite elders holding wooden staffs beside modest women lifting frame-drums in joyful song beneath rose-ochre canyon cliffs.",
+            "Smiling mothers and children dipping terracotta pitchers and clay cups into the clear rippling waters.",
+        ],
+        "torah_meaning": "Parashat Chukat teaches two twin lessons: humble wonder before Divine wisdom beyond full human logic (Chok), and overflowing gratitude ('Ali Be'er!') for the living waters of Torah and Miriam's enduring merit.",
+        "takeaway": "Sing for the everyday water as joyfully as for grand miracles — gratitude unlocks hidden springs everywhere.",
+    },
 }
 
 
