@@ -2042,6 +2042,54 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Anyone can pray when hungry; Parashat Eikev asks us to pause and bless when we are completely full — turning everyday meals into moments of awe, humility, and family joy.",
         "takeaway": "Pause to say thank you when life is abundant — gratitude turns every meal and every small blessing into joy.",
     },
+    "/art/reeh-open-hand-tzedakah-festival-joy.jpg": {
+        "title": "Re'eh — 'Surely Open Your Hand Wide': Dignified Tzedakah & Festival Joy",
+        "verse_anchor": "Deuteronomy 11:26, 15:7–11 & 16:14 · Rambam Hilchot Matnot Aniyim 10:4",
+        "hotspots": [
+            {"x": 40, "y": 60, "icon": "🧺", "label": "'Surely Open Your Hand Wide' (Patoach Tiftach · Deut 15:8)", "detail": "Deuteronomy 15:8 repeats the verb twice ('open, surely open'): Talmud Bava Metzia 31b teaches us to give generously again and again, eye-to-eye, with a warm smile that preserves every neighbor's complete dignity."},
+            {"x": 80, "y": 60, "icon": "🍷", "label": "Shared Festival Joy (VeSamachta BeChagecha · Deut 16:14)", "detail": "Rambam writes that feasting alone behind closed doors is not festival joy — true Jewish celebration welcomes the stranger, the elder, the widow, and every lonely neighbor around the table!"},
+            {"x": 31, "y": 34, "icon": "✨", "label": "Choosing Blessing Today (Re'eh Anochi Noten · Deut 11:26)", "detail": "Parashat Re'eh opens with radical empowerment: 'See! I place before you today blessing' — every morning invites us to choose generosity, compassion, and light."},
+        ],
+        "visual_details": [
+            "A humble bearded householder warmly offering a woven basket brimming with round loaves, crimson pomegranates, figs, and a tied linen pouch eye-to-eye to a dignified widow and her smiling young son.",
+            "A joyful multigenerational festival table gathered beneath a shaded grapevine pergola in a sunlit Jerusalem limestone courtyard.",
+            "Warm golden afternoon light uniting discreet giving and shared community celebration.",
+        ],
+        "torah_meaning": "Parashat Re'eh links free choice ('See, I set before you blessing') directly to open-handed Tzedakah and inclusive festival joy — because the truest measure of blessing is how widely we share it.",
+        "takeaway": "Open your hand with a warm face and open your table to others — joy multiplies the moment it is shared.",
+    },
+    "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg": {
+        "title": "Shoftim — 'Tzedek, Tzedek Tirdof': Courts of Justice at Every City Gate",
+        "verse_anchor": "Deuteronomy 16:18–20 · Mishnah Sanhedrin 1:1 & R. Bunim of Peshischa",
+        "hotspots": [
+            {"x": 40, "y": 71, "icon": "⚖️", "label": "'Justice, Justice Shall You Pursue!' (Tzedek Tzedek · Deut 16:20)", "detail": "Why say 'Justice' twice? Rabbi Bunim of Peshischa explains: pursue righteous goals ONLY through righteous means — even noble ends never justify dishonest shortcuts!"},
+            {"x": 28, "y": 45, "icon": "🏛️", "label": "Three Judges at Every City Gate (Beit Din · Deut 16:18)", "detail": "Mishnah Sanhedrin 1:1 places impartial courts of three judges right at the public city gates — and Chassidus teaches that our eyes, ears, and lips are our personal 'gates' to guard with integrity."},
+            {"x": 78, "y": 51, "icon": "🤝", "label": "Equal Standing for Rich & Poor (Lo Takir Panim · Deut 16:19)", "detail": "Talmud Shevuot 30a requires merchant and humble farmer to stand equally before the court — reminding every community that dignity and fairness belong equally to every human soul."},
+        ],
+        "visual_details": [
+            "Three dignified silver-bearded Beit Din judges in ivory, earth, and indigo robes listening calmly beneath sunlit limestone city gate arches.",
+            "A gleaming, perfectly level antique brass balance scale resting beside a blank cream parchment scroll on a carved cedar bench.",
+            "A prosperous merchant in ochre cloak and a humble farmer in homespun tunic extending open hands in calm, equal resolution overlooking Judean olive hills.",
+        ],
+        "torah_meaning": "Parashat Shoftim sets the blueprint for an ethical society: independent courts, zero bribery, a humble king who carries his own Torah scroll, and even protecting fruit trees in hardship (Bal Tashchit).",
+        "takeaway": "Pursue fairness through fair means, listen equally to every voice, and guard the gates of your own speech and choices.",
+    },
+    "/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg": {
+        "title": "Ki Teitzei — Returning a Lost Lamb (Hashavat Aveidah), Bird's Nest & Roof Parapet",
+        "verse_anchor": "Deuteronomy 22:1–8 · Talmud Bava Metzia 30b & Sefer HaChinuch",
+        "hotspots": [
+            {"x": 36, "y": 78, "icon": "🐑", "label": "Returning a Neighbor's Lost Lamb (Hashavat Aveidah · Deut 22:1)", "detail": "Deuteronomy 22:1–3: 'Lo Tuchal LeHitalem — You may not look away!' Jewish ethics forbids walking past a neighbor's lost property or need; we actively care and restore what is missing."},
+            {"x": 21, "y": 15, "icon": "🕊️", "label": "Mother Bird & Nest (Shiluach HaKen · Deut 22:6)", "detail": "Deuteronomy 22:6–7 commands sensitivity to a mother songbird over her nest — training our hearts in compassion toward every single creature G-d created."},
+            {"x": 78, "y": 18, "icon": "🧱", "label": "Roof Safety Parapet (Ma'akeh · Deut 22:8)", "detail": "Deuteronomy 22:8: 'Make a guardrail for your roof' — Judaism treats proactive safety and removing hazards from our homes and communities as a full sacred mitzvah protecting life!"},
+        ],
+        "visual_details": [
+            "A kind young Israelite shepherd gently leading a fluffy stray white lamb through an open wooden courtyard gate into the joyful arms of his relieved elderly neighbor.",
+            "A tiny mother songbird perched peacefully beside her woven twig nest on an arching sunlit olive branch overhead.",
+            "A sturdy waist-high carved limestone safety parapet wall crowning the neighbor's flat stone rooftop in golden Judean afternoon light.",
+        ],
+        "torah_meaning": "Parashat Ki Teitzei contains 74 mitzvot — more than any other portion — proving that holiness is woven into everyday care: returning lost items, preventing hazards, paying workers on time, and kindness to animals.",
+        "takeaway": "Never look away when you can help — return what is lost, keep spaces safe, and show compassion to every living creature.",
+    },
 }
 
 

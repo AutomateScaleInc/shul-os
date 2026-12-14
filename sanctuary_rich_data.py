@@ -2564,6 +2564,9 @@ ALL_ILLUMINATED_ARTS = [
     "/art/devarim-moses-farewell-teaching-jordan.jpg",
     "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg",
     "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg",
+    "/art/reeh-open-hand-tzedakah-festival-joy.jpg",
+    "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg",
+    "/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2615,7 +2618,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/beshalach-song-of-the-sea.jpg": {"beshalach"},
     "/art/beshalach-manna-wilderness-dawn.jpg": {"beshalach", "eikev", "ekev"},
     "/art/beshalach-water-from-rock-horeb.jpg": {"beshalach", "chukat", "chukas"},
-    "/art/yitro-counsel-judges-tents.jpg": {"yitro", "pinchas", "devarim"},
+    "/art/yitro-counsel-judges-tents.jpg": {"yitro", "pinchas", "devarim", "shoftim"},
     "/art/yitro-encampment-mount-sinai.jpg": {"yitro", "bamidbar", "shavuot"},
     "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "beha'alotcha", "behaalotecha", "vaetchanan", "shavuot"},
     "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "kedoshim", "behar", "ki-tetzei", "ki-teitzei"},
@@ -2643,8 +2646,8 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/tazria-brit-milah-joyful-welcome.jpg": {"tazria", "lech-lecha"},
     "/art/metzora-guarding-speech-clean-words.jpg": {"tazria", "metzora", "matot", "matot-masei"},
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": {"achrei-mot", "acharei-mot", "yom-kippur"},
-    "/art/kedoshim-peah-corner-harvest-chesed.jpg": {"kedoshim", "emor", "behar", "ki-tetzei"},
-    "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": {"kedoshim", "behar", "matot", "matot-masei", "shoftim", "ki-tetzei"},
+    "/art/kedoshim-peah-corner-harvest-chesed.jpg": {"kedoshim", "emor", "behar", "ki-tetzei", "ki-teitzei"},
+    "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": {"kedoshim", "behar", "matot", "matot-masei", "shoftim", "ki-tetzei", "ki-teitzei"},
     "/art/emor-sacred-festivals-omer-counting.jpg": {"emor", "pinchas", "reeh", "re'eh"},
     "/art/behar-shemittah-yovel-shofar-liberty.jpg": {"behar", "bechukotai", "reeh", "re'eh"},
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": {"bechukotai", "behar", "ekev", "eikev"},
@@ -2657,10 +2660,13 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/balak-mah-tovu-tents-of-jacob.jpg": {"balak"},
     "/art/pinchas-daughters-zelophehad-justice.jpg": {"pinchas", "masei", "matot-masei"},
     "/art/matot-sacred-word-keeping-promises.jpg": {"matot", "matot-masei"},
-    "/art/masei-forty-two-journeys-cities-of-refuge.jpg": {"masei", "matot-masei"},
+    "/art/masei-forty-two-journeys-cities-of-refuge.jpg": {"masei", "matot-masei", "shoftim"},
     "/art/devarim-moses-farewell-teaching-jordan.jpg": {"devarim", "vaetchanan", "nitzavim", "vayeilech", "ha'azinu", "haazinu", "v'zot-haberachah", "vezot-haberachah"},
     "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg": {"vaetchanan", "eikev", "ekev"},
     "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg": {"eikev", "ekev", "ki-tavo"},
+    "/art/reeh-open-hand-tzedakah-festival-joy.jpg": {"re'eh", "reeh", "ki-teitzei", "ki-tetzei"},
+    "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg": {"shoftim"},
+    "/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg": {"ki-teitzei", "ki-tetzei"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav", "achrei-mot", "acharei-mot"},
@@ -3229,6 +3235,61 @@ PARASHA_CURATED_EXTRAS = {
         "/art/samson-wheat-fields.jpg",
         "/art/promised-land.jpg",
     ],
+    "re'eh": [
+        "/art/reeh-open-hand-tzedakah-festival-joy.jpg",
+        "/art/solomon-temple.jpg",
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",
+        "/art/behar-shemittah-yovel-shofar-liberty.jpg",
+        "/art/emor-sacred-festivals-omer-counting.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/shabbat-lights-peace.jpg",
+        "/art/jerusalem-scroll.jpg",
+    ],
+    "reeh": [
+        "/art/reeh-open-hand-tzedakah-festival-joy.jpg",
+        "/art/solomon-temple.jpg",
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",
+        "/art/behar-shemittah-yovel-shofar-liberty.jpg",
+        "/art/emor-sacred-festivals-omer-counting.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/shabbat-lights-peace.jpg",
+        "/art/jerusalem-scroll.jpg",
+    ],
+    "shoftim": [
+        "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg",
+        "/art/yitro-counsel-judges-tents.jpg",
+        "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg",
+        "/art/torah-scribe-sofer.jpg",
+        "/art/masei-forty-two-journeys-cities-of-refuge.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/shechem-valley-gates.jpg",
+        "/art/jerusalem-scroll.jpg",
+    ],
+    "ki-teitzei": [
+        "/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg",
+        "/art/mishpatim-helping-burdened-donkey.jpg",
+        "/art/mishpatim-compassion-cloak-sunset.jpg",
+        "/art/kedoshim-peah-corner-harvest-chesed.jpg",
+        "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg",
+        "/art/reeh-open-hand-tzedakah-festival-joy.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/shabbat-lights-peace.jpg",
+    ],
+    "ki-tetzei": [
+        "/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg",
+        "/art/mishpatim-helping-burdened-donkey.jpg",
+        "/art/mishpatim-compassion-cloak-sunset.jpg",
+        "/art/kedoshim-peah-corner-harvest-chesed.jpg",
+        "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg",
+        "/art/reeh-open-hand-tzedakah-festival-joy.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/shabbat-lights-peace.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -3377,6 +3438,9 @@ ART_CAPTIONS = {
     "/art/devarim-moses-farewell-teaching-jordan.jpg": "Eleh HaDevarim — Moses's Loving Farewell Discourse Overlooking the Jordan · Devarim",
     "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg": "Shema Yisrael — Tefillin, Slanted Mezuzah & Teaching Our Children · Vaetchanan",
     "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg": "Shivat HaMinim & Birkat HaMazon — Seven Species & Grace After Meals · Eikev",
+    "/art/reeh-open-hand-tzedakah-festival-joy.jpg": "Patoach Tiftach — Open-Handed Tzedakah & Shared Festival Joy · Re'eh",
+    "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg": "Tzedek, Tzedek Tirdof — Impartial Courts of Justice at Every City Gate · Shoftim",
+    "/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg": "Hashavat Aveidah — Returning a Lost Lamb, Mother Bird & Roof Parapet · Ki Teitzei",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3838,6 +3902,51 @@ PARASHA_STORY_ARTS = {
         "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg",
         "/art/shabbat-table-candles.jpg",
     ),
+    "re'eh": (
+        "/art/reeh-open-hand-tzedakah-festival-joy.jpg",           # Sun · 1st Aliyah: Patoach Tiftach — Dignified Tzedakah & Joyful Festival Hospitality
+        "/art/solomon-temple.jpg",                               # Mon · 2nd Aliyah: The Chosen Place in Jerusalem — Unity of Sanctuary (Deut 12)
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",     # Tue · 3rd Aliyah: Kashrut & Sanctifying Every Daily Meal (Deut 14)
+        "/art/behar-shemittah-yovel-shofar-liberty.jpg",         # Wed · 4th Aliyah: Shemittah Debt Release & Generous Lending Before the 7th Year (Deut 15)
+        "/art/emor-sacred-festivals-omer-counting.jpg",          # Thu · 5th Aliyah: Three Pilgrimage Festivals — Pesach, Shavuot & Sukkot (Deut 16)
+        "/art/canaan-olive-groves.jpg",                          # Fri · 6th Aliyah: 'See! I Place Before You Today Blessing' (Deut 11:26)
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'You Shall Rejoice on Your Festival' · Shabbat Parashat Re'eh
+    ),
+    "reeh": (
+        "/art/reeh-open-hand-tzedakah-festival-joy.jpg",
+        "/art/solomon-temple.jpg",
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",
+        "/art/behar-shemittah-yovel-shofar-liberty.jpg",
+        "/art/emor-sacred-festivals-omer-counting.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/shabbat-table-candles.jpg",
+    ),
+    "shoftim": (
+        "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg",      # Sun · 1st Aliyah: Tzedek, Tzedek Tirdof — Impartial Courts at Every City Gate (Deut 16:18)
+        "/art/yitro-counsel-judges-tents.jpg",                   # Mon · 2nd Aliyah: Honest, humble judges & rejecting all bribery (Deut 16:19)
+        "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg", # Tue · 3rd Aliyah: Equal standing for rich & poor and ethical leadership
+        "/art/torah-scribe-sofer.jpg",                           # Wed · 4th Aliyah: The King's Personal Torah Scroll — Humility in Power (Deut 17:18–20)
+        "/art/masei-forty-two-journeys-cities-of-refuge.jpg",    # Thu · 5th Aliyah: Expanding Cities of Refuge & Smooth Welcoming Roads (Deut 19)
+        "/art/canaan-olive-groves.jpg",                          # Fri · 6th Aliyah: Bal Tashchit — Protecting Fruit Trees & Stewardship of Nature (Deut 20:19)
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'Justice, Justice Shall You Pursue!' · Shabbat Parashat Shoftim
+    ),
+    "ki-teitzei": (
+        "/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg", # Sun · 1st Aliyah: Hashavat Aveidah (Returning Lost Lamb), Shiluach HaKen & Ma'akeh
+        "/art/mishpatim-helping-burdened-donkey.jpg",            # Mon · 2nd Aliyah: Helping lift a neighbor's fallen animal together (Deut 22:4)
+        "/art/mishpatim-compassion-cloak-sunset.jpg",            # Tue · 3rd Aliyah: Paying workers on time & returning a cloak before sunset (Deut 24:12–15)
+        "/art/kedoshim-peah-corner-harvest-chesed.jpg",          # Wed · 4th Aliyah: Shikchah — Leaving forgotten sheaves & olive boughs for the poor (Deut 24:19)
+        "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg", # Thu · 5th Aliyah: Honest weights & measures — Even Shleimah VeTzedek (Deut 25:15)
+        "/art/reeh-open-hand-tzedakah-festival-joy.jpg",         # Fri · 6th Aliyah: Protecting the stranger, orphan & widow with dignity
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 74 Mitzvot of Everyday Kindness · Shabbat Parashat Ki Teitzei
+    ),
+    "ki-tetzei": (
+        "/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg",
+        "/art/mishpatim-helping-burdened-donkey.jpg",
+        "/art/mishpatim-compassion-cloak-sunset.jpg",
+        "/art/kedoshim-peah-corner-harvest-chesed.jpg",
+        "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg",
+        "/art/reeh-open-hand-tzedakah-festival-joy.jpg",
+        "/art/shabbat-table-candles.jpg",
+    ),
 }
 
 
@@ -3852,6 +3961,10 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Parashat Re'eh, Shoftim & Ki Teitzei — Open-Handed Tzedakah, Tzedek City Gates, Hashavat Aveidah & Ma'akeh
+        (("open your hand", "patoach tiftach", "rejoice in your feast", "vesamachta", "blessing and a curse", "re'eh", "reeh", "poor will never cease"), "/art/reeh-open-hand-tzedakah-festival-joy.jpg"),
+        (("judges and officers", "justice, justice", "tzedek, tzedek", "all your gates", "not take a bribe", "shoftim", "bal tashchit", "tree of the field"), "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg"),
+        (("lost", "hide yourself", "surely bring them back", "hashavat aveidah", "bird's nest", "shiluach haken", "parapet", "battlement", "ma'akeh", "ki teitzei", "ki tetzei"), "/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg"),
         # Sefer Devarim Launch — Devarim (Moses's Farewell), Vaetchanan (Shema/Tefillin/Mezuzah), Eikev (Seven Species & Birkat HaMazon)
         (("these are the words", "eleh hadevarim", "small and great", "father carries his son", "devarim", "beyond the jordan"), "/art/devarim-moses-farewell-teaching-jordan.jpg"),
         (("hear, o israel", "shema yisrael", "teach them diligently", "veshinantam", "sign upon your hand", "frontlets", "doorposts of your house", "mezuzah", "tefillin", "vaetchanan", "comfort ye", "nachamu"), "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg"),
