@@ -2557,6 +2557,10 @@ ALL_ILLUMINATED_ARTS = [
     "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg",
     "/art/korach-aarons-blossoming-almond-staff.jpg",
     "/art/chukat-song-of-the-well-miriam-spring.jpg",
+    "/art/balak-mah-tovu-tents-of-jacob.jpg",
+    "/art/pinchas-daughters-zelophehad-justice.jpg",
+    "/art/matot-sacred-word-keeping-promises.jpg",
+    "/art/masei-forty-two-journeys-cities-of-refuge.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
 ]
@@ -2608,7 +2612,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/beshalach-song-of-the-sea.jpg": {"beshalach"},
     "/art/beshalach-manna-wilderness-dawn.jpg": {"beshalach"},
     "/art/beshalach-water-from-rock-horeb.jpg": {"beshalach", "chukat", "chukas"},
-    "/art/yitro-counsel-judges-tents.jpg": {"yitro"},
+    "/art/yitro-counsel-judges-tents.jpg": {"yitro", "pinchas"},
     "/art/yitro-encampment-mount-sinai.jpg": {"yitro", "bamidbar", "shavuot"},
     "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "beha'alotcha", "behaalotecha", "vaetchanan", "shavuot"},
     "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "kedoshim", "behar", "ki-tetzei"},
@@ -2632,21 +2636,25 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/tzav-todah-thanksgiving-forty-loaves.jpg": {"tzav", "emor", "beha'alotcha", "behaalotecha", "sh'lach", "shelach", "shlach"},
     "/art/purim-megillah-mishloach-manot-joy.jpg": {"tetzaveh", "ki-tisa", "vayikra", "tzav", "purim"},
     "/art/shemini-aaron-moses-blessing-israel.jpg": {"shmini", "shemini", "tazria", "emor", "nasso", "naso", "korach"},
-    "/art/shemini-kosher-table-holiness-daily-life.jpg": {"shmini", "shemini", "metzora", "kedoshim", "reeh"},
+    "/art/shemini-kosher-table-holiness-daily-life.jpg": {"shmini", "shemini", "metzora", "kedoshim", "matot", "matot-masei", "reeh", "re'eh"},
     "/art/tazria-brit-milah-joyful-welcome.jpg": {"tazria", "lech-lecha"},
-    "/art/metzora-guarding-speech-clean-words.jpg": {"tazria", "metzora"},
+    "/art/metzora-guarding-speech-clean-words.jpg": {"tazria", "metzora", "matot", "matot-masei"},
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": {"achrei-mot", "acharei-mot", "yom-kippur"},
     "/art/kedoshim-peah-corner-harvest-chesed.jpg": {"kedoshim", "emor", "behar", "ki-tetzei"},
-    "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": {"kedoshim", "behar", "shoftim", "ki-tetzei"},
-    "/art/emor-sacred-festivals-omer-counting.jpg": {"emor", "pinchas", "reeh"},
-    "/art/behar-shemittah-yovel-shofar-liberty.jpg": {"behar", "bechukotai", "reeh"},
-    "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": {"bechukotai", "behar", "ekev"},
-    "/art/bamidbar-twelve-tribal-banners-encampment.jpg": {"bamidbar", "nasso", "naso", "beha'alotcha", "behaalotecha", "balak"},
+    "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": {"kedoshim", "behar", "matot", "matot-masei", "shoftim", "ki-tetzei"},
+    "/art/emor-sacred-festivals-omer-counting.jpg": {"emor", "pinchas", "reeh", "re'eh"},
+    "/art/behar-shemittah-yovel-shofar-liberty.jpg": {"behar", "bechukotai", "reeh", "re'eh"},
+    "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": {"bechukotai", "behar", "ekev", "eikev"},
+    "/art/bamidbar-twelve-tribal-banners-encampment.jpg": {"bamidbar", "nasso", "naso", "beha'alotcha", "behaalotecha", "balak", "pinchas"},
     "/art/naso-birkat-kohanim-priestly-blessing.jpg": {"nasso", "naso", "bamidbar"},
     "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg": {"beha'alotcha", "behaalotecha", "pinchas"},
     "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg": {"sh'lach", "shelach", "shlach", "devarim"},
     "/art/korach-aarons-blossoming-almond-staff.jpg": {"korach"},
     "/art/chukat-song-of-the-well-miriam-spring.jpg": {"chukat", "chukas"},
+    "/art/balak-mah-tovu-tents-of-jacob.jpg": {"balak"},
+    "/art/pinchas-daughters-zelophehad-justice.jpg": {"pinchas", "masei", "matot-masei"},
+    "/art/matot-sacred-word-keeping-promises.jpg": {"matot", "matot-masei"},
+    "/art/masei-forty-two-journeys-cities-of-refuge.jpg": {"masei", "matot-masei"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
     "/art/passover-seder-table.jpg": {"bo", "tzav", "achrei-mot", "acharei-mot"},
@@ -3116,6 +3124,61 @@ PARASHA_CURATED_EXTRAS = {
         "/art/promised-land.jpg",
         "/art/canaan-olive-groves.jpg",
     ],
+    "balak": [
+        "/art/balak-mah-tovu-tents-of-jacob.jpg",
+        "/art/bamidbar-twelve-tribal-banners-encampment.jpg",
+        "/art/negev-desert-pillars.jpg",
+        "/art/jordan-valley-dawn.jpg",
+        "/art/shabbat-lights-peace.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/promised-land.jpg",
+    ],
+    "pinchas": [
+        "/art/pinchas-daughters-zelophehad-justice.jpg",
+        "/art/elijah-horeb.jpg",
+        "/art/bamidbar-twelve-tribal-banners-encampment.jpg",
+        "/art/yitro-counsel-judges-tents.jpg",
+        "/art/emor-sacred-festivals-omer-counting.jpg",
+        "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/promised-land.jpg",
+        "/art/jerusalem-scroll.jpg",
+    ],
+    "matot": [
+        "/art/matot-sacred-word-keeping-promises.jpg",
+        "/art/metzora-guarding-speech-clean-words.jpg",
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",
+        "/art/jordan-valley-dawn.jpg",
+        "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg",
+        "/art/promised-land.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/jerusalem-scroll.jpg",
+    ],
+    "masei": [
+        "/art/masei-forty-two-journeys-cities-of-refuge.jpg",
+        "/art/negev-desert-pillars.jpg",
+        "/art/canaan-olive-groves.jpg",
+        "/art/pinchas-daughters-zelophehad-justice.jpg",
+        "/art/jordan-valley-dawn.jpg",
+        "/art/jerusalem-scroll.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/promised-land.jpg",
+        "/art/hebron-oaks-mamre.jpg",
+    ],
+    "matot-masei": [
+        "/art/matot-sacred-word-keeping-promises.jpg",
+        "/art/masei-forty-two-journeys-cities-of-refuge.jpg",
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",
+        "/art/jordan-valley-dawn.jpg",
+        "/art/pinchas-daughters-zelophehad-justice.jpg",
+        "/art/promised-land.jpg",
+        "/art/shabbat-table-candles.jpg",
+        "/art/negev-desert-pillars.jpg",
+        "/art/jerusalem-scroll.jpg",
+    ],
     "vayishlach": [
         "/art/esau-riders-horizon.jpg",
         "/art/jacob-gifts-caravan.jpg",
@@ -3257,6 +3320,10 @@ ART_CAPTIONS = {
     "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg": "Valley of Eshkol — Caleb & Joshua Carrying the Giant Grape Cluster & Tekhelet Tzitzit · Sh'lach",
     "/art/korach-aarons-blossoming-almond-staff.jpg": "Mateh Aharon — Aaron's Blossoming Almond Staff of Humble Leadership · Korach",
     "/art/chukat-song-of-the-well-miriam-spring.jpg": "Ali Be'er — The Song of the Well & Miriam's Miraculous Desert Spring · Chukat",
+    "/art/balak-mah-tovu-tents-of-jacob.jpg": "Mah Tovu Ohalecha Yaakov — The Goodly Tents & Sanctuaries of Israel · Balak",
+    "/art/pinchas-daughters-zelophehad-justice.jpg": "Ken Benot Tzelofchad Dovrot — Five Wise Sisters Advocating for Eretz Yisrael · Pinchas",
+    "/art/matot-sacred-word-keeping-promises.jpg": "Lo Yachel Devaro — Keeping One's Sacred Word & Mutual Responsibility (Arvut) · Matot",
+    "/art/masei-forty-two-journeys-cities-of-refuge.jpg": "Eleh Masei — Forty-Two Journeys & the Welcoming City of Refuge · Chazak Sefer Bamidbar",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
     "/art/joseph-egypt.jpg": "Joseph's Dreams & Wisdom in Egypt · Vayeshev & Miketz",
@@ -3637,6 +3704,51 @@ PARASHA_STORY_ARTS = {
         "/art/jerusalem-scroll.jpg",
         "/art/shabbat-table-candles.jpg",
     ),
+    "balak": (
+        "/art/balak-mah-tovu-tents-of-jacob.jpg",                # Sun · 1st Aliyah: 'Mah Tovu Ohalecha Yaakov!' — Privacy, modesty & tents of blessing
+        "/art/bamidbar-twelve-tribal-banners-encampment.jpg",    # Mon · 2nd Aliyah: Israel encamped in dignified unity beneath its tribal banners
+        "/art/negev-desert-pillars.jpg",                         # Tue · 3rd Aliyah: Moabite sandstone ridges — curses turned into eternal blessing
+        "/art/jordan-valley-dawn.jpg",                           # Wed · 4th Aliyah: Overlooking the lush Jordan Valley toward the Promised Land
+        "/art/shabbat-lights-peace.jpg",                         # Thu · 5th Aliyah: Shalom Bayit — Sanctifying every home with warmth & respect
+        "/art/jerusalem-scroll.jpg",                             # Fri · 6th Aliyah: Reciting 'Mah Tovu' each morning upon entering the Synagogue
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Eternal Blessing Over Israel · Shabbat Parashat Balak
+    ),
+    "pinchas": (
+        "/art/pinchas-daughters-zelophehad-justice.jpg",         # Sun · 1st Aliyah: Five wise daughters of Zelophehad advocating for Eretz Yisrael
+        "/art/elijah-horeb.jpg",                                 # Mon · 2nd Aliyah: Covenant of Peace (Brit Shalom) & Elijah's still small voice
+        "/art/bamidbar-twelve-tribal-banners-encampment.jpg",    # Tue · 3rd Aliyah: Second census of the new generation preparing to enter the Land
+        "/art/yitro-counsel-judges-tents.jpg",                   # Wed · 4th Aliyah: Passing the torch to Joshua (Semichah — lighting candle from candle!)
+        "/art/emor-sacred-festivals-omer-counting.jpg",          # Thu · 5th Aliyah: Complete cycle of Shabbat, Rosh Chodesh & Sacred Festivals (Num 28–29)
+        "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg",  # Fri · 6th Aliyah: Daily Tamid light & rejoicing together on the Festivals
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'My Covenant of Peace' (Brit Shalom) · Shabbat Parashat Pinchas
+    ),
+    "matot": (
+        "/art/matot-sacred-word-keeping-promises.jpg",           # Sun · 1st Aliyah: Lo Yachel Devaro (Keeping One's Word) & Mutual Responsibility (Arvut)
+        "/art/metzora-guarding-speech-clean-words.jpg",          # Mon · 2nd Aliyah: Sanctity of vows & guarding every word we speak (Num 30)
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",     # Tue · 3rd Aliyah: Hagalat Keilim — Koshering vessels & elevating physical tools (Num 31:23)
+        "/art/jordan-valley-dawn.jpg",                           # Wed · 4th Aliyah: Green pastures of Gilead along the shimmering Jordan River
+        "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg", # Thu · 5th Aliyah: 'VeHeyitem Nekiyim' — Transparent integrity before G-d & neighbors
+        "/art/promised-land.jpg",                                # Fri · 6th Aliyah: Putting children & community ahead of possessions (Num 32:24)
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Integrity of Speech & Brotherhood · Shabbat Parashat Matot
+    ),
+    "masei": (
+        "/art/masei-forty-two-journeys-cities-of-refuge.jpg",    # Sun · 1st Aliyah: Eleh Masei — Forty-two journeys & welcoming road to City of Refuge
+        "/art/negev-desert-pillars.jpg",                         # Mon · 2nd Aliyah: Remembering every one of the 42 wilderness stages with gratitude
+        "/art/canaan-olive-groves.jpg",                          # Tue · 3rd Aliyah: Sacred borders & fruitful heritage of Eretz Yisrael (Num 34)
+        "/art/pinchas-daughters-zelophehad-justice.jpg",         # Wed · 4th Aliyah: Daughters of Zelophehad sealing tribal harmony & inheritance (Num 36)
+        "/art/jordan-valley-dawn.jpg",                           # Thu · 5th Aliyah: Encamped beside the Jordan across from Jericho at the threshold of home
+        "/art/jerusalem-scroll.jpg",                             # Fri · 6th Aliyah: 48 Levite teaching cities spreading Torah wisdom across every tribe
+        "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Chazak, Chazak, VeNitchazek! — Completing Sefer Bamidbar!
+    ),
+    "matot-masei": (
+        "/art/matot-sacred-word-keeping-promises.jpg",
+        "/art/masei-forty-two-journeys-cities-of-refuge.jpg",
+        "/art/shemini-kosher-table-holiness-daily-life.jpg",
+        "/art/jordan-valley-dawn.jpg",
+        "/art/pinchas-daughters-zelophehad-justice.jpg",
+        "/art/promised-land.jpg",
+        "/art/shabbat-table-candles.jpg",
+    ),
 }
 
 
@@ -3651,6 +3763,11 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
+        # Completing Sefer Bamidbar — Balak (Mah Tovu), Pinchas (Daughters of Zelophehad), Matot (Sacred Word & Arvut), Masei (42 Journeys & Cities of Refuge)
+        (("how goodly are your tents", "mah tovu", "your tents, o jacob", "cedar trees beside", "winding brooks", "balak", "balaam"), "/art/balak-mah-tovu-tents-of-jacob.jpg"),
+        (("zelophehad", "tzelofchad", "speak rightly", "mahlah", "tirzah", "daughters of", "inheritance among", "covenant of peace", "brit shalom", "pinchas"), "/art/pinchas-daughters-zelophehad-justice.jpg"),
+        (("break his word", "profane his word", "lo yachel", "vow unto", "reuben and the children of gad", "cities for your little ones", "folds for your sheep", "matot"), "/art/matot-sacred-word-keeping-promises.jpg"),
+        (("these are the journeys", "eleh masei", "forty-two", "cities of refuge", "ir miklat", "levite cities", "borders of the land", "masei"), "/art/masei-forty-two-journeys-cities-of-refuge.jpg"),
         # Parashat Sh'lach, Korach & Chukat — Eshkol Grapes & Tzitzit, Aaron's Blossoming Almond Staff, Song of the Well (Be'er Miriam)
         (("cluster of grapes", "eshkol", "caleb", "spies", "grasshoppers", "exceedingly good", "fringes", "tzitzit", "thread of blue", "tekhelet", "sh'lach", "shelach"), "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg"),
         (("blossomed", "almond", "ripe almonds", "staff of aaron", "rod of aaron", "budded", "korach", "twelve rods", "twelve staffs"), "/art/korach-aarons-blossoming-almond-staff.jpg"),

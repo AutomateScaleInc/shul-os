@@ -1930,6 +1930,70 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Chukat teaches two twin lessons: humble wonder before Divine wisdom beyond full human logic (Chok), and overflowing gratitude ('Ali Be'er!') for the living waters of Torah and Miriam's enduring merit.",
         "takeaway": "Sing for the everyday water as joyfully as for grand miracles — gratitude unlocks hidden springs everywhere.",
     },
+    "/art/balak-mah-tovu-tents-of-jacob.jpg": {
+        "title": "Balak — 'Mah Tovu Ohalecha Yaakov': The Goodly Tents of Israel",
+        "verse_anchor": "Numbers 24:5–6 · Rashi & Talmud Bava Batra 60a",
+        "hotspots": [
+            {"x": 80, "y": 74, "icon": "⛺", "label": "Tents Angled for Privacy (Mah Tovu · Num 24:5)", "detail": "Rashi & Talmud Bava Batra 60a: Why did Israel's camp turn curses into blessing? Because no tent's doorway faced directly into a neighbor's — honoring privacy, modesty, and Shalom Bayit in every home!"},
+            {"x": 61, "y": 45, "icon": "🏛️", "label": "Mishkan & Synagogues (Mishkenotecha Yisrael)", "detail": "Talmud Sanhedrin 105b explains 'Your tents and dwellings' as Israel's synagogues and houses of Torah study — the exact verse Jews recite every morning upon entering Shul!"},
+            {"x": 53, "y": 65, "icon": "🌿", "label": "Brooks, Gardens & Cedars Beside Water (Num 24:6)", "detail": "Numbers 24:6: 'Like winding brooks, like gardens beside a river, like cedar trees beside water' — a community rooted in privacy, respect, and Torah flourishes across every generation."},
+        ],
+        "visual_details": [
+            "Sweeping golden-hour view from a sunlit Moabite limestone ridge looking down across the orderly Israelite encampment in the Jordan Valley.",
+            "Rows of modest cream-and-sand linen tents carefully angled away from neighbors' doorways beside winding silver-blue streams, date palms, and cedar groves.",
+            "The white-linen Mishkan courtyard glowing at the center of the valley with calm golden incense ascending beneath sunbeams.",
+        ],
+        "torah_meaning": "The very first words we pray upon entering any synagogue worldwide — 'Mah Tovu Ohalecha Yaakov' — come from Parashat Balak, proving that Heaven transforms opposition into eternal blessing when Jewish homes radiate dignity and mutual respect.",
+        "takeaway": "Respect for a neighbor's privacy and warmth inside the home turn ordinary tents into sanctuaries worthy of blessing.",
+    },
+    "/art/pinchas-daughters-zelophehad-justice.jpg": {
+        "title": "Pinchas — The Five Wise Daughters of Zelophehad Advocating for Justice",
+        "verse_anchor": "Numbers 27:1–11 · Rashi & Talmud Bava Batra 119b",
+        "hotspots": [
+            {"x": 76, "y": 45, "icon": "🌟", "label": "Five Wise Sisters (Benot Tzelofchad · Num 27:1)", "detail": "Mahlah, Noah, Hoglah, Milcah, and Tirzah! Talmud Bava Batra 119b praises them as wise Torah scholars and righteous women whose deep love for the Land of Israel inspired a permanent Torah law."},
+            {"x": 24, "y": 46, "icon": "📜", "label": "Moses's Humility: Bringing Their Case to G-d (Num 27:5)", "detail": "Rather than pretending to know every answer, Moses listened with deep respect and brought their case directly to Heaven — receiving G-d's affirmation: 'Ken Benot Tzelofchad Dovrot — They speak rightly!'"},
+            {"x": 42, "y": 73, "icon": "🫒", "label": "Eternal Inheritance & Justice in Eretz Yisrael (Num 27:8)", "detail": "Numbers 27:7–8: Their courageous, respectful advocacy established equal dignity and inheritance rights in the Torah for all future generations."},
+        ],
+        "visual_details": [
+            "Five modest, dignified Israelite sisters standing in calm unity on the right before the sunlit Tent of Meeting courtyard.",
+            "Humble bearded Moses with wooden staff, High Priest Elazar in ivory-and-blue robe, and attentive elders listening respectfully beneath a woven awning.",
+            "An unrolled blank cream parchment scroll beside an olive branch and earthenware vessel on a low cedar table.",
+        ],
+        "torah_meaning": "In Parashat Pinchas, G-d Himself affirms five courageous sisters' love for the Land of Israel — showing that sincere, respectful questions rooted in love of Torah and community expand justice for everyone.",
+        "takeaway": "Speak up with wisdom and respect for what is right — and lead with Moses's humility to listen and learn.",
+    },
+    "/art/matot-sacred-word-keeping-promises.jpg": {
+        "title": "Matot — 'Lo Yachel Devaro': Keeping One's Sacred Word & Brotherhood",
+        "verse_anchor": "Numbers 30:3 & 32:16–24 · Rashi on Children Before Possessions",
+        "hotspots": [
+            {"x": 49, "y": 66, "icon": "🤝", "label": "Clasped Hands: Honoring Every Promise (Lo Yachel Devaro)", "detail": "Numbers 30:3 opens Parashat Matot with the sanctity of speech: 'He shall not break his word; according to all that proceeds from his mouth he shall do' — human words create sacred trust."},
+            {"x": 61, "y": 40, "icon": "👨‍👧‍👦", "label": "Moses's Priority Rule: Children Before Flocks (Num 32:24)", "detail": "Rashi (Num 32:16 & 24): Reuben and Gad mentioned building sheepfolds BEFORE cities for their children — Moses gently reversed the order: 'Build cities for your little ones FIRST!' Family always outranks possessions."},
+            {"x": 24, "y": 26, "icon": "🐑", "label": "Pastures of Gilead & Mutual Responsibility (Arvut · Num 32:6)", "detail": "Numbers 32:6 & 17: 'Shall your brothers go forward while you sit here?' Reuben and Gad pledged to cross ahead to help every fellow tribe settle safely before enjoying their own pastures."},
+        ],
+        "visual_details": [
+            "Dignified bearded elders of Reuben, Gad, and Israel clasping hands in honorable covenant along the sunlit eastern bank of the Jordan River.",
+            "Humble bearded Moses raising his hand in wise, gentle guidance reminding the tribes to place children and families first.",
+            "Green rolling pastures of Gilead dotted with peaceful flocks of sheep and stone sheepfolds glowing at golden sunset.",
+        ],
+        "torah_meaning": "Parashat Matot binds two pillars of Jewish character: keeping our word as sacred (Lo Yachel Devaro) and never settling comfortably on the sidelines while our brothers and sisters still need our help (Arvut).",
+        "takeaway": "Keep your promises faithfully, put family and children before possessions, and always show up for your community.",
+    },
+    "/art/masei-forty-two-journeys-cities-of-refuge.jpg": {
+        "title": "Masei — Forty-Two Journeys & the City of Refuge (Chazak Sefer Bamidbar!)",
+        "verse_anchor": "Numbers 33:1–2 & 35:11–14 · Baal Shem Tov & Talmud Makkot 10b",
+        "hotspots": [
+            {"x": 27, "y": 58, "icon": "🏛️", "label": "Levite Hosts at the Open City of Refuge (Ir Miklat)", "detail": "Numbers 35:11–14: Six Levite Cities of Refuge welcomed accidental offenders with safety, Torah teachers, and dignity — proving Jewish law unites accountability with deep compassion and second chances."},
+            {"x": 61, "y": 55, "icon": "🛤️", "label": "Forty-Two Wilderness Journeys (Eleh Masei · Num 33:1)", "detail": "The Baal Shem Tov teaches that every soul travels through 42 life stages — even difficult wilderness detours become sacred stepping-stones forward when remembered with faith and gratitude."},
+            {"x": 76, "y": 71, "icon": "🪨", "label": "Smooth Roads & Clear Waymarkers (Chazak Sefer Bamidbar!)", "detail": "Talmud Makkot 10b required roads to every City of Refuge to be doubly wide, smooth, and clearly marked — and as we complete the Book of Numbers we rise together and proclaim: Chazak, Chazak, VeNitchazek!"},
+        ],
+        "visual_details": [
+            "A broad, smooth stone-edged road winding from sunlit desert canyons beside the calm Jordan Valley up to an open limestone hilltop gate.",
+            "Two gentle bearded Levite hosts holding terracotta water pitchers welcoming a humble traveler at the City of Refuge gate amid olive groves.",
+            "A plain natural stacked-stone wayside cairn marking the welcoming fork bathed in golden morning light.",
+        ],
+        "torah_meaning": "Sefer Bamidbar closes by retracing all forty-two journeys right at the threshold of the Promised Land — teaching that no honest step of our journey is ever wasted. Chazak, Chazak, VeNitchazek!",
+        "takeaway": "Every stage of your journey builds strength — keep the roads of compassion wide open, and go from strength to strength!",
+    },
 }
 
 
