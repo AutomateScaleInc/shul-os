@@ -2501,6 +2501,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/judah-pleads-before-joseph.jpg",
     "/art/joseph-reveals-ani-yosef.jpg",
     "/art/pharaoh-wagons-jacob-hebron.jpg",
+    "/art/vayigash-seventy-souls-beersheba-egypt.jpg",
     "/art/jacob-joseph-reunion-goshen.jpg",
     "/art/jacob-blessing-ephraim-menashe.jpg",
     "/art/jacob-blessing-twelve-tribes.jpg",
@@ -2709,6 +2710,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/judah-pleads-before-joseph.jpg": {"vayigash"},
     "/art/joseph-reveals-ani-yosef.jpg": {"vayigash"},
     "/art/pharaoh-wagons-jacob-hebron.jpg": {"vayigash"},
+    "/art/vayigash-seventy-souls-beersheba-egypt.jpg": {"vayigash"},
     "/art/jacob-joseph-reunion-goshen.jpg": {"vayigash", "vayechi"},
     "/art/jacob-blessing-ephraim-menashe.jpg": {"vayechi"},
     "/art/jacob-blessing-twelve-tribes.jpg": {"vayechi"},
@@ -2755,6 +2757,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/judah-pleads-before-joseph.jpg",
         "/art/joseph-reveals-ani-yosef.jpg",
         "/art/pharaoh-wagons-jacob-hebron.jpg",
+        "/art/vayigash-seventy-souls-beersheba-egypt.jpg",
         "/art/jacob-joseph-reunion-goshen.jpg",
         "/art/benjamin-silver-goblet-sack.jpg",
         "/art/joseph-brothers-grain-sacks.jpg",
@@ -3532,6 +3535,7 @@ ART_CAPTIONS = {
     "/art/judah-pleads-before-joseph.jpg": "Vayigash — Judah Stepping Forward to Plead for Benjamin · Vayigash",
     "/art/joseph-reveals-ani-yosef.jpg": "Ani Yosef — Joseph Reveals Himself & Forgives His Brothers · Vayigash",
     "/art/pharaoh-wagons-jacob-hebron.jpg": "Pharaoh's Cedar Wagons (Agalot) — Jacob's Spirit Revives in Hebron · Vayigash",
+    "/art/vayigash-seventy-souls-beersheba-egypt.jpg": "Seventy Souls Depart Beersheba Beneath Covenant Promise ('Al Tira') · Vayigash",
     "/art/jacob-joseph-reunion-goshen.jpg": "Jacob & Joseph Reunited in the Land of Goshen · Vayigash",
     "/art/jacob-blessing-ephraim-menashe.jpg": "Jacob Crossing His Hands to Bless Ephraim & Menashe · Vayechi",
     "/art/jacob-blessing-twelve-tribes.jpg": "Patriarch Jacob Gathering All Twelve Tribes in Unity · Vayechi",
@@ -3665,7 +3669,7 @@ PARASHA_STORY_ARTS = {
         "/art/judah-pleads-before-joseph.jpg",       # Sun · 1st Aliyah: Judah steps forward to plead for Benjamin
         "/art/joseph-reveals-ani-yosef.jpg",         # Mon · 2nd Aliyah: 'Ani Yosef!' Joseph reveals himself & forgives
         "/art/pharaoh-wagons-jacob-hebron.jpg",      # Tue · 3rd Aliyah: Pharaoh's royal wagons (Agalot) revive Jacob
-        "/art/hebron-oaks-mamre.jpg",                # Wed · 4th Aliyah: Seventy souls depart Canaan for Egypt
+        "/art/vayigash-seventy-souls-beersheba-egypt.jpg", # Wed · 4th Aliyah: Seventy souls depart Beersheba beneath covenant promise
         "/art/jacob-joseph-reunion-goshen.jpg",      # Thu · 5th Aliyah: Joseph harnesses chariot & embraces Jacob in Goshen
         "/art/joseph-granaries-famine.jpg",          # Fri · 6th Aliyah: Jacob blesses Pharaoh & Joseph sustains the world
         "/art/shabbat-lights-peace.jpg",             # Sat · 7th Aliyah: Israel settles securely in Goshen & Shabbat peace
@@ -4369,7 +4373,8 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("approached him", "judah drew near", "let your servant remain", "instead of the lad", "surety for the lad", "vayigash"), "/art/judah-pleads-before-joseph.jpg"),
         (("i am joseph", "ani yosef", "is my father still alive", "send every man out", "preserve life", "could not restrain", "fell upon his brother benjamin"), "/art/joseph-reveals-ani-yosef.jpg"),
         (("wagons", "carts", "agalot", "spirit of jacob", "revived", "joseph is still alive", "eglah arufah"), "/art/pharaoh-wagons-jacob-hebron.jpg"),
-        (("goshen", "harnessed his chariot", "made ready his chariot", "fell on his neck", "wept on his neck", "seventy souls", "now let me die"), "/art/jacob-joseph-reunion-goshen.jpg"),
+        (("beersheba", "fear not to go down", "do not fear going down", "seventy", "threescore and ten", "make of you a great nation"), "/art/vayigash-seventy-souls-beersheba-egypt.jpg"),
+        (("goshen", "harnessed his chariot", "made ready his chariot", "fell on his neck", "wept on his neck", "now let me die"), "/art/jacob-joseph-reunion-goshen.jpg"),
         # Parashat Vayeshev & Miketz — exact chapter-by-chapter visual storytelling
         (("twenty", "silver", "midianite", "merchant", "sold joseph", "sold him"), "/art/joseph-silver-coins-midianites.jpg"),
         (("tore his", "rent his", "sackcloth", "mourned", "refused to be comforted", "wild beast", "dipped the tunic", "slaughtered a kid"), "/art/jacob-torn-coat-hebron.jpg"),

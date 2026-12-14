@@ -2202,6 +2202,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Toldot ('Generations') celebrates quiet strength: Isaac didn't need dramatic headlines — by faithfully reopening ancestral wells and refusing to sink into petty strife, he built space where everyone could flourish.",
         "takeaway": "Honor your roots by uncovering the living water beneath them — and walk away from pointless quarrels toward wide-open peace.",
     },
+    "/art/vayigash-seventy-souls-beersheba-egypt.jpg": {
+        "title": "Vayigash — Jacob & the Seventy Souls Departing Beersheba Under Covenant Promise",
+        "verse_anchor": "Genesis 46:1–7 & 46:26–27 · Rashi & Midrash Bereishit Rabbah 94:4",
+        "hotspots": [
+            {"x": 31, "y": 40, "icon": "🌅", "label": "Jacob's Prayer at Beersheba (Al Tira · Gen 46:1–4)", "detail": "Before leaving the Land of Israel, Jacob paused at his father Isaac's well in Beersheba and received Heaven's eternal promise: 'Do not fear going down to Egypt — I Myself will go with you, and I will surely bring you back up!'"},
+            {"x": 47, "y": 46, "icon": "👨‍👩‍👧‍👦", "label": "Seventy Souls as One Family (Shiv'im Nefesh · Gen 46:27)", "detail": "Genesis 46:27 counts all seventy souls using the singular Hebrew word 'Nefesh' (one soul) — Rashi teaches that Jacob's family carried unbreakable unity wherever they journeyed."},
+            {"x": 75, "y": 55, "icon": "🐪", "label": "Carrying Hope & Cedar Saplings Into Exile (Midrash)", "detail": "Midrash relates that Jacob brought cedar saplings from Beersheba to Egypt — planting future beams of the Mishkan on the very day exile began, proving faith always prepares for redemption!"},
+        ],
+        "visual_details": [
+            "Dignified silver-bearded Patriarch Jacob beside the ancient tamarisk tree, well, and weathered stone altar of Beersheba at rose-gold dawn.",
+            "Three bright-eyed young grandchildren peeking out beneath a cozy woven tapestry inside a carved Egyptian cedar traveling wagon.",
+            "Jacob's unified extended family, sheep flocks, and pack camels winding peacefully southward across sunlit desert hills.",
+        ],
+        "torah_meaning": "Even when life leads us into unfamiliar chapters far from home, Parashat Vayigash promises we never walk alone — carrying faith, family unity, and Torah turns any journey into a bridge toward renewal.",
+        "takeaway": "Pause to pray before major transitions, hold your family close as one soul, and carry seeds of hope wherever you go.",
+    },
 }
 
 
