@@ -2528,6 +2528,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/beshalach-water-from-rock-horeb.jpg",
     "/art/yitro-jethro-moses-reunion-meal.jpg",
     "/art/yitro-counsel-judges-tents.jpg",
+    "/art/yitro-kingdom-of-priests-eagles-wings.jpg",
     "/art/yitro-encampment-mount-sinai.jpg",
     "/art/yitro-matan-torah-sinai-shofar.jpg",
     "/art/mishpatim-compassion-cloak-sunset.jpg",
@@ -2640,6 +2641,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/beshalach-water-from-rock-horeb.jpg": {"beshalach", "chukat", "chukas"},
     "/art/yitro-jethro-moses-reunion-meal.jpg": {"yitro"},
     "/art/yitro-counsel-judges-tents.jpg": {"yitro", "pinchas", "devarim", "shoftim", "vayeilech", "nitzavim-vayeilech"},
+    "/art/yitro-kingdom-of-priests-eagles-wings.jpg": {"yitro", "shavuot"},
     "/art/yitro-encampment-mount-sinai.jpg": {"yitro", "bamidbar", "shavuot"},
     "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "beha'alotcha", "beha-alotcha", "behaalotecha", "vaetchanan", "shavuot"},
     "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "kedoshim", "behar", "ki-tetzei", "ki-teitzei"},
@@ -2848,7 +2850,7 @@ PARASHA_CURATED_EXTRAS = {
     "yitro": [
         "/art/yitro-jethro-moses-reunion-meal.jpg",
         "/art/yitro-counsel-judges-tents.jpg",
-        "/art/torah-scribe-sofer.jpg",
+        "/art/yitro-kingdom-of-priests-eagles-wings.jpg",
         "/art/yitro-encampment-mount-sinai.jpg",
         "/art/yitro-matan-torah-sinai-shofar.jpg",
         "/art/sinai-tablets.jpg",
@@ -3584,6 +3586,7 @@ ART_CAPTIONS = {
     "/art/beshalach-water-from-rock-horeb.jpg": "Living Water From the Rock at Horeb (Be'er Miriam) · Beshalach",
     "/art/yitro-jethro-moses-reunion-meal.jpg": "Vayishma Yitro — Moses Honoring Jethro & Breaking Bread With the Elders · Yitro",
     "/art/yitro-counsel-judges-tents.jpg": "Jethro's Wise Counsel — Sharing Leadership & Courts of Truth · Yitro",
+    "/art/yitro-kingdom-of-priests-eagles-wings.jpg": "A Kingdom of Priests & a Holy Nation — 'I Bore You on Eagles' Wings' · Yitro",
     "/art/yitro-encampment-mount-sinai.jpg": "K'Ish Echad B'Lev Echad — Israel Encamped in Unity at Sinai · Yitro",
     "/art/yitro-matan-torah-sinai-shofar.jpg": "Matan Torah — Thunder, Shofar & National Revelation at Sinai · Yitro",
     "/art/mishpatim-compassion-cloak-sunset.jpg": "Returning a Neighbor's Cloak Before Sunset — Compassion in Law · Mishpatim",
@@ -3751,9 +3754,9 @@ PARASHA_STORY_ARTS = {
     ),
     "yitro": (
         "/art/yitro-jethro-moses-reunion-meal.jpg",  # Sun · 1st Aliyah: Vayishma Yitro — Moses honoring Jethro, family reunion & fellowship meal
-        "/art/yitro-counsel-judges-tents.jpg",       # Mon · 2nd Aliyah: Jethro's counsel — delegating courts of truth
-        "/art/torah-scribe-sofer.jpg",               # Tue · 3rd Aliyah: 'A Kingdom of Priests & a Holy Nation'
-        "/art/yitro-encampment-mount-sinai.jpg",     # Wed · 4th Aliyah: K'Ish Echad B'Lev Echad — Encamped in unity at Sinai
+        "/art/yitro-counsel-judges-tents.jpg",              # Mon · 2nd Aliyah: Jethro's counsel — delegating courts of truth
+        "/art/yitro-kingdom-of-priests-eagles-wings.jpg",   # Tue · 3rd Aliyah: 'A Kingdom of Priests & a Holy Nation' · On Eagles' Wings
+        "/art/yitro-encampment-mount-sinai.jpg",            # Wed · 4th Aliyah: K'Ish Echad B'Lev Echad — Encamped in unity at Sinai
         "/art/yitro-matan-torah-sinai-shofar.jpg",   # Thu · 5th Aliyah: Matan Torah — Thunder, Shofar & awe at Mount Sinai
         "/art/sinai-tablets.jpg",                    # Fri · 6th Aliyah: The Ten Commandments (Aseret HaDibrot)
         "/art/shabbat-table-candles.jpg",            # Sat · 7th Aliyah: 'Remember the Shabbat Day to Keep It Holy'
@@ -4377,6 +4380,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         # Parashat Yitro — Jethro's Counsel of Judges, Encampment at Sinai (Unity), Matan Torah Thunder & Shofar
         (("jethro heard", "gershom", "eliezer", "bowed down and kissed", "eat bread with moses", "blessed be the lord who has delivered", "vayishma"), "/art/yitro-jethro-moses-reunion-meal.jpg"),
         (("jethro", "yitro", "wear away", "morning until evening", "capable men", "men of truth", "chiefs of thousands", "judge the people"), "/art/yitro-counsel-judges-tents.jpg"),
+        (("eagles' wings", "kingdom of priests", "holy nation", "treasured possession", "house of jacob", "all that the lord has spoken we will do"), "/art/yitro-kingdom-of-priests-eagles-wings.jpg"),
         (("encamped there before the mountain", "kingdom of priests", "holy nation", "wash their garments", "set bounds", "boundary", "third day", "one heart"), "/art/yitro-encampment-mount-sinai.jpg"),
         (("thunders and lightnings", "thick cloud", "horn grew louder", "blast of the horn", "mountain was altogether in smoke", "matan torah", "i am the lord your god"), "/art/yitro-matan-torah-sinai-shofar.jpg"),
         # Parashat Beshalach — Song of the Sea & Miriam's Timbrels, Manna at Dawn, Water from Rock at Horeb

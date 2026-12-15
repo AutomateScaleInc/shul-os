@@ -2346,6 +2346,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "The Parashah of the Ten Commandments is named after Jethro — a Midianite seeker who heard of Israel's miracles and refused to stay indifferent — because Torah belongs to everyone who listens with an open heart.",
         "takeaway": "Honor family and elders with humility, and welcome every seeker to your table with warmth.",
     },
+    "/art/yitro-kingdom-of-priests-eagles-wings.jpg": {
+        "title": "Yitro — A Kingdom of Priests & a Holy Nation · 'I Bore You on Eagles' Wings'",
+        "verse_anchor": "Exodus 19:3–8 · Rashi on Beit Yaakov & Eagles' Wings",
+        "hotspots": [
+            {"x": 64, "y": 15, "icon": "🦅", "label": "'I Bore You on Eagles' Wings' (Ex 19:4)", "detail": "Rashi explains why the Torah chooses the eagle: every other bird carries its young beneath its talons, whereas the eagle lifts its children safely on top of its own wings — shielding Israel with fearless tenderness."},
+            {"x": 56, "y": 66, "icon": "👩‍👧‍👦", "label": "Spoken to the Women First — 'Beit Yaakov' (Ex 19:3)", "detail": "Rashi teaches that 'House of Jacob' refers to the women of Israel, whom Moses addressed FIRST in gentle words — honoring mothers and daughters as the living foundation of Torah across generations."},
+            {"x": 31, "y": 50, "icon": "🤝", "label": "Kingdom of Priests & One United Voice (Ex 19:6–8)", "detail": "Moses conveys Heaven's covenant invitation ('Mamlechet Kohanim VeGoy Kadosh'), and women, men, elders, and children answer together in harmony: 'All that G-d has spoken we will do!'"},
+        ],
+        "visual_details": [
+            "Single majestic golden desert eagle soaring peacefully across the warm dawn sky above the sunlit cliffs of Mount Sinai.",
+            "Humble bearded Moses standing on a natural limestone ledge gesturing warmly toward the front row of Israelite mothers, children, women, men, and silver-bearded elders.",
+            "Peaceful desert tents of Israel nestled across the valley floor before the Giving of the Torah.",
+        ],
+        "torah_meaning": "Before a single commandment is spoken at Sinai, G-d asks for Israel's willing partnership — calling every single Jew to live as a 'Kingdom of Priests', bringing quiet holiness, dignity, and light into everyday life.",
+        "takeaway": "Holiness is not reserved for a select few — every person and every home is called to shine.",
+    },
 }
 
 
