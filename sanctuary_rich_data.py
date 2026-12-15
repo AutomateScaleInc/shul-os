@@ -2506,6 +2506,8 @@ ALL_ILLUMINATED_ARTS = [
     "/art/vayigash-jacob-blessing-pharaoh-nile.jpg",
     "/art/jacob-blessing-ephraim-menashe.jpg",
     "/art/jacob-blessing-twelve-tribes.jpg",
+    "/art/vayechi-issachar-zebulun-ben-porat-yosef.jpg",
+    "/art/vayechi-joseph-comforts-brothers-forgiveness.jpg",
     "/art/hebron-machpelah-procession.jpg",
     "/art/egypt-bondage-pithom-ramses.jpg",
     "/art/moses-basket-nile-reeds.jpg",
@@ -2716,6 +2718,8 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/vayigash-jacob-blessing-pharaoh-nile.jpg": {"vayigash"},
     "/art/jacob-blessing-ephraim-menashe.jpg": {"vayechi"},
     "/art/jacob-blessing-twelve-tribes.jpg": {"vayechi"},
+    "/art/vayechi-issachar-zebulun-ben-porat-yosef.jpg": {"vayechi"},
+    "/art/vayechi-joseph-comforts-brothers-forgiveness.jpg": {"vayechi"},
     "/art/hebron-machpelah-procession.jpg": {"vayechi", "chayei-sara", "chayei-sarah"},
     "/art/chanukah-window-menorah.jpg": {"vayeshev", "miketz"},
     "/art/shavuot-bikkurim-basket.jpg": {"emor", "bamidbar", "nasso", "naso", "beha'alotcha", "beha-alotcha", "behaalotecha", "ki-tavo", "shavuot"},
@@ -2774,6 +2778,8 @@ PARASHA_CURATED_EXTRAS = {
     "vayechi": [
         "/art/jacob-blessing-ephraim-menashe.jpg",
         "/art/jacob-blessing-twelve-tribes.jpg",
+        "/art/vayechi-issachar-zebulun-ben-porat-yosef.jpg",
+        "/art/vayechi-joseph-comforts-brothers-forgiveness.jpg",
         "/art/hebron-machpelah-procession.jpg",
         "/art/jacob-joseph-reunion-goshen.jpg",
         "/art/joseph-egypt.jpg",
@@ -3543,6 +3549,8 @@ ART_CAPTIONS = {
     "/art/vayigash-jacob-blessing-pharaoh-nile.jpg": "Patriarch Jacob Blessing Pharaoh & the Rising Nile · Vayigash",
     "/art/jacob-blessing-ephraim-menashe.jpg": "Jacob Crossing His Hands to Bless Ephraim & Menashe · Vayechi",
     "/art/jacob-blessing-twelve-tribes.jpg": "Patriarch Jacob Gathering All Twelve Tribes in Unity · Vayechi",
+    "/art/vayechi-issachar-zebulun-ben-porat-yosef.jpg": "Zebulun & Issachar Partnership & 'Ben Porat Yosef' by the Spring · Vayechi",
+    "/art/vayechi-joseph-comforts-brothers-forgiveness.jpg": "Joseph Comforting & Forgiving His Brothers ('G-d Meant It for Good') · Vayechi",
     "/art/hebron-machpelah-procession.jpg": "Ascending to Hebron & the Cave of Machpelah (Chazak!) · Vayechi",
     "/art/egypt-bondage-pithom-ramses.jpg": "Pithom, Ramses & the Courage of Shifrah & Puah · Shemot",
     "/art/moses-basket-nile-reeds.jpg": "Moses in the Basket of Reeds & Miriam's Watch · Shemot",
@@ -3679,13 +3687,13 @@ PARASHA_STORY_ARTS = {
         "/art/shabbat-lights-peace.jpg",             # Sat · 7th Aliyah: Israel settles securely in Goshen & Shabbat peace
     ),
     "vayechi": (
-        "/art/jacob-joseph-reunion-goshen.jpg",      # Sun · 1st Aliyah: Jacob's 17 serene years in Goshen & oath to Joseph
-        "/art/jacob-blessing-ephraim-menashe.jpg",   # Mon · 2nd Aliyah: Crossing hands to bless Ephraim & Menashe
-        "/art/jacob-blessing-twelve-tribes.jpg",     # Tue · 3rd Aliyah: Gathering all twelve sons & Judah's lion blessing
-        "/art/joseph-egypt.jpg",                     # Wed · 4th Aliyah: Blessings of Issachar, Zebulun & Ben Porat Yosef
-        "/art/hebron-oaks-mamre.jpg",                # Thu · 5th Aliyah: Benjamin's blessing & Jacob's oath for Hebron
-        "/art/hebron-machpelah-procession.jpg",      # Fri · 6th Aliyah: Solemn procession ascending to Cave of Machpelah
-        "/art/jerusalem-scroll.jpg",                 # Sat · 7th Aliyah: Chazak Chazak VeNitchazek — Completing Bereshit
+        "/art/jacob-joseph-reunion-goshen.jpg",                # Sun · 1st Aliyah: Jacob's 17 serene years in Goshen & oath to Joseph
+        "/art/jacob-blessing-ephraim-menashe.jpg",             # Mon · 2nd Aliyah: Crossing hands to bless Ephraim & Menashe
+        "/art/jacob-blessing-twelve-tribes.jpg",               # Tue · 3rd Aliyah: Gathering all twelve sons & Judah's lion blessing
+        "/art/vayechi-issachar-zebulun-ben-porat-yosef.jpg",   # Wed · 4th Aliyah: Zebulun & Issachar partnership & Ben Porat Yosef by the spring
+        "/art/vayechi-joseph-comforts-brothers-forgiveness.jpg", # Thu · 5th Aliyah: Joseph comforts & forgives his brothers ('G-d meant it for good')
+        "/art/hebron-machpelah-procession.jpg",                # Fri · 6th Aliyah: Solemn procession ascending to Cave of Machpelah
+        "/art/jerusalem-scroll.jpg",                           # Sat · 7th Aliyah: Chazak Chazak VeNitchazek — Completing Sefer Bereshit!
     ),
     "shemot": (
         "/art/egypt-bondage-pithom-ramses.jpg",      # Sun · 1st Aliyah: Bondage of Pithom & Ramses & midwives Shifrah & Puah
@@ -4369,9 +4377,11 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("papyrus", "bulrushes", "reeds", "wicker basket", "ark of", "his sister stood", "pharaoh's daughter", "drew him out", "batyah", "yocheved"), "/art/moses-basket-nile-reeds.jpg"),
         (("cast it on the ground", "became a serpent", "snake", "put off your shoes", "remove your sandals", "holy ground", "i am that i am", "ehyeh"), "/art/moses-staff-serpent-horeb.jpg"),
         (("let my people go", "shalach", "moses and aaron", "went in and told pharaoh", "who is the lord", "straw", "bricks", "spokesman"), "/art/moses-aaron-before-pharaoh.jpg"),
-        # Parashat Vayechi — Ephraim & Menashe, Twelve Tribes blessings, Hebron Machpelah
+        # Parashat Vayechi — Ephraim & Menashe, Twelve Tribes, Issachar/Zebulun & Ben Porat Yosef, Joseph Forgiveness, Hebron Machpelah
         (("ephraim", "manasseh", "menashe", "crossed his hands", "right hand upon", "angel who redeemed"), "/art/jacob-blessing-ephraim-menashe.jpg"),
-        (("gather together", "assemble", "twelve tribes", "lion's whelp", "scepter shall not depart", "fruitful vine", "blessed them"), "/art/jacob-blessing-twelve-tribes.jpg"),
+        (("zebulun", "issachar", "haven of the sea", "fruitful vine", "fruitful bough", "ben porat"), "/art/vayechi-issachar-zebulun-ben-porat-yosef.jpg"),
+        (("meant it for good", "spoke kindly", "spoke tenderly", "sustain you and your little ones", "nourish you and your little ones", "am i in the place of god"), "/art/vayechi-joseph-comforts-brothers-forgiveness.jpg"),
+        (("gather together", "assemble", "twelve tribes", "lion's whelp", "scepter shall not depart", "blessed them"), "/art/jacob-blessing-twelve-tribes.jpg"),
         (("machpelah", "bury me with my fathers", "buried him in the cave", "carry my bones", "god will surely remember", "chazak"), "/art/hebron-machpelah-procession.jpg"),
         # Parashat Vayigash — Judah's plea, Ani Yosef, Pharaoh's wagons, Goshen reunion
         (("approached him", "judah drew near", "let your servant remain", "instead of the lad", "surety for the lad", "vayigash"), "/art/judah-pleads-before-joseph.jpg"),

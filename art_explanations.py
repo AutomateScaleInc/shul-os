@@ -2234,6 +2234,38 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Rather than feeling small before Egypt's superpower, Jacob entered Pharaoh's palace bringing blessing — showing Jews in every land (including Brussels!) how to walk with quiet dignity and bring blessing to their neighbors.",
         "takeaway": "Carry quiet spiritual dignity wherever you walk — and honor your parents proudly at every height of life.",
     },
+    "/art/vayechi-issachar-zebulun-ben-porat-yosef.jpg": {
+        "title": "Vayechi — Zebulun & Issachar's Partnership & 'Ben Porat Yosef' by the Spring",
+        "verse_anchor": "Genesis 49:13–15 & 49:22 · Rashi on Supporting Torah Study",
+        "hotspots": [
+            {"x": 24, "y": 55, "icon": "⛵", "label": "Zebulun's Harbor & Partnership (Gen 49:13)", "detail": "Rashi marvels that Jacob blessed merchant Zebulun BEFORE scholar Issachar — because generous partners who sustain Torah learning and synagogues earn an equal half in every single word studied!"},
+            {"x": 78, "y": 59, "icon": "📜", "label": "Issachar's Tranquil Tent of Torah (Gen 49:14–15)", "detail": "Together, Issachar and Zebulun formed Judaism's eternal community partnership: honest enterprise and dedicated Torah scholarship uplifting one another as equals."},
+            {"x": 58, "y": 51, "icon": "🍇", "label": "'Ben Porat Yosef' — Fruitful Vine by a Spring (Gen 49:22)", "detail": "Like a grapevine rooted beside a clear bubbling spring whose branches reach over the wall, Joseph stayed spiritually rooted and generous across decades in Egypt — overflowing with blessing!"},
+        ],
+        "visual_details": [
+            "Cream-sailed ancient merchant ships of Tribe Zebulun moored in a sunlit turquoise Mediterranean bay handing spice sacks and amphorae up the stone quay.",
+            "Two serene bearded scholars of Tribe Issachar studying a completely blank cream parchment scroll beneath a sunlit canvas canopy.",
+            "A bubbling mountain spring cascading into a stone basin beneath a lush purple grapevine climbing over the garden wall.",
+        ],
+        "torah_meaning": "Jacob's blessings in Parashat Vayechi show that no single talent builds a community alone — when commerce (Zebulun) and wisdom (Issachar) partner in mutual respect, everyone flourishes like a vine by living water.",
+        "takeaway": "Honor both honest work and sacred learning — partnering to support goodness multiplies every blessing.",
+    },
+    "/art/vayechi-joseph-comforts-brothers-forgiveness.jpg": {
+        "title": "Vayechi — Joseph Comforts & Forgives His Brothers (Chazak Sefer Bereshit!)",
+        "verse_anchor": "Genesis 50:15–21 · Rashi & Talmud Megillah 16b",
+        "hotspots": [
+            {"x": 38, "y": 69, "icon": "🤝", "label": "'G-d Meant It for Good' (Al Tira'u · Gen 50:19–20)", "detail": "After Jacob's passing, the brothers feared revenge — Joseph wept at their anxiety and gently lifted them up, proving true greatness uses power to heal and forgive rather than settle scores."},
+            {"x": 52, "y": 50, "icon": "💛", "label": "Speaking Tenderly to Their Hearts (Gen 50:21 · Megillah 16b)", "detail": "Rashi cites Talmud Megillah 16b: Joseph reassured his brothers, 'Ten lamps could not put out one lamp — how could one lamp extinguish ten? We are one family forever!'"},
+            {"x": 79, "y": 74, "icon": "🍞", "label": "'I Will Sustain You & Your Little Ones!' (Chazak Bereshit!)", "detail": "Laughing children beside woven baskets overflowing with golden bread loaves and figs close the entire Book of Genesis on mercy, family peace, and generosity. Chazak, Chazak, VeNitchazek!"},
+        ],
+        "visual_details": [
+            "Compassionate Joseph in modest ivory-and-gold linen gently clasping and lifting up his worried older brothers inside a sunlit Goshen courtyard.",
+            "Relieved brothers looking on in deep peace and healed brotherhood beneath ancient olive and palm trees.",
+            "Three laughing young children beside a smiling mother holding baskets overflowing with golden bread loaves, wheat sheaves, and figs.",
+        ],
+        "torah_meaning": "The Book of Genesis began with brother turning against brother (Cain and Abel) and ends in Parashat Vayechi with complete healing, forgiveness, and Joseph caring tenderly for his brothers' children!",
+        "takeaway": "Choose forgiveness over grudges — real strength turns painful history into compassion for the next generation.",
+    },
 }
 
 
