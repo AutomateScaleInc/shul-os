@@ -2547,6 +2547,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
     "/art/ki-tisa-half-shekel-equal-unity.jpg",
     "/art/ki-tisa-copper-laver-mirrors.jpg",
+    "/art/ki-tisa-ohel-moed-seekers-joshua.jpg",
     "/art/ki-tisa-second-tablets-thirteen-attributes.jpg",
     "/art/vayakhel-wise-hearted-artisans-weaving.jpg",
     "/art/pekudei-mishkan-accounting-moses-blessing.jpg",
@@ -2666,6 +2667,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/tetzaveh-golden-incense-altar-ketoret.jpg": {"tetzaveh", "ki-tisa", "vayakhel", "pekudei", "shmini", "shemini", "achrei-mot", "acharei-mot", "korach"},
     "/art/ki-tisa-half-shekel-equal-unity.jpg": {"ki-tisa", "vayakhel", "pekudei", "bamidbar"},
     "/art/ki-tisa-copper-laver-mirrors.jpg": {"ki-tisa", "vayakhel", "pekudei", "metzora", "chukat", "chukas"},
+    "/art/ki-tisa-ohel-moed-seekers-joshua.jpg": {"ki-tisa"},
     "/art/ki-tisa-second-tablets-thirteen-attributes.jpg": {"ki-tisa", "eikev", "ekev", "yom-kippur"},
     "/art/vayakhel-wise-hearted-artisans-weaving.jpg": {"vayakhel", "pekudei"},
     "/art/pekudei-mishkan-accounting-moses-blessing.jpg": {"pekudei", "vayakhel", "bamidbar", "korach"},
@@ -2909,7 +2911,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/ki-tisa-copper-laver-mirrors.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
-        "/art/negev-desert-pillars.jpg",
+        "/art/ki-tisa-ohel-moed-seekers-joshua.jpg",
         "/art/sinai-tablets.jpg",
         "/art/ki-tisa-second-tablets-thirteen-attributes.jpg",
         "/art/jerusalem-scroll.jpg",
@@ -3618,6 +3620,7 @@ ART_CAPTIONS = {
     "/art/tetzaveh-golden-incense-altar-ketoret.jpg": "The Golden Incense Altar (Mizbeach HaKetoret) & Ascending Prayer · Tetzaveh",
     "/art/ki-tisa-half-shekel-equal-unity.jpg": "Machatzit HaShekel — The Silver Half-Shekel & Equal Dignity · Ki Tisa",
     "/art/ki-tisa-copper-laver-mirrors.jpg": "The Bronze Laver (Kiyor) Crafted From the Righteous Women's Mirrors · Ki Tisa",
+    "/art/ki-tisa-ohel-moed-seekers-joshua.jpg": "The Tent of Meeting (Ohel Moed), Seekers & Young Joshua's Devotion · Ki Tisa",
     "/art/ki-tisa-second-tablets-thirteen-attributes.jpg": "The Second Tablets (Luchot Sheniyot) & Thirteen Attributes of Mercy · Ki Tisa",
     "/art/vayakhel-wise-hearted-artisans-weaving.jpg": "Wise-Hearted Artisans & Women Weaving the Mishkan ('Dayam!') · Vayakhel",
     "/art/pekudei-mishkan-accounting-moses-blessing.jpg": "Eleh Pekudei — Transparent Accounting & Moses Blessing the Builders · Pekudei",
@@ -3812,7 +3815,7 @@ PARASHA_STORY_ARTS = {
         "/art/ki-tisa-copper-laver-mirrors.jpg",                 # Mon · 2nd Aliyah: Bronze Laver (Kiyor), anointing oil & Bezalel's wisdom
         "/art/shabbat-table-candles.jpg",                        # Tue · 3rd Aliyah: VeShamru — Keeping Shabbat as an eternal sign of the Covenant
         "/art/tetzaveh-golden-incense-altar-ketoret.jpg",        # Wed · 4th Aliyah: Sacred incense spices & Moses interceding for Israel
-        "/art/negev-desert-pillars.jpg",                         # Thu · 5th Aliyah: Pitching the Tent of Meeting & seeking Divine Presence
+        "/art/ki-tisa-ohel-moed-seekers-joshua.jpg",             # Thu · 5th Aliyah: Tent of Meeting outside the camp, seekers & young Joshua
         "/art/sinai-tablets.jpg",                                # Fri · 6th Aliyah: Ascending Sinai anew & the Covenant of Torah
         "/art/ki-tisa-second-tablets-thirteen-attributes.jpg",   # Sat · 7th Aliyah: Second Tablets (Luchot Sheniyot) & Thirteen Attributes of Mercy
     ),
@@ -4384,6 +4387,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         # Parashat Ki Tisa — Half-Shekel Equal Unity, Bronze Laver & Mirrors, Second Tablets & Thirteen Attributes of Mercy
         (("half a shekel", "half-shekel", "machatzit", "rich shall not give more", "poor shall not give less", "census", "twenty gerahs", "ransom for his soul"), "/art/ki-tisa-half-shekel-equal-unity.jpg"),
         (("laver of bronze", "copper laver", "kiyor", "wash their hands and their feet", "mirrors of the", "anointing oil"), "/art/ki-tisa-copper-laver-mirrors.jpg"),
+        (("pitched it outside the camp", "everyone who sought the lord", "pillar of cloud would descend", "joshua the son of nun", "did not depart from the tent", "face to face as a man speaks"), "/art/ki-tisa-ohel-moed-seekers-joshua.jpg"),
         (("hew two tablets", "carve two tablets", "second tablets", "luchot sheniyot", "cleft of the rock", "thirteen attributes", "merciful and gracious", "slow to anger", "skin of his face shone"), "/art/ki-tisa-second-tablets-thirteen-attributes.jpg"),
         # Parashat Tetzaveh — Pure Pressed Olive Oil, Choshen of Twelve Gemstones & Robe of Tekhelet, Golden Incense Altar
         (("clear oil", "pressed olives", "beaten olive", "continual lamp", "perpetual lamp", "ner tamid", "katit", "tetzaveh"), "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg"),

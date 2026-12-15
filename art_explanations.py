@@ -2458,6 +2458,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Even the outermost courtyard of the Mishkan combines strength (copper bases), clarity (white linen), beauty (Tekhelet & crimson), and dignity (the stepless ramp) — showing that every detail of sacred space reflects inner character.",
         "takeaway": "Build beauty, order, and dignity into the outer courtyard of your life so peace feels welcome inside.",
     },
+    "/art/ki-tisa-ohel-moed-seekers-joshua.jpg": {
+        "title": "Ki Tisa — The Tent of Meeting Outside the Camp, Every Seeker of G-d & Young Joshua",
+        "verse_anchor": "Exodus 33:7–11 · Rashi on Kol Mevakesh Hashem & Joshua's Devotion",
+        "hotspots": [
+            {"x": 52, "y": 36, "icon": "☁️", "label": "Pillar of Cloud at the Tent of Meeting (Amud HaAnan · Ex 33:9)", "detail": "Moses pitched the humble Tent of Meeting outside the camp so every sincere heart seeking closeness could walk out and reconnect — as Moses entered, the serene Pillar of Cloud descended at the doorway."},
+            {"x": 41, "y": 60, "icon": "🕊️", "label": "Young Joshua — 'Never Departed From Inside the Tent' (Ex 33:11)", "detail": "Joshua son of Nun lovingly stayed behind to straighten the benches and care for Moses' house of study — our Sages teach that humble, steady devotion without seeking fame prepared him to lead all Israel."},
+            {"x": 79, "y": 78, "icon": "👨‍👩‍👦", "label": "'Kol Mevakesh Hashem' — Seekers Watching in Reverence (Ex 33:7–8)", "detail": "Fathers, mothers, and children stood respectfully at their tent doors watching Moses walk toward the Tent — proving that sincere longing (teshuvah) always opens the path back to closeness."},
+        ],
+        "visual_details": [
+            "Simple cream-linen Tent of Meeting pitched on a sunlit Sinai limestone rise beside a serene vertical column of sunlit desert cloud.",
+            "Humble Moses walking respectfully with his wooden staff while young Joshua lovingly arranges benches and terracotta pitchers inside the open tent.",
+            "Israelite families standing together at the entrances of their camp tents looking peacefully toward the Tent of Meeting.",
+        ],
+        "torah_meaning": "After a moment of fracture, Parashat Ki Tisa teaches how healing begins: Moses pitches an open Tent for every seeker, Joshua tends it with quiet faithfulness, and the people rise in reverence to return.",
+        "takeaway": "Never underestimate quiet faithfulness — showing up humbly to care for a house of learning transforms a generation.",
+    },
 }
 
 
