@@ -2410,6 +2410,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Mishpatim weaves generosity, ecological rest (Shemittah), animal kindness (Shabbat), and joyful festival gratitude (Shalosh Regalim) into one living rhythm of freedom.",
         "takeaway": "Open your gate to share what you have, rest with compassion, and celebrate life's first fruits with joy.",
     },
+    "/art/mishpatim-city-gate-healing-safeguard.jpg": {
+        "title": "Mishpatim — 'Verapo Yerapei' (Duty to Heal), City-Gate Peace & Covering the Open Pit",
+        "verse_anchor": "Exodus 21:18–36 · Talmud Bava Kamma 85a",
+        "hotspots": [
+            {"x": 25, "y": 63, "icon": "🩹", "label": "'Verapo Yerapei' — Sacred Mitzvah to Heal (Ex 21:19)", "detail": "From 'He shall surely provide for his healing', the Talmud (Bava Kamma 85a) derives the physician's sacred license and duty to heal — paired with caring personally for an injured neighbor's recovery."},
+            {"x": 54, "y": 48, "icon": "⚖️", "label": "Wise Elders & Fair Restitution at the City Gate (Ex 21:22–25)", "detail": "Seated beneath the sunlit limestone gate arch, impartial elders guide two neighbors from conflict to honest restitution and a sincere handshake of peace."},
+            {"x": 76, "y": 74, "icon": "🛡️", "label": "Covering the Open Pit — Proactive Safety (Bor · Ex 21:33–34)", "detail": "Two responsible neighbors fit heavy cedar planks securely over an open courtyard cistern BEFORE a gentle ox or passing child can stumble — Torah ethics prevent harm before it happens."},
+        ],
+        "visual_details": [
+            "Gentle village physician wrapping clean white linen around a neighbor's forearm beside a terracotta vial of olive-oil balm while a caring friend looks on.",
+            "Silver-bearded elders seated beneath a limestone city-gate arch mediating as two neighbors clasp hands in peaceful settlement.",
+            "Two attentive men fitting sturdy cedar planks across a round stone cistern while a child leads a calm brown ox safely past.",
+        ],
+        "torah_meaning": "Jewish civil law in Parashat Mishpatim isn't cold courtroom penalties — it builds a society where every citizen prevents danger, funds complete healing, and restores broken relationships.",
+        "takeaway": "Guard your neighbor's safety before an accident happens, and always step forward to heal and reconcile.",
+    },
 }
 
 

@@ -2532,6 +2532,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/yitro-encampment-mount-sinai.jpg",
     "/art/yitro-matan-torah-sinai-shofar.jpg",
     "/art/mishpatim-shulchan-aruch-dignity-table.jpg",
+    "/art/mishpatim-city-gate-healing-safeguard.jpg",
     "/art/mishpatim-compassion-cloak-sunset.jpg",
     "/art/mishpatim-helping-burdened-donkey.jpg",
     "/art/mishpatim-shemittah-shalosh-regalim-bikkurim.jpg",
@@ -2648,6 +2649,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/yitro-encampment-mount-sinai.jpg": {"yitro", "bamidbar", "shavuot"},
     "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "beha'alotcha", "beha-alotcha", "behaalotecha", "vaetchanan", "shavuot"},
     "/art/mishpatim-shulchan-aruch-dignity-table.jpg": {"mishpatim"},
+    "/art/mishpatim-city-gate-healing-safeguard.jpg": {"mishpatim"},
     "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "kedoshim", "behar", "ki-tetzei", "ki-teitzei"},
     "/art/mishpatim-helping-burdened-donkey.jpg": {"mishpatim", "ki-tetzei", "ki-teitzei"},
     "/art/mishpatim-shemittah-shalosh-regalim-bikkurim.jpg": {"mishpatim", "behar", "behar-bechukotai", "re'eh", "re-eh", "reeh"},
@@ -2866,7 +2868,7 @@ PARASHA_CURATED_EXTRAS = {
     ],
     "mishpatim": [
         "/art/mishpatim-shulchan-aruch-dignity-table.jpg",
-        "/art/shechem-valley-gates.jpg",
+        "/art/mishpatim-city-gate-healing-safeguard.jpg",
         "/art/samson-wheat-fields.jpg",
         "/art/mishpatim-compassion-cloak-sunset.jpg",
         "/art/mishpatim-helping-burdened-donkey.jpg",
@@ -3597,6 +3599,7 @@ ART_CAPTIONS = {
     "/art/yitro-encampment-mount-sinai.jpg": "K'Ish Echad B'Lev Echad — Israel Encamped in Unity at Sinai · Yitro",
     "/art/yitro-matan-torah-sinai-shofar.jpg": "Matan Torah — Thunder, Shofar & National Revelation at Sinai · Yitro",
     "/art/mishpatim-shulchan-aruch-dignity-table.jpg": "KeShulchan Aruch — Worker Dignity, Fair Scales & Honoring Parents · Mishpatim",
+    "/art/mishpatim-city-gate-healing-safeguard.jpg": "Verapo Yerapei (Duty to Heal), City-Gate Peace & Covering the Open Pit · Mishpatim",
     "/art/mishpatim-compassion-cloak-sunset.jpg": "Returning a Neighbor's Cloak Before Sunset — Compassion in Law · Mishpatim",
     "/art/mishpatim-helping-burdened-donkey.jpg": "Azov Ta'azov Imo — Helping Unload a Rival's Burdened Donkey · Mishpatim",
     "/art/mishpatim-shemittah-shalosh-regalim-bikkurim.jpg": "Shemittah Open-Gate Sharing, Sabbath Rest & First Fruits · Mishpatim",
@@ -3773,7 +3776,7 @@ PARASHA_STORY_ARTS = {
     ),
     "mishpatim": (
         "/art/mishpatim-shulchan-aruch-dignity-table.jpg",   # Sun · 1st Aliyah: KeShulchan Aruch — Ethical laws of worker dignity & honoring parents
-        "/art/shechem-valley-gates.jpg",                     # Mon · 2nd Aliyah: Civil courts at the city gate & safeguarding life
+        "/art/mishpatim-city-gate-healing-safeguard.jpg",    # Mon · 2nd Aliyah: Verapo Yerapei (healing), city-gate peace & covering the open pit
         "/art/samson-wheat-fields.jpg",              # Tue · 3rd Aliyah: Agricultural stewardship, property & honest guardianship
         "/art/mishpatim-compassion-cloak-sunset.jpg",# Wed · 4th Aliyah: Compassion for stranger/widow & returning a cloak before sunset
         "/art/mishpatim-helping-burdened-donkey.jpg",# Thu · 5th Aliyah: Helping unload even a rival's donkey & pursuing truth
@@ -4387,6 +4390,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         # Parashat Mishpatim — Compassion in civil law (returning cloak before sunset), helping unload a rival's donkey
         (("garment as a pledge", "by sunset", "sun goes down", "widow or orphan", "oppress a stranger", "creditor", "lend money"), "/art/mishpatim-compassion-cloak-sunset.jpg"),
         (("these are the ordinances", "set before them", "hebrew servant", "go out free", "seventh year", "shulchan aruch", "mishpatim"), "/art/mishpatim-shulchan-aruch-dignity-table.jpg"),
+        (("thoroughly healed", "cause him to be healed", "opens a pit", "digs a pit", "does not cover it", "loss of his time", "verapo"), "/art/mishpatim-city-gate-healing-safeguard.jpg"),
         (("donkey of him who hates", "lying under its burden", "surely help", "stray ox", "enemy's ox", "azov ta'azov", "bribe"), "/art/mishpatim-helping-burdened-donkey.jpg"),
         (("three times a year", "feast of harvest", "feast of ingathering", "choicest first fruits", "ox and your donkey may rest", "seventh year you shall let it rest"), "/art/mishpatim-shemittah-shalosh-regalim-bikkurim.jpg"),
         (("book of the covenant", "twelve pillars", "we will do and obey", "we will do and hear", "na'aseh venishma", "sapphire", "seventy of the elders"), "/art/mishpatim-naaseh-venishma-covenant-sinai.jpg"),
