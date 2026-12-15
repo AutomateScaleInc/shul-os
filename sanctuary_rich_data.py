@@ -2512,6 +2512,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/egypt-bondage-pithom-ramses.jpg",
     "/art/moses-basket-nile-reeds.jpg",
     "/art/moses-staff-serpent-horeb.jpg",
+    "/art/shemot-moses-aaron-reunion-horeb.jpg",
     "/art/moses-aaron-before-pharaoh.jpg",
     "/art/vaera-nile-waters-blood.jpg",
     "/art/vaera-goshen-light-distinction.jpg",
@@ -2619,6 +2620,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/egypt-bondage-pithom-ramses.jpg": {"shemot", "vaera"},
     "/art/moses-basket-nile-reeds.jpg": {"shemot"},
     "/art/moses-staff-serpent-horeb.jpg": {"shemot", "vaera"},
+    "/art/shemot-moses-aaron-reunion-horeb.jpg": {"shemot"},
     "/art/moses-aaron-before-pharaoh.jpg": {"shemot", "vaera", "bo"},
     "/art/vaera-nile-waters-blood.jpg": {"vaera"},
     "/art/vaera-goshen-light-distinction.jpg": {"vaera", "bo"},
@@ -2793,6 +2795,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/moses-basket-nile-reeds.jpg",
         "/art/burning-bush.jpg",
         "/art/moses-staff-serpent-horeb.jpg",
+        "/art/shemot-moses-aaron-reunion-horeb.jpg",
         "/art/moses-aaron-before-pharaoh.jpg",
         "/art/negev-desert-pillars.jpg",
         "/art/jordan-valley-dawn.jpg",
@@ -3555,6 +3558,7 @@ ART_CAPTIONS = {
     "/art/egypt-bondage-pithom-ramses.jpg": "Pithom, Ramses & the Courage of Shifrah & Puah · Shemot",
     "/art/moses-basket-nile-reeds.jpg": "Moses in the Basket of Reeds & Miriam's Watch · Shemot",
     "/art/moses-staff-serpent-horeb.jpg": "The Shepherd's Staff Transformed at Mount Horeb · Shemot",
+    "/art/shemot-moses-aaron-reunion-horeb.jpg": "Aaron & Moses Meeting at Mount Horeb With Pure Unjealous Joy · Shemot",
     "/art/moses-aaron-before-pharaoh.jpg": "'Let My People Go!' — Moses & Aaron Before Pharaoh · Shemot",
     "/art/vaera-nile-waters-blood.jpg": "Aaron Strikes the Nile & Hakarat HaTov (Gratitude) · Vaera",
     "/art/vaera-goshen-light-distinction.jpg": "The Miracle of Goshen Spared (Haflayah) · Vaera",
@@ -3700,7 +3704,7 @@ PARASHA_STORY_ARTS = {
         "/art/moses-basket-nile-reeds.jpg",          # Mon · 2nd Aliyah: Baby Moses in the papyrus basket & Miriam's watch
         "/art/burning-bush.jpg",                     # Tue · 3rd Aliyah: Moses in Midian & the Burning Bush at Mount Horeb
         "/art/moses-staff-serpent-horeb.jpg",        # Wed · 4th Aliyah: Divine commission & shepherd's staff turned serpent
-        "/art/negev-desert-pillars.jpg",             # Thu · 5th Aliyah: Return through the wilderness & reunion with Aaron
+        "/art/shemot-moses-aaron-reunion-horeb.jpg", # Thu · 5th Aliyah: Aaron & Moses meeting at Mount Horeb with unjealous joy
         "/art/moses-aaron-before-pharaoh.jpg",       # Fri · 6th Aliyah: 'Let My People Go!' — Moses & Aaron before Pharaoh
         "/art/shabbat-table-candles.jpg",            # Sat · 7th Aliyah: Shabbat Shemot — Promise of Redemption
     ),
@@ -4376,6 +4380,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("pithom", "raamses", "ramses", "midwives", "shiphrah", "shifrah", "puah", "mortar and brick", "taskmasters", "new king arose"), "/art/egypt-bondage-pithom-ramses.jpg"),
         (("papyrus", "bulrushes", "reeds", "wicker basket", "ark of", "his sister stood", "pharaoh's daughter", "drew him out", "batyah", "yocheved"), "/art/moses-basket-nile-reeds.jpg"),
         (("cast it on the ground", "became a serpent", "snake", "put off your shoes", "remove your sandals", "holy ground", "i am that i am", "ehyeh"), "/art/moses-staff-serpent-horeb.jpg"),
+        (("rejoice in his heart", "met him at the mountain", "go into the wilderness to meet moses", "zipporah", "jethro his father-in-law"), "/art/shemot-moses-aaron-reunion-horeb.jpg"),
         (("let my people go", "shalach", "moses and aaron", "went in and told pharaoh", "who is the lord", "straw", "bricks", "spokesman"), "/art/moses-aaron-before-pharaoh.jpg"),
         # Parashat Vayechi — Ephraim & Menashe, Twelve Tribes, Issachar/Zebulun & Ben Porat Yosef, Joseph Forgiveness, Hebron Machpelah
         (("ephraim", "manasseh", "menashe", "crossed his hands", "right hand upon", "angel who redeemed"), "/art/jacob-blessing-ephraim-menashe.jpg"),

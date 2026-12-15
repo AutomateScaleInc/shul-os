@@ -2266,6 +2266,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "The Book of Genesis began with brother turning against brother (Cain and Abel) and ends in Parashat Vayechi with complete healing, forgiveness, and Joseph caring tenderly for his brothers' children!",
         "takeaway": "Choose forgiveness over grudges — real strength turns painful history into compassion for the next generation.",
     },
+    "/art/shemot-moses-aaron-reunion-horeb.jpg": {
+        "title": "Shemot — Aaron & Moses Meeting at Mount Horeb With Pure, Unjealous Joy",
+        "verse_anchor": "Exodus 4:14 & 4:27–28 · Rashi on Aaron's Choshen Heart",
+        "hotspots": [
+            {"x": 50, "y": 50, "icon": "🤝", "label": "Zero Jealousy: 'He Will Rejoice in His Heart!' (Ex 4:14, 27)", "detail": "Older brother Aaron celebrated his younger brother Moses being chosen to lead Israel with 100% genuine joy — Rashi teaches that because his heart held zero envy, Aaron merited wearing the 12-gemstone Choshen over his heart!"},
+            {"x": 17, "y": 58, "icon": "👨‍👩‍👦‍👦", "label": "Zipporah & Their Two Sons Journeying Together (Ex 4:20)", "detail": "Moses did not leave his family behind when answering his calling — Zipporah's courage and partnership walked beside him from the very first step toward Israel's redemption."},
+            {"x": 59, "y": 18, "icon": "⛰️", "label": "Mount Horeb (Sinai) at Dawn — United Leadership", "detail": "Right at the foot of the Mountain of G-d where Israel will soon receive the Torah, two humble brothers clasp hands in harmony before walking into Egypt to free an enslaved nation."},
+        ],
+        "visual_details": [
+            "Younger Moses holding his plain wooden shepherd's staff and older silver-bearded Aaron in cream-and-sapphire linen clasping right hands face-to-face with radiant smiles.",
+            "Zipporah and their two young sons resting peacefully beside a gentle donkey beneath a sunlit desert acacia tree.",
+            "Golden sunrise rays streaming across the rose-ochre cliffs of Mount Horeb.",
+        ],
+        "torah_meaning": "Redemption in Sefer Shemot begins the moment two siblings celebrate each other's success without ego — proving that genuine joy for another person's rise unlocks miracles for an entire people.",
+        "takeaway": "Rejoice sincerely when others shine — a generous heart free of envy is worthy of the highest honor.",
+    },
 }
 
 
