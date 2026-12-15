@@ -2330,6 +2330,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Immediately after crossing the Sea of Reeds, G-d guides Israel through both Marah (bitterness healed into sweetness) and Elim (12 springs and 70 palms) — preparing their hearts to trust Providence in every season before Mount Sinai.",
         "takeaway": "What feels bitter today can become a spring of healing tomorrow — pause at every oasis and give thanks.",
     },
+    "/art/yitro-jethro-moses-reunion-meal.jpg": {
+        "title": "Yitro — Vayishma Yitro: Moses Honoring Jethro, Family Reunion & Breaking Bread With the Elders",
+        "verse_anchor": "Exodus 18:1–12 · Rashi on Vayishma Yitro & Kibbud Av",
+        "hotspots": [
+            {"x": 52, "y": 50, "icon": "🤝", "label": "Moses Walking Out to Honor Jethro (Ex 18:7)", "detail": "Even as leader of 600,000 people, Moses personally stepped out of camp, bowed low, and warmly clasped the hand of his elderly father-in-law Jethro — teaching that true greatness always shows humility and honor to elders and seekers."},
+            {"x": 17, "y": 58, "icon": "👨‍👩‍👦‍👦", "label": "Zipporah, Gershom & Eliezer Reunited (Ex 18:2–6)", "detail": "Jethro lovingly escorted Moses' wife Zipporah and their two young sons Gershom ('stranger in a strange land') and Eliezer ('G-d is my help') back into the camp — uniting devoted family life with public service."},
+            {"x": 84, "y": 72, "icon": "🫓", "label": "Aaron & the Elders Breaking Bread Together (Ex 18:12)", "detail": "Aaron and all the Elders of Israel gathered with Jethro for a joyful meal of bread, olives, and dates before G-d — showing that Torah hospitality (Hachnasat Orchim) welcomes every sincere heart before Mount Sinai."},
+        ],
+        "visual_details": [
+            "Humble bearded Moses bowing warmly to clasp hands with elderly silver-bearded Jethro holding a desert staff.",
+            "Smiling Zipporah with her arms tenderly around young Gershom and Eliezer beside a resting desert camel.",
+            "Aaron and the silver-bearded Elders extending welcoming hands beneath an open linen canopy beside a wooden table of flatbreads, dates, olives, and terracotta pitchers.",
+        ],
+        "torah_meaning": "The Parashah of the Ten Commandments is named after Jethro — a Midianite seeker who heard of Israel's miracles and refused to stay indifferent — because Torah belongs to everyone who listens with an open heart.",
+        "takeaway": "Honor family and elders with humility, and welcome every seeker to your table with warmth.",
+    },
 }
 
 

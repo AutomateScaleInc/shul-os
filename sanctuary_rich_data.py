@@ -2526,6 +2526,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/beshalach-elim-twelve-springs-seventy-palms.jpg",
     "/art/beshalach-manna-wilderness-dawn.jpg",
     "/art/beshalach-water-from-rock-horeb.jpg",
+    "/art/yitro-jethro-moses-reunion-meal.jpg",
     "/art/yitro-counsel-judges-tents.jpg",
     "/art/yitro-encampment-mount-sinai.jpg",
     "/art/yitro-matan-torah-sinai-shofar.jpg",
@@ -2637,6 +2638,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/beshalach-elim-twelve-springs-seventy-palms.jpg": {"beshalach", "masei", "matot-masei"},
     "/art/beshalach-manna-wilderness-dawn.jpg": {"beshalach", "eikev", "ekev"},
     "/art/beshalach-water-from-rock-horeb.jpg": {"beshalach", "chukat", "chukas"},
+    "/art/yitro-jethro-moses-reunion-meal.jpg": {"yitro"},
     "/art/yitro-counsel-judges-tents.jpg": {"yitro", "pinchas", "devarim", "shoftim", "vayeilech", "nitzavim-vayeilech"},
     "/art/yitro-encampment-mount-sinai.jpg": {"yitro", "bamidbar", "shavuot"},
     "/art/yitro-matan-torah-sinai-shofar.jpg": {"yitro", "beha'alotcha", "beha-alotcha", "behaalotecha", "vaetchanan", "shavuot"},
@@ -2844,7 +2846,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/jerusalem-scroll.jpg",
     ],
     "yitro": [
-        "/art/negev-desert-pillars.jpg",
+        "/art/yitro-jethro-moses-reunion-meal.jpg",
         "/art/yitro-counsel-judges-tents.jpg",
         "/art/torah-scribe-sofer.jpg",
         "/art/yitro-encampment-mount-sinai.jpg",
@@ -3580,6 +3582,7 @@ ART_CAPTIONS = {
     "/art/beshalach-elim-twelve-springs-seventy-palms.jpg": "The Oasis of Elim (12 Springs & 70 Palms) & Sweetened Waters of Marah · Beshalach",
     "/art/beshalach-manna-wilderness-dawn.jpg": "Bread From Heaven — Gathering the Manna at Dawn · Beshalach",
     "/art/beshalach-water-from-rock-horeb.jpg": "Living Water From the Rock at Horeb (Be'er Miriam) · Beshalach",
+    "/art/yitro-jethro-moses-reunion-meal.jpg": "Vayishma Yitro — Moses Honoring Jethro & Breaking Bread With the Elders · Yitro",
     "/art/yitro-counsel-judges-tents.jpg": "Jethro's Wise Counsel — Sharing Leadership & Courts of Truth · Yitro",
     "/art/yitro-encampment-mount-sinai.jpg": "K'Ish Echad B'Lev Echad — Israel Encamped in Unity at Sinai · Yitro",
     "/art/yitro-matan-torah-sinai-shofar.jpg": "Matan Torah — Thunder, Shofar & National Revelation at Sinai · Yitro",
@@ -3747,7 +3750,7 @@ PARASHA_STORY_ARTS = {
         "/art/beshalach-water-from-rock-horeb.jpg",  # Sat · 7th Aliyah: Living Water from the Rock at Horeb & Shabbat Shirah
     ),
     "yitro": (
-        "/art/negev-desert-pillars.jpg",             # Sun · 1st Aliyah: Jethro journeys through the wilderness to join Israel
+        "/art/yitro-jethro-moses-reunion-meal.jpg",  # Sun · 1st Aliyah: Vayishma Yitro — Moses honoring Jethro, family reunion & fellowship meal
         "/art/yitro-counsel-judges-tents.jpg",       # Mon · 2nd Aliyah: Jethro's counsel — delegating courts of truth
         "/art/torah-scribe-sofer.jpg",               # Tue · 3rd Aliyah: 'A Kingdom of Priests & a Holy Nation'
         "/art/yitro-encampment-mount-sinai.jpg",     # Wed · 4th Aliyah: K'Ish Echad B'Lev Echad — Encamped in unity at Sinai
@@ -4372,6 +4375,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("garment as a pledge", "by sunset", "sun goes down", "widow or orphan", "oppress a stranger", "creditor", "lend money"), "/art/mishpatim-compassion-cloak-sunset.jpg"),
         (("donkey of him who hates", "lying under its burden", "surely help", "stray ox", "enemy's ox", "azov ta'azov", "bribe"), "/art/mishpatim-helping-burdened-donkey.jpg"),
         # Parashat Yitro — Jethro's Counsel of Judges, Encampment at Sinai (Unity), Matan Torah Thunder & Shofar
+        (("jethro heard", "gershom", "eliezer", "bowed down and kissed", "eat bread with moses", "blessed be the lord who has delivered", "vayishma"), "/art/yitro-jethro-moses-reunion-meal.jpg"),
         (("jethro", "yitro", "wear away", "morning until evening", "capable men", "men of truth", "chiefs of thousands", "judge the people"), "/art/yitro-counsel-judges-tents.jpg"),
         (("encamped there before the mountain", "kingdom of priests", "holy nation", "wash their garments", "set bounds", "boundary", "third day", "one heart"), "/art/yitro-encampment-mount-sinai.jpg"),
         (("thunders and lightnings", "thick cloud", "horn grew louder", "blast of the horn", "mountain was altogether in smoke", "matan torah", "i am the lord your god"), "/art/yitro-matan-torah-sinai-shofar.jpg"),
