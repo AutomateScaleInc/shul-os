@@ -2634,6 +2634,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Rambam explains that the gravest spiritual hazard in Leviticus 26 is 'keri' — shrugging off hardship as blind accident instead of an invitation to grow, refine our character, and return with an open heart.",
         "takeaway": "Meet life's challenges not with indifference, but with humility, honest reflection, and steady hope for the dawn.",
     },
+    "/art/bechukotai-remembering-covenant-exile-hope.jpg": {
+        "title": "Bechukotai — 'I Will Remember My Covenant' & Never Forsaken in Exile",
+        "verse_anchor": "Leviticus 26:42–45 · VeZacharti Et Beriti & Af Gam Zot Eternal Promise",
+        "hotspots": [
+            {"x": 23, "y": 56, "icon": "🕯️", "label": "Unbroken Faith in Exile (Af Gam Zot · Lev 26:44)", "detail": "Even beside distant rivers of exile, a family gathers around a single glowing oil lamp holding the wrapped Torah scroll close — fulfilling G-d's oath: 'Even while they are in the land of their enemies, I will neither reject them nor break My covenant with them.'"},
+            {"x": 54, "y": 15, "icon": "✨", "label": "Three Stars — Covenant with Jacob, Isaac & Abraham (Lev 26:42)", "detail": "Three radiant stars shine above the twilight clouds, symbolizing why the Torah lists the Patriarchs in reverse order (Jacob, Isaac, Abraham): Rashi teaches that Jacob's merit alone suffices, and if needed, Isaac's and Abraham's eternal merit stand beside us."},
+            {"x": 82, "y": 47, "icon": "🌄", "label": "'And the Land I Will Remember' (VeHaAretz Ezkor · Lev 26:42)", "detail": "Across the valley, warm golden dawn illuminates the terraced olive hillsides and stone hilltop city of the Land of Israel — an unbroken promise of homecoming and renewal."},
+        ],
+        "visual_details": [
+            "Father, mother, and young child on a twilight stone parapet holding a damask-wrapped Torah scroll beside a warm brass oil lamp.",
+            "Three distinct bright golden stars shining in the deep sapphire sky above parting twilight clouds.",
+            "Sunlit terraced olive groves and a peaceful ancient Judean hilltop town bathed in eastern dawn light.",
+        ],
+        "torah_meaning": "Leviticus 26:44 ('Af Gam Zot' — 'Yet even then') is Israel's timeless charter of survival: no distance or exile can ever sever the covenant between G-d, Torah, and the Jewish people.",
+        "takeaway": "Hold your heritage and family warmth close in every season — the eternal covenant shines brightest against the darkest sky.",
+    },
 }
 
 
