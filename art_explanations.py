@@ -2650,6 +2650,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Leviticus 26:44 ('Af Gam Zot' — 'Yet even then') is Israel's timeless charter of survival: no distance or exile can ever sever the covenant between G-d, Torah, and the Jewish people.",
         "takeaway": "Hold your heritage and family warmth close in every season — the eternal covenant shines brightest against the darkest sky.",
     },
+    "/art/bechukotai-hekdesh-dedicating-home-field-sanctuary.jpg": {
+        "title": "Bechukotai — Hekdesh: Dedicating Homes & Fields to the Sanctuary",
+        "verse_anchor": "Leviticus 27:14–16 · Sanctifying Everyday Livelihood & Fair Stewardship",
+        "hotspots": [
+            {"x": 14, "y": 72, "icon": "🌾", "label": "Sanctifying Home & Ancestral Field (Lev 27:14–16)", "detail": "Golden barley sheaves and olive-oil jars sit beside an arched Judean stone doorway — the Torah teaches that even a home or family field can be elevated into sacred service (Hekdesh)."},
+            {"x": 63, "y": 68, "icon": "⚖️", "label": "Fair Assessment by the Kohen (Lev 27:14)", "detail": "Homeowner and white-clad Kohen meet over a brass balance scale and silver shekel weights — whether a house is grand or modest, the Kohen assesses it with dignity and fairness."},
+            {"x": 82, "y": 24, "icon": "🏛️", "label": "Sustaining the Sanctuary (Beit HaMikdash · Lev 27)", "detail": "Across the golden valley rises the white-stone Sanctuary — demonstrating how generosity from ordinary homes and fields sustains sacred community life."},
+        ],
+        "visual_details": [
+            "Sunlit ancient Judean stone doorway flanked by woven baskets of golden barley sheaves and clay olive-oil jars.",
+            "Bearded homeowner and white-robed Kohen standing respectfully beside a brass balance scale and silver weights on a stone table.",
+            "Noble white-stone Sanctuary complex glowing warmly on a distant Judean hilltop.",
+        ],
+        "torah_meaning": "Leviticus 27 concludes Sefer Vayikra by teaching that holiness does not stay locked inside the Temple — whenever we dedicate a portion of our home, field, or earnings to goodness, everyday life becomes a Sanctuary.",
+        "takeaway": "Turn a share of your home, work, and daily blessings into generosity — that is how ordinary life becomes holy.",
+    },
 }
 
 
