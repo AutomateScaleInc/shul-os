@@ -2523,6 +2523,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/bo-exodus-egypt-dawn.jpg",
     "/art/bo-vehigadeta-levincha-tefillin-heritage.jpg",
     "/art/beshalach-song-of-the-sea.jpg",
+    "/art/beshalach-elim-twelve-springs-seventy-palms.jpg",
     "/art/beshalach-manna-wilderness-dawn.jpg",
     "/art/beshalach-water-from-rock-horeb.jpg",
     "/art/yitro-counsel-judges-tents.jpg",
@@ -2633,6 +2634,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/bo-exodus-egypt-dawn.jpg": {"bo", "beshalach", "achrei-mot", "acharei-mot"},
     "/art/bo-vehigadeta-levincha-tefillin-heritage.jpg": {"bo"},
     "/art/beshalach-song-of-the-sea.jpg": {"beshalach"},
+    "/art/beshalach-elim-twelve-springs-seventy-palms.jpg": {"beshalach", "masei", "matot-masei"},
     "/art/beshalach-manna-wilderness-dawn.jpg": {"beshalach", "eikev", "ekev"},
     "/art/beshalach-water-from-rock-horeb.jpg": {"beshalach", "chukat", "chukas"},
     "/art/yitro-counsel-judges-tents.jpg": {"yitro", "pinchas", "devarim", "shoftim", "vayeilech", "nitzavim-vayeilech"},
@@ -2834,7 +2836,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/bo-exodus-egypt-dawn.jpg",
         "/art/exodus-sea.jpg",
         "/art/beshalach-song-of-the-sea.jpg",
-        "/art/negev-desert-pillars.jpg",
+        "/art/beshalach-elim-twelve-springs-seventy-palms.jpg",
         "/art/beshalach-manna-wilderness-dawn.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/beshalach-water-from-rock-horeb.jpg",
@@ -3575,6 +3577,7 @@ ART_CAPTIONS = {
     "/art/bo-exodus-egypt-dawn.jpg": "Yetziat Mitzrayim — The Exodus From Egypt at Golden Dawn · Bo",
     "/art/bo-vehigadeta-levincha-tefillin-heritage.jpg": "Vehigadeta LeVincha — 'Tell Your Child on That Day' (Tefillin & Heritage) · Bo",
     "/art/beshalach-song-of-the-sea.jpg": "Shirat HaYam — Song of the Sea & Miriam's Timbrels · Beshalach",
+    "/art/beshalach-elim-twelve-springs-seventy-palms.jpg": "The Oasis of Elim (12 Springs & 70 Palms) & Sweetened Waters of Marah · Beshalach",
     "/art/beshalach-manna-wilderness-dawn.jpg": "Bread From Heaven — Gathering the Manna at Dawn · Beshalach",
     "/art/beshalach-water-from-rock-horeb.jpg": "Living Water From the Rock at Horeb (Be'er Miriam) · Beshalach",
     "/art/yitro-counsel-judges-tents.jpg": "Jethro's Wise Counsel — Sharing Leadership & Courts of Truth · Yitro",
@@ -3737,9 +3740,9 @@ PARASHA_STORY_ARTS = {
     "beshalach": (
         "/art/bo-exodus-egypt-dawn.jpg",             # Sun · 1st Aliyah: Pillar of Cloud & Pillar of Fire leading Israel out
         "/art/exodus-sea.jpg",                       # Mon · 2nd Aliyah: Splitting of the Sea of Reeds (Kriat Yam Suf)
-        "/art/beshalach-song-of-the-sea.jpg",        # Tue · 3rd Aliyah: Shirat HaYam — Song of the Sea & Miriam's Timbrels
-        "/art/negev-desert-pillars.jpg",             # Wed · 4th Aliyah: Wilderness journey to Marah & Elim's twelve springs
-        "/art/beshalach-manna-wilderness-dawn.jpg",  # Thu · 5th Aliyah: Bread from Heaven — Manna resting on morning dew
+        "/art/beshalach-song-of-the-sea.jpg",                   # Tue · 3rd Aliyah: Shirat HaYam — Song of the Sea & Miriam's Timbrels
+        "/art/beshalach-elim-twelve-springs-seventy-palms.jpg", # Wed · 4th Aliyah: Marah's sweetened waters & Elim's 12 springs & 70 palms
+        "/art/beshalach-manna-wilderness-dawn.jpg",             # Thu · 5th Aliyah: Bread from Heaven — Manna resting on morning dew
         "/art/shabbat-table-candles.jpg",            # Fri · 6th Aliyah: Double portion of Manna & the Gift of Shabbat (Lechem Mishneh)
         "/art/beshalach-water-from-rock-horeb.jpg",  # Sat · 7th Aliyah: Living Water from the Rock at Horeb & Shabbat Shirah
     ),
@@ -4376,6 +4379,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("then sang moses", "az yashir", "song of the sea", "shirat hayam", "timbrel", "tambourine", "miriam the prophetess", "horse and its rider", "i will sing unto the lord"), "/art/beshalach-song-of-the-sea.jpg"),
         (("manna", "man hu", "bread from heaven", "layer of dew", "omer", "coriander seed", "double portion", "quail"), "/art/beshalach-manna-wilderness-dawn.jpg"),
         (("strike the rock", "water shall come out of it", "rephidim", "massah", "meribah", "thirsted there for water", "elders of israel", "well of miriam"), "/art/beshalach-water-from-rock-horeb.jpg"),
+        (("marah", "bitter", "waters became sweet", "twelve springs", "seventy palm", "elim", "lord who heals"), "/art/beshalach-elim-twelve-springs-seventy-palms.jpg"),
         # Parashat Bo — Darkness vs Light in Goshen, Sanctifying the New Moon, Exodus at Dawn
         (("thick darkness", "darkness over", "light in their dwellings", "could not see one another", "three days of darkness"), "/art/bo-darkness-light-goshen.jpg"),
         (("this month shall be", "beginning of months", "first month of the year", "hachodesh", "new moon", "rosh chodesh"), "/art/bo-kiddush-hachodesh-new-moon.jpg"),

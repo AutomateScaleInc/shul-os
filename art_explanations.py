@@ -2314,6 +2314,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Bo concludes the Exodus not with a victory parade, but with a parent teaching a child at the kitchen table and binding Tefillin each morning — showing that real freedom endures only when we live it and share it.",
         "takeaway": "Welcome every question from the next generation — a joyful story told at home outlives every empire.",
     },
+    "/art/beshalach-elim-twelve-springs-seventy-palms.jpg": {
+        "title": "Beshalach — The Sweetened Waters of Marah & the Oasis of Elim (12 Springs & 70 Date Palms)",
+        "verse_anchor": "Exodus 15:25–27 · Rashi & Mechilta on Elim",
+        "hotspots": [
+            {"x": 34, "y": 58, "icon": "🌿", "label": "Moses & the Sweetened Waters of Marah (Ex 15:25–26)", "detail": "When Israel reached the bitter waters of Marah, G-d showed Moses a branch to cast into the water and sweeten it — declaring 'Ki Ani Hashem Rofecha' ('I am G-d your Healer') and teaching that Torah sweetens life's hardest moments."},
+            {"x": 52, "y": 78, "icon": "💧", "label": "Twelve Springs for the Twelve Tribes (Ex 15:27)", "detail": "At Elim Israel found twelve fresh springs of water — Rashi teaches they corresponded to the Twelve Tribes of Israel, so every single family could draw abundance without crowding or strife."},
+            {"x": 68, "y": 26, "icon": "🌴", "label": "Seventy Date Palms for the Seventy Elders (Ex 15:27)", "detail": "Seventy towering date palms heavy with sweet fruit shaded Israel's encampment — symbolizing the Seventy Elders (Sanhedrin) whose wisdom shelters the entire community."},
+        ],
+        "visual_details": [
+            "Humble bearded Moses standing beside cascading turquoise-sapphire limestone springs with his plain wooden staff.",
+            "Modestly dressed Israelite families filling terracotta water jars along the sunlit banks of interconnected desert pools.",
+            "Lush grove of tall date-palm trees laden with golden-amber date clusters sheltering woven desert tents beneath rose-ochre Sinai cliffs.",
+        ],
+        "torah_meaning": "Immediately after crossing the Sea of Reeds, G-d guides Israel through both Marah (bitterness healed into sweetness) and Elim (12 springs and 70 palms) — preparing their hearts to trust Providence in every season before Mount Sinai.",
+        "takeaway": "What feels bitter today can become a spring of healing tomorrow — pause at every oasis and give thanks.",
+    },
 }
 
 
