@@ -2426,6 +2426,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Jewish civil law in Parashat Mishpatim isn't cold courtroom penalties — it builds a society where every citizen prevents danger, funds complete healing, and restores broken relationships.",
         "takeaway": "Guard your neighbor's safety before an accident happens, and always step forward to heal and reconcile.",
     },
+    "/art/mishpatim-faithful-guardian-stewardship.jpg": {
+        "title": "Mishpatim — Faithful Guardianship (Shomrim) & Caring for a Neighbor's Harvest",
+        "verse_anchor": "Exodus 22:4–14 · Four Guardians (Shomrim) & Field Ethics",
+        "hotspots": [
+            {"x": 35, "y": 60, "icon": "🧰", "label": "Faithful Guardianship — Returning Entrusted Trust (Ex 22:6–14)", "detail": "An honest guardian returns a neighbor's carved cedar chest with every silver vessel and linen fold completely intact — Torah defines four levels of guardianship (Shomrim) rooted in sacred trustworthiness."},
+            {"x": 78, "y": 62, "icon": "🐑", "label": "Guarding a Neighbor's Vineyard & Field (Ex 22:4)", "detail": "A watchful young shepherd gently guides his sheep along the stacked-stone boundary wall so not a single vine or stalk of his neighbor's field is nibbled."},
+            {"x": 84, "y": 32, "icon": "🌾", "label": "Protecting Stacked Harvest Sheaves (Gadish · Ex 22:5)", "detail": "Golden stacked sheaves stand safe across the sunlit hills — Torah teaches that protecting a neighbor's property and hard-earned harvest is every citizen's duty."},
+        ],
+        "visual_details": [
+            "Bearded guardian standing by a sunlit limestone porch handing back an open carved cedar chest containing untouched silver and folded linen to a grateful returning traveler.",
+            "Watchful young shepherd with a wooden crook gently turning white sheep back along a stone boundary wall beside green grapevines and golden wheat.",
+            "Intact stacked golden wheat sheaves glowing across terraced Judean hills under warm harvest sunlight.",
+        ],
+        "torah_meaning": "When a community treats a neighbor's belongings, fields, and trust as carefully as its own, suspicion fades and genuine brotherhood flourishes.",
+        "takeaway": "Guard what someone entrusts to you even more carefully than your own — trustworthiness builds peaceful communities.",
+    },
 }
 
 
