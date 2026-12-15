@@ -2521,6 +2521,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/bo-darkness-light-goshen.jpg",
     "/art/bo-kiddush-hachodesh-new-moon.jpg",
     "/art/bo-exodus-egypt-dawn.jpg",
+    "/art/bo-vehigadeta-levincha-tefillin-heritage.jpg",
     "/art/beshalach-song-of-the-sea.jpg",
     "/art/beshalach-manna-wilderness-dawn.jpg",
     "/art/beshalach-water-from-rock-horeb.jpg",
@@ -2630,6 +2631,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/bo-darkness-light-goshen.jpg": {"bo"},
     "/art/bo-kiddush-hachodesh-new-moon.jpg": {"bo"},
     "/art/bo-exodus-egypt-dawn.jpg": {"bo", "beshalach", "achrei-mot", "acharei-mot"},
+    "/art/bo-vehigadeta-levincha-tefillin-heritage.jpg": {"bo"},
     "/art/beshalach-song-of-the-sea.jpg": {"beshalach"},
     "/art/beshalach-manna-wilderness-dawn.jpg": {"beshalach", "eikev", "ekev"},
     "/art/beshalach-water-from-rock-horeb.jpg": {"beshalach", "chukat", "chukas"},
@@ -2820,6 +2822,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/bo-darkness-light-goshen.jpg",
         "/art/bo-kiddush-hachodesh-new-moon.jpg",
         "/art/bo-exodus-egypt-dawn.jpg",
+        "/art/bo-vehigadeta-levincha-tefillin-heritage.jpg",
         "/art/passover-seder-table.jpg",
         "/art/moses-aaron-before-pharaoh.jpg",
         "/art/vaera-goshen-light-distinction.jpg",
@@ -3570,6 +3573,7 @@ ART_CAPTIONS = {
     "/art/bo-darkness-light-goshen.jpg": "The Ninth Plague of Darkness & Light in Every Dwelling · Bo",
     "/art/bo-kiddush-hachodesh-new-moon.jpg": "HaChodesh HaZeh Lachem — Sanctifying the New Moon · Bo",
     "/art/bo-exodus-egypt-dawn.jpg": "Yetziat Mitzrayim — The Exodus From Egypt at Golden Dawn · Bo",
+    "/art/bo-vehigadeta-levincha-tefillin-heritage.jpg": "Vehigadeta LeVincha — 'Tell Your Child on That Day' (Tefillin & Heritage) · Bo",
     "/art/beshalach-song-of-the-sea.jpg": "Shirat HaYam — Song of the Sea & Miriam's Timbrels · Beshalach",
     "/art/beshalach-manna-wilderness-dawn.jpg": "Bread From Heaven — Gathering the Manna at Dawn · Beshalach",
     "/art/beshalach-water-from-rock-horeb.jpg": "Living Water From the Rock at Horeb (Be'er Miriam) · Beshalach",
@@ -3727,8 +3731,8 @@ PARASHA_STORY_ARTS = {
         "/art/bo-kiddush-hachodesh-new-moon.jpg",    # Tue · 3rd Aliyah: 'This Month Shall Be for You' — First Mitzvah (New Moon)
         "/art/passover-seder-table.jpg",             # Wed · 4th Aliyah: The Night of Watching — Pesach, Matzah & Maror
         "/art/bo-exodus-egypt-dawn.jpg",             # Thu · 5th Aliyah: Yetziat Mitzrayim — Exodus from Egypt at dawn
-        "/art/vaera-goshen-light-distinction.jpg",   # Fri · 6th Aliyah: 'Night of Guarding for All Generations'
-        "/art/jerusalem-scroll.jpg",                 # Sat · 7th Aliyah: 'Tell Your Child on That Day' — Tefillin & Heritage
+        "/art/vaera-goshen-light-distinction.jpg",            # Fri · 6th Aliyah: 'Night of Guarding for All Generations'
+        "/art/bo-vehigadeta-levincha-tefillin-heritage.jpg",  # Sat · 7th Aliyah: 'Tell Your Child on That Day' — Tefillin & Heritage
     ),
     "beshalach": (
         "/art/bo-exodus-egypt-dawn.jpg",             # Sun · 1st Aliyah: Pillar of Cloud & Pillar of Fire leading Israel out
@@ -4376,6 +4380,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("thick darkness", "darkness over", "light in their dwellings", "could not see one another", "three days of darkness"), "/art/bo-darkness-light-goshen.jpg"),
         (("this month shall be", "beginning of months", "first month of the year", "hachodesh", "new moon", "rosh chodesh"), "/art/bo-kiddush-hachodesh-new-moon.jpg"),
         (("kneading", "unleavened cakes", "went out of egypt", "departed from rameses", "brought out the children of israel", "journeyed from rameses", "high hand"), "/art/bo-exodus-egypt-dawn.jpg"),
+        (("tell your son", "tell your child", "vehigadeta", "what is this", "mah zot", "remembrance between your eyes", "sanctify to me every firstborn"), "/art/bo-vehigadeta-levincha-tefillin-heritage.jpg"),
         # Parashat Vaera — Four Expressions of Redemption, Nile turned to blood, Goshen distinction (Haflayah), Fire inside Hail
         (("four expressions", "bring you out", "rid you", "redeem you", "take you to me", "shortness of spirit", "i appeared", "vaera"), "/art/vaera-four-expressions-redemption.jpg"),
         (("turned to blood", "into blood", "strike the waters", "nile shall", "stretch out your hand over the waters"), "/art/vaera-nile-waters-blood.jpg"),

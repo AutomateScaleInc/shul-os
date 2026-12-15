@@ -2298,6 +2298,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Before a single plague strikes Egypt, G-d sends Moses to heal Israel's spirit first with four ascending stages of freedom — lifting a people from physical labor all the way to becoming a treasured covenant nation.",
         "takeaway": "Every great renewal starts before the miracle is visible — speak hope gently into tired hearts.",
     },
+    "/art/bo-vehigadeta-levincha-tefillin-heritage.jpg": {
+        "title": "Bo — Vehigadeta LeVincha: 'Tell Your Child on That Day' (Tefillin & Living Heritage)",
+        "verse_anchor": "Exodus 13:8–16 · Passover Haggadah",
+        "hotspots": [
+            {"x": 40, "y": 20, "icon": "🟦", "label": "Tefillin Shel Rosh & Shel Yad — Mind & Heart United (Ex 13:9, 16)", "detail": "The Torah introduces the mitzvah of Tefillin right inside the Exodus story: one black leather cube (Shel Rosh) resting high above the hairline and one (Shel Yad) bound on the left arm — turning the memory of freedom into daily action."},
+            {"x": 70, "y": 52, "icon": "👨‍👧‍👦", "label": "Vehigadeta LeVincha — 'And You Shall Tell Your Child' (Ex 13:8, 14)", "detail": "When a curious child asks 'Mah Zot — What is this?', a parent answers face-to-face with warmth and wonder — Jewish eternity is passed not by monuments of stone, but from a parent's voice to a child's heart."},
+            {"x": 44, "y": 82, "icon": "🫓", "label": "Handmade Round Shmurah Matzah & Bitter Herbs (Ex 13:6–8)", "detail": "Tactile mitzvot on the family table invite children to touch, taste, and ask questions — keeping the story of Yetziat Mitzrayim vivid in every single generation."},
+        ],
+        "visual_details": [
+            "Bearded father wearing authentic weekday morning black leather Tefillin (Shel Rosh high above the hairline, Shel Yad strapped on the left arm) leaning forward with an open hand.",
+            "Two rapt young children — a boy with chin resting in his hands and his younger sister beside him — listening with bright curiosity.",
+            "Two crisp round handmade Shmurah Matzot, a terracotta bowl of green bitter herbs, and a simple silver goblet illuminated by golden morning sunlight streaming through an arched limestone window.",
+        ],
+        "torah_meaning": "Parashat Bo concludes the Exodus not with a victory parade, but with a parent teaching a child at the kitchen table and binding Tefillin each morning — showing that real freedom endures only when we live it and share it.",
+        "takeaway": "Welcome every question from the next generation — a joyful story told at home outlives every empire.",
+    },
 }
 
 
