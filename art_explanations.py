@@ -2490,6 +2490,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Sefer Bereishit closes not in sorrow, but in generational love, total family reconciliation, and unshakable faith that G-d will remember His people and bring them home.",
         "takeaway": "Pass hope forward to the next generation — Chazak, Chazak, VeNitchazek!",
     },
+    "/art/vayikra-ashrei-humble-leader-accountability.jpg": {
+        "title": "Vayikra — 'Ashrei HaDor': Happy Is the Generation Whose Leader Admits a Mistake",
+        "verse_anchor": "Leviticus 4:22–26 · Rashi & Talmud Horayot 10b",
+        "hotspots": [
+            {"x": 33, "y": 36, "icon": "💙", "label": "'Ashrei HaDor' — A Leader Humble Enough to Own Error (Lev 4:22)", "detail": "The Torah introduces a leader's unintentional sin with the word 'Asher' (related to 'Ashrei' — Fortunate!): Rashi teaches 'Happy is the generation whose prince steps down with humility to admit a mistake!'"},
+            {"x": 68, "y": 61, "icon": "⚖️", "label": "Elders & Community Listening With Renewed Trust (Lev 4:13–26)", "detail": "Wise silver-bearded elders seated around the open scroll listen with quiet dignity — when leaders choose honest accountability over ego, trust across the entire community deepens."},
+            {"x": 56, "y": 54, "icon": "🧒", "label": "Teaching the Next Generation by Living Example (Lev 4:22)", "detail": "A young boy and Israelite families watch closely — children learn courage and honesty by seeing respected adults step forward and take responsibility."},
+        ],
+        "visual_details": [
+            "Dignified tribal leader in sapphire-and-cream linen stepping down from his empty carved chair with one hand sincerely over his heart.",
+            "Three silver-bearded elders at a plain wooden council table holding an open blank parchment scroll in calm deliberation.",
+            "Attentive families and a young boy watching with admiration beneath sunlit limestone arches opening toward the white linen Mishkan courtyard.",
+        ],
+        "torah_meaning": "Parashat Vayikra elevates personal accountability from shame into noble strength — showing that genuine leadership is proven not by pretending perfection, but by owning mistakes transparently.",
+        "takeaway": "Own your mistakes quickly and humbly — honest accountability earns deeper respect than pretending never to err.",
+    },
 }
 
 

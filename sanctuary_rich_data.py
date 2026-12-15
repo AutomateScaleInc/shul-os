@@ -2555,6 +2555,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/pekudei-cloud-of-glory-mishkan-completion.jpg",
     "/art/vayikra-humble-call-ohel-moed.jpg",
     "/art/vayikra-humble-minchah-flour-offering.jpg",
+    "/art/vayikra-ashrei-humble-leader-accountability.jpg",
     "/art/vayikra-children-learning-torat-kohanim.jpg",
     "/art/tzav-perpetual-fire-esh-tamid.jpg",
     "/art/tzav-todah-thanksgiving-forty-loaves.jpg",
@@ -2675,6 +2676,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/pekudei-cloud-of-glory-mishkan-completion.jpg": {"pekudei", "nasso", "naso", "beha'alotcha", "beha-alotcha", "behaalotecha"},
     "/art/vayikra-humble-call-ohel-moed.jpg": {"vayikra", "tzav", "shmini", "shemini"},
     "/art/vayikra-humble-minchah-flour-offering.jpg": {"vayikra", "tzav", "metzora", "korach"},
+    "/art/vayikra-ashrei-humble-leader-accountability.jpg": {"vayikra"},
     "/art/vayikra-children-learning-torat-kohanim.jpg": {"vayikra", "tazria", "vaetchanan", "shavuot"},
     "/art/tzav-perpetual-fire-esh-tamid.jpg": {"tzav", "shmini", "shemini"},
     "/art/tzav-todah-thanksgiving-forty-loaves.jpg": {"tzav", "emor", "beha'alotcha", "beha-alotcha", "behaalotecha", "sh'lach", "sh-lach", "shelach", "shlach"},
@@ -2947,7 +2949,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/mishkan-tabernacle.jpg",
         "/art/vayikra-humble-minchah-flour-offering.jpg",
         "/art/solomon-temple.jpg",
-        "/art/torah-scribe-sofer.jpg",
+        "/art/vayikra-ashrei-humble-leader-accountability.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/vayikra-children-learning-torat-kohanim.jpg",
         "/art/jerusalem-scroll.jpg",
@@ -3631,6 +3633,7 @@ ART_CAPTIONS = {
     "/art/pekudei-cloud-of-glory-mishkan-completion.jpg": "The Cloud of Glory Fills the Completed Mishkan · Chazak Sefer Shemot",
     "/art/vayikra-humble-call-ohel-moed.jpg": "Vayikra — The Affectionate Call & Small Aleph of Humility · Vayikra",
     "/art/vayikra-humble-minchah-flour-offering.jpg": "The Poor Person's Flour Offering (Minchah) & Covenant of Salt · Vayikra",
+    "/art/vayikra-ashrei-humble-leader-accountability.jpg": "Ashrei HaDor — Humble Leader Taking Personal Accountability · Vayikra",
     "/art/vayikra-children-learning-torat-kohanim.jpg": "'Let the Pure Study Purity' — Young Children & Sweet Honey · Vayikra",
     "/art/tzav-perpetual-fire-esh-tamid.jpg": "Esh Tamid — The Perpetual Altar Fire & Morning Service of Humility · Tzav",
     "/art/tzav-todah-thanksgiving-forty-loaves.jpg": "Korban Todah — The Thanksgiving Feast of Forty Loaves Shared in Joy · Tzav",
@@ -3846,7 +3849,7 @@ PARASHA_STORY_ARTS = {
         "/art/mishkan-tabernacle.jpg",                           # Mon · 2nd Aliyah: Voluntary Olah offerings & drawing close (LeHakriv)
         "/art/vayikra-humble-minchah-flour-offering.jpg",        # Tue · 3rd Aliyah: Poor person's flour offering (Minchah) & Covenant of Salt
         "/art/solomon-temple.jpg",                               # Wed · 4th Aliyah: Peace offerings (Shelamim) & rejoicing together
-        "/art/torah-scribe-sofer.jpg",                           # Thu · 5th Aliyah: Accountability of leaders & sincere introspection (Chatat)
+        "/art/vayikra-ashrei-humble-leader-accountability.jpg",  # Thu · 5th Aliyah: Ashrei HaDor — Accountability of leaders & humble introspection
         "/art/shabbat-table-candles.jpg",                        # Fri · 6th Aliyah: Honest testimony, restitution & peace between neighbors
         "/art/vayikra-children-learning-torat-kohanim.jpg",      # Sat · 7th Aliyah: 'Let the Pure Study Purity' — Teaching children from Vayikra
     ),
@@ -4383,6 +4386,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         # Parashat Vayikra — Affectionate Call From Ohel Moed, Poor Person's Flour Minchah & Salt, Pure Children Learning
         (("called to moses", "called unto moses", "out of the tent of meeting", "small aleph", "vayikra"), "/art/vayikra-humble-call-ohel-moed.jpg"),
         (("meal offering", "grain offering", "fine flour", "minchah", "season with salt", "covenant of salt", "frankincense", "handful of fine"), "/art/vayikra-humble-minchah-flour-offering.jpg"),
+        (("when a ruler sins", "ruler has sinned", "leader sins", "unwittingly", "ashrei", "chatat", "confess that in which"), "/art/vayikra-ashrei-humble-leader-accountability.jpg"),
         (("torat kohanim", "let the pure", "children", "sweeter than honey", "melamed"), "/art/vayikra-children-learning-torat-kohanim.jpg"),
         # Parashat Vayakhel & Pekudei — Wise-Hearted Weaving, Transparent Accounting & Blessing, Cloud of Glory Finale
         (("wise-hearted", "women who were wise", "spun with their hands", "bring much more than enough", "restrained from bringing", "oholiab", "vayakhel"), "/art/vayakhel-wise-hearted-artisans-weaving.jpg"),
