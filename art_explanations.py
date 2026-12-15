@@ -2602,6 +2602,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Sefer Vayikra closes in Leviticus 27 with Erchin — teaching that human worth is NEVER determined by market price, health, or wealth, but by the Divine spark shining equally in every soul.",
         "takeaway": "See the priceless sacred value in every elder, neighbor, and child — every sincere gift builds the Sanctuary.",
     },
+    "/art/bechukotai-threshing-meets-vintage-peace.jpg": {
+        "title": "Bechukotai — 'Your Threshing Shall Reach the Grape Harvest' & Peace in the Land",
+        "verse_anchor": "Leviticus 26:5–6 · Blessing of Honest Effort & Shalom BaAretz",
+        "hotspots": [
+            {"x": 28, "y": 48, "icon": "🌾", "label": "Golden Threshing Reaching the Vintage (Dayish · Lev 26:5)", "detail": "Harvesters winnow shimmering golden wheat into brimming sacks as grain blessing lasts unbroken all the way until grape harvest — Rashi teaches that honest toil paired with Torah invites overflowing abundance."},
+            {"x": 82, "y": 54, "icon": "🍇", "label": "Continuous Seasonal Abundance — Grape Harvest (Batzir · Lev 26:5)", "detail": "Smiling families gather heavy indigo grape clusters from terraced vines right beside the threshing floor — one season of blessing seamlessly flows into the next."},
+            {"x": 62, "y": 78, "icon": "🕊️", "label": "'I Will Grant Peace in the Land' (VeEin Macharid · Lev 26:6)", "detail": "Beneath an ancient olive tree, a serene mother watches over her peacefully sleeping child — Rashi teaches that without peace (Shalom), all material abundance means nothing; with peace, everything blooms."},
+        ],
+        "visual_details": [
+            "Two cheerful harvesters lifting wooden winnowing forks on a sunlit stone threshing floor sending a golden waterfall of wheat into overflowing grain sacks.",
+            "Families harvesting lush terraced vineyards heavy with deep indigo grape clusters into woven baskets.",
+            "Peaceful mother watching beside bread and figs as her young child naps soundly under a spreading olive tree.",
+        ],
+        "torah_meaning": "Rashi explains why Leviticus 26:6 promises 'I will grant peace in the Land' right after promising overflowing harvests: peace is the vessel that holds every blessing together.",
+        "takeaway": "Pair faithful effort with gratitude, and cherish peace in your home as the crown of every blessing.",
+    },
 }
 
 
