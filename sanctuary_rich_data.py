@@ -2569,6 +2569,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
     "/art/kedoshim-peah-corner-harvest-chesed.jpg",
     "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg",
+    "/art/kedoshim-planting-trees-generations-neta-revai.jpg",
     "/art/emor-sacred-festivals-omer-counting.jpg",
     "/art/behar-shemittah-yovel-shofar-liberty.jpg",
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg",
@@ -2692,6 +2693,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": {"achrei-mot", "acharei-mot", "yom-kippur", "v'zot-haberachah", "v-zot-haberachah", "vezot-haberachah"},
     "/art/kedoshim-peah-corner-harvest-chesed.jpg": {"kedoshim", "emor", "behar", "ki-tetzei", "ki-teitzei"},
     "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": {"kedoshim", "behar", "matot", "matot-masei", "shoftim", "ki-tetzei", "ki-teitzei"},
+    "/art/kedoshim-planting-trees-generations-neta-revai.jpg": {"kedoshim", "achrei-mot-kedoshim", "acharei-mot-kedoshim", "tu-bishvat"},
     "/art/emor-sacred-festivals-omer-counting.jpg": {"emor", "pinchas", "reeh", "re'eh", "re-eh"},
     "/art/behar-shemittah-yovel-shofar-liberty.jpg": {"behar", "bechukotai", "reeh", "re'eh", "re-eh"},
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": {"bechukotai", "behar", "ekev", "eikev"},
@@ -3041,7 +3043,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/shabbat-lights-peace.jpg",
         "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg",
         "/art/mishpatim-compassion-cloak-sunset.jpg",
-        "/art/canaan-olive-groves.jpg",
+        "/art/kedoshim-planting-trees-generations-neta-revai.jpg",
         "/art/shemini-kosher-table-holiness-daily-life.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/jerusalem-scroll.jpg",
@@ -3651,6 +3653,7 @@ ART_CAPTIONS = {
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": "Yom Kippur Service — Pure White Linen (Bigdei Lavan) & Ketoret · Achrei Mot",
     "/art/kedoshim-peah-corner-harvest-chesed.jpg": "Pe'ah & Leket — Leaving the Corner of the Golden Harvest in Dignity · Kedoshim",
     "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": "'Love Your Neighbor as Yourself' — Honoring Elders & Honest Scales · Kedoshim",
+    "/art/kedoshim-planting-trees-generations-neta-revai.jpg": "Planting Fruit Trees for Future Generations (Orlah & Neta Revai) · Kedoshim",
     "/art/emor-sacred-festivals-omer-counting.jpg": "Mo'adei Hashem — Sacred Festivals, Omer Counting & Four Species · Emor",
     "/art/behar-shemittah-yovel-shofar-liberty.jpg": "Shemittah & Yovel — Sabbath of the Land & Jubilee Shofar of Liberty · Behar",
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": "Im Bechukotai Telechu — Gentle Rain & Peace in the Land · Chazak Sefer Vayikra",
@@ -3927,7 +3930,7 @@ PARASHA_STORY_ARTS = {
         "/art/shabbat-lights-peace.jpg",                         # Mon · 2nd Aliyah: Revering mother & father and keeping Shabbat (Lev 19:3)
         "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg", # Tue · 3rd Aliyah: 'Love Your Neighbor as Yourself', Rising for Elders & Just Scales
         "/art/mishpatim-compassion-cloak-sunset.jpg",            # Wed · 4th Aliyah: Fair wages before sunset, protecting the vulnerable & honesty
-        "/art/canaan-olive-groves.jpg",                          # Thu · 5th Aliyah: Planting fruit trees in Israel (Orlah & Neta Revai)
+        "/art/kedoshim-planting-trees-generations-neta-revai.jpg", # Thu · 5th Aliyah: Planting fruit trees for future generations (Orlah & Neta Revai)
         "/art/shemini-kosher-table-holiness-daily-life.jpg",     # Fri · 6th Aliyah: 'You Shall Be Holy' — Turning everyday ethics into a sanctuary
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'You Shall Be Holy, For I Am Holy' · Shabbat Parashat Kedoshim
     ),
@@ -4379,6 +4382,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("holy linen tunic", "white linen", "bigdei lavan", "day of atonement", "censer full of coals", "cloud of the incense", "achrei mot", "acharei mot"), "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg"),
         (("corner of your field", "gleanings", "pe'ah", "leket", "leave them for the poor", "poor and the stranger"), "/art/kedoshim-peah-corner-harvest-chesed.jpg"),
         (("love your neighbor", "veahavta", "rise before the aged", "hoary head", "honor the face of the old", "just balances", "just weights", "honest scales", "kedoshim"), "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg"),
+        (("plant all manner of trees", "plant any tree for food", "fourth year all its fruit", "orlah", "neta revai", "fifth year you may eat"), "/art/kedoshim-planting-trees-generations-neta-revai.jpg"),
         # Parashat Shemini Kashrut, Tazria Covenant Welcome & Metzora Guarding Speech
         (("fins and scales", "snapir", "kaskeset", "sanctify yourselves", "be holy, for i am holy", "kashrut", "kosher", "clean and the unclean"), "/art/shemini-kosher-table-holiness-daily-life.jpg"),
         (("on the eighth day", "brit milah", "covenant of abraham", "newborn", "sandak", "tazria"), "/art/tazria-brit-milah-joyful-welcome.jpg"),

@@ -2538,6 +2538,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Metzora reveals a profound spiritual secret: sometimes what feels like an interruption or demolition in life is actually clearing away old walls so we can uncover hidden blessings and rebuild stronger.",
         "takeaway": "Look for the hidden treasure inside every setback — renewal often begins right where an old wall comes down.",
     },
+    "/art/kedoshim-planting-trees-generations-neta-revai.jpg": {
+        "title": "Kedoshim — Planting Fruit Trees for Future Generations (Orlah & Neta Revai)",
+        "verse_anchor": "Leviticus 19:23–25 · Midrash Vayikra Rabbah 25:5 · Talmud Taanit 23a",
+        "hotspots": [
+            {"x": 39, "y": 58, "icon": "🌱", "label": "Planting for Future Generations (Lev 19:23 · Vayikra Rabbah 25:5)", "detail": "A smiling grandfather steadies a young sapling while his grandson presses earth around its roots and his granddaughter pours sparkling water — embodying the timeless Jewish oath: 'Just as my ancestors planted for me, so I plant for my children!'"},
+            {"x": 82, "y": 78, "icon": "🍇", "label": "Fourth-Year Joyful Fruit — Neta Revai (Lev 19:24–25)", "detail": "After three patient years of growth (Orlah), the fourth year's harvest of pomegranates and figs is celebrated with gratitude and praise — teaching patience, stewardship, and joyful thanksgiving."},
+            {"x": 68, "y": 18, "icon": "🏛️", "label": "Sunlit Walls of Jerusalem on the Horizon (Lev 19:24)", "detail": "Families carried their fourth-year Neta Revai fruit up to Jerusalem to rejoice together before G-d, turning agriculture into sacred celebration."},
+        ],
+        "visual_details": [
+            "Silver-bearded grandfather kneeling beside freshly turned soil holding a tender sapling while his grandson and granddaughter plant and water it together.",
+            "Woven reed basket overflowing with ruby pomegranates and purple figs beneath mature sunlit fruit trees.",
+            "Terraced Judean olive groves winding gently toward the golden limestone walls of Jerusalem.",
+        ],
+        "torah_meaning": "In the heart of Parashat Kedoshim, the Torah commands us to plant fruit trees the moment we enter the Land — teaching that true holiness builds patiently for generations we may never even meet.",
+        "takeaway": "Plant seeds of kindness, Torah, and beauty today whose shade will bless future generations.",
+    },
 }
 
 
