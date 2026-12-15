@@ -2378,6 +2378,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Mishpatim unites everyday civil ethics (honest trade, kindness to the vulnerable, helping a rival) with the highest spiritual oath in Jewish history: Na'aseh VeNishma — holiness lives in what we actually do.",
         "takeaway": "Don't wait until every question is solved to do good — act with love first, and deeper understanding will follow.",
     },
+    "/art/mishpatim-shulchan-aruch-dignity-table.jpg": {
+        "title": "Mishpatim — 'KeShulchan Aruch' (Like a Set Table): Worker Dignity, Honest Scales & Honoring Parents",
+        "verse_anchor": "Exodus 21:1–6, 15–17 · Rashi on Ex 21:1 · Talmud Kiddushin 20a",
+        "hotspots": [
+            {"x": 26, "y": 49, "icon": "🤝", "label": "Equal Dignity for Every Worker (Ex 21:2–6 · Kiddushin 20a)", "detail": "The very first civil law after Mount Sinai protects the dignity and freedom of a worker — the Talmud teaches a homeowner must share the exact same food and respect with his laborer as with his own family."},
+            {"x": 75, "y": 69, "icon": "⚖️", "label": "'KeShulchan Aruch' — Torah Law Like a Set Table (Rashi · Ex 21:1)", "detail": "Rashi explains 'Which you shall set before them': Moses laid out every civil law as clearly and accessibly as a prepared family table (Shulchan Aruch), anchored by honest weights and fair dealings."},
+            {"x": 76, "y": 42, "icon": "👨‍👩‍👧‍👦", "label": "Honoring Father, Mother & Elders (Ex 21:15–17)", "detail": "A devoted son and daughter tenderly guide their elderly father and smiling mother to the honored seats — Torah justice begins inside the warmth and respect of the family home."},
+        ],
+        "visual_details": [
+            "Compassionate bearded householder warmly inviting a humble laborer with his harvest basket to sit as an equal brother at the table.",
+            "Rustic cedar table laid cleanly with cream linen, flatbreads, olives, figs, identical clay vessels for every guest, and a gleaming brass balance scale.",
+            "Devoted son and daughter guiding their silver-haired parents to the seat of honor beside a sunlit limestone archway.",
+        ],
+        "torah_meaning": "Immediately following the thunder of Mount Sinai, Parashat Mishpatim opens with everyday human dignity — proving that true spirituality is measured by how kindly we treat workers, elders, and neighbors.",
+        "takeaway": "Set a table where every person is treated with equal dignity — holiness lives in daily kindness.",
+    },
 }
 
 
