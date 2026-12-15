@@ -2282,6 +2282,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Redemption in Sefer Shemot begins the moment two siblings celebrate each other's success without ego — proving that genuine joy for another person's rise unlocks miracles for an entire people.",
         "takeaway": "Rejoice sincerely when others shine — a generous heart free of envy is worthy of the highest honor.",
     },
+    "/art/vaera-four-expressions-redemption.jpg": {
+        "title": "Vaera — The Four Expressions of Redemption (Arba Leshonot Geulah) & Four Seder Cups",
+        "verse_anchor": "Exodus 6:6–7 · Jerusalem Talmud Pesachim 10:1",
+        "hotspots": [
+            {"x": 49, "y": 68, "icon": "🍷", "label": "Four Expressions of Redemption & Four Seder Cups (Ex 6:6–7)", "detail": "VeHotzeiti, VeHitzalti, VeGa'alti, VeLakachti — 'I will bring you out, rescue you, redeem you, and take you as My people' — our Sages instituted the Four Cups of Wine at the Passover Seder directly from these four promises in Parashat Vaera!"},
+            {"x": 35, "y": 36, "icon": "🕊️", "label": "Moses Speaking Hope Into Exhaustion (Ex 6:6–9)", "detail": "Even when 'Kotzer Ruach' (shortness of breath from crushing labor) made freedom hard to imagine, Moses leaned in eye-to-eye with quiet warmth so every weary soul felt seen and remembered."},
+            {"x": 62, "y": 56, "icon": "👨‍👩‍👧‍👦", "label": "Three Generations Holding Onto Freedom (Ex 6:7)", "detail": "Elders, mothers cradling infants, and brick-makers gather around one lamplit table — true redemption begins the moment a tired heart dares to hope again."},
+        ],
+        "visual_details": [
+            "Exactly four gleaming hammered silver goblets filled with ruby grape juice standing beside flatbreads and olive branches on a cream linen cloth.",
+            "Bearded Moses gesturing gently with open palms across the lamplit table toward three generations of Hebrew families brightening with quiet hope.",
+            "Two warm terracotta oil lamps glowing inside carved limestone niches against deep indigo evening shadows.",
+        ],
+        "torah_meaning": "Before a single plague strikes Egypt, G-d sends Moses to heal Israel's spirit first with four ascending stages of freedom — lifting a people from physical labor all the way to becoming a treasured covenant nation.",
+        "takeaway": "Every great renewal starts before the miracle is visible — speak hope gently into tired hearts.",
+    },
 }
 
 

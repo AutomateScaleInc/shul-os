@@ -2514,6 +2514,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/moses-staff-serpent-horeb.jpg",
     "/art/shemot-moses-aaron-reunion-horeb.jpg",
     "/art/moses-aaron-before-pharaoh.jpg",
+    "/art/vaera-four-expressions-redemption.jpg",
     "/art/vaera-nile-waters-blood.jpg",
     "/art/vaera-goshen-light-distinction.jpg",
     "/art/vaera-hail-fire-ice-egypt.jpg",
@@ -2622,6 +2623,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/moses-staff-serpent-horeb.jpg": {"shemot", "vaera"},
     "/art/shemot-moses-aaron-reunion-horeb.jpg": {"shemot"},
     "/art/moses-aaron-before-pharaoh.jpg": {"shemot", "vaera", "bo"},
+    "/art/vaera-four-expressions-redemption.jpg": {"vaera", "bo"},
     "/art/vaera-nile-waters-blood.jpg": {"vaera"},
     "/art/vaera-goshen-light-distinction.jpg": {"vaera", "bo"},
     "/art/vaera-hail-fire-ice-egypt.jpg": {"vaera"},
@@ -2803,6 +2805,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/shabbat-table-candles.jpg",
     ],
     "vaera": [
+        "/art/vaera-four-expressions-redemption.jpg",
         "/art/vaera-nile-waters-blood.jpg",
         "/art/vaera-goshen-light-distinction.jpg",
         "/art/vaera-hail-fire-ice-egypt.jpg",
@@ -3560,6 +3563,7 @@ ART_CAPTIONS = {
     "/art/moses-staff-serpent-horeb.jpg": "The Shepherd's Staff Transformed at Mount Horeb · Shemot",
     "/art/shemot-moses-aaron-reunion-horeb.jpg": "Aaron & Moses Meeting at Mount Horeb With Pure Unjealous Joy · Shemot",
     "/art/moses-aaron-before-pharaoh.jpg": "'Let My People Go!' — Moses & Aaron Before Pharaoh · Shemot",
+    "/art/vaera-four-expressions-redemption.jpg": "Four Expressions of Redemption & Four Seder Cups · Vaera",
     "/art/vaera-nile-waters-blood.jpg": "Aaron Strikes the Nile & Hakarat HaTov (Gratitude) · Vaera",
     "/art/vaera-goshen-light-distinction.jpg": "The Miracle of Goshen Spared (Haflayah) · Vaera",
     "/art/vaera-hail-fire-ice-egypt.jpg": "Fire Inside Ice — The Seventh Plague of Hail · Vaera",
@@ -3709,12 +3713,12 @@ PARASHA_STORY_ARTS = {
         "/art/shabbat-table-candles.jpg",            # Sat · 7th Aliyah: Shabbat Shemot — Promise of Redemption
     ),
     "vaera": (
-        "/art/egypt-bondage-pithom-ramses.jpg",      # Sun · 1st Aliyah: Four Expressions of Redemption & hearing Israel's cry
+        "/art/vaera-four-expressions-redemption.jpg", # Sun · 1st Aliyah: Four Expressions of Redemption (Arba Leshonot Geulah) & Four Seder Cups
         "/art/moses-aaron-before-pharaoh.jpg",       # Mon · 2nd Aliyah: Moses & Aaron commissioned before Pharaoh
         "/art/vaera-nile-waters-blood.jpg",          # Tue · 3rd Aliyah: Aaron strikes the Nile — Blood & Hakarat HaTov
         "/art/moses-staff-serpent-horeb.jpg",        # Wed · 4th Aliyah: Plagues of Frogs & Lice — 'Finger of G-d'
         "/art/vaera-goshen-light-distinction.jpg",   # Thu · 5th Aliyah: Goshen spared (Haflayah) — Peace in the storm
-        "/art/negev-desert-pillars.jpg",             # Fri · 6th Aliyah: Sixth plague & warning before the great hail
+        "/art/egypt-bondage-pithom-ramses.jpg",      # Fri · 6th Aliyah: Sixth plague & endurance of Israel under bondage before hail
         "/art/vaera-hail-fire-ice-egypt.jpg",        # Sat · 7th Aliyah: Fire inside ice — Seventh Plague of Hail
     ),
     "bo": (
@@ -4372,7 +4376,8 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("thick darkness", "darkness over", "light in their dwellings", "could not see one another", "three days of darkness"), "/art/bo-darkness-light-goshen.jpg"),
         (("this month shall be", "beginning of months", "first month of the year", "hachodesh", "new moon", "rosh chodesh"), "/art/bo-kiddush-hachodesh-new-moon.jpg"),
         (("kneading", "unleavened cakes", "went out of egypt", "departed from rameses", "brought out the children of israel", "journeyed from rameses", "high hand"), "/art/bo-exodus-egypt-dawn.jpg"),
-        # Parashat Vaera — Nile turned to blood, Goshen distinction (Haflayah), Fire inside Hail
+        # Parashat Vaera — Four Expressions of Redemption, Nile turned to blood, Goshen distinction (Haflayah), Fire inside Hail
+        (("four expressions", "bring you out", "rid you", "redeem you", "take you to me", "shortness of spirit", "i appeared", "vaera"), "/art/vaera-four-expressions-redemption.jpg"),
         (("turned to blood", "into blood", "strike the waters", "nile shall", "stretch out your hand over the waters"), "/art/vaera-nile-waters-blood.jpg"),
         (("set apart the land of goshen", "make a distinction", "distinction between my people", "finger of god", "swarms", "pestilence"), "/art/vaera-goshen-light-distinction.jpg"),
         (("hail", "thunder and hail", "fire flashing", "flashing amidst the hail", "barad", "flax and the barley"), "/art/vaera-hail-fire-ice-egypt.jpg"),
