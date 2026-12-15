@@ -2570,6 +2570,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Behar answers life's deepest financial fear with Bitachon: stepping back to keep Shabbat and Shemittah never diminishes sustenance — it invites triple blessing.",
         "takeaway": "Trade anxiety for trust — when you honor G-d's rhythm of rest, blessing finds room to overflow.",
     },
+    "/art/behar-avodai-hem-spiritual-liberty.jpg": {
+        "title": "Behar — 'For Unto Me Are Israel Servants': True Spiritual Liberty & Jubilee Family Reunion",
+        "verse_anchor": "Leviticus 25:47–55 · Talmud Kiddushin 22b",
+        "hotspots": [
+            {"x": 58, "y": 60, "icon": "👨‍👩‍👧‍👦", "label": "'Ki Li Bnei Yisrael Avadim' — Restored to Family & Freedom (Lev 25:54–55)", "detail": "A jubilant father clasps his wife's hand and hugs his laughing children outside the open courtyard gate — the Torah proclaims every soul belongs solely to G-d, never permanently owned by any human master."},
+            {"x": 24, "y": 50, "icon": "🍞", "label": "Generous Redemption & Send-Off (Go'el · Lev 25:48–54)", "detail": "A smiling kinsman and former employer stand beside the wide-open archway offering a clean folded linen cloak and basket of bread and fruit so freedom begins with full dignity."},
+            {"x": 80, "y": 19, "icon": "🕊️", "label": "White Doves Rising Into Golden Dawn (Spiritual Liberty)", "detail": "Three white doves lift into warm morning sunbeams over terraced Judean olive hills — symbolizing an unburdened soul free to serve G-d with joy."},
+        ],
+        "visual_details": [
+            "Joyful bearded father kneeling to hug his young daughter and son while clasping his smiling wife's hand outside a sunlit stone gateway.",
+            "Elder kinsman and friend smiling beside the open wooden gate holding folded cream linen and a basket of bread and pomegranates.",
+            "Three white doves soaring into golden morning sunbeams over sunlit olive-terraced hills.",
+        ],
+        "torah_meaning": "The Talmud (Kiddushin 22b) derives universal human dignity from Leviticus 25:55: 'They are My servants — and not servants to servants.' True freedom means answering to higher purpose rather than fear or ego.",
+        "takeaway": "Guard every person's freedom and dignity — we are created to serve what is highest, never to be diminished.",
+    },
 }
 
 
