@@ -2576,6 +2576,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/behar-avodai-hem-spiritual-liberty.jpg",
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg",
     "/art/bechukotai-threshing-meets-vintage-peace.jpg",
+    "/art/bechukotai-land-sabbath-rest-teshuvah.jpg",
     "/art/bechukotai-erchin-sacred-value-every-soul.jpg",
     "/art/bamidbar-twelve-tribal-banners-encampment.jpg",
     "/art/naso-birkat-kohanim-priestly-blessing.jpg",
@@ -2704,6 +2705,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/behar-avodai-hem-spiritual-liberty.jpg": {"behar", "behar-bechukotai"},
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": {"bechukotai", "behar", "ekev", "eikev"},
     "/art/bechukotai-threshing-meets-vintage-peace.jpg": {"bechukotai", "behar-bechukotai"},
+    "/art/bechukotai-land-sabbath-rest-teshuvah.jpg": {"bechukotai", "behar-bechukotai"},
     "/art/bechukotai-erchin-sacred-value-every-soul.jpg": {"bechukotai", "behar-bechukotai"},
     "/art/bamidbar-twelve-tribal-banners-encampment.jpg": {"bamidbar", "nasso", "naso", "beha'alotcha", "beha-alotcha", "behaalotecha", "balak", "pinchas"},
     "/art/naso-birkat-kohanim-priestly-blessing.jpg": {"nasso", "naso", "bamidbar"},
@@ -3082,7 +3084,7 @@ PARASHA_CURATED_EXTRAS = {
     "bechukotai": [
         "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg",
         "/art/bechukotai-threshing-meets-vintage-peace.jpg",
-        "/art/jerusalem-scroll.jpg",
+        "/art/bechukotai-land-sabbath-rest-teshuvah.jpg",
         "/art/abraham-stars.jpg",
         "/art/jerusalem-western-wall-dawn.jpg",
         "/art/bechukotai-erchin-sacred-value-every-soul.jpg",
@@ -3668,6 +3670,7 @@ ART_CAPTIONS = {
     "/art/behar-avodai-hem-spiritual-liberty.jpg": "'For Unto Me Are Israel Servants' — True Spiritual Liberty & Reunion · Behar",
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": "Im Bechukotai Telechu — Gentle Rain & Peace in the Land · Chazak Sefer Vayikra",
     "/art/bechukotai-threshing-meets-vintage-peace.jpg": "'Your Threshing Shall Reach the Vintage' & Peace in the Land · Bechukotai",
+    "/art/bechukotai-land-sabbath-rest-teshuvah.jpg": "Awakening from Indifference (Keri) & The Land's Sabbatical Rest · Bechukotai",
     "/art/bechukotai-erchin-sacred-value-every-soul.jpg": "Erchin — The Intrinsic Sacred Value of Every Human Being (Lev 27) · Bechukotai",
     "/art/bamidbar-twelve-tribal-banners-encampment.jpg": "Ish Al Diglo — Twelve Tribal Banners Encamped Around the Mishkan · Bamidbar",
     "/art/naso-birkat-kohanim-priestly-blessing.jpg": "Birkat Kohanim — The Threefold Priestly Blessing of Peace (Shalom) · Nasso",
@@ -3967,7 +3970,7 @@ PARASHA_STORY_ARTS = {
     "bechukotai": (
         "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg", # Sun · 1st Aliyah: Im Bechukotai Telechu — Gentle seasonal rain & peace in the land
         "/art/bechukotai-threshing-meets-vintage-peace.jpg",     # Mon · 2nd Aliyah: 'Your threshing shall reach the grape harvest' & peace in the land
-        "/art/jerusalem-scroll.jpg",                             # Tue · 3rd Aliyah: Walking daily in Torah study & steadfast devotion
+        "/art/bechukotai-land-sabbath-rest-teshuvah.jpg",        # Tue · 3rd Aliyah: Turning from Keri (chance) to humble Teshuvah & the Land's Sabbatical rest
         "/art/abraham-stars.jpg",                                # Wed · 4th Aliyah: Remembering the eternal Covenant with Jacob, Isaac & Abraham
         "/art/jerusalem-western-wall-dawn.jpg",                  # Thu · 5th Aliyah: 'I will never reject them nor break My covenant' (Lev 26:44)
         "/art/bechukotai-erchin-sacred-value-every-soul.jpg",    # Fri · 6th Aliyah: Erchin — Intrinsic sacred value of every single human being (Lev 27)
@@ -4392,6 +4395,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("what shall we eat in the seventh year", "command my blessing", "sixth year", "produce for three years", "dwell in the land in safety"), "/art/behar-sixth-year-triple-harvest-trust.jpg"),
         (("to me the people of israel are servants", "they are my servants", "go out in the year of jubilee", "kinsman", "redeemed", "avodai hem"), "/art/behar-avodai-hem-spiritual-liberty.jpg"),
         (("threshing shall reach", "vintage shall reach", "eat your bread to the full", "lie down and none shall make you afraid", "peace in the land"), "/art/bechukotai-threshing-meets-vintage-peace.jpg"),
+        (("make up for its sabbath years", "rest its sabbaths", "remain hostile to me", "walk contrary unto me", "land shall be repaid its sabbaths"), "/art/bechukotai-land-sabbath-rest-teshuvah.jpg"),
         (("walk in my statutes", "rains in their season", "grant peace in the land", "none shall make you afraid", "bechukotai"), "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg"),
         (("valuation", "vow of persons", "too poor to pay", "according to the ability", "erchin", "sanctifies his house"), "/art/bechukotai-erchin-sacred-value-every-soul.jpg"),
         # Parashat Achrei Mot & Kedoshim — Yom Kippur White Linen, Pe'ah Harvest Chesed, VeAhavta & Honest Scales

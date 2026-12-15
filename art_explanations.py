@@ -2618,6 +2618,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Rashi explains why Leviticus 26:6 promises 'I will grant peace in the Land' right after promising overflowing harvests: peace is the vessel that holds every blessing together.",
         "takeaway": "Pair faithful effort with gratitude, and cherish peace in your home as the crown of every blessing.",
     },
+    "/art/bechukotai-land-sabbath-rest-teshuvah.jpg": {
+        "title": "Bechukotai — Awakening from Casual Indifference (Keri) & The Land's Sabbatical Rest",
+        "verse_anchor": "Leviticus 26:27–38 · Humble Teshuvah & Hidden Mercy Within Admonition",
+        "hotspots": [
+            {"x": 22, "y": 54, "icon": "🌿", "label": "The Land Resting Its Sabbatical Years (Lev 26:34–35)", "detail": "Fallow limestone terraces and an ancient olive tree sprouting fresh tender shoots evoke the Torah's promise that the Land of Israel rests its missed Sabbaticals while quietly storing vitality for renewal."},
+            {"x": 60, "y": 67, "icon": "📜", "label": "Turning from Keri (Chance) to Sincere Teshuvah (Lev 26:27–38)", "detail": "Rambam (Laws of Fasts 1:3) warns against treating life's wake-up calls as mere 'keri' (random coincidence) — the elder places hand over heart beside an unrolled scroll, guiding a younger student into humble reflection and conscious devotion."},
+            {"x": 78, "y": 22, "icon": "🌅", "label": "Hidden Mercy Breaking Through the Clouds (Chassidut · Lev 26)", "detail": "The Alter Rebbe and Chabad Chassidut teach that even the solemn admonition of Bechukotai conceals lofty Divine love — golden dawn rays part the slate-gray sky to call Israel back into warmth and peace."},
+        ],
+        "visual_details": [
+            "Weathered stone terraces and an ancient gnarled olive trunk putting forth tender new green shoots and wild blossoms.",
+            "Dignified bearded Jewish elder with hand over heart and blank parchment scroll counseling a reflective younger student beside a garden wall.",
+            "Radiant golden shafts of dawn sunlight parting heavy slate-gray clouds over the quiet hills of Judea.",
+        ],
+        "torah_meaning": "Rambam explains that the gravest spiritual hazard in Leviticus 26 is 'keri' — shrugging off hardship as blind accident instead of an invitation to grow, refine our character, and return with an open heart.",
+        "takeaway": "Meet life's challenges not with indifference, but with humility, honest reflection, and steady hope for the dawn.",
+    },
 }
 
 
