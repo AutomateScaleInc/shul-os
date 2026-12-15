@@ -2572,6 +2572,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/kedoshim-planting-trees-generations-neta-revai.jpg",
     "/art/emor-sacred-festivals-omer-counting.jpg",
     "/art/behar-shemittah-yovel-shofar-liberty.jpg",
+    "/art/behar-sixth-year-triple-harvest-trust.jpg",
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg",
     "/art/bamidbar-twelve-tribal-banners-encampment.jpg",
     "/art/naso-birkat-kohanim-priestly-blessing.jpg",
@@ -2696,6 +2697,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/kedoshim-planting-trees-generations-neta-revai.jpg": {"kedoshim", "achrei-mot-kedoshim", "acharei-mot-kedoshim", "tu-bishvat"},
     "/art/emor-sacred-festivals-omer-counting.jpg": {"emor", "pinchas", "reeh", "re'eh", "re-eh"},
     "/art/behar-shemittah-yovel-shofar-liberty.jpg": {"behar", "bechukotai", "reeh", "re'eh", "re-eh"},
+    "/art/behar-sixth-year-triple-harvest-trust.jpg": {"behar", "behar-bechukotai", "bechukotai"},
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": {"bechukotai", "behar", "ekev", "eikev"},
     "/art/bamidbar-twelve-tribal-banners-encampment.jpg": {"bamidbar", "nasso", "naso", "beha'alotcha", "beha-alotcha", "behaalotecha", "balak", "pinchas"},
     "/art/naso-birkat-kohanim-priestly-blessing.jpg": {"nasso", "naso", "bamidbar"},
@@ -3063,7 +3065,7 @@ PARASHA_CURATED_EXTRAS = {
     "behar": [
         "/art/behar-shemittah-yovel-shofar-liberty.jpg",
         "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg",
-        "/art/canaan-olive-groves.jpg",
+        "/art/behar-sixth-year-triple-harvest-trust.jpg",
         "/art/kedoshim-peah-corner-harvest-chesed.jpg",
         "/art/mishpatim-compassion-cloak-sunset.jpg",
         "/art/torah-scribe-sofer.jpg",
@@ -3656,6 +3658,7 @@ ART_CAPTIONS = {
     "/art/kedoshim-planting-trees-generations-neta-revai.jpg": "Planting Fruit Trees for Future Generations (Orlah & Neta Revai) · Kedoshim",
     "/art/emor-sacred-festivals-omer-counting.jpg": "Mo'adei Hashem — Sacred Festivals, Omer Counting & Four Species · Emor",
     "/art/behar-shemittah-yovel-shofar-liberty.jpg": "Shemittah & Yovel — Sabbath of the Land & Jubilee Shofar of Liberty · Behar",
+    "/art/behar-sixth-year-triple-harvest-trust.jpg": "The Sixth-Year Triple Harvest & Trusting Heaven's Blessing (Bitachon) · Behar",
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": "Im Bechukotai Telechu — Gentle Rain & Peace in the Land · Chazak Sefer Vayikra",
     "/art/bamidbar-twelve-tribal-banners-encampment.jpg": "Ish Al Diglo — Twelve Tribal Banners Encamped Around the Mishkan · Bamidbar",
     "/art/naso-birkat-kohanim-priestly-blessing.jpg": "Birkat Kohanim — The Threefold Priestly Blessing of Peace (Shalom) · Nasso",
@@ -3946,7 +3949,7 @@ PARASHA_STORY_ARTS = {
     "behar": (
         "/art/behar-shemittah-yovel-shofar-liberty.jpg",         # Sun · 1st Aliyah: Shemittah & Yovel — Sabbath of the Land & Jubilee Shofar of Liberty
         "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg", # Mon · 2nd Aliyah: Honest commerce & never hurting another with words (Ona'at Devarim)
-        "/art/canaan-olive-groves.jpg",                          # Tue · 3rd Aliyah: Sixth-year triple harvest & trusting Heaven in the Land of Israel
+        "/art/behar-sixth-year-triple-harvest-trust.jpg",        # Tue · 3rd Aliyah: Sixth-year triple harvest & trusting Heaven in the Land of Israel
         "/art/kedoshim-peah-corner-harvest-chesed.jpg",          # Wed · 4th Aliyah: Redeeming ancestral heritage & lifting up struggling families
         "/art/mishpatim-compassion-cloak-sunset.jpg",            # Thu · 5th Aliyah: Interest-free loans (Gemach) & strengthening a neighbor before they fall
         "/art/torah-scribe-sofer.jpg",                           # Fri · 6th Aliyah: 'For Unto Me Are Israel Servants' — True spiritual liberty
@@ -4377,6 +4380,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         # Parashat Emor, Behar & Bechukotai — Sacred Festivals & Omer, Shemittah & Jubilee Liberty, Gentle Rain & Peace
         (("appointed times", "mo'adei", "count seven", "sefirat haomer", "sheaf of the wave", "citron", "boughs of leafy", "emor"), "/art/emor-sacred-festivals-omer-counting.jpg"),
         (("proclaim liberty", "jubilee", "yovel", "fiftieth year", "sabbath for the land", "shemittah", "seventh year shall be a sabbath", "behar"), "/art/behar-shemittah-yovel-shofar-liberty.jpg"),
+        (("what shall we eat in the seventh year", "command my blessing", "sixth year", "produce for three years", "dwell in the land in safety"), "/art/behar-sixth-year-triple-harvest-trust.jpg"),
         (("walk in my statutes", "rains in their season", "grant peace in the land", "none shall make you afraid", "threshing shall reach", "bechukotai"), "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg"),
         # Parashat Achrei Mot & Kedoshim — Yom Kippur White Linen, Pe'ah Harvest Chesed, VeAhavta & Honest Scales
         (("holy linen tunic", "white linen", "bigdei lavan", "day of atonement", "censer full of coals", "cloud of the incense", "achrei mot", "acharei mot"), "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg"),

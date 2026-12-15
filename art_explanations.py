@@ -2554,6 +2554,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "In the heart of Parashat Kedoshim, the Torah commands us to plant fruit trees the moment we enter the Land — teaching that true holiness builds patiently for generations we may never even meet.",
         "takeaway": "Plant seeds of kindness, Torah, and beauty today whose shade will bless future generations.",
     },
+    "/art/behar-sixth-year-triple-harvest-trust.jpg": {
+        "title": "Behar — The Sixth-Year Triple Harvest & Trusting Heaven's Blessing (Bitachon)",
+        "verse_anchor": "Leviticus 25:18–22 · Shemittah & Bitachon (Trust in Providence)",
+        "hotspots": [
+            {"x": 50, "y": 74, "icon": "🌾", "label": "Three Years of Blessing in One Harvest (Lev 25:20–21)", "detail": "When Israel asked 'What shall we eat in the seventh year?', G-d promised: 'I will command My blessing in the sixth year, and it shall yield a crop for THREE years!' — depicted in three overflowing baskets of wheat, grapes, figs, and olive oil."},
+            {"x": 47, "y": 38, "icon": "🙏", "label": "Bitachon & Family Gratitude (Lev 25:20–22)", "detail": "Grateful parents and smiling children carrying sheaves rejoice together — trusting Heaven transforms anxious 'what if?' worries into serene peace and generosity."},
+            {"x": 82, "y": 40, "icon": "🌿", "label": "Dwelling Upon the Land in Safety (Lev 25:18–19)", "detail": "Sunlit terraced vineyards and olive hills stretch peacefully under golden clouds — honoring G-d's rhythm of work and Sabbatical rest brings lasting serenity."},
+        ],
+        "visual_details": [
+            "Exactly three large overflowing woven harvest baskets filled with golden wheat sheaves, indigo grapes, ripe figs, and terracotta olive-oil amphorae.",
+            "Grateful bearded farmer and smiling wife gazing in awe while their two cheerful children carry armloads of golden wheat.",
+            "Terraced Judean vineyards and olive orchards glowing under golden afternoon clouds.",
+        ],
+        "torah_meaning": "Parashat Behar answers life's deepest financial fear with Bitachon: stepping back to keep Shabbat and Shemittah never diminishes sustenance — it invites triple blessing.",
+        "takeaway": "Trade anxiety for trust — when you honor G-d's rhythm of rest, blessing finds room to overflow.",
+    },
 }
 
 
