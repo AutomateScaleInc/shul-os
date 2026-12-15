@@ -2564,6 +2564,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/shemini-kosher-table-holiness-daily-life.jpg",
     "/art/tazria-brit-milah-joyful-welcome.jpg",
     "/art/tazria-kohen-compassion-reflection.jpg",
+    "/art/tazria-garments-of-soul-renewal-linen.jpg",
     "/art/metzora-guarding-speech-clean-words.jpg",
     "/art/metzora-hidden-treasures-land-israel.jpg",
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
@@ -2695,6 +2696,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/shemini-kosher-table-holiness-daily-life.jpg": {"shmini", "shemini", "metzora", "kedoshim", "matot", "matot-masei", "reeh", "re'eh", "re-eh"},
     "/art/tazria-brit-milah-joyful-welcome.jpg": {"tazria", "lech-lecha"},
     "/art/tazria-kohen-compassion-reflection.jpg": {"tazria", "tazria-metzora", "metzora"},
+    "/art/tazria-garments-of-soul-renewal-linen.jpg": {"tazria", "tazria-metzora", "metzora"},
     "/art/metzora-guarding-speech-clean-words.jpg": {"tazria", "metzora", "matot", "matot-masei"},
     "/art/metzora-hidden-treasures-land-israel.jpg": {"metzora", "tazria-metzora"},
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": {"achrei-mot", "acharei-mot", "yom-kippur", "v'zot-haberachah", "v-zot-haberachah", "vezot-haberachah"},
@@ -3014,7 +3016,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/shemini-aaron-moses-blessing-israel.jpg",
         "/art/metzora-guarding-speech-clean-words.jpg",
         "/art/tazria-kohen-compassion-reflection.jpg",
-        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/tazria-garments-of-soul-renewal-linen.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/jerusalem-scroll.jpg",
         "/art/shabbat-lights-peace.jpg",
@@ -3662,6 +3664,7 @@ ART_CAPTIONS = {
     "/art/shemini-kosher-table-holiness-daily-life.jpg": "Kashrut & Sanctifying Daily Life — Fins, Scales & Netilat Yadayim · Shemini",
     "/art/tazria-brit-milah-joyful-welcome.jpg": "Welcoming New Life — The Joyful Eighth-Day Covenant (Brit Milah) · Tazria",
     "/art/tazria-kohen-compassion-reflection.jpg": "The Kohen's Compassionate Gaze, Quiet Reflection & Judging Favorably · Tazria",
+    "/art/tazria-garments-of-soul-renewal-linen.jpg": "Garments of the Soul — Thought, Speech & Action Renewed in Daylight · Tazria",
     "/art/metzora-guarding-speech-clean-words.jpg": "Shmirat HaLashon — Guarding Speech, Songbird Set Free & Hyssop · Metzora",
     "/art/metzora-hidden-treasures-land-israel.jpg": "Hidden Treasures in the Stones of Israel & Rebuilding a Bright Home · Metzora",
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": "Yom Kippur Service — Pure White Linen (Bigdei Lavan) & Ketoret · Achrei Mot",
@@ -3916,7 +3919,7 @@ PARASHA_STORY_ARTS = {
         "/art/shemini-aaron-moses-blessing-israel.jpg",          # Tue · 3rd Aliyah: Priestly care, compassion & judging favorably
         "/art/metzora-guarding-speech-clean-words.jpg",          # Wed · 4th Aliyah: Shmirat HaLashon — Guarding kind speech protects community
         "/art/tazria-kohen-compassion-reflection.jpg",           # Thu · 5th Aliyah: The Kohen's compassionate gaze & gentle spiritual reflection
-        "/art/jerusalem-western-wall-dawn.jpg",                  # Fri · 6th Aliyah: Restoring dignity, empathy & belonging
+        "/art/tazria-garments-of-soul-renewal-linen.jpg",        # Fri · 6th Aliyah: Garments of the soul (Thought, Speech & Action) & compassionate renewal (Lev 13:45-52)
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Peaceful Home (Shalom Bayit) · Shabbat Parashat Tazria
     ),
     "metzora": (
@@ -4414,6 +4417,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         # Parashat Shemini Kashrut, Tazria Covenant Welcome & Metzora Guarding Speech
         (("fins and scales", "snapir", "kaskeset", "sanctify yourselves", "be holy, for i am holy", "kashrut", "kosher", "clean and the unclean"), "/art/shemini-kosher-table-holiness-daily-life.jpg"),
         (("on the eighth day", "brit milah", "covenant of abraham", "newborn", "sandak", "tazria"), "/art/tazria-brit-milah-joyful-welcome.jpg"),
+        (("garment of wool", "linen garment", "warp or the woof", "dwell alone", "outside the camp", "washed a second time"), "/art/tazria-garments-of-soul-renewal-linen.jpg"),
         (("brought to aaron the priest", "priest shall examine", "priest shall pronounce", "seven days", "pronounce him clean"), "/art/tazria-kohen-compassion-reflection.jpg"),
         (("cedar wood", "hyssop", "scarlet yarn", "living birds", "running water", "spring water", "shmirat halashon", "lashon hara", "metzora"), "/art/metzora-guarding-speech-clean-words.jpg"),
         (("come into the land of canaan", "stones of the house", "other stones", "fresh plaster", "empty the house"), "/art/metzora-hidden-treasures-land-israel.jpg"),

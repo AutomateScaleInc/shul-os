@@ -2666,6 +2666,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Leviticus 27 concludes Sefer Vayikra by teaching that holiness does not stay locked inside the Temple — whenever we dedicate a portion of our home, field, or earnings to goodness, everyday life becomes a Sanctuary.",
         "takeaway": "Turn a share of your home, work, and daily blessings into generosity — that is how ordinary life becomes holy.",
     },
+    "/art/tazria-garments-of-soul-renewal-linen.jpg": {
+        "title": "Tazria — Garments of the Soul: Thought, Speech & Action Renewed in Daylight",
+        "verse_anchor": "Leviticus 13:45–52 · Compassionate Inspection & Gentle Spiritual Renewal",
+        "hotspots": [
+            {"x": 15, "y": 66, "icon": "🧵", "label": "Garments of the Soul — Thought, Speech & Action (Lev 13:47)", "detail": "Folded bolts of pure wool and woven white linen sit beside a copper basin of clear water — Chassidut (Tanya) teaches that our soul's three 'garments' are Thought, Speech, and Action, kept luminous through gentle daily mindfulness."},
+            {"x": 52, "y": 68, "icon": "🕊️", "label": "Compassionate Care in Bright Daylight (Lev 13:49–50)", "detail": "A white-robed Kohen and a humble weaver examine a clean ivory linen cloak together in warm morning light — the Torah's laws of spiritual inspection exist solely to heal, restore dignity, and welcome every person back."},
+            {"x": 84, "y": 44, "icon": "🌿", "label": "Quiet Reflection & Return to Community (Badad Yeshev · Lev 13:46)", "detail": "Overlooking the peaceful distant camp from a tranquil olive-shaded stone bench, brief solitude allows the heart to appreciate loving fellowship and return with kinder words."},
+        ],
+        "visual_details": [
+            "Neatly folded bolts of natural wool and fine white linen on a carved wooden bench beside a gleaming copper water basin and wooden shuttle.",
+            "White-clad Kohen and humble weaver gently holding a spotless ivory linen cloak up to the morning sunlight.",
+            "Quiet stone bench beneath an olive tree overlooking a sunlit valley toward the peaceful distant camp and hillside village.",
+        ],
+        "torah_meaning": "Talmud Arakhin 16b and Chassidic masters explain that Tazria's laws of garments and quiet solitude are a loving school of empathy: when we refine our daily 'garments' of speech and action, community peace flourishes.",
+        "takeaway": "Keep the soul's daily garments — thought, speech, and deed — clean, warm, and welcoming to everyone around you.",
+    },
 }
 
 
