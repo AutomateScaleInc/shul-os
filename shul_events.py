@@ -406,18 +406,60 @@ def get_ics_feed_events(force_refresh: bool = False) -> list:
 def list_events(force_ics: bool = False) -> dict:
     init_tables()
     with get_conn() as conn:
-        local_evs = [
+        rows = [
             {**dict(r), "source": "local"}
-            for r in conn.execute("SELECT * FROM shul_events ORDER BY recurring ASC, event_date ASC, id ASC").fetchall()
+            for r in conn.execute(
+                """
+                SELECT * FROM shul_events
+                ORDER BY
+                    CASE WHEN category = 'Website News' THEN 1 ELSE 0 END ASC,
+                    recurring ASC,
+                    created_at DESC,
+                    id ASC
+                """
+            ).fetchall()
         ]
+    # Keep real synagogue services, classes & custom community events FIRST; cap stale RSS Website News
+    core_evs = [r for r in rows if (r.get("category") or "") != "Website News"]
+    db_news = [r for r in rows if (r.get("category") or "") == "Website News"]
+
+    live_news_evs = []
+    try:
+        import chabad_sources
+        cs = chabad_sources.get_chabad_sources_payload(force_refresh=False)
+        mag = cs.get("live_magazine") or []
+        for idx, item in enumerate(mag[:6]):
+            title = (item.get("title") or "").strip()
+            if not title:
+                continue
+            live_news_evs.append({
+                "id": f"live-theshul-{idx + 1}",
+                "slug": f"live-theshul-{idx + 1}",
+                "title": title,
+                "event_date": (item.get("pub_date") or "Latest on theshul.eu")[:16],
+                "event_time": "theshul.eu Update",
+                "category": "Website News",
+                "host": SHUL_INFO["rabbi"],
+                "location": SHUL_INFO["address"],
+                "description": (item.get("summary") or item.get("description") or "Featured Jewish wisdom & community update from theshul.eu.")[:260],
+                "rsvp_url": item.get("link") or SHUL_INFO["website"],
+                "recurring": 0,
+                "featured_ticker": 1,
+                "source": "theshul_rss",
+            })
+    except Exception:
+        live_news_evs = []
+
+    news_evs = live_news_evs if live_news_evs else db_news[:6]
     ics_evs = get_ics_feed_events(force_refresh=force_ics)
     shabbat = get_brussels_shabbat_and_holidays()
+    combined = ics_evs + core_evs + news_evs
     return {
         "shul": SHUL_INFO,
         "shabbat_times": shabbat,
-        "events": ics_evs + local_evs,
+        "events": combined,
         "ics_count": len(ics_evs),
-        "local_count": len(local_evs),
+        "local_count": len(core_evs) + len(news_evs),
     }
 
 

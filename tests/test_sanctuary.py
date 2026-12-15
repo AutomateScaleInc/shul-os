@@ -282,6 +282,14 @@ class TestDatabaseAndRAG(unittest.TestCase):
         ):
             self.assertIn(needle, m["html"])
 
+        # Regression guard: real Brussels synagogue services & classes must always appear BEFORE Website News articles
+        ev_data = shul_events.list_events()
+        evs = ev_data["events"]
+        self.assertGreaterEqual(len(evs), 5)
+        self.assertNotEqual(evs[0].get("category"), "Website News", "Website News must never bury synagogue services")
+        news_only = [e for e in evs if e.get("category") == "Website News"]
+        self.assertLessEqual(len(news_only), 6, "Website News should be capped to freshest 6 items")
+
     def test_liturgy_psalms_tefillin_meals_songs_and_holidays(self):
         lit = sacred_liturgy.get_today_liturgy()
         self.assertGreaterEqual(len(lit["shir_shel_yom"]["verses"]), 5)
