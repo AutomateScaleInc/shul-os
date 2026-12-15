@@ -2522,6 +2522,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "The Torah entrusts spiritual care exclusively to the children of Aaron — teaching that before anyone points out a flaw, their heart must overflow with love, patience, and the desire to see the other person shine.",
         "takeaway": "Look at others through Aaron's eyes of peace — gentle empathy heals far deeper than harsh judgment.",
     },
+    "/art/metzora-hidden-treasures-land-israel.jpg": {
+        "title": "Metzora — Rashi's Hidden Treasures in the Stones & Rebuilding a Bright New Home",
+        "verse_anchor": "Leviticus 14:33–45 · Rashi on Lev 14:34 (Besorah Tovah)",
+        "hotspots": [
+            {"x": 22, "y": 69, "icon": "✨", "label": "Rashi's Hidden Treasure in the Stones (Lev 14:34)", "detail": "Rashi calls this passage 'good tidings for Israel': ancient residents had hidden gold inside stone walls, so taking down weathered masonry led homeowners straight to unexpected blessings waiting inside!"},
+            {"x": 52, "y": 44, "icon": "👨‍👩‍👦", "label": "Joyful Discovery Together as a Family (Lev 14:34)", "detail": "A smiling father, mother, and young boy share the surprise together — Chassidus teaches that even apparent setbacks carry concealed goodness waiting for eyes of faith."},
+            {"x": 86, "y": 50, "icon": "🏛️", "label": "Rebuilding a Brighter, Stronger Home (Lev 14:42)", "detail": "Freshly dressed limestone blocks, cedar beams, plumb-line, and trowel stand ready beside a rising sunlit archway — turning disruption into renewal."},
+        ],
+        "visual_details": [
+            "Open weathered cedar box brimming with gleaming gold coins beside a terracotta jar inside a hollow limestone wall cavity.",
+            "Beaming Israelite father, wide-eyed young son, and smiling mother sharing the unexpected discovery together.",
+            "Freshly hewn golden limestone archway, mason's trowel, plumb-line, and clean cedar planks overlooking sunlit Judean olive terraces.",
+        ],
+        "torah_meaning": "Parashat Metzora reveals a profound spiritual secret: sometimes what feels like an interruption or demolition in life is actually clearing away old walls so we can uncover hidden blessings and rebuild stronger.",
+        "takeaway": "Look for the hidden treasure inside every setback — renewal often begins right where an old wall comes down.",
+    },
 }
 
 

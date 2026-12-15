@@ -2565,6 +2565,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/tazria-brit-milah-joyful-welcome.jpg",
     "/art/tazria-kohen-compassion-reflection.jpg",
     "/art/metzora-guarding-speech-clean-words.jpg",
+    "/art/metzora-hidden-treasures-land-israel.jpg",
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
     "/art/kedoshim-peah-corner-harvest-chesed.jpg",
     "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg",
@@ -2687,6 +2688,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/tazria-brit-milah-joyful-welcome.jpg": {"tazria", "lech-lecha"},
     "/art/tazria-kohen-compassion-reflection.jpg": {"tazria", "tazria-metzora", "metzora"},
     "/art/metzora-guarding-speech-clean-words.jpg": {"tazria", "metzora", "matot", "matot-masei"},
+    "/art/metzora-hidden-treasures-land-israel.jpg": {"metzora", "tazria-metzora"},
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": {"achrei-mot", "acharei-mot", "yom-kippur", "v'zot-haberachah", "v-zot-haberachah", "vezot-haberachah"},
     "/art/kedoshim-peah-corner-harvest-chesed.jpg": {"kedoshim", "emor", "behar", "ki-tetzei", "ki-teitzei"},
     "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": {"kedoshim", "behar", "matot", "matot-masei", "shoftim", "ki-tetzei", "ki-teitzei"},
@@ -3006,7 +3008,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/ki-tisa-copper-laver-mirrors.jpg",
         "/art/vayikra-humble-minchah-flour-offering.jpg",
         "/art/shemini-kosher-table-holiness-daily-life.jpg",
-        "/art/canaan-olive-groves.jpg",
+        "/art/metzora-hidden-treasures-land-israel.jpg",
         "/art/shabbat-lights-peace.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/jerusalem-scroll.jpg",
@@ -3645,6 +3647,7 @@ ART_CAPTIONS = {
     "/art/tazria-brit-milah-joyful-welcome.jpg": "Welcoming New Life — The Joyful Eighth-Day Covenant (Brit Milah) · Tazria",
     "/art/tazria-kohen-compassion-reflection.jpg": "The Kohen's Compassionate Gaze, Quiet Reflection & Judging Favorably · Tazria",
     "/art/metzora-guarding-speech-clean-words.jpg": "Shmirat HaLashon — Guarding Speech, Songbird Set Free & Hyssop · Metzora",
+    "/art/metzora-hidden-treasures-land-israel.jpg": "Hidden Treasures in the Stones of Israel & Rebuilding a Bright Home · Metzora",
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": "Yom Kippur Service — Pure White Linen (Bigdei Lavan) & Ketoret · Achrei Mot",
     "/art/kedoshim-peah-corner-harvest-chesed.jpg": "Pe'ah & Leket — Leaving the Corner of the Golden Harvest in Dignity · Kedoshim",
     "/art/kedoshim-veahavta-honor-elders-honest-scales.jpg": "'Love Your Neighbor as Yourself' — Honoring Elders & Honest Scales · Kedoshim",
@@ -3897,7 +3900,7 @@ PARASHA_STORY_ARTS = {
         "/art/ki-tisa-copper-laver-mirrors.jpg",                 # Mon · 2nd Aliyah: Living waters (Mayim Chayim) & fresh spiritual beginnings
         "/art/vayikra-humble-minchah-flour-offering.jpg",        # Tue · 3rd Aliyah: Scaled offering within one's means — equal dignity for all
         "/art/shemini-kosher-table-holiness-daily-life.jpg",     # Wed · 4th Aliyah: Sanctifying daily life & making our home a sanctuary
-        "/art/canaan-olive-groves.jpg",                          # Thu · 5th Aliyah: Entering the Land & hidden treasures in Israel's stones
+        "/art/metzora-hidden-treasures-land-israel.jpg",         # Thu · 5th Aliyah: Entering the Land & Rashi's hidden treasures in Israel's stones
         "/art/shabbat-lights-peace.jpg",                         # Fri · 6th Aliyah: Shalom Bayit — Harmony & kindness in every home
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Renewed purity & joyful return · Shabbat Parashat Metzora
     ),
@@ -4381,6 +4384,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("on the eighth day", "brit milah", "covenant of abraham", "newborn", "sandak", "tazria"), "/art/tazria-brit-milah-joyful-welcome.jpg"),
         (("brought to aaron the priest", "priest shall examine", "priest shall pronounce", "seven days", "pronounce him clean"), "/art/tazria-kohen-compassion-reflection.jpg"),
         (("cedar wood", "hyssop", "scarlet yarn", "living birds", "running water", "spring water", "shmirat halashon", "lashon hara", "metzora"), "/art/metzora-guarding-speech-clean-words.jpg"),
+        (("come into the land of canaan", "stones of the house", "other stones", "fresh plaster", "empty the house"), "/art/metzora-hidden-treasures-land-israel.jpg"),
         # Parashat Shmini / Shemini — Eighth Day Priestly Blessing (Aaron & Moses Blessing Israel)
         (("eighth day", "lifted up his hands toward the people", "blessed the people", "glory of the lord appeared to all", "birkat kohanim", "shemini", "shmini"), "/art/shemini-aaron-moses-blessing-israel.jpg"),
         # Parashat Tzav & Purim — Perpetual Altar Fire (Esh Tamid), Thanksgiving 40 Loaves (Todah), Purim Four Mitzvot
