@@ -2575,6 +2575,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/behar-sixth-year-triple-harvest-trust.jpg",
     "/art/behar-avodai-hem-spiritual-liberty.jpg",
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg",
+    "/art/bechukotai-erchin-sacred-value-every-soul.jpg",
     "/art/bamidbar-twelve-tribal-banners-encampment.jpg",
     "/art/naso-birkat-kohanim-priestly-blessing.jpg",
     "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg",
@@ -2701,6 +2702,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/behar-sixth-year-triple-harvest-trust.jpg": {"behar", "behar-bechukotai", "bechukotai"},
     "/art/behar-avodai-hem-spiritual-liberty.jpg": {"behar", "behar-bechukotai"},
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": {"bechukotai", "behar", "ekev", "eikev"},
+    "/art/bechukotai-erchin-sacred-value-every-soul.jpg": {"bechukotai", "behar-bechukotai"},
     "/art/bamidbar-twelve-tribal-banners-encampment.jpg": {"bamidbar", "nasso", "naso", "beha'alotcha", "beha-alotcha", "behaalotecha", "balak", "pinchas"},
     "/art/naso-birkat-kohanim-priestly-blessing.jpg": {"nasso", "naso", "bamidbar"},
     "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg": {"beha'alotcha", "beha-alotcha", "behaalotecha", "pinchas"},
@@ -3081,7 +3083,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/jerusalem-scroll.jpg",
         "/art/abraham-stars.jpg",
         "/art/jerusalem-western-wall-dawn.jpg",
-        "/art/sacred-symbols.jpg",
+        "/art/bechukotai-erchin-sacred-value-every-soul.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/canaan-olive-groves.jpg",
         "/art/promised-land.jpg",
@@ -3663,6 +3665,7 @@ ART_CAPTIONS = {
     "/art/behar-sixth-year-triple-harvest-trust.jpg": "The Sixth-Year Triple Harvest & Trusting Heaven's Blessing (Bitachon) · Behar",
     "/art/behar-avodai-hem-spiritual-liberty.jpg": "'For Unto Me Are Israel Servants' — True Spiritual Liberty & Reunion · Behar",
     "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg": "Im Bechukotai Telechu — Gentle Rain & Peace in the Land · Chazak Sefer Vayikra",
+    "/art/bechukotai-erchin-sacred-value-every-soul.jpg": "Erchin — The Intrinsic Sacred Value of Every Human Being (Lev 27) · Bechukotai",
     "/art/bamidbar-twelve-tribal-banners-encampment.jpg": "Ish Al Diglo — Twelve Tribal Banners Encamped Around the Mishkan · Bamidbar",
     "/art/naso-birkat-kohanim-priestly-blessing.jpg": "Birkat Kohanim — The Threefold Priestly Blessing of Peace (Shalom) · Nasso",
     "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg": "Beha'alotcha — Aaron Kindling the 7-Branch Menorah & Two Silver Trumpets · Beha'alotcha",
@@ -3964,7 +3967,7 @@ PARASHA_STORY_ARTS = {
         "/art/jerusalem-scroll.jpg",                             # Tue · 3rd Aliyah: Walking daily in Torah study & steadfast devotion
         "/art/abraham-stars.jpg",                                # Wed · 4th Aliyah: Remembering the eternal Covenant with Jacob, Isaac & Abraham
         "/art/jerusalem-western-wall-dawn.jpg",                  # Thu · 5th Aliyah: 'I will never reject them nor break My covenant' (Lev 26:44)
-        "/art/sacred-symbols.jpg",                               # Fri · 6th Aliyah: Erchin — Intrinsic sacred value of every single human being (Lev 27)
+        "/art/bechukotai-erchin-sacred-value-every-soul.jpg",    # Fri · 6th Aliyah: Erchin — Intrinsic sacred value of every single human being (Lev 27)
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Chazak, Chazak, VeNitchazek! — Completing Sefer Vayikra
     ),
     "bamidbar": (
@@ -4386,6 +4389,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("what shall we eat in the seventh year", "command my blessing", "sixth year", "produce for three years", "dwell in the land in safety"), "/art/behar-sixth-year-triple-harvest-trust.jpg"),
         (("to me the people of israel are servants", "they are my servants", "go out in the year of jubilee", "kinsman", "redeemed", "avodai hem"), "/art/behar-avodai-hem-spiritual-liberty.jpg"),
         (("walk in my statutes", "rains in their season", "grant peace in the land", "none shall make you afraid", "threshing shall reach", "bechukotai"), "/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg"),
+        (("valuation", "vow of persons", "too poor to pay", "according to the ability", "erchin", "sanctifies his house"), "/art/bechukotai-erchin-sacred-value-every-soul.jpg"),
         # Parashat Achrei Mot & Kedoshim — Yom Kippur White Linen, Pe'ah Harvest Chesed, VeAhavta & Honest Scales
         (("holy linen tunic", "white linen", "bigdei lavan", "day of atonement", "censer full of coals", "cloud of the incense", "achrei mot", "acharei mot"), "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg"),
         (("corner of your field", "gleanings", "pe'ah", "leket", "leave them for the poor", "poor and the stranger"), "/art/kedoshim-peah-corner-harvest-chesed.jpg"),

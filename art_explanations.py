@@ -2586,6 +2586,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "The Talmud (Kiddushin 22b) derives universal human dignity from Leviticus 25:55: 'They are My servants — and not servants to servants.' True freedom means answering to higher purpose rather than fear or ego.",
         "takeaway": "Guard every person's freedom and dignity — we are created to serve what is highest, never to be diminished.",
     },
+    "/art/bechukotai-erchin-sacred-value-every-soul.jpg": {
+        "title": "Bechukotai — Erchin: The Intrinsic Sacred Value of Every Human Being",
+        "verse_anchor": "Leviticus 27:1–8 · Rashi on Al Pi Asher Tasig Yad HaNoder",
+        "hotspots": [
+            {"x": 56, "y": 74, "icon": "🪙", "label": "Erchin — Equal Dignity According to One's Means (Lev 27:8)", "detail": "A humble craftsman drops a single modest silver coin into the Sanctuary treasury chest while a kind white-robed Kohen rests an affirming hand on his shoulder — G-d measures the sincerity of the heart, never the size of a purse."},
+            {"x": 24, "y": 50, "icon": "🤝", "label": "Elders, Rich & Poor Standing Side-by-Side as Equals (Lev 27:1–7)", "detail": "A silver-haired grandmother and a wealthy sapphire-cloaked elder stand patiently in the same line — before Heaven, every person holds exact, priceless dignity regardless of worldly status."},
+            {"x": 74, "y": 56, "icon": "👧", "label": "Sacred Value of Every Child (Lev 27:5–7)", "detail": "A smiling mother guides her bright-eyed son and daughter to place their coins into the treasury — teaching children early that even the youngest soul helps build the Sanctuary."},
+        ],
+        "visual_details": [
+            "Carved cedar Sanctuary treasury chest with brass corners resting on a sunlit limestone table as a humble craftsman and two young children drop in silver coins.",
+            "Silver-bearded Kohen in pure white linen resting a warm affirming hand on the craftsman's shoulder.",
+            "Dignified grandmother and sapphire-cloaked elder standing together as equals beneath golden morning rays streaming through limestone arches.",
+        ],
+        "torah_meaning": "Sefer Vayikra closes in Leviticus 27 with Erchin — teaching that human worth is NEVER determined by market price, health, or wealth, but by the Divine spark shining equally in every soul.",
+        "takeaway": "See the priceless sacred value in every elder, neighbor, and child — every sincere gift builds the Sanctuary.",
+    },
 }
 
 
