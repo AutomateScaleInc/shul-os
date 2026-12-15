@@ -2509,6 +2509,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/vayechi-issachar-zebulun-ben-porat-yosef.jpg",
     "/art/vayechi-joseph-comforts-brothers-forgiveness.jpg",
     "/art/hebron-machpelah-procession.jpg",
+    "/art/vayechi-joseph-pakod-yifkod-chazak.jpg",
     "/art/egypt-bondage-pithom-ramses.jpg",
     "/art/moses-basket-nile-reeds.jpg",
     "/art/moses-staff-serpent-horeb.jpg",
@@ -2747,6 +2748,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/vayechi-issachar-zebulun-ben-porat-yosef.jpg": {"vayechi"},
     "/art/vayechi-joseph-comforts-brothers-forgiveness.jpg": {"vayechi"},
     "/art/hebron-machpelah-procession.jpg": {"vayechi", "chayei-sara", "chayei-sarah"},
+    "/art/vayechi-joseph-pakod-yifkod-chazak.jpg": {"vayechi"},
     "/art/chanukah-window-menorah.jpg": {"vayeshev", "miketz"},
     "/art/shavuot-bikkurim-basket.jpg": {"emor", "bamidbar", "nasso", "naso", "beha'alotcha", "beha-alotcha", "behaalotecha", "ki-tavo", "shavuot"},
     "/art/rosh-hashanah-shofar.jpg": {"nitzavim", "vayeilech", "nitzavim-vayeilech", "haazinu", "ha'azinu", "ha-azinu", "rosh-hashanah"},
@@ -2807,6 +2809,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/vayechi-issachar-zebulun-ben-porat-yosef.jpg",
         "/art/vayechi-joseph-comforts-brothers-forgiveness.jpg",
         "/art/hebron-machpelah-procession.jpg",
+        "/art/vayechi-joseph-pakod-yifkod-chazak.jpg",
         "/art/jacob-joseph-reunion-goshen.jpg",
         "/art/joseph-egypt.jpg",
         "/art/hebron-oaks-mamre.jpg",
@@ -3582,6 +3585,7 @@ ART_CAPTIONS = {
     "/art/vayechi-issachar-zebulun-ben-porat-yosef.jpg": "Zebulun & Issachar Partnership & 'Ben Porat Yosef' by the Spring · Vayechi",
     "/art/vayechi-joseph-comforts-brothers-forgiveness.jpg": "Joseph Comforting & Forgiving His Brothers ('G-d Meant It for Good') · Vayechi",
     "/art/hebron-machpelah-procession.jpg": "Ascending to Hebron & the Cave of Machpelah (Chazak!) · Vayechi",
+    "/art/vayechi-joseph-pakod-yifkod-chazak.jpg": "Joseph's Fourth Generation, 'Pakod Yifkod' & Chazak Chazak VeNitchazek! · Vayechi",
     "/art/egypt-bondage-pithom-ramses.jpg": "Pithom, Ramses & the Courage of Shifrah & Puah · Shemot",
     "/art/moses-basket-nile-reeds.jpg": "Moses in the Basket of Reeds & Miriam's Watch · Shemot",
     "/art/moses-staff-serpent-horeb.jpg": "The Shepherd's Staff Transformed at Mount Horeb · Shemot",
@@ -3736,7 +3740,7 @@ PARASHA_STORY_ARTS = {
         "/art/vayechi-issachar-zebulun-ben-porat-yosef.jpg",   # Wed · 4th Aliyah: Zebulun & Issachar partnership & Ben Porat Yosef by the spring
         "/art/vayechi-joseph-comforts-brothers-forgiveness.jpg", # Thu · 5th Aliyah: Joseph comforts & forgives his brothers ('G-d meant it for good')
         "/art/hebron-machpelah-procession.jpg",                # Fri · 6th Aliyah: Solemn procession ascending to Cave of Machpelah
-        "/art/jerusalem-scroll.jpg",                           # Sat · 7th Aliyah: Chazak Chazak VeNitchazek — Completing Sefer Bereshit!
+        "/art/vayechi-joseph-pakod-yifkod-chazak.jpg",         # Sat · 7th Aliyah: Joseph's 4th generation, Pakod Yifkod & Chazak Chazak VeNitchazek!
     ),
     "shemot": (
         "/art/egypt-bondage-pithom-ramses.jpg",      # Sun · 1st Aliyah: Bondage of Pithom & Ramses & midwives Shifrah & Puah
@@ -4438,7 +4442,8 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("zebulun", "issachar", "haven of the sea", "fruitful vine", "fruitful bough", "ben porat"), "/art/vayechi-issachar-zebulun-ben-porat-yosef.jpg"),
         (("meant it for good", "spoke kindly", "spoke tenderly", "sustain you and your little ones", "nourish you and your little ones", "am i in the place of god"), "/art/vayechi-joseph-comforts-brothers-forgiveness.jpg"),
         (("gather together", "assemble", "twelve tribes", "lion's whelp", "scepter shall not depart", "blessed them"), "/art/jacob-blessing-twelve-tribes.jpg"),
-        (("machpelah", "bury me with my fathers", "buried him in the cave", "carry my bones", "god will surely remember", "chazak"), "/art/hebron-machpelah-procession.jpg"),
+        (("god will surely remember", "pakod yifkod", "children of machir", "third generation", "hundred and ten years", "bring you up out of this land", "chazak"), "/art/vayechi-joseph-pakod-yifkod-chazak.jpg"),
+        (("machpelah", "bury me with my fathers", "buried him in the cave", "carry my bones"), "/art/hebron-machpelah-procession.jpg"),
         # Parashat Vayigash — Judah's plea, Ani Yosef, Pharaoh's wagons, Goshen reunion
         (("approached him", "judah drew near", "let your servant remain", "instead of the lad", "surety for the lad", "vayigash"), "/art/judah-pleads-before-joseph.jpg"),
         (("i am joseph", "ani yosef", "is my father still alive", "send every man out", "preserve life", "could not restrain", "fell upon his brother benjamin"), "/art/joseph-reveals-ani-yosef.jpg"),

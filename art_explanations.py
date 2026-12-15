@@ -2474,6 +2474,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "After a moment of fracture, Parashat Ki Tisa teaches how healing begins: Moses pitches an open Tent for every seeker, Joshua tends it with quiet faithfulness, and the people rise in reverence to return.",
         "takeaway": "Never underestimate quiet faithfulness — showing up humbly to care for a house of learning transforms a generation.",
     },
+    "/art/vayechi-joseph-pakod-yifkod-chazak.jpg": {
+        "title": "Vayechi — Joseph's Fourth Generation, 'Pakod Yifkod' & Chazak Chazak VeNitchazek!",
+        "verse_anchor": "Genesis 50:22–26 · Finale of Sefer Bereishit (Book of Genesis)",
+        "hotspots": [
+            {"x": 26, "y": 63, "icon": "👨‍👧‍👦", "label": "Four Generations — Children of Machir on Joseph's Knees (Gen 50:23)", "detail": "Joseph lived 110 years in peace and merited cradling his great-grandchildren on his lap — teaching that a righteous legacy shines brightest when passed lovingly to the youngest generation."},
+            {"x": 52, "y": 51, "icon": "🤝", "label": "'Pakod Yifkod' — The Secret Password of Redemption (Gen 50:24–25)", "detail": "Clasping his family's hands, Joseph entrusted Israel with the sacred double phrase 'Pakod Yifkod Elokim Etchem' ('G-d will surely remember you') — the very sign that verified Moses' mission generations later!"},
+            {"x": 51, "y": 24, "icon": "🌅", "label": "Road Home to Israel & 'Chazak Chazak VeNitchazek!' (Gen 50:24–26)", "detail": "Through the sunlit limestone arch winds the golden road home to the Land of Israel — as we complete the entire Book of Genesis, the congregation rises and calls out: 'Be strong, be strong, and may we be strengthened!'"},
+        ],
+        "visual_details": [
+            "Elderly silver-bearded Joseph in cream-and-sapphire robes cradling his young great-grandchildren beside his cedar chair.",
+            "Joseph clasping hands across the sunlit courtyard with his gathered brothers, mothers, and children receiving the promise of future redemption.",
+            "Golden afternoon light pouring through an arched stone portal onto a palm-lined road leading homeward toward the hills of Canaan.",
+        ],
+        "torah_meaning": "Sefer Bereishit closes not in sorrow, but in generational love, total family reconciliation, and unshakable faith that G-d will remember His people and bring them home.",
+        "takeaway": "Pass hope forward to the next generation — Chazak, Chazak, VeNitchazek!",
+    },
 }
 
 
