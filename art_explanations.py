@@ -2442,6 +2442,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "When a community treats a neighbor's belongings, fields, and trust as carefully as its own, suspicion fades and genuine brotherhood flourishes.",
         "takeaway": "Guard what someone entrusts to you even more carefully than your own — trustworthiness builds peaceful communities.",
     },
+    "/art/terumah-courtyard-altar-linen-hangings.jpg": {
+        "title": "Terumah — Mishkan Courtyard: Copper Altar, Stepless Ramp & Silver-Hooked Linen Hangings",
+        "verse_anchor": "Exodus 27:1–19 · Exodus 20:23 · Architecture of the Courtyard",
+        "hotspots": [
+            {"x": 42, "y": 69, "icon": "🔶", "label": "Copper Altar (Mizbeach HaNechoshet) & Stepless Ramp (Ex 27:1–8)", "detail": "Crafted of acacia wood clad in burnished copper with four corner horns, carrying poles, and clean copper utensils — approached ONLY by a smooth inclined ramp (Kevesh, Ex 20:23) to uphold dignity and modesty."},
+            {"x": 14, "y": 53, "icon": "🧵", "label": "Eastern Courtyard Gate Screen — Tekhelet, Purple & Crimson (Ex 27:16)", "detail": "Twenty cubits wide in sky-blue, royal purple, crimson, and fine twined linen, this joyful geometric tapestry welcomed every tribe of Israel into the shared courtyard of the Sanctuary."},
+            {"x": 92, "y": 46, "icon": "🏛️", "label": "Silver-Hooked Linen Hangings & Copper Bases (Ex 27:9–18)", "detail": "Crisp white linen curtains suspended from gleaming silver hooks and silver-banded pillars anchored in solid cast-copper sockets — turning raw desert sand into a serene, ordered house of peace."},
+        ],
+        "visual_details": [
+            "Square hammered-copper Courtyard Altar with four corner horns, decorative grating band, carrying poles, smooth stepless ramp, and clean copper basins, shovels, and tongs.",
+            "Geometric woven Eastern Courtyard Gate screen in Tekhelet sky-blue, royal purple, crimson, and ivory.",
+            "Colonnade of white twined-linen courtyard hangings hung from silver hooks atop pillars set in cast-copper bases, framing the serene Mishkan tent sanctuary.",
+        ],
+        "torah_meaning": "Even the outermost courtyard of the Mishkan combines strength (copper bases), clarity (white linen), beauty (Tekhelet & crimson), and dignity (the stepless ramp) — showing that every detail of sacred space reflects inner character.",
+        "takeaway": "Build beauty, order, and dignity into the outer courtyard of your life so peace feels welcome inside.",
+    },
 }
 
 

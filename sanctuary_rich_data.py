@@ -2541,6 +2541,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/terumah-willing-heart-gifts.jpg",
     "/art/terumah-golden-ark-shulchan.jpg",
     "/art/terumah-seven-branch-menorah.jpg",
+    "/art/terumah-courtyard-altar-linen-hangings.jpg",
     "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg",
     "/art/tetzaveh-choshen-breastplate-vestments.jpg",
     "/art/tetzaveh-golden-incense-altar-ketoret.jpg",
@@ -2659,6 +2660,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/terumah-willing-heart-gifts.jpg": {"terumah", "vayakhel", "pekudei", "nasso", "naso"},
     "/art/terumah-golden-ark-shulchan.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "nasso", "naso"},
     "/art/terumah-seven-branch-menorah.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "beha'alotcha", "beha-alotcha", "behaalotecha"},
+    "/art/terumah-courtyard-altar-linen-hangings.jpg": {"terumah", "vayakhel", "pekudei", "vayakhel-pekudei"},
     "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg": {"tetzaveh", "emor", "beha'alotcha", "beha-alotcha", "behaalotecha"},
     "/art/tetzaveh-choshen-breastplate-vestments.jpg": {"tetzaveh", "pekudei", "tzav"},
     "/art/tetzaveh-golden-incense-altar-ketoret.jpg": {"tetzaveh", "ki-tisa", "vayakhel", "pekudei", "shmini", "shemini", "achrei-mot", "acharei-mot", "korach"},
@@ -2886,7 +2888,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/terumah-seven-branch-menorah.jpg",
         "/art/mishkan-tabernacle.jpg",
         "/art/solomon-temple.jpg",
-        "/art/sacred-symbols.jpg",
+        "/art/terumah-courtyard-altar-linen-hangings.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/jerusalem-scroll.jpg",
         "/art/torah-scribe-sofer.jpg",
@@ -3610,6 +3612,7 @@ ART_CAPTIONS = {
     "/art/terumah-willing-heart-gifts.jpg": "Gifts of a Willing Heart (Nediv Libo) — Building the Mishkan · Terumah",
     "/art/terumah-golden-ark-shulchan.jpg": "The Golden Ark (Aron HaBrit) & Table of Twelve Showbreads · Terumah",
     "/art/terumah-seven-branch-menorah.jpg": "The Seven-Branched Pure-Gold Menorah (Mikshah Achat) · Terumah",
+    "/art/terumah-courtyard-altar-linen-hangings.jpg": "Mishkan Courtyard Altar, Stepless Ramp & Silver-Hooked Linen Hangings · Terumah",
     "/art/tetzaveh-pure-olive-oil-ner-tamid.jpg": "Pure Pressed Olive Oil for the Perpetual Flame (Ner Tamid) · Tetzaveh",
     "/art/tetzaveh-choshen-breastplate-vestments.jpg": "The Choshen of Twelve Gemstones & Robe of Tekhelet (Bigdei Kehunah) · Tetzaveh",
     "/art/tetzaveh-golden-incense-altar-ketoret.jpg": "The Golden Incense Altar (Mizbeach HaKetoret) & Ascending Prayer · Tetzaveh",
@@ -3791,8 +3794,8 @@ PARASHA_STORY_ARTS = {
         "/art/terumah-golden-ark-shulchan.jpg",     # Mon · 2nd Aliyah: The Golden Ark of the Covenant & Table of Twelve Showbreads
         "/art/terumah-seven-branch-menorah.jpg",    # Tue · 3rd Aliyah: The Seven-Branched Pure-Gold Menorah hammered from one ingot
         "/art/mishkan-tabernacle.jpg",              # Wed · 4th Aliyah: Woven Tapestries & Acacia Beams of the Desert Mishkan
-        "/art/solomon-temple.jpg",                  # Thu · 5th Aliyah: The Eternal Sanctuary Blueprint — From Mishkan to Jerusalem
-        "/art/sacred-symbols.jpg",                  # Fri · 6th Aliyah: Courtyard Altar, Linen Hangings & Sacred Vessels
+        "/art/solomon-temple.jpg",                           # Thu · 5th Aliyah: The Eternal Sanctuary Blueprint — From Mishkan to Jerusalem
+        "/art/terumah-courtyard-altar-linen-hangings.jpg",   # Fri · 6th Aliyah: Copper Courtyard Altar, Stepless Ramp & Silver-Hooked Linen Hangings
         "/art/shabbat-table-candles.jpg",           # Sat · 7th Aliyah: 'Make Me a Sanctuary That I May Dwell Within Them' · Shabbat Terumah
     ),
     "tetzaveh": (
@@ -4390,6 +4393,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("willing heart", "heart prompts", "terumah", "contribution", "acacia wood", "blue, purple", "crimson yarn", "dolphin skins", "bezalel", "sanctuary that i may dwell", "dwell among them"), "/art/terumah-willing-heart-gifts.jpg"),
         (("ark of acacia", "make an ark", "poles of acacia", "rings of gold", "mercy seat", "kaporet", "table of acacia", "bread of the presence", "showbread", "lechem hapanim", "frankincense"), "/art/terumah-golden-ark-shulchan.jpg"),
         (("seven lamps", "lampstand", "candlestick", "menorah of pure gold", "pure gold", "almond blossoms", "hammered work", "six branches", "three branches", "ner hama'aravi"), "/art/terumah-seven-branch-menorah.jpg"),
+        (("altar of acacia wood", "overlay it with copper", "overlay it with bronze", "courtyard of the tabernacle", "hangings for the courtyard", "hooks of the pillars", "gate of the courtyard"), "/art/terumah-courtyard-altar-linen-hangings.jpg"),
         # Parashat Mishpatim — Compassion in civil law (returning cloak before sunset), helping unload a rival's donkey
         (("garment as a pledge", "by sunset", "sun goes down", "widow or orphan", "oppress a stranger", "creditor", "lend money"), "/art/mishpatim-compassion-cloak-sunset.jpg"),
         (("these are the ordinances", "set before them", "hebrew servant", "go out free", "seventh year", "shulchan aruch", "mishpatim"), "/art/mishpatim-shulchan-aruch-dignity-table.jpg"),
