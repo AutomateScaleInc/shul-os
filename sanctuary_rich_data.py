@@ -2534,6 +2534,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/mishpatim-shulchan-aruch-dignity-table.jpg",
     "/art/mishpatim-compassion-cloak-sunset.jpg",
     "/art/mishpatim-helping-burdened-donkey.jpg",
+    "/art/mishpatim-shemittah-shalosh-regalim-bikkurim.jpg",
     "/art/mishpatim-naaseh-venishma-covenant-sinai.jpg",
     "/art/terumah-willing-heart-gifts.jpg",
     "/art/terumah-golden-ark-shulchan.jpg",
@@ -2649,6 +2650,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/mishpatim-shulchan-aruch-dignity-table.jpg": {"mishpatim"},
     "/art/mishpatim-compassion-cloak-sunset.jpg": {"mishpatim", "kedoshim", "behar", "ki-tetzei", "ki-teitzei"},
     "/art/mishpatim-helping-burdened-donkey.jpg": {"mishpatim", "ki-tetzei", "ki-teitzei"},
+    "/art/mishpatim-shemittah-shalosh-regalim-bikkurim.jpg": {"mishpatim", "behar", "behar-bechukotai", "re'eh", "re-eh", "reeh"},
     "/art/mishpatim-naaseh-venishma-covenant-sinai.jpg": {"mishpatim", "shavuot"},
     "/art/terumah-willing-heart-gifts.jpg": {"terumah", "vayakhel", "pekudei", "nasso", "naso"},
     "/art/terumah-golden-ark-shulchan.jpg": {"terumah", "tetzaveh", "vayakhel", "pekudei", "nasso", "naso"},
@@ -2868,8 +2870,8 @@ PARASHA_CURATED_EXTRAS = {
         "/art/samson-wheat-fields.jpg",
         "/art/mishpatim-compassion-cloak-sunset.jpg",
         "/art/mishpatim-helping-burdened-donkey.jpg",
+        "/art/mishpatim-shemittah-shalosh-regalim-bikkurim.jpg",
         "/art/mishpatim-naaseh-venishma-covenant-sinai.jpg",
-        "/art/canaan-olive-groves.jpg",
         "/art/sinai-tablets.jpg",
         "/art/jerusalem-scroll.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -3597,6 +3599,7 @@ ART_CAPTIONS = {
     "/art/mishpatim-shulchan-aruch-dignity-table.jpg": "KeShulchan Aruch — Worker Dignity, Fair Scales & Honoring Parents · Mishpatim",
     "/art/mishpatim-compassion-cloak-sunset.jpg": "Returning a Neighbor's Cloak Before Sunset — Compassion in Law · Mishpatim",
     "/art/mishpatim-helping-burdened-donkey.jpg": "Azov Ta'azov Imo — Helping Unload a Rival's Burdened Donkey · Mishpatim",
+    "/art/mishpatim-shemittah-shalosh-regalim-bikkurim.jpg": "Shemittah Open-Gate Sharing, Sabbath Rest & First Fruits · Mishpatim",
     "/art/mishpatim-naaseh-venishma-covenant-sinai.jpg": "Na'aseh VeNishma — Covenant at Mount Sinai & Twelve Standing Pillars · Mishpatim",
     "/art/terumah-willing-heart-gifts.jpg": "Gifts of a Willing Heart (Nediv Libo) — Building the Mishkan · Terumah",
     "/art/terumah-golden-ark-shulchan.jpg": "The Golden Ark (Aron HaBrit) & Table of Twelve Showbreads · Terumah",
@@ -3774,8 +3777,8 @@ PARASHA_STORY_ARTS = {
         "/art/samson-wheat-fields.jpg",              # Tue · 3rd Aliyah: Agricultural stewardship, property & honest guardianship
         "/art/mishpatim-compassion-cloak-sunset.jpg",# Wed · 4th Aliyah: Compassion for stranger/widow & returning a cloak before sunset
         "/art/mishpatim-helping-burdened-donkey.jpg",# Thu · 5th Aliyah: Helping unload even a rival's donkey & pursuing truth
-        "/art/canaan-olive-groves.jpg",                       # Fri · 6th Aliyah: Sabbatical rest, first fruits & blessing the land
-        "/art/mishpatim-naaseh-venishma-covenant-sinai.jpg",  # Sat · 7th Aliyah: Na'aseh VeNishma — Covenant at Mount Sinai & 12 Pillars
+        "/art/mishpatim-shemittah-shalosh-regalim-bikkurim.jpg", # Fri · 6th Aliyah: Shemittah open-gate sharing, Sabbath rest & First Fruits
+        "/art/mishpatim-naaseh-venishma-covenant-sinai.jpg",     # Sat · 7th Aliyah: Na'aseh VeNishma — Covenant at Mount Sinai & 12 Pillars
     ),
     "terumah": (
         "/art/terumah-willing-heart-gifts.jpg",     # Sun · 1st Aliyah: Gifts of a willing heart — gold, tekhelet, crimson & acacia
@@ -4385,6 +4388,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("garment as a pledge", "by sunset", "sun goes down", "widow or orphan", "oppress a stranger", "creditor", "lend money"), "/art/mishpatim-compassion-cloak-sunset.jpg"),
         (("these are the ordinances", "set before them", "hebrew servant", "go out free", "seventh year", "shulchan aruch", "mishpatim"), "/art/mishpatim-shulchan-aruch-dignity-table.jpg"),
         (("donkey of him who hates", "lying under its burden", "surely help", "stray ox", "enemy's ox", "azov ta'azov", "bribe"), "/art/mishpatim-helping-burdened-donkey.jpg"),
+        (("three times a year", "feast of harvest", "feast of ingathering", "choicest first fruits", "ox and your donkey may rest", "seventh year you shall let it rest"), "/art/mishpatim-shemittah-shalosh-regalim-bikkurim.jpg"),
         (("book of the covenant", "twelve pillars", "we will do and obey", "we will do and hear", "na'aseh venishma", "sapphire", "seventy of the elders"), "/art/mishpatim-naaseh-venishma-covenant-sinai.jpg"),
         # Parashat Yitro — Jethro's Counsel of Judges, Encampment at Sinai (Unity), Matan Torah Thunder & Shofar
         (("jethro heard", "gershom", "eliezer", "bowed down and kissed", "eat bread with moses", "blessed be the lord who has delivered", "vayishma"), "/art/yitro-jethro-moses-reunion-meal.jpg"),

@@ -2394,6 +2394,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Immediately following the thunder of Mount Sinai, Parashat Mishpatim opens with everyday human dignity — proving that true spirituality is measured by how kindly we treat workers, elders, and neighbors.",
         "takeaway": "Set a table where every person is treated with equal dignity — holiness lives in daily kindness.",
     },
+    "/art/mishpatim-shemittah-shalosh-regalim-bikkurim.jpg": {
+        "title": "Mishpatim — Shemittah Open-Gate Sharing, Sabbath Rest for Animals & Joyful First Fruits",
+        "verse_anchor": "Exodus 23:10–19 · Sabbatical Year, Shabbat & Three Festivals",
+        "hotspots": [
+            {"x": 34, "y": 54, "icon": "🌿", "label": "Open Orchard Gate of Shemittah (Ex 23:10–11)", "detail": "Every seventh year, landowners swung their gates wide open so neighbors in need — and even wild gazelles of the field — could share the harvest freely, remembering that the earth belongs to G-d."},
+            {"x": 65, "y": 84, "icon": "🍇", "label": "Joyful First Fruits (Bikkurim) & Three Festivals (Ex 23:14–19)", "detail": "A smiling father and daughter pack a woven basket of pomegranates, grapes, figs, wheat, and olives to celebrate Pesach, Shavuot, and Sukkot in gratitude at Jerusalem."},
+            {"x": 86, "y": 63, "icon": "🕊️", "label": "Sabbath Rest for Every Living Creature (Ex 23:12)", "detail": "An unburdened gray donkey rests peacefully beneath the cool olive shade — Torah compassion extends Shabbat peace even to animals and hired workers."},
+        ],
+        "visual_details": [
+            "Smiling elder swinging open a wooden orchard gate to welcome a mother and child, with a gentle wild gazelle grazing peacefully beside the stone terrace.",
+            "Joyful father and young daughter filling a woven basket with pomegranates, indigo grapes, golden wheat, figs, and olive branches.",
+            "Unburdened gray donkey resting calmly in the shade of an ancient olive tree, with sunlit limestone walls of Jerusalem gleaming on the distant ridge.",
+        ],
+        "torah_meaning": "Parashat Mishpatim weaves generosity, ecological rest (Shemittah), animal kindness (Shabbat), and joyful festival gratitude (Shalosh Regalim) into one living rhythm of freedom.",
+        "takeaway": "Open your gate to share what you have, rest with compassion, and celebrate life's first fruits with joy.",
+    },
 }
 
 
