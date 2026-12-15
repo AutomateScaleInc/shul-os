@@ -2582,6 +2582,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/bechukotai-hekdesh-dedicating-home-field-sanctuary.jpg",
     "/art/bechukotai-erchin-sacred-value-every-soul.jpg",
     "/art/bamidbar-twelve-tribal-banners-encampment.jpg",
+    "/art/bamidbar-tribe-of-levi-guardians-mishkan.jpg",
     "/art/naso-birkat-kohanim-priestly-blessing.jpg",
     "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg",
     "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg",
@@ -2714,6 +2715,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/bechukotai-hekdesh-dedicating-home-field-sanctuary.jpg": {"bechukotai", "behar-bechukotai"},
     "/art/bechukotai-erchin-sacred-value-every-soul.jpg": {"bechukotai", "behar-bechukotai"},
     "/art/bamidbar-twelve-tribal-banners-encampment.jpg": {"bamidbar", "nasso", "naso", "beha'alotcha", "beha-alotcha", "behaalotecha", "balak", "pinchas"},
+    "/art/bamidbar-tribe-of-levi-guardians-mishkan.jpg": {"bamidbar", "nasso", "naso", "korach"},
     "/art/naso-birkat-kohanim-priestly-blessing.jpg": {"nasso", "naso", "bamidbar"},
     "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg": {"beha'alotcha", "beha-alotcha", "behaalotecha", "pinchas"},
     "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg": {"sh'lach", "sh-lach", "shelach", "shlach", "devarim"},
@@ -3103,7 +3105,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/ki-tisa-half-shekel-equal-unity.jpg",
         "/art/yitro-encampment-mount-sinai.jpg",
         "/art/pekudei-mishkan-accounting-moses-blessing.jpg",
-        "/art/negev-desert-pillars.jpg",
+        "/art/bamidbar-tribe-of-levi-guardians-mishkan.jpg",
         "/art/ruth-harvest.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/shavuot-bikkurim-basket.jpg",
@@ -3682,6 +3684,7 @@ ART_CAPTIONS = {
     "/art/bechukotai-hekdesh-dedicating-home-field-sanctuary.jpg": "Hekdesh — Dedicating Homes & Ancestral Fields to the Sanctuary (Lev 27:14–16) · Bechukotai",
     "/art/bechukotai-erchin-sacred-value-every-soul.jpg": "Erchin — The Intrinsic Sacred Value of Every Human Being (Lev 27) · Bechukotai",
     "/art/bamidbar-twelve-tribal-banners-encampment.jpg": "Ish Al Diglo — Twelve Tribal Banners Encamped Around the Mishkan · Bamidbar",
+    "/art/bamidbar-tribe-of-levi-guardians-mishkan.jpg": "Tribe of Levi — Guardians of the Mishkan & Counted from One Month Old (Num 3) · Bamidbar",
     "/art/naso-birkat-kohanim-priestly-blessing.jpg": "Birkat Kohanim — The Threefold Priestly Blessing of Peace (Shalom) · Nasso",
     "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg": "Beha'alotcha — Aaron Kindling the 7-Branch Menorah & Two Silver Trumpets · Beha'alotcha",
     "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg": "Valley of Eshkol — Caleb & Joshua Carrying the Giant Grape Cluster & Tekhelet Tzitzit · Sh'lach",
@@ -3990,7 +3993,7 @@ PARASHA_STORY_ARTS = {
         "/art/ki-tisa-half-shekel-equal-unity.jpg",              # Mon · 2nd Aliyah: Se'u Et Rosh — Counting every soul with love & dignity
         "/art/yitro-encampment-mount-sinai.jpg",                 # Tue · 3rd Aliyah: Four quadrants arrayed in harmony facing the Sanctuary
         "/art/pekudei-mishkan-accounting-moses-blessing.jpg",    # Wed · 4th Aliyah: Levite families safeguarding & carrying the sacred vessels
-        "/art/negev-desert-pillars.jpg",                         # Thu · 5th Aliyah: Ownerless wilderness — Torah belongs to every open heart
+        "/art/bamidbar-tribe-of-levi-guardians-mishkan.jpg",     # Thu · 5th Aliyah: Tribe of Levi — Gershon, Kehat & Merari serving Aaron & counted from one month old (Num 3)
         "/art/ruth-harvest.jpg",                                 # Fri · 6th Aliyah: Preparing for Shavuot & Megillat Ruth's fields of kindness
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Carrying Holiness Wherever We Journey · Shabbat Bamidbar
     ),
@@ -4395,6 +4398,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("blossomed", "almond", "ripe almonds", "staff of aaron", "rod of aaron", "budded", "korach", "twelve rods", "twelve staffs"), "/art/korach-aarons-blossoming-almond-staff.jpg"),
         (("spring up, o well", "song of the well", "ali be'er", "be'er miriam", "well of miriam", "princes dug", "chukat", "red heifer", "parah adumah"), "/art/chukat-song-of-the-well-miriam-spring.jpg"),
         # Sefer Bamidbar — Twelve Tribal Banners, Birkat Kohanim, Aaron Kindling Menorah & Two Silver Trumpets
+        (("advance the tribe of levi", "tribe of levi", "from one month old", "gershon", "kohath", "merari", "duties of the tent of meeting"), "/art/bamidbar-tribe-of-levi-guardians-mishkan.jpg"),
         (("by his standard", "ensigns", "tribal banners", "ish al diglo", "encamp around", "wilderness of sinai", "bamidbar"), "/art/bamidbar-twelve-tribal-banners-encampment.jpg"),
         (("bless you and keep you", "bless you and guard you", "make his face shine", "grant you peace", "birkat kohanim", "priestly blessing", "nasso", "naso"), "/art/naso-birkat-kohanim-priestly-blessing.jpg"),
         (("two silver trumpets", "trumpets of silver", "chatzotzrot", "when you set up the lamps", "light the lamps", "beha'alotcha", "behaalotecha", "rise up, o lord"), "/art/behaalotecha-silver-trumpets-aaron-kindling.jpg"),

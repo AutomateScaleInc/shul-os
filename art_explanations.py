@@ -2682,6 +2682,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Talmud Arakhin 16b and Chassidic masters explain that Tazria's laws of garments and quiet solitude are a loving school of empathy: when we refine our daily 'garments' of speech and action, community peace flourishes.",
         "takeaway": "Keep the soul's daily garments — thought, speech, and deed — clean, warm, and welcoming to everyone around you.",
     },
+    "/art/bamidbar-tribe-of-levi-guardians-mishkan.jpg": {
+        "title": "Bamidbar — Tribe of Levi: Guardians of the Mishkan & Counted from One Month Old",
+        "verse_anchor": "Numbers 3:5–27 · Gershon, Kehat & Merari Serving Aaron Around the Tabernacle",
+        "hotspots": [
+            {"x": 21, "y": 52, "icon": "👶", "label": "Counted from One Month Old (Numbers 3:15)", "detail": "Unlike the other tribes counted from age twenty, the Levites are counted from a single month old — teaching that a Jewish child's sacred dignity and connection to Torah begin from the very cradle."},
+            {"x": 58, "y": 54, "icon": "🧵", "label": "Three Clans: Gershon, Kehat & Merari (Num 3:17–37)", "detail": "White-robed Aaron welcomes Gershon (crimson & blue curtains), Kehat (sky-blue Tekhelet cloth for wrapping sacred vessels), and Merari (acacia poles & silver sockets) — every family carries an irreplaceable share of holiness."},
+            {"x": 86, "y": 52, "icon": "⛺", "label": "Guardians Encamped Around the Mishkan (Num 3:7–8)", "detail": "The Levite tents encircle the white-linen courtyard of the Tent of Meeting in the Sinai wilderness, guarding the Sanctuary day and night for the sake of all Israel."},
+        ],
+        "visual_details": [
+            "Levite parents tenderly holding their swaddled one-month-old infant beside an elder scribe with an unrolled ivory census scroll.",
+            "White-robed Aaron greeting the three Levite clan heads holding crimson tapestries, sky-blue Tekhelet cloth, and acacia beams with gleaming silver sockets.",
+            "White-linen Mishkan courtyard and woven Tent of Meeting surrounded closely by Levite family tents in the sunlit Sinai valley.",
+        ],
+        "torah_meaning": "Rambam (Laws of Shemittah 13:13) concludes that anyone from any tribe whose spirit moves them to dedicate their heart to Torah and service shares the noble calling of the Tribe of Levi.",
+        "takeaway": "Treasure every child from infancy, and discover the unique contribution only your hands can carry for your community.",
+    },
 }
 
 
