@@ -2362,6 +2362,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Before a single commandment is spoken at Sinai, G-d asks for Israel's willing partnership — calling every single Jew to live as a 'Kingdom of Priests', bringing quiet holiness, dignity, and light into everyday life.",
         "takeaway": "Holiness is not reserved for a select few — every person and every home is called to shine.",
     },
+    "/art/mishpatim-naaseh-venishma-covenant-sinai.jpg": {
+        "title": "Mishpatim — Na'aseh VeNishma: The Sinai Covenant & Twelve Standing Stone Pillars",
+        "verse_anchor": "Exodus 24:4–10 · Talmud Shabbat 88a",
+        "hotspots": [
+            {"x": 29, "y": 47, "icon": "📜", "label": "Moses Reading the Book of the Covenant (Sefer HaBrit · Ex 24:4, 7)", "detail": "Standing beside an unhewn limestone altar untouched by iron, Moses reads the Torah's laws of justice, honesty, and compassion aloud so every single member of Israel hears the covenant firsthand."},
+            {"x": 61, "y": 50, "icon": "🪨", "label": "Twelve Unhewn Stone Pillars for the Twelve Tribes (Ex 24:4)", "detail": "Moses erected exactly twelve standing stone pillars (Shteim Esreh Matzevah) in a crescent at the foot of Mount Sinai — honoring every tribe's distinct contribution inside one eternal covenant."},
+            {"x": 72, "y": 74, "icon": "🙌", "label": "'Na'aseh VeNishma!' — We Will Do & We Will Understand (Ex 24:7)", "detail": "The Talmud (Shabbat 88a) marvels that Israel placed 'Na'aseh' (action) BEFORE 'Nishma' (understanding) — proving that wholehearted love and righteous deeds open the deepest doors of wisdom."},
+        ],
+        "visual_details": [
+            "Bearded Moses holding an unrolled plain parchment scroll beside an unhewn desert-limestone altar at sunrise.",
+            "Exactly twelve natural unhewn limestone standing pillars rising in a serene arc along the foot of Mount Sinai.",
+            "Elders, women, fathers, and children lifting open hands together beneath a crystal-clear sapphire-and-gold morning sky (evoking Livnat HaSapir, Ex 24:10).",
+        ],
+        "torah_meaning": "Parashat Mishpatim unites everyday civil ethics (honest trade, kindness to the vulnerable, helping a rival) with the highest spiritual oath in Jewish history: Na'aseh VeNishma — holiness lives in what we actually do.",
+        "takeaway": "Don't wait until every question is solved to do good — act with love first, and deeper understanding will follow.",
+    },
 }
 
 
