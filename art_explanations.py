@@ -2506,6 +2506,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Vayikra elevates personal accountability from shame into noble strength — showing that genuine leadership is proven not by pretending perfection, but by owning mistakes transparently.",
         "takeaway": "Own your mistakes quickly and humbly — honest accountability earns deeper respect than pretending never to err.",
     },
+    "/art/tazria-kohen-compassion-reflection.jpg": {
+        "title": "Tazria — The Kohen's Compassionate Gaze, Quiet Reflection & Judging Favorably",
+        "verse_anchor": "Leviticus 13:2 · Pirkei Avot 1:6, 1:12 · Chassidus on Ahavat Yisrael",
+        "hotspots": [
+            {"x": 34, "y": 50, "icon": "🕊️", "label": "The Kohen's Compassionate Gaze (Ohev Shalom · Lev 13:2)", "detail": "Why must every spiritual diagnosis go specifically to a Kohen — descendant of Aaron who loved and pursued peace? Because only eyes filled with genuine love, patience, and favorable judgment (Dan LeKaf Zechut) can guide true healing."},
+            {"x": 78, "y": 78, "icon": "💧", "label": "Mirror-Still Water & Lilies — Quiet Reflection (Cheshbon HaNefesh)", "detail": "A clear courtyard basin reflecting the golden sunrise sky reminds us that honest, gentle self-reflection — never harsh self-criticism — restores inner clarity and renewal."},
+            {"x": 79, "y": 47, "icon": "🤝", "label": "Restoring Warm Fellowship (Ahavat Yisrael)", "detail": "Two neighbors greet each other warmly along the sunlit olive path — Parashat Tazria teaches that guarding kind speech and welcoming others back with dignity heals the whole community."},
+        ],
+        "visual_details": [
+            "Silver-bearded Kohen in pure white linen seated beneath an ancient olive tree listening warmly to a thoughtful neighbor with his hand over his heart.",
+            "Mirror-still limestone water basin reflecting sunrise clouds, bordered by blooming white courtyard lilies.",
+            "Two smiling neighbors clasping hands warmly along a sunlit Judean terrace pathway.",
+        ],
+        "torah_meaning": "The Torah entrusts spiritual care exclusively to the children of Aaron — teaching that before anyone points out a flaw, their heart must overflow with love, patience, and the desire to see the other person shine.",
+        "takeaway": "Look at others through Aaron's eyes of peace — gentle empathy heals far deeper than harsh judgment.",
+    },
 }
 
 

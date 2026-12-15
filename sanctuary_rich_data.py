@@ -2563,6 +2563,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/shemini-aaron-moses-blessing-israel.jpg",
     "/art/shemini-kosher-table-holiness-daily-life.jpg",
     "/art/tazria-brit-milah-joyful-welcome.jpg",
+    "/art/tazria-kohen-compassion-reflection.jpg",
     "/art/metzora-guarding-speech-clean-words.jpg",
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
     "/art/kedoshim-peah-corner-harvest-chesed.jpg",
@@ -2684,6 +2685,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/shemini-aaron-moses-blessing-israel.jpg": {"shmini", "shemini", "tazria", "emor", "nasso", "naso", "korach"},
     "/art/shemini-kosher-table-holiness-daily-life.jpg": {"shmini", "shemini", "metzora", "kedoshim", "matot", "matot-masei", "reeh", "re'eh", "re-eh"},
     "/art/tazria-brit-milah-joyful-welcome.jpg": {"tazria", "lech-lecha"},
+    "/art/tazria-kohen-compassion-reflection.jpg": {"tazria", "tazria-metzora", "metzora"},
     "/art/metzora-guarding-speech-clean-words.jpg": {"tazria", "metzora", "matot", "matot-masei"},
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": {"achrei-mot", "acharei-mot", "yom-kippur", "v'zot-haberachah", "v-zot-haberachah", "vezot-haberachah"},
     "/art/kedoshim-peah-corner-harvest-chesed.jpg": {"kedoshim", "emor", "behar", "ki-tetzei", "ki-teitzei"},
@@ -2993,7 +2995,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/vayikra-children-learning-torat-kohanim.jpg",
         "/art/shemini-aaron-moses-blessing-israel.jpg",
         "/art/metzora-guarding-speech-clean-words.jpg",
-        "/art/torah-scribe-sofer.jpg",
+        "/art/tazria-kohen-compassion-reflection.jpg",
         "/art/jerusalem-western-wall-dawn.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/jerusalem-scroll.jpg",
@@ -3641,6 +3643,7 @@ ART_CAPTIONS = {
     "/art/shemini-aaron-moses-blessing-israel.jpg": "Yom HaShemini — Aaron & Moses Blessing Israel (Birkat Kohanim) · Shemini",
     "/art/shemini-kosher-table-holiness-daily-life.jpg": "Kashrut & Sanctifying Daily Life — Fins, Scales & Netilat Yadayim · Shemini",
     "/art/tazria-brit-milah-joyful-welcome.jpg": "Welcoming New Life — The Joyful Eighth-Day Covenant (Brit Milah) · Tazria",
+    "/art/tazria-kohen-compassion-reflection.jpg": "The Kohen's Compassionate Gaze, Quiet Reflection & Judging Favorably · Tazria",
     "/art/metzora-guarding-speech-clean-words.jpg": "Shmirat HaLashon — Guarding Speech, Songbird Set Free & Hyssop · Metzora",
     "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg": "Yom Kippur Service — Pure White Linen (Bigdei Lavan) & Ketoret · Achrei Mot",
     "/art/kedoshim-peah-corner-harvest-chesed.jpg": "Pe'ah & Leket — Leaving the Corner of the Golden Harvest in Dignity · Kedoshim",
@@ -3885,7 +3888,7 @@ PARASHA_STORY_ARTS = {
         "/art/vayikra-children-learning-torat-kohanim.jpg",      # Mon · 2nd Aliyah: Nurturing pure children & generations of Torah
         "/art/shemini-aaron-moses-blessing-israel.jpg",          # Tue · 3rd Aliyah: Priestly care, compassion & judging favorably
         "/art/metzora-guarding-speech-clean-words.jpg",          # Wed · 4th Aliyah: Shmirat HaLashon — Guarding kind speech protects community
-        "/art/torah-scribe-sofer.jpg",                           # Thu · 5th Aliyah: Honest self-reflection & gentle spiritual healing
+        "/art/tazria-kohen-compassion-reflection.jpg",           # Thu · 5th Aliyah: The Kohen's compassionate gaze & gentle spiritual reflection
         "/art/jerusalem-western-wall-dawn.jpg",                  # Fri · 6th Aliyah: Restoring dignity, empathy & belonging
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Peaceful Home (Shalom Bayit) · Shabbat Parashat Tazria
     ),
@@ -4376,6 +4379,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         # Parashat Shemini Kashrut, Tazria Covenant Welcome & Metzora Guarding Speech
         (("fins and scales", "snapir", "kaskeset", "sanctify yourselves", "be holy, for i am holy", "kashrut", "kosher", "clean and the unclean"), "/art/shemini-kosher-table-holiness-daily-life.jpg"),
         (("on the eighth day", "brit milah", "covenant of abraham", "newborn", "sandak", "tazria"), "/art/tazria-brit-milah-joyful-welcome.jpg"),
+        (("brought to aaron the priest", "priest shall examine", "priest shall pronounce", "seven days", "pronounce him clean"), "/art/tazria-kohen-compassion-reflection.jpg"),
         (("cedar wood", "hyssop", "scarlet yarn", "living birds", "running water", "spring water", "shmirat halashon", "lashon hara", "metzora"), "/art/metzora-guarding-speech-clean-words.jpg"),
         # Parashat Shmini / Shemini — Eighth Day Priestly Blessing (Aaron & Moses Blessing Israel)
         (("eighth day", "lifted up his hands toward the people", "blessed the people", "glory of the lord appeared to all", "birkat kohanim", "shemini", "shmini"), "/art/shemini-aaron-moses-blessing-israel.jpg"),
