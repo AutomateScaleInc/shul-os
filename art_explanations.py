@@ -2218,6 +2218,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Even when life leads us into unfamiliar chapters far from home, Parashat Vayigash promises we never walk alone — carrying faith, family unity, and Torah turns any journey into a bridge toward renewal.",
         "takeaway": "Pause to pray before major transitions, hold your family close as one soul, and carry seeds of hope wherever you go.",
     },
+    "/art/vayigash-jacob-blessing-pharaoh-nile.jpg": {
+        "title": "Vayigash — Elderly Patriarch Jacob Humbly Blessing Pharaoh & Ending the Famine",
+        "verse_anchor": "Genesis 47:7–10 · Rashi on the Rising Nile & Kibbud Av",
+        "hotspots": [
+            {"x": 38, "y": 47, "icon": "🙌", "label": "Jacob Blessing Pharaoh (VaYevarech Yaakov · Gen 47:7, 10)", "detail": "Genesis 47:7 & 10: Jacob blessed Pharaoh both entering and departing — Rashi explains he blessed Pharaoh that the Nile would rise to meet him and end the famine, and the famine immediately broke in Jacob's merit!"},
+            {"x": 63, "y": 46, "icon": "👑", "label": "Worldly Monarch Bowing Before Spiritual Dignity", "detail": "Even the ruler of Egypt bowed humbly before a 130-year-old shepherd — proving that true nobility flows from character, faith, and blessing others, never from crowns or wealth."},
+            {"x": 91, "y": 58, "icon": "🌊", "label": "The Rising Nile & Joseph Honoring His Father (Kibbud Av)", "detail": "Through the sunlit palace arches the Nile overflows into green banks — while Viceroy Joseph proudly introducing his elderly father models timeless honor for parents (Kibbud Av) at the height of success."},
+        ],
+        "visual_details": [
+            "Silver-bearded 130-year-old Patriarch Jacob leaning lightly on a wooden staff while raising his open right hand in serene spiritual blessing.",
+            "Joseph in modest cream-and-gold linen introducing his father with quiet pride as Pharaoh bows humbly with clasped hands.",
+            "Warm afternoon sunbeams slanting across limestone columns toward tall arched windows overlooking the rising blue Nile River and green palms.",
+        ],
+        "torah_meaning": "Rather than feeling small before Egypt's superpower, Jacob entered Pharaoh's palace bringing blessing — showing Jews in every land (including Brussels!) how to walk with quiet dignity and bring blessing to their neighbors.",
+        "takeaway": "Carry quiet spiritual dignity wherever you walk — and honor your parents proudly at every height of life.",
+    },
 }
 
 

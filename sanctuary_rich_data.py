@@ -2503,6 +2503,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/pharaoh-wagons-jacob-hebron.jpg",
     "/art/vayigash-seventy-souls-beersheba-egypt.jpg",
     "/art/jacob-joseph-reunion-goshen.jpg",
+    "/art/vayigash-jacob-blessing-pharaoh-nile.jpg",
     "/art/jacob-blessing-ephraim-menashe.jpg",
     "/art/jacob-blessing-twelve-tribes.jpg",
     "/art/hebron-machpelah-procession.jpg",
@@ -2712,6 +2713,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/pharaoh-wagons-jacob-hebron.jpg": {"vayigash"},
     "/art/vayigash-seventy-souls-beersheba-egypt.jpg": {"vayigash"},
     "/art/jacob-joseph-reunion-goshen.jpg": {"vayigash", "vayechi"},
+    "/art/vayigash-jacob-blessing-pharaoh-nile.jpg": {"vayigash"},
     "/art/jacob-blessing-ephraim-menashe.jpg": {"vayechi"},
     "/art/jacob-blessing-twelve-tribes.jpg": {"vayechi"},
     "/art/hebron-machpelah-procession.jpg": {"vayechi", "chayei-sara", "chayei-sarah"},
@@ -2759,6 +2761,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/pharaoh-wagons-jacob-hebron.jpg",
         "/art/vayigash-seventy-souls-beersheba-egypt.jpg",
         "/art/jacob-joseph-reunion-goshen.jpg",
+        "/art/vayigash-jacob-blessing-pharaoh-nile.jpg",
         "/art/benjamin-silver-goblet-sack.jpg",
         "/art/joseph-brothers-grain-sacks.jpg",
         "/art/joseph-granaries-famine.jpg",
@@ -3537,6 +3540,7 @@ ART_CAPTIONS = {
     "/art/pharaoh-wagons-jacob-hebron.jpg": "Pharaoh's Cedar Wagons (Agalot) — Jacob's Spirit Revives in Hebron · Vayigash",
     "/art/vayigash-seventy-souls-beersheba-egypt.jpg": "Seventy Souls Depart Beersheba Beneath Covenant Promise ('Al Tira') · Vayigash",
     "/art/jacob-joseph-reunion-goshen.jpg": "Jacob & Joseph Reunited in the Land of Goshen · Vayigash",
+    "/art/vayigash-jacob-blessing-pharaoh-nile.jpg": "Patriarch Jacob Blessing Pharaoh & the Rising Nile · Vayigash",
     "/art/jacob-blessing-ephraim-menashe.jpg": "Jacob Crossing His Hands to Bless Ephraim & Menashe · Vayechi",
     "/art/jacob-blessing-twelve-tribes.jpg": "Patriarch Jacob Gathering All Twelve Tribes in Unity · Vayechi",
     "/art/hebron-machpelah-procession.jpg": "Ascending to Hebron & the Cave of Machpelah (Chazak!) · Vayechi",
@@ -3671,7 +3675,7 @@ PARASHA_STORY_ARTS = {
         "/art/pharaoh-wagons-jacob-hebron.jpg",      # Tue · 3rd Aliyah: Pharaoh's royal wagons (Agalot) revive Jacob
         "/art/vayigash-seventy-souls-beersheba-egypt.jpg", # Wed · 4th Aliyah: Seventy souls depart Beersheba beneath covenant promise
         "/art/jacob-joseph-reunion-goshen.jpg",      # Thu · 5th Aliyah: Joseph harnesses chariot & embraces Jacob in Goshen
-        "/art/joseph-granaries-famine.jpg",          # Fri · 6th Aliyah: Jacob blesses Pharaoh & Joseph sustains the world
+        "/art/vayigash-jacob-blessing-pharaoh-nile.jpg", # Fri · 6th Aliyah: Elderly Jacob blesses Pharaoh & ends the famine
         "/art/shabbat-lights-peace.jpg",             # Sat · 7th Aliyah: Israel settles securely in Goshen & Shabbat peace
     ),
     "vayechi": (
@@ -4375,6 +4379,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("wagons", "carts", "agalot", "spirit of jacob", "revived", "joseph is still alive", "eglah arufah"), "/art/pharaoh-wagons-jacob-hebron.jpg"),
         (("beersheba", "fear not to go down", "do not fear going down", "seventy", "threescore and ten", "make of you a great nation"), "/art/vayigash-seventy-souls-beersheba-egypt.jpg"),
         (("goshen", "harnessed his chariot", "made ready his chariot", "fell on his neck", "wept on his neck", "now let me die"), "/art/jacob-joseph-reunion-goshen.jpg"),
+        (("jacob blessed pharaoh", "blessed pharaoh", "how many are the days", "hundred and thirty years", "set him before pharaoh"), "/art/vayigash-jacob-blessing-pharaoh-nile.jpg"),
         # Parashat Vayeshev & Miketz — exact chapter-by-chapter visual storytelling
         (("twenty", "silver", "midianite", "merchant", "sold joseph", "sold him"), "/art/joseph-silver-coins-midianites.jpg"),
         (("tore his", "rent his", "sackcloth", "mourned", "refused to be comforted", "wild beast", "dipped the tunic", "slaughtered a kid"), "/art/jacob-torn-coat-hebron.jpg"),
