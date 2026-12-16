@@ -3034,6 +3034,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Genesis 18:23–32 reveals the twin pillars of Jewish spiritual greatness: speaking up boldly for justice and compassion for others while remaining deeply humble inside ('I am but dust and ashes').",
         "takeaway": "Speak a generous word in defense of someone today and look for the quiet good hiding inside every person you meet.",
     },
+    "/art/vayera-beer-sheva-covenant-peace-eshel-inn.jpg": {
+        "title": "Vayera — Be'er Sheva Covenant of Peace & Abraham's Eshel Inn",
+        "verse_anchor": "Genesis 21:22–34 · Seven Ewe Lambs at the Well & Planting the Welcoming Eshel",
+        "hotspots": [
+            {"x": 26, "y": 54, "icon": "🤝", "label": "Covenant of Peace & Seven Ewe Lambs at Be'er Sheva (Gen 21:27–31)", "detail": "Beside the overflowing stone well and seven gentle ewe lambs (Sheva Kevasot), Abraham and King Abimelech clasp hands in a solemn pact of honesty and neighborly peace — giving Be'er Sheva ('Well of the Seven') its eternal name."},
+            {"x": 65, "y": 60, "icon": "🌴", "label": "Abraham's Eshel — Food, Drink & Lodging for All (Gen 21:33)", "detail": "Beneath newly planted tamarisk trees and an open awning, Abraham's household welcomes desert travelers with flatbread, dates, olives, cool water, and shaded mats — fulfilling the Talmud's acronym E-Sh-L (Achilah, Shtiyah, Linah)."},
+            {"x": 84, "y": 34, "icon": "🏜️", "label": "Calling in the Name of G-d Across the Negev (Gen 21:33)", "detail": "Warm afternoon light illuminates the amber Negev hills beyond the green oasis — showing how generous hospitality transforms a dry wilderness into a living proclamation of 'Hashem Kel Olam,' G-d of the entire universe."},
+        ],
+        "visual_details": [
+            "Silver-bearded Abraham and King Abimelech clasping hands beside a circular stone well, overflowing water trough, and seven white ewe lambs.",
+            "Travelers seated on woven mats beneath tamarisk trees and an open canvas awning enjoying flatbread, dates, olives, and cool water.",
+            "Rolling sunlit amber hills of the Negev desert stretching beneath warm afternoon clouds.",
+        ],
+        "torah_meaning": "After resolving a dispute over water through transparent honesty rather than force, Abraham planted an Eshel — an open-door oasis inn — teaching that the truest way to proclaim G-d's Name is through generosity that nourishes every soul.",
+        "takeaway": "Turn an ordinary table or workspace into a small Eshel today — offer someone warmth, honest speech, and genuine welcome.",
+    },
 }
 
 
