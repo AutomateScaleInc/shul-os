@@ -2746,6 +2746,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Balak teaches two intertwined lessons: treat every living creature with gentleness and gratitude, and remember that our speech is sacred — only words aligned with truth and blessing endure.",
         "takeaway": "When an unexpected obstacle blocks your path, pause in humility and speak only words that lift others up.",
     },
+    "/art/balak-gardens-riverside-cedars-star-jacob.jpg": {
+        "title": "Balak — Gardens Beside a River, Cedars Beside Water & The Star of Jacob",
+        "verse_anchor": "Numbers 24:6–17 · Flourishing Homes, Living Roots & Darach Kochav MiYaakov",
+        "hotspots": [
+            {"x": 19, "y": 61, "icon": "🌴", "label": "'Like Palm-Groves & Gardens Beside a River' (Num 24:6)", "detail": "Blooming gardens, date palms, and peaceful linen tents rise along sunlit stone terraces — the Talmud (Sanhedrin 105b) teaches that Balaam's blessing became the enduring synagogues and study halls of Israel."},
+            {"x": 55, "y": 68, "icon": "🌲", "label": "'Like Cedars Beside the Water' (Num 24:6–7)", "detail": "Deeply rooted ancient cedars drink directly from crystal-clear flowing waters — Rashi and the Sages compare a Jew anchored in Torah to a cedar planted beside a river: no storm can uproot it."},
+            {"x": 84, "y": 14, "icon": "⭐", "label": "'A Star Shall Step Forth from Jacob' (Darach Kochav MiYaakov · Num 24:17)", "detail": "A single luminous morning star shines over the quiet hills at dawn — Rambam (Laws of Kings 11:1) cites this verse as the Torah's timeless promise of universal peace, wisdom, and redemption."},
+        ],
+        "visual_details": [
+            "Flowering riverside gardens, date palms, stone terraces, and cream-linen tents where modest families stroll peacefully.",
+            "Two majestic ancient cedar trees with deep roots drinking directly from a shimmering sapphire-emerald river.",
+            "One single brilliant golden morning star shining in the deep sapphire sky above rose-gold dawn clouds.",
+        ],
+        "torah_meaning": "Out of words originally hired to curse, Heaven poured forth Israel's daily morning greeting ('Mah Tovu') and our brightest vision of flourishing Jewish life rooted beside the living waters of Torah.",
+        "takeaway": "Sink your roots beside living wisdom and community warmth — then every season bears fragrance and peace.",
+    },
 }
 
 

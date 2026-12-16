@@ -4075,7 +4075,7 @@ function weaveLivingShow(d) {
     '/art/emor-sacred-festivals-omer-counting.jpg', '/art/behar-shemittah-yovel-shofar-liberty.jpg', '/art/behar-sixth-year-triple-harvest-trust.jpg', '/art/behar-avodai-hem-spiritual-liberty.jpg', '/art/bechukotai-im-bechukotai-peace-rain-blessing.jpg', '/art/bechukotai-threshing-meets-vintage-peace.jpg', '/art/bechukotai-land-sabbath-rest-teshuvah.jpg', '/art/bechukotai-remembering-covenant-exile-hope.jpg', '/art/bechukotai-hekdesh-dedicating-home-field-sanctuary.jpg', '/art/bechukotai-erchin-sacred-value-every-soul.jpg',
     '/art/bamidbar-twelve-tribal-banners-encampment.jpg', '/art/bamidbar-tribe-of-levi-guardians-mishkan.jpg', '/art/naso-birkat-kohanim-priestly-blessing.jpg', '/art/behaalotecha-silver-trumpets-aaron-kindling.jpg',
     '/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg', '/art/korach-aarons-blossoming-almond-staff.jpg', '/art/chukat-song-of-the-well-miriam-spring.jpg', '/art/chukat-aaron-mount-hor-eleazar-peace.jpg', '/art/chukat-zot-hatorah-tent-of-wisdom-arnon.jpg',
-    '/art/balak-mah-tovu-tents-of-jacob.jpg', '/art/balak-narrow-vineyard-path-humble-speech.jpg', '/art/pinchas-daughters-zelophehad-justice.jpg', '/art/matot-sacred-word-keeping-promises.jpg', '/art/masei-forty-two-journeys-cities-of-refuge.jpg',
+    '/art/balak-mah-tovu-tents-of-jacob.jpg', '/art/balak-narrow-vineyard-path-humble-speech.jpg', '/art/balak-gardens-riverside-cedars-star-jacob.jpg', '/art/pinchas-daughters-zelophehad-justice.jpg', '/art/matot-sacred-word-keeping-promises.jpg', '/art/masei-forty-two-journeys-cities-of-refuge.jpg',
     '/art/devarim-moses-farewell-teaching-jordan.jpg', '/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg', '/art/eikev-seven-species-birkat-hamazon-gratitude.jpg',
     '/art/reeh-open-hand-tzedakah-festival-joy.jpg', '/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg', '/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg',
     '/art/ki-tavo-bikkurim-joyful-procession-jerusalem.jpg', '/art/nitzavim-all-israel-standing-together-choose-life.jpg', '/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg',
@@ -4916,7 +4916,7 @@ function getLivingOverlaySvg(artUrl) {
       ).join('')}
     </svg>`;
   }
-  if (a.includes('galilee-kinneret') || a.includes('jacob-camp-night') || a.includes('daniel-babylon') || a.includes('bo-kiddush-hachodesh-new-moon') || a.includes('bechukotai-remembering-covenant-exile-hope')) {
+  if (a.includes('galilee-kinneret') || a.includes('jacob-camp-night') || a.includes('daniel-babylon') || a.includes('bo-kiddush-hachodesh-new-moon') || a.includes('bechukotai-remembering-covenant-exile-hope') || a.includes('balak-gardens-riverside-cedars-star-jacob')) {
     return `<svg class="living-overlay-svg" viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice">
       ${[[80,32,2.1,0],[155,46,1.7,0.6],[240,26,2.3,1.1],[325,38,1.9,1.7],[420,24,2.4,0.4],[505,42,1.8,1.4]].map(([x,y,r,d]) =>
         `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff6d4" style="transform-origin:${x}px ${y}px;animation:starTwinkle ${2.3+(d%1.3)}s ease-in-out ${d}s infinite"/>`

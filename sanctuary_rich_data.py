@@ -2592,6 +2592,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/chukat-zot-hatorah-tent-of-wisdom-arnon.jpg",
     "/art/balak-mah-tovu-tents-of-jacob.jpg",
     "/art/balak-narrow-vineyard-path-humble-speech.jpg",
+    "/art/balak-gardens-riverside-cedars-star-jacob.jpg",
     "/art/pinchas-daughters-zelophehad-justice.jpg",
     "/art/matot-sacred-word-keeping-promises.jpg",
     "/art/masei-forty-two-journeys-cities-of-refuge.jpg",
@@ -2728,6 +2729,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/chukat-zot-hatorah-tent-of-wisdom-arnon.jpg": {"chukat", "chukas"},
     "/art/balak-mah-tovu-tents-of-jacob.jpg": {"balak"},
     "/art/balak-narrow-vineyard-path-humble-speech.jpg": {"balak"},
+    "/art/balak-gardens-riverside-cedars-star-jacob.jpg": {"balak"},
     "/art/pinchas-daughters-zelophehad-justice.jpg": {"pinchas", "masei", "matot-masei"},
     "/art/matot-sacred-word-keeping-promises.jpg": {"matot", "matot-masei"},
     "/art/masei-forty-two-journeys-cities-of-refuge.jpg": {"masei", "matot-masei", "shoftim"},
@@ -3233,7 +3235,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/balak-narrow-vineyard-path-humble-speech.jpg",
         "/art/jordan-valley-dawn.jpg",
         "/art/shabbat-lights-peace.jpg",
-        "/art/jerusalem-scroll.jpg",
+        "/art/balak-gardens-riverside-cedars-star-jacob.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/canaan-olive-groves.jpg",
         "/art/promised-land.jpg",
@@ -3700,6 +3702,7 @@ ART_CAPTIONS = {
     "/art/chukat-zot-hatorah-tent-of-wisdom-arnon.jpg": "'Zot HaTorah' — Tent of Dedicated Wisdom, Valleys of Arnon & The Leaders' Well · Chukat",
     "/art/balak-mah-tovu-tents-of-jacob.jpg": "Mah Tovu Ohalecha Yaakov — The Goodly Tents & Sanctuaries of Israel · Balak",
     "/art/balak-narrow-vineyard-path-humble-speech.jpg": "The Narrow Vineyard Path, Compassion for Creation & Humbled Speech · Balak",
+    "/art/balak-gardens-riverside-cedars-star-jacob.jpg": "Gardens Beside a River, Cedars Beside Water & The Star of Jacob (Num 24:6–17) · Balak",
     "/art/pinchas-daughters-zelophehad-justice.jpg": "Ken Benot Tzelofchad Dovrot — Five Wise Sisters Advocating for Eretz Yisrael · Pinchas",
     "/art/matot-sacred-word-keeping-promises.jpg": "Lo Yachel Devaro — Keeping One's Sacred Word & Mutual Responsibility (Arvut) · Matot",
     "/art/masei-forty-two-journeys-cities-of-refuge.jpg": "Eleh Masei — Forty-Two Journeys & the Welcoming City of Refuge · Chazak Sefer Bamidbar",
@@ -4102,7 +4105,7 @@ PARASHA_STORY_ARTS = {
         "/art/balak-narrow-vineyard-path-humble-speech.jpg",     # Tue · 3rd Aliyah: Narrow vineyard lane, Tza'ar Ba'alei Chaim & humbled speech (Num 22:32-23:5)
         "/art/jordan-valley-dawn.jpg",                           # Wed · 4th Aliyah: Overlooking the lush Jordan Valley toward the Promised Land
         "/art/shabbat-lights-peace.jpg",                         # Thu · 5th Aliyah: Shalom Bayit — Sanctifying every home with warmth & respect
-        "/art/jerusalem-scroll.jpg",                             # Fri · 6th Aliyah: Reciting 'Mah Tovu' each morning upon entering the Synagogue
+        "/art/balak-gardens-riverside-cedars-star-jacob.jpg",    # Fri · 6th Aliyah: Gardens beside a river, cedars beside water & Star of Jacob (Num 24:6-17)
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Eternal Blessing Over Israel · Shabbat Parashat Balak
     ),
     "pinchas": (
@@ -4398,6 +4401,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("hear, o israel", "shema yisrael", "teach them diligently", "veshinantam", "sign upon your hand", "frontlets", "doorposts of your house", "mezuzah", "tefillin", "vaetchanan", "comfort ye", "nachamu"), "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg"),
         (("land of wheat", "seven species", "shivat haminim", "eat and be satisfied", "birkat hamazon", "grace after meals", "not by bread alone", "eikev", "ekev"), "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg"),
         # Completing Sefer Bamidbar — Balak (Mah Tovu), Pinchas (Daughters of Zelophehad), Matot (Sacred Word & Arvut), Masei (42 Journeys & Cities of Refuge)
+        (("palm-groves", "gardens beside a river", "cedars beside the water", "star rises from jacob", "star shall step forth", "darach kochav"), "/art/balak-gardens-riverside-cedars-star-jacob.jpg"),
         (("beaten your jenny", "shied away", "lane between the vineyards", "vineyard", "word that god puts in my mouth", "put a word in balaam"), "/art/balak-narrow-vineyard-path-humble-speech.jpg"),
         (("how goodly are your tents", "mah tovu", "your tents, o jacob", "cedar trees beside", "winding brooks", "balak", "balaam"), "/art/balak-mah-tovu-tents-of-jacob.jpg"),
         (("zelophehad", "tzelofchad", "speak rightly", "mahlah", "tirzah", "daughters of", "inheritance among", "covenant of peace", "brit shalom", "pinchas"), "/art/pinchas-daughters-zelophehad-justice.jpg"),
