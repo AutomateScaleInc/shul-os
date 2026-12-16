@@ -2762,6 +2762,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Out of words originally hired to curse, Heaven poured forth Israel's daily morning greeting ('Mah Tovu') and our brightest vision of flourishing Jewish life rooted beside the living waters of Torah.",
         "takeaway": "Sink your roots beside living wisdom and community warmth — then every season bears fragrance and peace.",
     },
+    "/art/masei-father-child-remembering-wilderness-stations.jpg": {
+        "title": "Masei — Remembering Every Station of the Journey: Rashi's Father & Child Parable",
+        "verse_anchor": "Numbers 33:1–38 · The 42 Wilderness Encampments & Every Step's Purpose",
+        "hotspots": [
+            {"x": 36, "y": 49, "icon": "📜", "label": "Rashi's Parable: A Father Remembering Every Stop (Num 33:1)", "detail": "Rashi compares the 42 journeys to a loving king retracing the road with his healed child: 'Here we rested, here you found cool water, here I carried you' — gratitude turns every past mile into a testament of kindness."},
+            {"x": 68, "y": 66, "icon": "⛺", "label": "42 Stations of Spiritual Growth (Baal Shem Tov · Num 33:20–36)", "detail": "The Baal Shem Tov teaches that every person travels through 42 life stages from birth to fulfillment — each desert oasis and encampment teaches strength needed for the next stage."},
+            {"x": 83, "y": 38, "icon": "🌿", "label": "Every Faithful Step Leads Homeward (Eretz Yisrael · Num 33)", "detail": "Beyond the final golden ridge shine the terraced green hills of the Land of Israel — showing that no faithful step through the wilderness is ever wasted."},
+        ],
+        "visual_details": [
+            "Loving bearded father resting a gentle hand on his young son's shoulder as they hold an unrolled blank ivory journey scroll together on a desert overlook.",
+            "Sunlit winding desert trail linking palm-shaded oases and tidy cream-linen tent encampments through sandstone canyons.",
+            "Lush terraced green hillsides of the Land of Israel glowing softly under warm morning sunlight on the horizon.",
+        ],
+        "torah_meaning": "Parashat Masei records every encampment by name — even the difficult ones — to teach that looking back with gratitude transforms our personal history into wisdom and confidence for tomorrow.",
+        "takeaway": "Pause to remember the quiet turning points that carried you here — every chapter of your journey has prepared you for home.",
+    },
 }
 
 
