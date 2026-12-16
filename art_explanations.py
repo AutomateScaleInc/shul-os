@@ -2890,6 +2890,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "The Alter Rebbe's famous Elul parable teaches that during the weeks of Nitzavim and Vayeilech, Heaven meets us out in the everyday field with an open smile — making prayer, Tzedakah, and Teshuvah deeply joyful and close.",
         "takeaway": "Step into the day with a small coin of Tzedakah and an open heart — the King is already out in the field waiting to greet you.",
     },
+    "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg": {
+        "title": "Ha'azinu — Aseret Yemei Teshuvah: Reconciliation, Mercy & Returning With Whole Heart",
+        "verse_anchor": "Deuteronomy 32:36 & Shabbat Shuvah (Hosea 14:2) · Mishnah Yoma 8:9 Forgiveness & Renewal",
+        "hotspots": [
+            {"x": 31, "y": 56, "icon": "🤝", "label": "Reconciliation Between Friends (Mishnah Yoma 8:9)", "detail": "Beneath an autumn pomegranate tree, two bearded friends clasp hands with radiant smiles — the Mishnah teaches that Yom Kippur only atones for wrongs between people once we first apologize and make peace with our neighbor."},
+            {"x": 81, "y": 74, "icon": "💧", "label": "Living Waters, Prayer & Sweet Renewal (Aseret Yemei Teshuvah)", "detail": "Beside a sparkling limestone spring fountain, an elder and young family gather with prayer books, crisp apples, and golden honey — washing away past mistakes and stepping into a sweet New Year."},
+            {"x": 85, "y": 26, "icon": "🕊️", "label": "White Curtains of Shabbat Shuvah & Yom Kippur (Hosea 14:2)", "detail": "Across the olive valley stands a sunlit stone synagogue draped in pure white linen curtains — welcoming the whole community into Shabbat Shuvah ('Return, O Israel!') and Yom Kippur's pure mercy."},
+        ],
+        "visual_details": [
+            "Two bearded friends clasping hands warmly in forgiveness beneath an autumn pomegranate tree heavy with ruby fruit.",
+            "Elder and young family holding leather prayer books beside a carved stone spring fountain, basket of apples, and golden honey jar.",
+            "Sunlit limestone synagogue perched on the hillside with billowing pure white linen curtains framed in its open doorway.",
+        ],
+        "torah_meaning": "Parashat Ha'azinu is read during the Ten Days of Teshuvah (Shabbat Shuvah): before standing before Heaven on Yom Kippur, Torah asks us to heal our earthly friendships with humility, honesty, and warmth.",
+        "takeaway": "Reach out to forgive or ask forgiveness today — a reconciled heart opens every gate of Heaven.",
+    },
 }
 
 

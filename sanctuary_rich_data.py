@@ -2614,6 +2614,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/nitzavim-selichot-elul-dawn-open-heart.jpg",
     "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg",
     "/art/haazinu-song-of-heaven-earth-rain-dew.jpg",
+    "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg",
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg",
     "/art/chayei-sara-rebecca-kindness-well-camels.jpg",
     "/art/toldot-isaac-wells-of-peace-rechovot.jpg",
@@ -2759,6 +2760,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/nitzavim-selichot-elul-dawn-open-heart.jpg": {"nitzavim", "vayeilech", "nitzavim-vayeilech"},
     "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg": {"vayeilech", "nitzavim-vayeilech"},
     "/art/haazinu-song-of-heaven-earth-rain-dew.jpg": {"ha'azinu", "ha-azinu", "haazinu"},
+    "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg": {"ha'azinu", "ha-azinu", "haazinu", "vayeilech"},
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg": {"v'zot-haberachah", "v-zot-haberachah", "vezot-haberachah", "simchat-torah"},
     "/art/chayei-sara-rebecca-kindness-well-camels.jpg": {"chayei-sara", "chayei-sarah"},
     "/art/toldot-isaac-wells-of-peace-rechovot.jpg": {"toldot"},
@@ -3447,7 +3449,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/haazinu-song-of-heaven-earth-rain-dew.jpg",
         "/art/rosh-hashanah-shofar.jpg",
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
-        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg",
         "/art/jonah-sea.jpg",
         "/art/yom-kippur-white-ark.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -3458,7 +3460,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/haazinu-song-of-heaven-earth-rain-dew.jpg",
         "/art/rosh-hashanah-shofar.jpg",
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
-        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg",
         "/art/jonah-sea.jpg",
         "/art/yom-kippur-white-ark.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -3469,7 +3471,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/haazinu-song-of-heaven-earth-rain-dew.jpg",
         "/art/rosh-hashanah-shofar.jpg",
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
-        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg",
         "/art/jonah-sea.jpg",
         "/art/yom-kippur-white-ark.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -3740,6 +3742,7 @@ ART_CAPTIONS = {
     "/art/nitzavim-selichot-elul-dawn-open-heart.jpg": "Elul Selichot Dawn — Opening the Heart & 'The King Is in the Field' · Nitzavim / Vayeilech",
     "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg": "Hakhel & the 613th Mitzvah — Assembling Every Generation & Writing a Sefer Torah · Vayeilech",
     "/art/haazinu-song-of-heaven-earth-rain-dew.jpg": "Ha'Azinu — Moses's Song of Heaven & Earth, Gentle Dew & Eagle's Wings · Ha'Azinu",
+    "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg": "Aseret Yemei Teshuvah — Reconciliation, Mercy & Returning With Whole Heart · Ha'Azinu",
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg": "Simchat Torah & V'Zot HaBerachah — Dancing in Joy & Beginning Genesis Anew · Simchat Torah",
     "/art/chayei-sara-rebecca-kindness-well-camels.jpg": "Rebecca's Unprompted Kindness (Chesed) at the Well of Aram Naharaim · Chayei Sara",
     "/art/toldot-isaac-wells-of-peace-rechovot.jpg": "Rechovot — Isaac Reopening Abraham's Wells & Choosing Peace Over Strife · Toldot",
@@ -4289,7 +4292,7 @@ PARASHA_STORY_ARTS = {
         "/art/haazinu-song-of-heaven-earth-rain-dew.jpg",        # Sun · 1st Aliyah (2nd Day Rosh Hashanah): Song of Heaven & Earth, Dew & Eagle's Wings
         "/art/rosh-hashanah-shofar.jpg",                         # Mon · 2nd Aliyah: Ten Days of Teshuvah — Awakening the Heart With the Shofar
         "/art/devarim-moses-farewell-teaching-jordan.jpg",       # Tue · 3rd Aliyah: 'Remember the Days of Old; Ask Your Elders' (Deut 32:7)
-        "/art/jerusalem-western-wall-dawn.jpg",                  # Wed · 4th Aliyah: Aseret Yemei Teshuvah — Returning With Whole Heart
+        "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg", # Wed · 4th Aliyah: Aseret Yemei Teshuvah — Reconciliation & Returning With Whole Heart
         "/art/jonah-sea.jpg",                                    # Thu · 5th Aliyah: Book of Jonah & Universal Compassion Entering Yom Kippur
         "/art/yom-kippur-white-ark.jpg",                         # Fri · 6th Aliyah: Preparing Pure Hearts for Shabbat Shuvah & Yom Kippur
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah (SHABBAT SHUVAH): 'Return, O Israel!' · Peace & Renewal
@@ -4298,7 +4301,7 @@ PARASHA_STORY_ARTS = {
         "/art/haazinu-song-of-heaven-earth-rain-dew.jpg",
         "/art/rosh-hashanah-shofar.jpg",
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
-        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg",
         "/art/jonah-sea.jpg",
         "/art/yom-kippur-white-ark.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -4307,7 +4310,7 @@ PARASHA_STORY_ARTS = {
         "/art/haazinu-song-of-heaven-earth-rain-dew.jpg",
         "/art/rosh-hashanah-shofar.jpg",
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
-        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg",
         "/art/jonah-sea.jpg",
         "/art/yom-kippur-white-ark.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -4408,6 +4411,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
     # Granular, story-accurate scene rules (specific Vayeshev/Miketz/Vayigash/Vayechi moments first!)
     keyword_rules = [
         # Completing 54/54 Parashiyot — Ha'Azinu, V'Zot HaBerachah (Simchat Torah), Chayei Sara (Rebecca at the Well), Toldot (Isaac's Wells of Peace)
+        (("vindicate his people", "compassion on his servants", "shabbat shuvah", "ten days of teshuvah", "aseret yemei teshuvah", "reconcile"), "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg"),
         (("give ear, o heavens", "drop as the rain", "distill as the dew", "eagle that stirs", "ha'azinu", "haazinu", "remember the days of old"), "/art/haazinu-song-of-heaven-earth-rain-dew.jpg"),
         (("this is the blessing", "v'zot haberachah", "vezot haberachah", "simchat torah", "hakafot", "torah that moses commanded", "eyes of all israel"), "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg"),
         (("draw for your camels", "ten camels", "rebecca", "rivkah", "pitcher", "trough", "chayei sara", "chayei sarah", "eliezer"), "/art/chayei-sara-rebecca-kindness-well-camels.jpg"),
