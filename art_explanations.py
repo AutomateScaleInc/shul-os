@@ -3018,6 +3018,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "In Genesis 17:1–5, G-d adds the letter Hei — the breath of Divine compassion — into Avram and Sarai's names, elevating them to Avraham and Sarah: a household whose covenant embraces both Israel and blessing for all nations.",
         "takeaway": "See the quiet dignity in someone who feels overlooked today — compassion is where the covenant comes alive.",
     },
+    "/art/vayera-abraham-plea-mercy-justice-hebron.jpg": {
+        "title": "Vayera — Abraham's Plea for Justice & Mercy and Hospitality at the Gate",
+        "verse_anchor": "Genesis 18:22–19:3 · 'Shall Not the Judge of All the Earth Do Justice?' & Hachnasat Orchim",
+        "hotspots": [
+            {"x": 36, "y": 50, "icon": "🙏", "label": "Abraham's Humble Plea for Mercy (Gen 18:23–32)", "detail": "Standing beside an ancient Hebron olive tree with one hand over his heart, Abraham pleads with courage and humility ('I am but dust and ashes') for the sake of fifty, forty, thirty, twenty, and even ten righteous souls."},
+            {"x": 75, "y": 71, "icon": "🫓", "label": "Hospitality & Unleavened Bread at the Gate (Gen 19:1–3)", "detail": "In the stone courtyard beside the town gate below, Lot pours cool water and serves crisp unleavened flatbreads (Matzot — Rashi notes it was Passover) to weary travelers, showing Abraham's lesson of Hachnasat Orchim taking root."},
+            {"x": 77, "y": 34, "icon": "🌅", "label": "Overlooking the Jordan Valley in Twilight Prayer (Gen 18:22)", "detail": "Before the wide terraced green plains stretching toward Moab, Abraham refuses to stand indifferent to the fate of strangers — modeling the Jewish obligation to pray and advocate for mercy even for distant cities."},
+        ],
+        "visual_details": [
+            "Silver-bearded Abraham on a limestone Hebron overlook beneath a gnarled olive tree, hand on heart in compassionate prayer.",
+            "Lot beside an arched stone town gateway pouring water from a terracotta pitcher and offering round flatbreads to two seated travelers.",
+            "A serene golden-hour panorama of terraced green fields across the Jordan Valley rising toward warm misty hills.",
+        ],
+        "torah_meaning": "Genesis 18:23–32 reveals the twin pillars of Jewish spiritual greatness: speaking up boldly for justice and compassion for others while remaining deeply humble inside ('I am but dust and ashes').",
+        "takeaway": "Speak a generous word in defense of someone today and look for the quiet good hiding inside every person you meet.",
+    },
 }
 
 
