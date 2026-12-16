@@ -2778,6 +2778,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Masei records every encampment by name — even the difficult ones — to teach that looking back with gratitude transforms our personal history into wisdom and confidence for tomorrow.",
         "takeaway": "Pause to remember the quiet turning points that carried you here — every chapter of your journey has prepared you for home.",
     },
+    "/art/masei-levite-teaching-cities-open-gates-refuge.jpg": {
+        "title": "Masei — The 48 Levite Teaching Cities, Open Greenbelts & Sanctuary of Refuge",
+        "verse_anchor": "Numbers 35:1–29 · Migrash Open Greenbelts, Torah Mentors & Fair Assembly Justice",
+        "hotspots": [
+            {"x": 18, "y": 56, "icon": "🌿", "label": "Sacred Greenbelts Around 48 Levite Cities (Migrash · Num 35:2–5)", "detail": "Pastures, wildflower meadows, and olive groves encircle the hilltop Levite city — the Torah's original urban green-space law protecting natural beauty, clean air, and open land around every community."},
+            {"x": 49, "y": 59, "icon": "🕊️", "label": "Levite Teachers Welcoming the Traveler (Arei Miklat · Makkot 10a)", "detail": "At wide-open gates approached by a smooth highway, white-clad Levite teachers greet a weary traveler with cool water — Talmud Makkot 10a teaches that a City of Refuge is a sanctuary of Torah teachers where lives are protected, healed, and rebuilt."},
+            {"x": 85, "y": 68, "icon": "⚖️", "label": "Fair Deliberation Before the Assembly (Num 35:12, 24)", "detail": "Beneath a vine-draped stone portico, four community elders study calmly around a stone table — guaranteeing unhurried due process, truth, and compassionate restorative justice."},
+        ],
+        "visual_details": [
+            "Open terraced greenbelt pastures, grazing sheep, and olive groves surrounding a sunlit limestone Judean hilltop city.",
+            "Two white-clad Levite teachers offering a clay cup of cool water with open welcoming arms to a weary traveler at the wide-open stone gate.",
+            "Four white-bearded community elders deliberating calmly with blank parchment scrolls under a vine-draped arched portico.",
+        ],
+        "torah_meaning": "Talmud Makkot 10a explains why all six Cities of Refuge were chosen from the 48 Levite cities: the finest refuge for a wounded soul is not isolation, but wise teachers, open green beauty, and fair community.",
+        "takeaway": "Build open gates of welcome, calm listening, and restorative kindness wherever you live — Chazak, Chazak, VeNitchazek!",
+    },
 }
 
 

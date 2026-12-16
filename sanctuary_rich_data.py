@@ -2597,6 +2597,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/matot-sacred-word-keeping-promises.jpg",
     "/art/masei-forty-two-journeys-cities-of-refuge.jpg",
     "/art/masei-father-child-remembering-wilderness-stations.jpg",
+    "/art/masei-levite-teaching-cities-open-gates-refuge.jpg",
     "/art/devarim-moses-farewell-teaching-jordan.jpg",
     "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg",
     "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg",
@@ -2735,6 +2736,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/matot-sacred-word-keeping-promises.jpg": {"matot", "matot-masei"},
     "/art/masei-forty-two-journeys-cities-of-refuge.jpg": {"masei", "matot-masei", "shoftim"},
     "/art/masei-father-child-remembering-wilderness-stations.jpg": {"masei", "matot-masei", "devarim"},
+    "/art/masei-levite-teaching-cities-open-gates-refuge.jpg": {"masei", "matot-masei", "shoftim"},
     "/art/devarim-moses-farewell-teaching-jordan.jpg": {"devarim", "vaetchanan", "nitzavim", "vayeilech", "nitzavim-vayeilech", "ha'azinu", "ha-azinu", "haazinu", "v'zot-haberachah", "v-zot-haberachah", "vezot-haberachah"},
     "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg": {"vaetchanan", "eikev", "ekev"},
     "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg": {"eikev", "ekev", "ki-tavo"},
@@ -3270,7 +3272,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/canaan-olive-groves.jpg",
         "/art/pinchas-daughters-zelophehad-justice.jpg",
         "/art/jordan-valley-dawn.jpg",
-        "/art/jerusalem-scroll.jpg",
+        "/art/masei-levite-teaching-cities-open-gates-refuge.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/promised-land.jpg",
         "/art/hebron-oaks-mamre.jpg",
@@ -3709,6 +3711,7 @@ ART_CAPTIONS = {
     "/art/matot-sacred-word-keeping-promises.jpg": "Lo Yachel Devaro — Keeping One's Sacred Word & Mutual Responsibility (Arvut) · Matot",
     "/art/masei-forty-two-journeys-cities-of-refuge.jpg": "Eleh Masei — Forty-Two Journeys & the Welcoming City of Refuge · Chazak Sefer Bamidbar",
     "/art/masei-father-child-remembering-wilderness-stations.jpg": "Remembering Every Station of the 42 Journeys — Rashi's Father & Child Parable · Masei",
+    "/art/masei-levite-teaching-cities-open-gates-refuge.jpg": "48 Levite Teaching Cities, Open Greenbelts & Welcoming Sanctuary of Refuge (Num 35) · Masei",
     "/art/devarim-moses-farewell-teaching-jordan.jpg": "Eleh HaDevarim — Moses's Loving Farewell Discourse Overlooking the Jordan · Devarim",
     "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg": "Shema Yisrael — Tefillin, Slanted Mezuzah & Teaching Our Children · Vaetchanan",
     "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg": "Shivat HaMinim & Birkat HaMazon — Seven Species & Grace After Meals · Eikev",
@@ -4135,7 +4138,7 @@ PARASHA_STORY_ARTS = {
         "/art/canaan-olive-groves.jpg",                          # Tue · 3rd Aliyah: Sacred borders & fruitful heritage of Eretz Yisrael (Num 34)
         "/art/pinchas-daughters-zelophehad-justice.jpg",         # Wed · 4th Aliyah: Daughters of Zelophehad sealing tribal harmony & inheritance (Num 36)
         "/art/jordan-valley-dawn.jpg",                           # Thu · 5th Aliyah: Encamped beside the Jordan across from Jericho at the threshold of home
-        "/art/jerusalem-scroll.jpg",                             # Fri · 6th Aliyah: 48 Levite teaching cities spreading Torah wisdom across every tribe
+        "/art/masei-levite-teaching-cities-open-gates-refuge.jpg", # Fri · 6th Aliyah: 48 Levite teaching cities, greenbelts & welcoming Cities of Refuge (Num 35)
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Chazak, Chazak, VeNitchazek! — Completing Sefer Bamidbar!
     ),
     "matot-masei": (
@@ -4409,6 +4412,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("how goodly are your tents", "mah tovu", "your tents, o jacob", "cedar trees beside", "winding brooks", "balak", "balaam"), "/art/balak-mah-tovu-tents-of-jacob.jpg"),
         (("zelophehad", "tzelofchad", "speak rightly", "mahlah", "tirzah", "daughters of", "inheritance among", "covenant of peace", "brit shalom", "pinchas"), "/art/pinchas-daughters-zelophehad-justice.jpg"),
         (("break his word", "profane his word", "lo yachel", "vow unto", "reuben and the children of gad", "cities for your little ones", "folds for your sheep", "matot"), "/art/matot-sacred-word-keeping-promises.jpg"),
+        (("forty-eight cities", "pasture land", "trial before the assembly", "serve as a refuge", "six cities of refuge", "manslayer"), "/art/masei-levite-teaching-cities-open-gates-refuge.jpg"),
         (("rimmon-perez", "libnah", "rissah", "makheloth", "ezion-geber", "set out from", "encamped at", "marches by their starting places"), "/art/masei-father-child-remembering-wilderness-stations.jpg"),
         (("these are the journeys", "eleh masei", "forty-two", "cities of refuge", "ir miklat", "levite cities", "borders of the land", "masei"), "/art/masei-forty-two-journeys-cities-of-refuge.jpg"),
         # Parashat Sh'lach, Korach & Chukat — Eshkol Grapes & Tzitzit, Aaron's Blossoming Almond Staff, Song of the Well (Be'er Miriam)
