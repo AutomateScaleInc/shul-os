@@ -2714,6 +2714,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Hillel teaches in Pirkei Avot 1:12: 'Be among the disciples of Aaron — loving peace, pursuing peace, loving people, and drawing them close to Torah.' True leadership leaves behind harmony and successors ready to serve.",
         "takeaway": "Pursue peace quietly in everyday relationships — that is the legacy the whole community remembers forever.",
     },
+    "/art/chukat-zot-hatorah-tent-of-wisdom-arnon.jpg": {
+        "title": "Chukat — 'Zot HaTorah' Tent of Wisdom, Valleys of Arnon & The Leaders' Well",
+        "verse_anchor": "Numbers 21:14–20 & 19:14 · Wholehearted Torah Devotion & Gratitude for Hidden Miracles",
+        "hotspots": [
+            {"x": 25, "y": 83, "icon": "📜", "label": "'Zot HaTorah' — Wholehearted Devotion in the Tent of Study (Num 19:14)", "detail": "Talmud Berakhot 63b interprets 'This is the Torah when a person devotes himself in a tent' — wisdom endures when teachers and students lean in together with humility and love."},
+            {"x": 50, "y": 52, "icon": "🏞️", "label": "Hidden Miracles of the Valleys of Arnon (Num 21:14–15)", "detail": "Travelers pause in wonder along the golden canyon stream — Rashi teaches that Israel only discovered afterward the unseen miracles that protected them safely through the Arnon valleys."},
+            {"x": 84, "y": 76, "icon": "💧", "label": "The Leaders' Well & Living Water of Unity (Be'er · Num 21:16–18)", "detail": "Elders with wooden staffs stand beside joyful families drawing pure water at the bubbling spring — 'the well that the princes dug' symbolizes Torah flowing freely to every home when leaders serve in unity."},
+        ],
+        "visual_details": [
+            "Wise bearded elder and two attentive students seated on a woven rug inside a sunlit desert tent over an unrolled ivory scroll beside a brass oil lamp.",
+            "Peaceful travelers gazing upward in gratitude beside a turquoise stream winding between towering golden sandstone cliffs of Arnon.",
+            "Two white-bearded elders with wooden staffs watching smiling families draw sparkling water into clay pitchers from a bubbling desert spring.",
+        ],
+        "torah_meaning": "Parashat Chukat pairs the Tent of Torah with the Valleys of Arnon and the Leaders' Well to teach a timeless truth: gratitude awakens when we pause to notice the quiet miracles carrying us every single day.",
+        "takeaway": "Dedicate a quiet corner of your day to learning, and pause to thank Heaven for the unseen kindnesses along your path.",
+    },
 }
 
 

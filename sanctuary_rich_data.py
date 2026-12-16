@@ -2589,6 +2589,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/korach-aarons-blossoming-almond-staff.jpg",
     "/art/chukat-song-of-the-well-miriam-spring.jpg",
     "/art/chukat-aaron-mount-hor-eleazar-peace.jpg",
+    "/art/chukat-zot-hatorah-tent-of-wisdom-arnon.jpg",
     "/art/balak-mah-tovu-tents-of-jacob.jpg",
     "/art/pinchas-daughters-zelophehad-justice.jpg",
     "/art/matot-sacred-word-keeping-promises.jpg",
@@ -2723,6 +2724,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/korach-aarons-blossoming-almond-staff.jpg": {"korach"},
     "/art/chukat-song-of-the-well-miriam-spring.jpg": {"chukat", "chukas"},
     "/art/chukat-aaron-mount-hor-eleazar-peace.jpg": {"chukat", "chukas"},
+    "/art/chukat-zot-hatorah-tent-of-wisdom-arnon.jpg": {"chukat", "chukas"},
     "/art/balak-mah-tovu-tents-of-jacob.jpg": {"balak"},
     "/art/pinchas-daughters-zelophehad-justice.jpg": {"pinchas", "masei", "matot-masei"},
     "/art/matot-sacred-word-keeping-promises.jpg": {"matot", "matot-masei"},
@@ -3207,7 +3209,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/beshalach-water-from-rock-horeb.jpg",
         "/art/chukat-aaron-mount-hor-eleazar-peace.jpg",
         "/art/jordan-valley-dawn.jpg",
-        "/art/jerusalem-scroll.jpg",
+        "/art/chukat-zot-hatorah-tent-of-wisdom-arnon.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/promised-land.jpg",
         "/art/canaan-olive-groves.jpg",
@@ -3218,7 +3220,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/beshalach-water-from-rock-horeb.jpg",
         "/art/chukat-aaron-mount-hor-eleazar-peace.jpg",
         "/art/jordan-valley-dawn.jpg",
-        "/art/jerusalem-scroll.jpg",
+        "/art/chukat-zot-hatorah-tent-of-wisdom-arnon.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/promised-land.jpg",
         "/art/canaan-olive-groves.jpg",
@@ -3693,6 +3695,7 @@ ART_CAPTIONS = {
     "/art/korach-aarons-blossoming-almond-staff.jpg": "Mateh Aharon — Aaron's Blossoming Almond Staff of Humble Leadership · Korach",
     "/art/chukat-song-of-the-well-miriam-spring.jpg": "Ali Be'er — The Song of the Well & Miriam's Miraculous Desert Spring · Chukat",
     "/art/chukat-aaron-mount-hor-eleazar-peace.jpg": "Mount Hor — Passing the Priestly Mantle from Aaron to Eleazar & Honoring the Pursuer of Peace · Chukat",
+    "/art/chukat-zot-hatorah-tent-of-wisdom-arnon.jpg": "'Zot HaTorah' — Tent of Dedicated Wisdom, Valleys of Arnon & The Leaders' Well · Chukat",
     "/art/balak-mah-tovu-tents-of-jacob.jpg": "Mah Tovu Ohalecha Yaakov — The Goodly Tents & Sanctuaries of Israel · Balak",
     "/art/pinchas-daughters-zelophehad-justice.jpg": "Ken Benot Tzelofchad Dovrot — Five Wise Sisters Advocating for Eretz Yisrael · Pinchas",
     "/art/matot-sacred-word-keeping-promises.jpg": "Lo Yachel Devaro — Keeping One's Sacred Word & Mutual Responsibility (Arvut) · Matot",
@@ -4078,7 +4081,7 @@ PARASHA_STORY_ARTS = {
         "/art/beshalach-water-from-rock-horeb.jpg",              # Tue · 3rd Aliyah: Mei Merivah — Speaking gently & sanctifying G-d's Name (Num 20)
         "/art/chukat-aaron-mount-hor-eleazar-peace.jpg",         # Wed · 4th Aliyah: Mount Hor — Passing the priestly mantle in peace from Aaron to Elazar
         "/art/jordan-valley-dawn.jpg",                           # Thu · 5th Aliyah: Journeying peacefully around Edom toward the valleys of Arnon
-        "/art/jerusalem-scroll.jpg",                             # Fri · 6th Aliyah: 'Zot HaTorah' — Wholehearted devotion to wisdom (Num 19:14)
+        "/art/chukat-zot-hatorah-tent-of-wisdom-arnon.jpg",      # Fri · 6th Aliyah: 'Zot HaTorah' — Tent of wisdom, Valleys of Arnon & Leaders' Well (Num 21:14-20)
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Gratitude for Everyday Living Water · Shabbat Parashat Chukat
     ),
     "chukas": (
@@ -4087,7 +4090,7 @@ PARASHA_STORY_ARTS = {
         "/art/beshalach-water-from-rock-horeb.jpg",
         "/art/chukat-aaron-mount-hor-eleazar-peace.jpg",
         "/art/jordan-valley-dawn.jpg",
-        "/art/jerusalem-scroll.jpg",
+        "/art/chukat-zot-hatorah-tent-of-wisdom-arnon.jpg",
         "/art/shabbat-table-candles.jpg",
     ),
     "balak": (
@@ -4400,6 +4403,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("cluster of grapes", "eshkol", "caleb", "spies", "grasshoppers", "exceedingly good", "fringes", "tzitzit", "thread of blue", "tekhelet", "sh'lach", "shelach"), "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg"),
         (("blossomed", "almond", "ripe almonds", "staff of aaron", "rod of aaron", "budded", "korach", "twelve rods", "twelve staffs"), "/art/korach-aarons-blossoming-almond-staff.jpg"),
         (("mount hor", "strip aaron", "put them on eleazar", "whole house of israel wept for aaron", "thirty days", "beaten track", "king's highway"), "/art/chukat-aaron-mount-hor-eleazar-peace.jpg"),
+        (("tributary wadis", "valleys of arnon", "settled country of ar", "assemble the people that i may give them water", "nobles of the people delved", "zot hatorah"), "/art/chukat-zot-hatorah-tent-of-wisdom-arnon.jpg"),
         (("spring up, o well", "song of the well", "ali be'er", "be'er miriam", "well of miriam", "princes dug", "chukat", "red heifer", "parah adumah"), "/art/chukat-song-of-the-well-miriam-spring.jpg"),
         # Sefer Bamidbar — Twelve Tribal Banners, Birkat Kohanim, Aaron Kindling Menorah & Two Silver Trumpets
         (("advance the tribe of levi", "tribe of levi", "from one month old", "gershon", "kohath", "merari", "duties of the tent of meeting"), "/art/bamidbar-tribe-of-levi-guardians-mishkan.jpg"),
