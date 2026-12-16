@@ -2730,6 +2730,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Chukat pairs the Tent of Torah with the Valleys of Arnon and the Leaders' Well to teach a timeless truth: gratitude awakens when we pause to notice the quiet miracles carrying us every single day.",
         "takeaway": "Dedicate a quiet corner of your day to learning, and pause to thank Heaven for the unseen kindnesses along your path.",
     },
+    "/art/balak-narrow-vineyard-path-humble-speech.jpg": {
+        "title": "Balak — The Narrow Vineyard Path, Compassion for Creation & Humbled Speech",
+        "verse_anchor": "Numbers 22:24–23:5 · Tza'ar Ba'alei Chaim & Turning Intended Harm into Blessing",
+        "hotspots": [
+            {"x": 16, "y": 48, "icon": "🍇", "label": "The Narrow Vineyard Lane (Numbers 22:24)", "detail": "Weathered dry-stone vineyard walls line both sides of the narrow hillside path — reminding us that life's sudden obstacles often arrive to slow our haste and turn pride into humble awareness."},
+            {"x": 46, "y": 72, "icon": "🕊️", "label": "Compassion for Creation (Tza'ar Ba'alei Chaim · Num 22:32–34)", "detail": "The gentle donkey rests calmly on the sunlit stones as the traveler lowers his empty palms in contrition — the Talmud learns from this dialogue the sacred duty of kindness and gratitude toward every animal that serves us."},
+            {"x": 85, "y": 36, "icon": "🌅", "label": "Unseen Guardianship Over Israel's Tents (Num 22:38, 23:5)", "detail": "Golden dawn light breaks softly over Israel's peaceful encampment in the valley below — proving that Heaven guards Israel quietly and transforms intended curses into enduring blessings."},
+        ],
+        "visual_details": [
+            "Sunlit ancient dry-stone vineyard walls draped with lush green grapevines and ripening clusters flanking a narrow stone path.",
+            "Calm saddled gray-brown donkey resting peacefully on the paved lane while a humbled, empty-handed bearded traveler pauses in quiet realization.",
+            "Golden morning sunbeams illuminating Israel's tranquil valley encampment far beyond the terraced hills.",
+        ],
+        "torah_meaning": "Parashat Balak teaches two intertwined lessons: treat every living creature with gentleness and gratitude, and remember that our speech is sacred — only words aligned with truth and blessing endure.",
+        "takeaway": "When an unexpected obstacle blocks your path, pause in humility and speak only words that lift others up.",
+    },
 }
 
 
