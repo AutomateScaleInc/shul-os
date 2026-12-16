@@ -2698,6 +2698,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Rambam (Laws of Shemittah 13:13) concludes that anyone from any tribe whose spirit moves them to dedicate their heart to Torah and service shares the noble calling of the Tribe of Levi.",
         "takeaway": "Treasure every child from infancy, and discover the unique contribution only your hands can carry for your community.",
     },
+    "/art/chukat-aaron-mount-hor-eleazar-peace.jpg": {
+        "title": "Chukat — Mount Hor: Passing the Priestly Mantle to Eleazar & Honoring Aaron",
+        "verse_anchor": "Numbers 20:18–29 · Choosing Peace & Passing the Sacred Torch of Leadership",
+        "hotspots": [
+            {"x": 15, "y": 44, "icon": "🛤️", "label": "Choosing the Peaceful Path Around Edom (Num 20:19–21)", "detail": "Rather than provoking conflict when refused passage, Israel curves peacefully around the sandstone ridges of Edom along the desert highway — honoring restraint and brotherhood."},
+            {"x": 52, "y": 41, "icon": "💎", "label": "Passing the Priestly Mantle to Eleazar (Mount Hor · Num 20:25–28)", "detail": "On the sunlit ledge of Mount Hor, serene white-clad Aaron watches with fatherly peace as Moses drapes the sky-blue Me'il robe and twelve-stone Choshen onto Eleazar — ensuring uninterrupted service for Israel."},
+            {"x": 80, "y": 76, "icon": "🕊️", "label": "'The Whole House of Israel' Honoring Aaron (Num 20:29)", "detail": "Rashi notes that men, women, and children alike mourned Aaron thirty days — because unlike any judge, Aaron 'loved peace and pursued peace' (Pirkei Avot 1:12), reuniting countless estranged neighbors and spouses."},
+        ],
+        "visual_details": [
+            "Winding golden desert road curving peacefully past the rose-sandstone ridges of Edom.",
+            "White-robed Aaron standing serenely beside Moses investing Eleazar in the royal blue Priestly robe and 12-gemstone Choshen breastplate on Mount Hor.",
+            "Families of Israel — men, women, and children — standing together near their desert tents with hands over their hearts honoring Aaron.",
+        ],
+        "torah_meaning": "Hillel teaches in Pirkei Avot 1:12: 'Be among the disciples of Aaron — loving peace, pursuing peace, loving people, and drawing them close to Torah.' True leadership leaves behind harmony and successors ready to serve.",
+        "takeaway": "Pursue peace quietly in everyday relationships — that is the legacy the whole community remembers forever.",
+    },
 }
 
 
