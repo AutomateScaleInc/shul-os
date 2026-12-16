@@ -2970,6 +2970,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "In Genesis 9:7–17, G-d establishes an everlasting covenant with Noah, his children, and every living creature — anchoring universal human civilization in the Seven Noahide Laws of justice, compassion, and reverence for life.",
         "takeaway": "Honor the universal bond of Creation today through one quiet act of fairness, gratitude, or kindness to a living creature.",
     },
+    "/art/noach-shem-ever-seventy-nations-shinar.jpg": {
+        "title": "Noach — House of Study of Shem & Ever, Seventy Nations & Shinar",
+        "verse_anchor": "Genesis 10:22–11:11 · True Unity Through Humility, Diverse Peoples & Enduring Wisdom",
+        "hotspots": [
+            {"x": 24, "y": 74, "icon": "📜", "label": "Beit Midrash of Shem & Ever (Gen 10:22, 11:10)", "detail": "Beneath a humble hilltop stone archway, elder Shem teaches attentive students around open scrolls — preserving the quiet chain of faith, learning, and human dignity from Noah straight to Abraham."},
+            {"x": 62, "y": 65, "icon": "🌍", "label": "Seventy Families Spreading Across the Earth in Peace (Gen 10:32)", "detail": "Along the sunlit hillside crossroads, diverse families carrying baskets of grain and olive branches greet one another warmly as they travel to their distinct lands — celebrating peaceful human diversity over forced uniformity."},
+            {"x": 85, "y": 34, "icon": "🧱", "label": "The Unfinished Brick Tower of Shinar Left Behind (Gen 11:4–8)", "detail": "Far across the golden valley beyond the river, the half-built stepped mud-brick tower stands silently abandoned — teaching our Sages' timeless lesson that monuments built for ego fade, while valuing people endures forever."},
+        ],
+        "visual_details": [
+            "Bearded elder Shem teaching a quiet circle of students seated on woven mats around blank parchment rolls inside a sunlit hilltop stone archway.",
+            "Modestly dressed families with children, woven grain baskets, and pack donkeys walking and greeting along winding stone-lined paths.",
+            "An unfinished stepped clay-brick ziggurat standing quietly in the distant golden Plain of Shinar across a winding river.",
+        ],
+        "torah_meaning": "Genesis 10–11 contrasts the proud brick tower of Babel — where Midrash notes a fallen brick was mourned more than a fallen worker — with the humble lineage of Shem & Ever that treasured human dignity and brought Abraham into the world.",
+        "takeaway": "Always prize people over monuments — build warmth, humility, and genuine connection wherever you stand today.",
+    },
 }
 
 
