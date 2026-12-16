@@ -3002,6 +3002,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "The Chassidic masters read 'Lech Lecha' ('Go for yourself') as an inward journey as much as a physical one — stepping beyond comfort into who your soul was truly meant to become, bringing others closer through warmth and blessing.",
         "takeaway": "Take one courageous step beyond routine today and let your warmth turn someone else's day into a blessing.",
     },
+    "/art/lech-lecha-covenant-new-names-beer-lachai-roi.jpg": {
+        "title": "Lech-Lecha — Be'er Lachai Ro'i & The Covenant of New Names",
+        "verse_anchor": "Genesis 16:8–17:9 · G-d Who Sees the Weary & 'Father of Many Nations'",
+        "hotspots": [
+            {"x": 33, "y": 78, "icon": "💧", "label": "Be'er Lachai Ro'i — The Spring of Compassion (Gen 16:13–14)", "detail": "Beside a clear palm-shaded desert spring, Hagar refills her terracotta pitcher and looks up with renewed peace — naming the well 'Be'er Lachai Ro'i' in awe that G-d hears and sees every lonely heart."},
+            {"x": 65, "y": 58, "icon": "🍇", "label": "Avraham & Sarah — 'Father of Many Nations' (Gen 17:4–5)", "detail": "Outside their open tent beneath the oaks of Hebron, Abraham and Sarah welcome passing travelers with figs, pomegranates, and warm flatbread — living out Abraham's new covenant name as a spiritual father to all humanity."},
+            {"x": 86, "y": 30, "icon": "🌄", "label": "Everlasting Covenant Over the Land of Israel (Gen 17:7–8)", "detail": "Golden late-afternoon light washes across the terraced olive hills of Hebron — affirming G-d's Brit Olam (everlasting covenant) linking Abraham's children and the Land of Israel across all generations."},
+        ],
+        "visual_details": [
+            "Modestly dressed Hagar kneeling beside a clear stone-rimmed oasis pool shaded by date palms, drawing water into a terracotta pitcher.",
+            "Silver-bearded Abraham and smiling Sarah welcoming travelers beneath spreading oaks around a low table of pomegranates, figs, and flatbread.",
+            "Sunlit terraced olive hills of Hebron glowing beneath soft late-afternoon clouds on the distant horizon.",
+        ],
+        "torah_meaning": "In Genesis 17:1–5, G-d adds the letter Hei — the breath of Divine compassion — into Avram and Sarai's names, elevating them to Avraham and Sarah: a household whose covenant embraces both Israel and blessing for all nations.",
+        "takeaway": "See the quiet dignity in someone who feels overlooked today — compassion is where the covenant comes alive.",
+    },
 }
 
 
