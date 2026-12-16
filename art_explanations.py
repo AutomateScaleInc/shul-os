@@ -2954,6 +2954,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Bereshit closes with a single glowing promise: 'And Noah found grace (Chen) in the eyes of G-d' (Gen 6:8) — proving that one faithful, hospitable household can carry hope for an entire world.",
         "takeaway": "Plant something lasting for tomorrow and welcome someone with warmth today — quiet integrity always finds grace.",
     },
+    "/art/noach-seven-noahide-laws-stewardship-ararat.jpg": {
+        "title": "Noach — Universal Stewardship, Compassion & The Seven Noahide Laws",
+        "verse_anchor": "Genesis 9:7–17 · Sheva Mitzvot Bnei Noach & Renewing the Earth in Peace",
+        "hotspots": [
+            {"x": 34, "y": 72, "icon": "🕊️", "label": "Compassion for Every Living Creature & Olive Leaf (Gen 9:9–10)", "detail": "Noah tenderly offers fresh green shoots and cool water to a fawn and lambs beside a white dove holding a fresh olive sprig — honoring G-d's covenant with 'every living creature' and the Noahide command of kindness to animals."},
+            {"x": 70, "y": 71, "icon": "⚖️", "label": "Seven Smooth Stones — The Seven Noahide Laws (Gen 9:7)", "detail": "Around an unhewn limestone slab, Noah's sons and daughters-in-law arrange seven river stones alongside olive saplings and seed grain — symbolizing the Seven Noahide Laws of justice, honesty, family sanctity, and revering G-d given to all humanity."},
+            {"x": 77, "y": 23, "icon": "⛰️", "label": "The Ark Resting Quietly on Mount Ararat (Gen 8:4)", "detail": "High above terraced green valleys and clear mountain streams, the timber Ark rests peacefully beneath clearing morning clouds — a lasting monument that mercy and renewal always follow the storm."},
+        ],
+        "visual_details": [
+            "Elder Noah in earth-toned robes kneeling on lush grass to feed a spotted fawn and young lambs while a pure white dove with an olive sprig rests on a mossy boulder.",
+            "Shem, Ham, Japheth, and their modestly dressed wives gathered around a limestone slab with seven smooth river stones, golden grain bowls, and woven baskets of olive saplings.",
+            "The weathered wooden Ark perched high on the misty ridges of Mount Ararat above freshly blooming green mountain terraces.",
+        ],
+        "torah_meaning": "In Genesis 9:7–17, G-d establishes an everlasting covenant with Noah, his children, and every living creature — anchoring universal human civilization in the Seven Noahide Laws of justice, compassion, and reverence for life.",
+        "takeaway": "Honor the universal bond of Creation today through one quiet act of fairness, gratitude, or kindness to a living creature.",
+    },
 }
 
 
