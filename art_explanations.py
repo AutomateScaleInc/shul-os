@@ -2986,6 +2986,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Genesis 10–11 contrasts the proud brick tower of Babel — where Midrash notes a fallen brick was mourned more than a fallen worker — with the humble lineage of Shem & Ever that treasured human dignity and brought Abraham into the world.",
         "takeaway": "Always prize people over monuments — build warmth, humility, and genuine connection wherever you stand today.",
     },
+    "/art/lech-lecha-journey-from-haran-souls-canaan.jpg": {
+        "title": "Lech-Lecha — Abraham & Sarah's Journey of Faith Into Canaan",
+        "verse_anchor": "Genesis 12:1–8 · 'Go Forth... and Be a Blessing' & the Souls Drawn Close in Haran",
+        "hotspots": [
+            {"x": 27, "y": 62, "icon": "🚶", "label": "'Lech Lecha' — Abraham & Sarah Stepping Out in Faith (Gen 12:1–4)", "detail": "At age seventy-five, Abraham and Sarah leave behind everything familiar in Haran to walk toward the Land G-d will show them — answering the call 'VeHeyeh Berachah — and you shall be a blessing.'"},
+            {"x": 66, "y": 65, "icon": "🍞", "label": "The Souls They Drew Close in Haran (Gen 12:5)", "detail": "Along the sunlit valley road, welcoming families share warm flatbread and journey alongside their flocks — illustrating Rashi's teaching that Abraham and Sarah welcomed men and women alike into kindness and faith."},
+            {"x": 87, "y": 38, "icon": "⛺", "label": "Open Tent & Unhewn Stones at the Terebinth of Moreh (Gen 12:6–8)", "detail": "Beneath an ancient spreading terebinth tree on the Canaanite ridge, Abraham pitches a wide open-sided tent beside a clean stack of unhewn fieldstones — proclaiming G-d's hospitality and peace across the Land."},
+        ],
+        "visual_details": [
+            "Bearded Abraham with a wooden walking staff and modestly dressed Sarah walking side by side along a stony hilltop path into Canaan.",
+            "A peaceful winding caravan of families, elders, flocks, and laden pack donkeys sharing flatbread along the valley trail behind them.",
+            "An open-sided woven nomad tent beneath a spreading terebinth tree beside a clean unhewn stone monument on the sunlit ridge.",
+        ],
+        "torah_meaning": "The Chassidic masters read 'Lech Lecha' ('Go for yourself') as an inward journey as much as a physical one — stepping beyond comfort into who your soul was truly meant to become, bringing others closer through warmth and blessing.",
+        "takeaway": "Take one courageous step beyond routine today and let your warmth turn someone else's day into a blessing.",
+    },
 }
 
 
