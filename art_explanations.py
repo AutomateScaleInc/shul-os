@@ -2938,6 +2938,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Genesis 2:15 defines humanity's very first vocation in the Garden of Eden: 'Le'Ovdah U'LeShomrah — to tend it and to guard it.' Caring for Creation with gratitude and restraint is a foundational mitzvah.",
         "takeaway": "Step outside today with awe and gratitude — guard the beauty of G-d's world as a faithful caretaker.",
     },
+    "/art/bereshit-noah-found-grace-shabbat-blessing.jpg": {
+        "title": "Bereshit — 'Noah Found Grace (Chen)': Planting Hope & Quiet Integrity",
+        "verse_anchor": "Genesis 5:28–6:8 · VeNoach Matza Chen & Comforting the Earth With Patient Faith",
+        "hotspots": [
+            {"x": 31, "y": 74, "icon": "🌱", "label": "Noah Planting Cedars & Comforting Toil (Gen 5:29)", "detail": "Kneeling beside a simple hand-plow and shovel, Noah tenderly plants a young cedar sapling — fulfilling his father's blessing 'This one shall comfort us from our toil' and the Midrash that Noah planted cedars with patient faith."},
+            {"x": 65, "y": 62, "icon": "🍞", "label": "'Noah Found Grace (Chen)' — Quiet Integrity & Hospitality (Gen 6:8)", "detail": "Beneath a grapevine pergola, Noah's wife and three sons serve warm flatbread, figs, and cool water to passing neighbors — showing how quiet kindness and integrity shine brightest in a noisy world."},
+            {"x": 84, "y": 24, "icon": "🌅", "label": "Grace Shining Amid Gathering Clouds (Gen 6:8)", "detail": "Warm golden afternoon light breaks naturally beneath soft silver clouds over the terraced hills — bridging the closing verse of Parashat Bereshit straight into next week's covenant of renewal in Parashat Noach."},
+        ],
+        "visual_details": [
+            "Humble bearded Noah kneeling beside a wooden hand-plow and shovel pressing dark soil gently around a young cedar sapling.",
+            "Noah's wife and three young sons welcoming neighbors beneath a vine-shaded stone pergola with baskets of flatbread, figs, and clay pitchers.",
+            "Warm golden afternoon sunlight breaking beneath soft silver clouds across peaceful terraced olive hillsides.",
+        ],
+        "torah_meaning": "Parashat Bereshit closes with a single glowing promise: 'And Noah found grace (Chen) in the eyes of G-d' (Gen 6:8) — proving that one faithful, hospitable household can carry hope for an entire world.",
+        "takeaway": "Plant something lasting for tomorrow and welcome someone with warmth today — quiet integrity always finds grace.",
+    },
 }
 
 
