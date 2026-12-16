@@ -2602,6 +2602,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/devarim-carried-like-father-child-seir-provision.jpg",
     "/art/devarim-shabbat-chazon-vision-rebuilding-love.jpg",
     "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg",
+    "/art/vaetchanan-nachamu-comfort-neighbor-peace.jpg",
     "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg",
     "/art/reeh-open-hand-tzedakah-festival-joy.jpg",
     "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg",
@@ -2743,6 +2744,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/devarim-carried-like-father-child-seir-provision.jpg": {"devarim"},
     "/art/devarim-shabbat-chazon-vision-rebuilding-love.jpg": {"devarim", "vaetchanan"},
     "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg": {"vaetchanan", "eikev", "ekev"},
+    "/art/vaetchanan-nachamu-comfort-neighbor-peace.jpg": {"vaetchanan", "devarim"},
     "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg": {"eikev", "ekev", "ki-tavo"},
     "/art/reeh-open-hand-tzedakah-festival-joy.jpg": {"re'eh", "re-eh", "reeh", "ki-teitzei", "ki-tetzei", "ki-tavo"},
     "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg": {"shoftim"},
@@ -3308,7 +3310,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
         "/art/yitro-matan-torah-sinai-shofar.jpg",
         "/art/sinai-tablets.jpg",
-        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/vaetchanan-nachamu-comfort-neighbor-peace.jpg",
         "/art/vayikra-children-learning-torat-kohanim.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/shabbat-lights-peace.jpg",
@@ -3720,6 +3722,7 @@ ART_CAPTIONS = {
     "/art/devarim-carried-like-father-child-seir-provision.jpg": "'As a Father Carries His Child', Honest Trade Passing Seir & 'You Lacked Nothing' · Devarim",
     "/art/devarim-shabbat-chazon-vision-rebuilding-love.jpg": "Shabbat Chazon — Rebuilding Jerusalem Through Ahavat Yisrael, Tzedakah & Vision · Devarim",
     "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg": "Shema Yisrael — Tefillin, Slanted Mezuzah & Teaching Our Children · Vaetchanan",
+    "/art/vaetchanan-nachamu-comfort-neighbor-peace.jpg": "Shabbat Nachamu — Comforting Jerusalem & Rejoicing in a Neighbor's Blessing · Vaetchanan",
     "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg": "Shivat HaMinim & Birkat HaMazon — Seven Species & Grace After Meals · Eikev",
     "/art/reeh-open-hand-tzedakah-festival-joy.jpg": "Patoach Tiftach — Open-Handed Tzedakah & Shared Festival Joy · Re'eh",
     "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg": "Tzedek, Tzedek Tirdof — Impartial Courts of Justice at Every City Gate · Shoftim",
@@ -4170,7 +4173,7 @@ PARASHA_STORY_ARTS = {
         "/art/devarim-moses-farewell-teaching-jordan.jpg",       # Mon · 2nd Aliyah: Vaetchanan — Moses's heartfelt prayer & love for Eretz Yisrael
         "/art/yitro-matan-torah-sinai-shofar.jpg",               # Tue · 3rd Aliyah: Standing anew at Mount Sinai — Revelation & National Memory
         "/art/sinai-tablets.jpg",                                # Wed · 4th Aliyah: Aseret HaDibrot — Ten Commandments & 'Guard the Shabbat' (Shamor)
-        "/art/jerusalem-western-wall-dawn.jpg",                  # Thu · 5th Aliyah (TISHA B'AV 5787 · 9 Av): Tears & Eternal Hope at the Kotel
+        "/art/vaetchanan-nachamu-comfort-neighbor-peace.jpg",    # Thu · 5th Aliyah: Honoring every neighbor's blessing (Deut 5:17-18) & Shabbat Nachamu consolation (Isa 40:1)
         "/art/vayikra-children-learning-torat-kohanim.jpg",      # Fri · 6th Aliyah: 'VeShinantam LeVanecha' — Passing Torah across every generation
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah (SHABBAT NACHAMU): 'Comfort, Comfort My People!' · Shabbat Peace
     ),
@@ -4412,7 +4415,8 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("shabbat chazon", "zion shall be redeemed", "vision of isaiah", "rebuilding jerusalem", "ahavat yisrael"), "/art/devarim-shabbat-chazon-vision-rebuilding-love.jpg"),
         (("father carries his son", "hill country of seir", "lacked nothing", "purchase food from them", "forty years the lord", "remained at kadesh"), "/art/devarim-carried-like-father-child-seir-provision.jpg"),
         (("these are the words", "eleh hadevarim", "small and great", "devarim", "beyond the jordan"), "/art/devarim-moses-farewell-teaching-jordan.jpg"),
-        (("hear, o israel", "shema yisrael", "teach them diligently", "veshinantam", "sign upon your hand", "frontlets", "doorposts of your house", "mezuzah", "tefillin", "vaetchanan", "comfort ye", "nachamu"), "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg"),
+        (("comfort ye", "nachamu", "not covet", "not crave your neighbor", "false witness against your neighbor"), "/art/vaetchanan-nachamu-comfort-neighbor-peace.jpg"),
+        (("hear, o israel", "shema yisrael", "teach them diligently", "veshinantam", "sign upon your hand", "frontlets", "doorposts of your house", "mezuzah", "tefillin", "vaetchanan"), "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg"),
         (("land of wheat", "seven species", "shivat haminim", "eat and be satisfied", "birkat hamazon", "grace after meals", "not by bread alone", "eikev", "ekev"), "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg"),
         # Completing Sefer Bamidbar — Balak (Mah Tovu), Pinchas (Daughters of Zelophehad), Matot (Sacred Word & Arvut), Masei (42 Journeys & Cities of Refuge)
         (("palm-groves", "gardens beside a river", "cedars beside the water", "star rises from jacob", "star shall step forth", "darach kochav"), "/art/balak-gardens-riverside-cedars-star-jacob.jpg"),

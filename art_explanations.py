@@ -2826,6 +2826,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Because the Second Temple fell through baseless discord, the Sages and Chassidic masters teach that Shabbat Chazon calls us to rebuild through Ahavat Chinam — warm, unhurried, unconditional love.",
         "takeaway": "Add one unexpected act of kindness and Tzedakah before Shabbat — that is how we build Jerusalem today.",
     },
+    "/art/vaetchanan-nachamu-comfort-neighbor-peace.jpg": {
+        "title": "Vaetchanan — Shabbat Nachamu: Comforting Jerusalem & Rejoicing in a Neighbor's Blessing",
+        "verse_anchor": "Deuteronomy 5:17–6:4 & Haftarah Isaiah 40:1–9 · Nachamu Nachamu Ami & Neighborly Peace",
+        "hotspots": [
+            {"x": 23, "y": 55, "icon": "🤝", "label": "Rejoicing in a Neighbor's Blessing (Deut 5:17–18)", "detail": "Across a sunlit dry-stone garden wall draped with pomegranates, two smiling neighbors clasp hands in genuine warmth — fulfilling the positive heart of the Tenth Commandment: contentment and joy in a neighbor's good fortune."},
+            {"x": 63, "y": 60, "icon": "🕊️", "label": "'Comfort, Comfort My People' (Shabbat Nachamu · Isaiah 40:1)", "detail": "Beneath an ancient olive tree, parents and children bring steaming tea and pomegranate blossoms to a beaming grandmother — embodying the double consolation of Shabbat Nachamu that heals sorrow into warmth."},
+            {"x": 86, "y": 30, "icon": "🌅", "label": "Highway of Good Tidings to Jerusalem (Isaiah 40:3–9)", "detail": "A clear golden cobblestone road climbs peacefully toward the dawn-lit walls of Jerusalem — echoing Isaiah's joyous herald announcing peace and consolation to every home."},
+        ],
+        "visual_details": [
+            "Two smiling neighbors clasping hands warmly across a sunlit Judean garden wall framed by ripening ruby pomegranates.",
+            "Loving multi-generational family beneath an ancient olive tree bringing steaming herbal tea and pomegranate blossoms to a radiant white-haired grandmother.",
+            "Clear cobblestone highway winding up across olive hillsides toward the golden dawn-lit walls of Jerusalem.",
+        ],
+        "torah_meaning": "Parashat Vaetchanan pairs the Ten Commandments' social harmony with Shabbat Nachamu ('Comfort, comfort My people') — teaching that true consolation begins when families and neighbors lift one another up in love.",
+        "takeaway": "Bring a word of comfort to an elder and celebrate a neighbor's blessing today — that is the melody of Nachamu.",
+    },
 }
 
 
