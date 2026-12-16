@@ -3050,6 +3050,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "After resolving a dispute over water through transparent honesty rather than force, Abraham planted an Eshel — an open-door oasis inn — teaching that the truest way to proclaim G-d's Name is through generosity that nourishes every soul.",
         "takeaway": "Turn an ordinary table or workspace into a small Eshel today — offer someone warmth, honest speech, and genuine welcome.",
     },
+    "/art/chayei-sara-eliezer-faithful-mission-hospitality-haran.jpg": {
+        "title": "Chayei Sarah — Faithful Eliezer's Integrity: Mission Before Comfort",
+        "verse_anchor": "Genesis 24:26–40 · 'I Will Not Eat Until I Have Spoken My Mission' & Gratitude",
+        "hotspots": [
+            {"x": 38, "y": 76, "icon": "🫓", "label": "'I Will Not Eat Until I Have Spoken My Mission' (Gen 24:33)", "detail": "Before touching the welcoming meal of warm flatbread, figs, and olives set before him, Eliezer places his hand over his heart and recounts Abraham's errand with transparent integrity — putting fidelity to a sacred trust ahead of personal comfort."},
+            {"x": 52, "y": 44, "icon": "🏺", "label": "Rebecca's Modest Dignity & Golden Bracelets (Gen 24:22, 30)", "detail": "Standing serenely above attentive Bethuel and Laban with her terracotta pitcher and plain gold bracelets, Rebecca embodies the quiet kindness (Chesed) worthy of carrying Sarah's lamp into the next generation."},
+            {"x": 86, "y": 46, "icon": "🐪", "label": "Feeding the Camels First in the Courtyard (Gen 24:32)", "detail": "Through the sunlit courtyard archway, attendants offer fresh straw and cool trough water to Eliezer's camels before the travelers dine — reflecting the Talmudic teaching (Berakhot 40a) to nourish one's animals before oneself."},
+        ],
+        "visual_details": [
+            "Faithful bearded Eliezer seated on a woven cushion with hand on heart beside an untouched wooden table of flatbread, figs, olives, and terracotta pitcher.",
+            "Modestly dressed Rebecca in an ivory headscarf holding a clay pitcher and wearing two plain gold bracelets while Bethuel and Laban listen intently.",
+            "Through the wide sunlit stone courtyard archway, camels peacefully eating straw and drinking from a stone trough tended by attendants.",
+        ],
+        "torah_meaning": "Genesis 24:26–33 lingers over Eliezer's exact words and his refusal to eat until his mission is fulfilled — teaching our Sages (Midrash) that the faithful conversation of Abraham's servants is cherished as Torah itself because loyalty, gratitude, and honesty sanctify every ordinary errand.",
+        "takeaway": "Honor a promise you made to someone before reaching for your own comfort today — faithful follow-through is a quiet form of holiness.",
+    },
 }
 
 

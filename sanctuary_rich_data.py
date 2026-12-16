@@ -2626,6 +2626,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/vayera-abraham-plea-mercy-justice-hebron.jpg",
     "/art/vayera-beer-sheva-covenant-peace-eshel-inn.jpg",
     "/art/chayei-sara-rebecca-kindness-well-camels.jpg",
+    "/art/chayei-sara-eliezer-faithful-mission-hospitality-haran.jpg",
     "/art/toldot-isaac-wells-of-peace-rechovot.jpg",
     "/art/chanukah-window-menorah.jpg",
     "/art/shabbat-lights-peace.jpg",
@@ -2781,6 +2782,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/vayera-abraham-plea-mercy-justice-hebron.jpg": {"vayera"},
     "/art/vayera-beer-sheva-covenant-peace-eshel-inn.jpg": {"vayera"},
     "/art/chayei-sara-rebecca-kindness-well-camels.jpg": {"chayei-sara", "chayei-sarah"},
+    "/art/chayei-sara-eliezer-faithful-mission-hospitality-haran.jpg": {"chayei-sara", "chayei-sarah"},
     "/art/toldot-isaac-wells-of-peace-rechovot.jpg": {"toldot"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
     "/art/chanukah-menorah.jpg": {"vayeshev", "miketz"},
@@ -3533,7 +3535,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/chayei-sara-rebecca-kindness-well-camels.jpg",
         "/art/hebron-oaks-mamre.jpg",
         "/art/hebron-machpelah-procession.jpg",
-        "/art/abraham-stars.jpg",
+        "/art/chayei-sara-eliezer-faithful-mission-hospitality-haran.jpg",
         "/art/rachel-well-haran.jpg",
         "/art/shabbat-lights-peace.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -3544,7 +3546,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/chayei-sara-rebecca-kindness-well-camels.jpg",
         "/art/hebron-oaks-mamre.jpg",
         "/art/hebron-machpelah-procession.jpg",
-        "/art/abraham-stars.jpg",
+        "/art/chayei-sara-eliezer-faithful-mission-hospitality-haran.jpg",
         "/art/rachel-well-haran.jpg",
         "/art/shabbat-lights-peace.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -3772,6 +3774,7 @@ ART_CAPTIONS = {
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg": "Simchat Torah & V'Zot HaBerachah — Dancing in Joy & Beginning Genesis Anew · Simchat Torah",
     "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg": "Chatan Torah & Chatan Bereshit — Rolling Immediately Back to Genesis & Kol HaNe'arim · V'Zot HaBerachah",
     "/art/chayei-sara-rebecca-kindness-well-camels.jpg": "Rebecca's Unprompted Kindness (Chesed) at the Well of Aram Naharaim · Chayei Sara",
+    "/art/chayei-sara-eliezer-faithful-mission-hospitality-haran.jpg": "Faithful Eliezer's Integrity — 'I Will Not Eat Until I Have Spoken My Mission' (Gen 24) · Chayei Sara",
     "/art/toldot-isaac-wells-of-peace-rechovot.jpg": "Rechovot — Isaac Reopening Abraham's Wells & Choosing Peace Over Strife · Toldot",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
     "/art/shabbat-lights-peace.jpg": "Shalom Bayit — Two Candles (Zachor & Shamor) & Lechem Mishneh · Shabbat",
@@ -4373,7 +4376,7 @@ PARASHA_STORY_ARTS = {
         "/art/chayei-sara-rebecca-kindness-well-camels.jpg",     # Sun · 1st Aliyah: Rebecca's Unprompted Kindness (Chesed) Drawing Water for 10 Camels
         "/art/hebron-oaks-mamre.jpg",                            # Mon · 2nd Aliyah: Sarah's 127 Radiant Years & the Hills of Hebron (Gen 23:1)
         "/art/hebron-machpelah-procession.jpg",                  # Tue · 3rd Aliyah: Abraham Acquiring the Cave of Machpelah as Eternal Heritage (Gen 23)
-        "/art/abraham-stars.jpg",                                # Wed · 4th Aliyah: Abraham Blessed in All Things & Sending Faithful Eliezer (Gen 24)
+        "/art/chayei-sara-eliezer-faithful-mission-hospitality-haran.jpg", # Wed · 4th Aliyah: Eliezer's Faithful Integrity & Hospitality in Aram Naharaim (Gen 24:26-40)
         "/art/rachel-well-haran.jpg",                            # Thu · 5th Aliyah: Evening at the Well & Hospitality in Aram Naharaim
         "/art/shabbat-lights-peace.jpg",                         # Fri · 6th Aliyah: Sarah's Shabbat Candles Relit in Rebecca's Tent (Gen 24:67)
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: Continuity of Kindness Across Generations · Shabbat Chayei Sara
@@ -4382,7 +4385,7 @@ PARASHA_STORY_ARTS = {
         "/art/chayei-sara-rebecca-kindness-well-camels.jpg",
         "/art/hebron-oaks-mamre.jpg",
         "/art/hebron-machpelah-procession.jpg",
-        "/art/abraham-stars.jpg",
+        "/art/chayei-sara-eliezer-faithful-mission-hospitality-haran.jpg",
         "/art/rachel-well-haran.jpg",
         "/art/shabbat-lights-peace.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -4450,6 +4453,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("seven ewes", "beer-sheba", "beersheba", "planted a tamarisk", "eshel", "abimelech", "everlasting god", "swore an oath", "well of water"), "/art/vayera-beer-sheva-covenant-peace-eshel-inn.jpg"),
         (("garden in eden", "river issued from eden", "to till it and tend it", "to work it and keep it", "four branches", "pishon", "gihon", "tree of life"), "/art/bereshit-garden-of-eden-four-rivers-stewardship.jpg"),
         (("this is the blessing", "v'zot haberachah", "vezot haberachah", "simchat torah", "hakafot", "torah that moses commanded"), "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg"),
+        (("not eat until i have told", "will not eat until", "spoken my words", "unloaded the camels", "straw and feed", "led me on the right way", "blessed be the lord, the god of my master"), "/art/chayei-sara-eliezer-faithful-mission-hospitality-haran.jpg"),
         (("draw for your camels", "ten camels", "rebecca", "rivkah", "pitcher", "trough", "chayei sara", "chayei sarah", "eliezer"), "/art/chayei-sara-rebecca-kindness-well-camels.jpg"),
         (("dug again the wells", "rehoboth", "rechovot", "made room for us", "hundredfold", "toldot", "isaac sowed"), "/art/toldot-isaac-wells-of-peace-rechovot.jpg"),
         # Parashat Ki Tavo, Nitzavim & Vayeilech — Bikkurim Procession, Standing United & Choose Life, Hakhel & Writing Torah
