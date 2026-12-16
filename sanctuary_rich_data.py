@@ -2610,6 +2610,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/ki-tavo-bikkurim-joyful-procession-jerusalem.jpg",
     "/art/nitzavim-all-israel-standing-together-choose-life.jpg",
     "/art/nitzavim-lo-bashamayim-torah-close-heart.jpg",
+    "/art/nitzavim-ingathering-ends-of-heaven-teshuvah.jpg",
     "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg",
     "/art/haazinu-song-of-heaven-earth-rain-dew.jpg",
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg",
@@ -2753,6 +2754,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/ki-tavo-bikkurim-joyful-procession-jerusalem.jpg": {"ki-tavo", "shavuot"},
     "/art/nitzavim-all-israel-standing-together-choose-life.jpg": {"nitzavim", "nitzavim-vayeilech"},
     "/art/nitzavim-lo-bashamayim-torah-close-heart.jpg": {"nitzavim", "nitzavim-vayeilech"},
+    "/art/nitzavim-ingathering-ends-of-heaven-teshuvah.jpg": {"nitzavim", "nitzavim-vayeilech"},
     "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg": {"vayeilech", "nitzavim-vayeilech"},
     "/art/haazinu-song-of-heaven-earth-rain-dew.jpg": {"ha'azinu", "ha-azinu", "haazinu"},
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg": {"v'zot-haberachah", "v-zot-haberachah", "vezot-haberachah", "simchat-torah"},
@@ -3410,7 +3412,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/nitzavim-all-israel-standing-together-choose-life.jpg",
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
         "/art/nitzavim-lo-bashamayim-torah-close-heart.jpg",
-        "/art/abraham-stars.jpg",
+        "/art/nitzavim-ingathering-ends-of-heaven-teshuvah.jpg",
         "/art/jerusalem-western-wall-dawn.jpg",
         "/art/rosh-hashanah-shofar.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -3732,6 +3734,7 @@ ART_CAPTIONS = {
     "/art/ki-tavo-bikkurim-joyful-procession-jerusalem.jpg": "Mitzvat Bikkurim — Joyful First-Fruits Procession Ascending to Jerusalem · Ki Tavo",
     "/art/nitzavim-all-israel-standing-together-choose-life.jpg": "Atem Nitzavim Hayom Kulchem — All Israel Standing United & 'Choose Life!' · Nitzavim",
     "/art/nitzavim-lo-bashamayim-torah-close-heart.jpg": "'Lo BaShamayim Hi' — Torah Is Very Close to You, in Your Mouth & Heart (Tanya) · Nitzavim",
+    "/art/nitzavim-ingathering-ends-of-heaven-teshuvah.jpg": "VeShavta Ad Hashem — Teshuvah & Joyful Ingathering from the Ends of Heaven · Nitzavim",
     "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg": "Hakhel & the 613th Mitzvah — Assembling Every Generation & Writing a Sefer Torah · Vayeilech",
     "/art/haazinu-song-of-heaven-earth-rain-dew.jpg": "Ha'Azinu — Moses's Song of Heaven & Earth, Gentle Dew & Eagle's Wings · Ha'Azinu",
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg": "Simchat Torah & V'Zot HaBerachah — Dancing in Joy & Beginning Genesis Anew · Simchat Torah",
@@ -4256,7 +4259,7 @@ PARASHA_STORY_ARTS = {
         "/art/nitzavim-all-israel-standing-together-choose-life.jpg", # Sun · 1st Aliyah: Atem Nitzavim Hayom Kulchem — All ranks standing united & Choose Life!
         "/art/devarim-moses-farewell-teaching-jordan.jpg",       # Mon · 2nd Aliyah: Covenant uniting present & all future generations (Deut 29:14)
         "/art/nitzavim-lo-bashamayim-torah-close-heart.jpg",     # Tue · 3rd Aliyah: 'Lo BaShamayim Hi' — Torah is not in heaven; very close to you! (Deut 30:11-14)
-        "/art/abraham-stars.jpg",                                # Wed · 4th Aliyah: Eternal promise of Teshuvah & ingathering of Israel (Deut 30:3–5)
+        "/art/nitzavim-ingathering-ends-of-heaven-teshuvah.jpg", # Wed · 4th Aliyah: Eternal promise of Teshuvah & ingathering from the ends of heaven (Deut 30:1-5)
         "/art/jerusalem-western-wall-dawn.jpg",                  # Thu · 5th Aliyah: Selichot Dawn — Opening our hearts in Teshuvah during Elul
         "/art/rosh-hashanah-shofar.jpg",                         # Fri · 6th Aliyah: Elul Shofar — Awakening the soul right before Rosh Hashanah
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'Therefore Choose Life!' · Shabbat Parashat Nitzavim
@@ -4408,6 +4411,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("dug again the wells", "rehoboth", "rechovot", "made room for us", "hundredfold", "toldot", "isaac sowed"), "/art/toldot-isaac-wells-of-peace-rechovot.jpg"),
         # Parashat Ki Tavo, Nitzavim & Vayeilech — Bikkurim Procession, Standing United & Choose Life, Hakhel & Writing Torah
         (("first of all the fruit", "bikkurim", "put it in a basket", "rejoice in all the good", "ki tavo", "gerizim", "wandering aramean"), "/art/ki-tavo-bikkurim-joyful-procession-jerusalem.jpg"),
+        (("ends of heaven", "gather you from all", "restore your fortunes", "return to the lord", "uprooted them", "bring you to the land that your ancestors"), "/art/nitzavim-ingathering-ends-of-heaven-teshuvah.jpg"),
         (("not in heaven", "lo bashamayim", "across the sea", "very close to you", "in your mouth and in your heart"), "/art/nitzavim-lo-bashamayim-torah-close-heart.jpg"),
         (("stand this day all of you", "atem nitzavim", "woodchopper", "water-drawer", "choose life", "nitzavim"), "/art/nitzavim-all-israel-standing-together-choose-life.jpg"),
         (("assemble the people", "hakhel", "write for yourselves this song", "vayeilech", "hundred and twenty years", "be strong and of good courage", "chazak ve'ematz"), "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg"),

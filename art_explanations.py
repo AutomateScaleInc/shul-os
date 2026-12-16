@@ -2858,6 +2858,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Deuteronomy 30:14 ('Ki Karov Eilecha HaDavar Me'od') is both the bridge between Parashat Nitzavim and Rosh Hashanah and the opening motto of Chabad's Tanya: spiritual greatness begins right at your own table and doorstep.",
         "takeaway": "Don't wait for distant perfection — bring one warm word of Torah and one concrete act of kindness to life today.",
     },
+    "/art/nitzavim-ingathering-ends-of-heaven-teshuvah.jpg": {
+        "title": "Nitzavim — Eternal Promise of Teshuvah & The Joyful Ingathering from the Ends of Heaven",
+        "verse_anchor": "Deuteronomy 30:1–5 · VeShavta Ad Hashem & Coming Home With Joy",
+        "hotspots": [
+            {"x": 21, "y": 67, "icon": "🌿", "label": "Ingathering from the Ends of Heaven (Deut 30:4)", "detail": "Streams of joyful families holding tambourines and olive branches wind homeward from distant misty valleys — fulfilling G-d's promise that even from the farthest horizon of heaven, not a single soul will be left behind."},
+            {"x": 65, "y": 62, "icon": "🤗", "label": "Teshuvah — Returning Home to Open Arms (Deut 30:2–3)", "detail": "A beaming grandfather in his fringed Tallit opens his arms wide as grandchildren run eagerly to greet him — capturing the true meaning of Teshuvah: not guilt, but coming home to who you truly are."},
+            {"x": 65, "y": 29, "icon": "🏛️", "label": "Open Gates & Flourishing Land of Promise (Deut 30:5)", "detail": "High above terraced vineyards and olive groves, the sunlit arched gateway of Jerusalem stands wide open — fulfilling 'G-d will bring you to the land your ancestors possessed, and make you flourish.'"},
+        ],
+        "visual_details": [
+            "Joyful multi-generational families carrying tambourines and olive branches walking homeward along a winding olive-lined hillside road.",
+            "Radiant white-bearded grandfather draped in a traditional Tallit opening his arms wide as children run joyfully into his embrace.",
+            "Sunlit honey-limestone walls and wide-open arched gateway of Jerusalem shining above terraced vineyards under golden-rose dawn clouds.",
+        ],
+        "torah_meaning": "Rambam (Laws of Teshuvah 7:5) cites Deuteronomy 30:1–5 as the Torah's ironclad guarantee that Israel will return in Teshuvah and immediately be redeemed — no exile is ever final.",
+        "takeaway": "Take one sincere step toward home today — Heaven meets every returning step with open arms.",
+    },
 }
 
 
