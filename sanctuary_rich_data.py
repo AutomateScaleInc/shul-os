@@ -2599,6 +2599,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/masei-father-child-remembering-wilderness-stations.jpg",
     "/art/masei-levite-teaching-cities-open-gates-refuge.jpg",
     "/art/devarim-moses-farewell-teaching-jordan.jpg",
+    "/art/devarim-carried-like-father-child-seir-provision.jpg",
     "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg",
     "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg",
     "/art/reeh-open-hand-tzedakah-festival-joy.jpg",
@@ -2738,6 +2739,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/masei-father-child-remembering-wilderness-stations.jpg": {"masei", "matot-masei", "devarim"},
     "/art/masei-levite-teaching-cities-open-gates-refuge.jpg": {"masei", "matot-masei", "shoftim"},
     "/art/devarim-moses-farewell-teaching-jordan.jpg": {"devarim", "vaetchanan", "nitzavim", "vayeilech", "nitzavim-vayeilech", "ha'azinu", "ha-azinu", "haazinu", "v'zot-haberachah", "v-zot-haberachah", "vezot-haberachah"},
+    "/art/devarim-carried-like-father-child-seir-provision.jpg": {"devarim"},
     "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg": {"vaetchanan", "eikev", "ekev"},
     "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg": {"eikev", "ekev", "ki-tavo"},
     "/art/reeh-open-hand-tzedakah-festival-joy.jpg": {"re'eh", "re-eh", "reeh", "ki-teitzei", "ki-tetzei", "ki-tavo"},
@@ -3292,7 +3294,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
         "/art/yitro-counsel-judges-tents.jpg",
         "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg",
-        "/art/negev-desert-pillars.jpg",
+        "/art/devarim-carried-like-father-child-seir-provision.jpg",
         "/art/jordan-valley-dawn.jpg",
         "/art/jerusalem-western-wall-dawn.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -3713,6 +3715,7 @@ ART_CAPTIONS = {
     "/art/masei-father-child-remembering-wilderness-stations.jpg": "Remembering Every Station of the 42 Journeys — Rashi's Father & Child Parable · Masei",
     "/art/masei-levite-teaching-cities-open-gates-refuge.jpg": "48 Levite Teaching Cities, Open Greenbelts & Welcoming Sanctuary of Refuge (Num 35) · Masei",
     "/art/devarim-moses-farewell-teaching-jordan.jpg": "Eleh HaDevarim — Moses's Loving Farewell Discourse Overlooking the Jordan · Devarim",
+    "/art/devarim-carried-like-father-child-seir-provision.jpg": "'As a Father Carries His Child', Honest Trade Passing Seir & 'You Lacked Nothing' · Devarim",
     "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg": "Shema Yisrael — Tefillin, Slanted Mezuzah & Teaching Our Children · Vaetchanan",
     "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg": "Shivat HaMinim & Birkat HaMazon — Seven Species & Grace After Meals · Eikev",
     "/art/reeh-open-hand-tzedakah-festival-joy.jpg": "Patoach Tiftach — Open-Handed Tzedakah & Shared Festival Joy · Re'eh",
@@ -4154,7 +4157,7 @@ PARASHA_STORY_ARTS = {
         "/art/devarim-moses-farewell-teaching-jordan.jpg",        # Sun · 1st Aliyah: Eleh HaDevarim — Moses's loving farewell discourse by the Jordan
         "/art/yitro-counsel-judges-tents.jpg",                   # Mon · 2nd Aliyah: Impartial courts — 'Listen equally to small and great' (Deut 1:17)
         "/art/shelach-grapes-eshkol-caleb-joshua-tzitzit.jpg",   # Tue · 3rd Aliyah: Remembering the spies & choosing courage over fear (Deut 1:25)
-        "/art/negev-desert-pillars.jpg",                         # Wed · 4th Aliyah: Forty years carried 'as a father carries his child' (Deut 1:31–2)
+        "/art/devarim-carried-like-father-child-seir-provision.jpg", # Wed · 4th Aliyah: Carried 'as a father carries his child', honest trade passing Seir & 'you lacked nothing' (Deut 1:31, 2:1-7)
         "/art/jordan-valley-dawn.jpg",                           # Thu · 5th Aliyah: Standing at the Jordan threshold overlooking Eretz Yisrael
         "/art/jerusalem-western-wall-dawn.jpg",                  # Fri · 6th Aliyah (Erev Shabbat Chazon): Yearning for Jerusalem & rebuilding in love
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah (Shabbat Chazon): Vision of the Rebuilt Sanctuary & Peace
@@ -4403,7 +4406,8 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("judges and officers", "justice, justice", "tzedek, tzedek", "all your gates", "not take a bribe", "shoftim", "bal tashchit", "tree of the field"), "/art/shoftim-tzedek-tzedek-tirdof-city-gates.jpg"),
         (("lost", "hide yourself", "surely bring them back", "hashavat aveidah", "bird's nest", "shiluach haken", "parapet", "battlement", "ma'akeh", "ki teitzei", "ki tetzei"), "/art/ki-teitzei-hashavat-aveidah-returning-lost-sheep.jpg"),
         # Sefer Devarim Launch — Devarim (Moses's Farewell), Vaetchanan (Shema/Tefillin/Mezuzah), Eikev (Seven Species & Birkat HaMazon)
-        (("these are the words", "eleh hadevarim", "small and great", "father carries his son", "devarim", "beyond the jordan"), "/art/devarim-moses-farewell-teaching-jordan.jpg"),
+        (("father carries his son", "hill country of seir", "lacked nothing", "purchase food from them", "forty years the lord", "remained at kadesh"), "/art/devarim-carried-like-father-child-seir-provision.jpg"),
+        (("these are the words", "eleh hadevarim", "small and great", "devarim", "beyond the jordan"), "/art/devarim-moses-farewell-teaching-jordan.jpg"),
         (("hear, o israel", "shema yisrael", "teach them diligently", "veshinantam", "sign upon your hand", "frontlets", "doorposts of your house", "mezuzah", "tefillin", "vaetchanan", "comfort ye", "nachamu"), "/art/vaetchanan-shema-mezuzah-tefillin-teaching.jpg"),
         (("land of wheat", "seven species", "shivat haminim", "eat and be satisfied", "birkat hamazon", "grace after meals", "not by bread alone", "eikev", "ekev"), "/art/eikev-seven-species-birkat-hamazon-gratitude.jpg"),
         # Completing Sefer Bamidbar — Balak (Mah Tovu), Pinchas (Daughters of Zelophehad), Matot (Sacred Word & Arvut), Masei (42 Journeys & Cities of Refuge)

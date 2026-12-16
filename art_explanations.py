@@ -2794,6 +2794,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Talmud Makkot 10a explains why all six Cities of Refuge were chosen from the 48 Levite cities: the finest refuge for a wounded soul is not isolation, but wise teachers, open green beauty, and fair community.",
         "takeaway": "Build open gates of welcome, calm listening, and restorative kindness wherever you live — Chazak, Chazak, VeNitchazek!",
     },
+    "/art/devarim-carried-like-father-child-seir-provision.jpg": {
+        "title": "Devarim — 'As a Father Carries His Child', Honest Trade Passing Seir & 'You Lacked Nothing'",
+        "verse_anchor": "Deuteronomy 1:31 & 2:1–7 · Tender Guardianship, Peaceful Neighborliness & Lo Chasarta Davar",
+        "hotspots": [
+            {"x": 22, "y": 49, "icon": "🕊️", "label": "'As a Father Carries His Child' (Deuteronomy 1:31)", "detail": "Along the sunlit sandstone trail, a loving father carries his peacefully sleeping child while his wife smiles beside him — Moses reminds Israel that through every wilderness trial, Heaven carried them with a parent's tenderness."},
+            {"x": 56, "y": 56, "icon": "⚖️", "label": "Honest Trade Passing Seir (Deuteronomy 2:4–6)", "detail": "Rather than provoking Seir, Israelite travelers respectfully pay silver coins for flatbreads, dates, and cool water — modeling peaceful neighborly respect and scrupulous honesty."},
+            {"x": 86, "y": 48, "icon": "⛺", "label": "'Forty Years — You Have Lacked Nothing' (Lo Chasarta Davar · Deut 2:7)", "detail": "Across the golden valley gleams Israel's calm, thriving desert camp — reminding every generation to recognize how abundantly Heaven sustains us even in unfamiliar lands."},
+        ],
+        "visual_details": [
+            "Bearded Jewish father carrying his sleeping young child in his arms beside his smiling wife along the sunlit rose-sandstone hills of Seir.",
+            "Israelite traveler paying gleaming silver coins to a welcoming roadside oasis merchant beside baskets of flatbread, dates, and terracotta water jugs.",
+            "Peaceful, orderly desert encampment resting across the golden valley beneath warm morning clouds.",
+        ],
+        "torah_meaning": "Before entering the Land, Moses frames Israel's forty wilderness years through gratitude: G-d carried us like a beloved child, we lacked nothing, and we march forward with honesty and respect toward our neighbors.",
+        "takeaway": "Remember who carried you through hard roads, and walk through the world with fairness, gratitude, and gentle strength.",
+    },
 }
 
 
