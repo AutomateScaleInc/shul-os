@@ -2810,6 +2810,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Before entering the Land, Moses frames Israel's forty wilderness years through gratitude: G-d carried us like a beloved child, we lacked nothing, and we march forward with honesty and respect toward our neighbors.",
         "takeaway": "Remember who carried you through hard roads, and walk through the world with fairness, gratitude, and gentle strength.",
     },
+    "/art/devarim-shabbat-chazon-vision-rebuilding-love.jpg": {
+        "title": "Devarim — Shabbat Chazon: Rebuilding Jerusalem Through Love, Tzedakah & Vision",
+        "verse_anchor": "Deuteronomy 1–3 & Haftarah Isaiah 1:27 · Ahavat Yisrael & Vision of Peace",
+        "hotspots": [
+            {"x": 26, "y": 56, "icon": "🍞", "label": "Rebuilding Through Ahavat Yisrael & Tzedakah (Isaiah 1:27)", "detail": "Neighbors of every background gather under a Jerusalem pergola sharing braided Shabbat Challah, figs, and olives — fulfilling the Shabbat Chazon Haftarah: 'Zion shall be redeemed through justice, and her returnees through Tzedakah.'"},
+            {"x": 52, "y": 62, "icon": "✨", "label": "Shabbat Chazon — Showing the Vision to the Next Generation", "detail": "Rabbi Levi Yitzchak of Berditchev taught that on Shabbat Chazon every soul is shown a radiant vision of the rebuilt Sanctuary — inspiring children and elders alike with joyful longing and active kindness."},
+            {"x": 86, "y": 28, "icon": "🏛️", "label": "The Rebuilt Sanctuary & Universal Peace (Mount Moriah)", "detail": "Across the olive-lined Kidron valley, the peaceful white-limestone courtyards of Jerusalem and the Sanctuary glow at sunset — reminding us that every act of causeless love places another stone in its walls."},
+        ],
+        "visual_details": [
+            "Diverse Jerusalem neighbors smiling warmly beneath a grapevine pergola as they share baskets of braided Challah, figs, and olives.",
+            "White-bearded grandfather gently gesturing across the valley while a young boy and girl listen eagerly beside the limestone balustrade.",
+            "Serene, intact white-stone Jerusalem and Sanctuary complex glowing in golden-rose sunset light across the olive-filled Kidron valley.",
+        ],
+        "torah_meaning": "Because the Second Temple fell through baseless discord, the Sages and Chassidic masters teach that Shabbat Chazon calls us to rebuild through Ahavat Chinam — warm, unhurried, unconditional love.",
+        "takeaway": "Add one unexpected act of kindness and Tzedakah before Shabbat — that is how we build Jerusalem today.",
+    },
 }
 
 
