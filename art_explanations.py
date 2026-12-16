@@ -2922,6 +2922,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Why do we read Genesis 1:1 on the very same morning we finish Deuteronomy 34:12? To declare that Torah is an eternal circle of joy — we never graduate from learning, we only begin again with deeper love.",
         "takeaway": "Celebrate every milestone by opening the next chapter immediately with curiosity, gratitude, and joy — Chazak, Chazak, VeNitchazek!",
     },
+    "/art/bereshit-garden-of-eden-four-rivers-stewardship.jpg": {
+        "title": "Bereshit — The Garden of Eden: Living River, Fruitful Trees & Stewardship of Creation",
+        "verse_anchor": "Genesis 2:8–19 · Nahar Yotzei MeEden & 'To Tend It and Guard It' (Le'Ovdah U'LeShomrah)",
+        "hotspots": [
+            {"x": 15, "y": 29, "icon": "🌳", "label": "Fruitful Trees of Gan Eden (Genesis 2:9)", "detail": "Ruby pomegranates, golden figs, ivory almond blossoms, and olive boughs hang heavy in morning light — fulfilling 'every tree pleasant to the sight and good for food,' a world crafted with beauty and generosity."},
+            {"x": 40, "y": 67, "icon": "💧", "label": "The Living River Issuing from Eden (Gen 2:10)", "detail": "A crystalline turquoise spring cascades over mossy limestone into a winding golden-valley river — 'A river issued from Eden to water the garden,' nourishing all life with flowing blessing."},
+            {"x": 77, "y": 75, "icon": "🦌", "label": "'To Tend It and Guard It' — Harmony of Creation (Gen 2:15, 19)", "detail": "Spotted gazelles drink calmly at the riverbank beneath two peaceful white doves — Midrash Kohelet Rabbah reminds us that G-d showed humanity the beauty of Creation saying: 'Take care not to spoil My world.'"},
+        ],
+        "visual_details": [
+            "Lush ancient trees laden with ruby pomegranates, ripe figs, ivory almond blossoms, and olive boughs bathed in morning sunlight.",
+            "Crystalline turquoise spring cascading over mossy limestone ledges into a sparkling winding river flowing toward golden dawn hills.",
+            "Two spotted gazelles drinking peacefully at the water's edge beneath two white doves perched on a flowering myrtle branch.",
+        ],
+        "torah_meaning": "Genesis 2:15 defines humanity's very first vocation in the Garden of Eden: 'Le'Ovdah U'LeShomrah — to tend it and to guard it.' Caring for Creation with gratitude and restraint is a foundational mitzvah.",
+        "takeaway": "Step outside today with awe and gratitude — guard the beauty of G-d's world as a faithful caretaker.",
+    },
 }
 
 

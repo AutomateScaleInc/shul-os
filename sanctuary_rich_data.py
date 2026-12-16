@@ -2617,6 +2617,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg",
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg",
     "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg",
+    "/art/bereshit-garden-of-eden-four-rivers-stewardship.jpg",
     "/art/chayei-sara-rebecca-kindness-well-camels.jpg",
     "/art/toldot-isaac-wells-of-peace-rechovot.jpg",
     "/art/chanukah-window-menorah.jpg",
@@ -2764,6 +2765,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg": {"ha'azinu", "ha-azinu", "haazinu", "vayeilech"},
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg": {"v'zot-haberachah", "v-zot-haberachah", "vezot-haberachah", "simchat-torah"},
     "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg": {"v'zot-haberachah", "v-zot-haberachah", "vezot-haberachah", "simchat-torah"},
+    "/art/bereshit-garden-of-eden-four-rivers-stewardship.jpg": {"bereshit", "bereishit"},
     "/art/chayei-sara-rebecca-kindness-well-camels.jpg": {"chayei-sara", "chayei-sarah"},
     "/art/toldot-isaac-wells-of-peace-rechovot.jpg": {"toldot"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
@@ -3588,6 +3590,7 @@ def get_parasha_safe_gallery(parasha_key: str = "") -> list:
 
 ART_CAPTIONS = {
     "/art/creation-shabbat.jpg": "Creation & the Crown of Sacred Rest · Bereshit",
+    "/art/bereshit-garden-of-eden-four-rivers-stewardship.jpg": "The Garden of Eden — Living River, Fruitful Trees & Stewardship of Creation (Gen 2) · Bereshit",
     "/art/noah-rainbow.jpg": "The Covenant of the Rainbow · Parashat Noach",
     "/art/abraham-stars.jpg": "Abraham Beneath the Countless Stars · Lech Lecha",
     "/art/akedah-moriah.jpg": "Mount Moriah at Dawn — The Ram in the Thicket · Vayera",
@@ -3773,7 +3776,7 @@ ART_CAPTIONS = {
 
 # Guaranteed 7 DISTINCT day-by-day story paintings for key Parashiyot (Sun=0 .. Sat=6)
 PARASHA_STORY_ARTS = {
-    "bereshit": ("/art/creation-shabbat.jpg", "/art/abraham-stars.jpg", "/art/promised-land.jpg", "/art/canaan-olive-groves.jpg", "/art/jordan-valley-dawn.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
+    "bereshit": ("/art/creation-shabbat.jpg", "/art/bereshit-garden-of-eden-four-rivers-stewardship.jpg", "/art/promised-land.jpg", "/art/canaan-olive-groves.jpg", "/art/jordan-valley-dawn.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
     "noach": ("/art/noah-rainbow.jpg", "/art/galilee-kinneret-stars.jpg", "/art/creation-shabbat.jpg", "/art/abraham-stars.jpg", "/art/promised-land.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
     "lech-lecha": ("/art/abraham-stars.jpg", "/art/promised-land.jpg", "/art/bethel-altar-stones.jpg", "/art/hebron-oaks-mamre.jpg", "/art/canaan-olive-groves.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
     "vayera": ("/art/akedah-moriah.jpg", "/art/abraham-stars.jpg", "/art/hebron-oaks-mamre.jpg", "/art/bethel-altar-stones.jpg", "/art/promised-land.jpg", "/art/jerusalem-scroll.jpg", "/art/shabbat-table-candles.jpg"),
@@ -4417,6 +4420,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("vindicate his people", "compassion on his servants", "shabbat shuvah", "ten days of teshuvah", "aseret yemei teshuvah", "reconcile"), "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg"),
         (("give ear, o heavens", "drop as the rain", "distill as the dew", "eagle that stirs", "ha'azinu", "haazinu", "remember the days of old"), "/art/haazinu-song-of-heaven-earth-rain-dew.jpg"),
         (("chatan torah", "chatan bereshit", "kol hanearim", "mighty hand", "great awesome power", "eyes of all israel"), "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg"),
+        (("garden in eden", "river issued from eden", "to till it and tend it", "to work it and keep it", "four branches", "pishon", "gihon", "tree of life"), "/art/bereshit-garden-of-eden-four-rivers-stewardship.jpg"),
         (("this is the blessing", "v'zot haberachah", "vezot haberachah", "simchat torah", "hakafot", "torah that moses commanded"), "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg"),
         (("draw for your camels", "ten camels", "rebecca", "rivkah", "pitcher", "trough", "chayei sara", "chayei sarah", "eliezer"), "/art/chayei-sara-rebecca-kindness-well-camels.jpg"),
         (("dug again the wells", "rehoboth", "rechovot", "made room for us", "hundredfold", "toldot", "isaac sowed"), "/art/toldot-isaac-wells-of-peace-rechovot.jpg"),
