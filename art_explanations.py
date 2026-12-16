@@ -2906,6 +2906,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Ha'azinu is read during the Ten Days of Teshuvah (Shabbat Shuvah): before standing before Heaven on Yom Kippur, Torah asks us to heal our earthly friendships with humility, honesty, and warmth.",
         "takeaway": "Reach out to forgive or ask forgiveness today — a reconciled heart opens every gate of Heaven.",
     },
+    "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg": {
+        "title": "V'Zot HaBerachah — Simchat Torah: Rolling Immediately from Deuteronomy Back to Bereshit",
+        "verse_anchor": "Deuteronomy 34:12 → Genesis 1:1 · Chatan Torah, Chatan Bereshit & Kol HaNe'arim",
+        "hotspots": [
+            {"x": 25, "y": 48, "icon": "📜", "label": "Chatan Torah Completing Deuteronomy (Deut 34:12)", "detail": "An honored white-bearded elder wrapped in his striped woolen Tallit smiles with deep gratitude as he finishes the final words of Sefer Devarim: 'In the eyes of all Israel — Chazak, Chazak, VeNitchazek!'"},
+            {"x": 40, "y": 70, "icon": "🔄", "label": "Rolling Immediately Back to Bereshit (Chatan Bereshit · Eternal Circle)", "detail": "Elder and younger scholar hold the carved Etz Chaim rollers together over the sapphire velvet Bimah, rolling the scroll seamlessly back to Genesis 1:1 — teaching that Torah never ends; every completion is a joyful new beginning."},
+            {"x": 79, "y": 64, "icon": "🍎", "label": "Kol HaNe'arim — Blessing All the Children Beneath One Tallit", "detail": "Beaming boys and girls gather beneath a raised silk Tallit canopy holding festive flags, ribbons, and red apples — celebrating every child inheriting the living joy of Torah."},
+        ],
+        "visual_details": [
+            "Honored white-bearded Chatan Torah in a cream-and-blue wool Tallit smiling warmly at the velvet-draped synagogue Bimah.",
+            "Chatan Torah and joyful younger Chatan Bereshit turning the carved wooden Etz Chaim rollers of the open ivory Torah scroll together.",
+            "Smiling children holding plain festive flags, ribbons, and red apples beneath a grand raised Tallit canopy in front of the Ark.",
+        ],
+        "torah_meaning": "Why do we read Genesis 1:1 on the very same morning we finish Deuteronomy 34:12? To declare that Torah is an eternal circle of joy — we never graduate from learning, we only begin again with deeper love.",
+        "takeaway": "Celebrate every milestone by opening the next chapter immediately with curiosity, gratitude, and joy — Chazak, Chazak, VeNitchazek!",
+    },
 }
 
 

@@ -2616,6 +2616,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/haazinu-song-of-heaven-earth-rain-dew.jpg",
     "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg",
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg",
+    "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg",
     "/art/chayei-sara-rebecca-kindness-well-camels.jpg",
     "/art/toldot-isaac-wells-of-peace-rechovot.jpg",
     "/art/chanukah-window-menorah.jpg",
@@ -2762,6 +2763,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/haazinu-song-of-heaven-earth-rain-dew.jpg": {"ha'azinu", "ha-azinu", "haazinu"},
     "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg": {"ha'azinu", "ha-azinu", "haazinu", "vayeilech"},
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg": {"v'zot-haberachah", "v-zot-haberachah", "vezot-haberachah", "simchat-torah"},
+    "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg": {"v'zot-haberachah", "v-zot-haberachah", "vezot-haberachah", "simchat-torah"},
     "/art/chayei-sara-rebecca-kindness-well-camels.jpg": {"chayei-sara", "chayei-sarah"},
     "/art/toldot-isaac-wells-of-peace-rechovot.jpg": {"toldot"},
     "/art/joseph-egypt.jpg": {"vayeshev", "miketz", "vayigash", "vayechi"},
@@ -3483,7 +3485,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/yom-kippur-white-ark.jpg",
         "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
-        "/art/jerusalem-scroll.jpg",
+        "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg",
         "/art/shabbat-lights-peace.jpg",
         "/art/sukkot-arba-minim.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -3494,7 +3496,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/yom-kippur-white-ark.jpg",
         "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
-        "/art/jerusalem-scroll.jpg",
+        "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg",
         "/art/shabbat-lights-peace.jpg",
         "/art/sukkot-arba-minim.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -3505,7 +3507,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/yom-kippur-white-ark.jpg",
         "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
-        "/art/jerusalem-scroll.jpg",
+        "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg",
         "/art/shabbat-lights-peace.jpg",
         "/art/sukkot-arba-minim.jpg",
         "/art/shabbat-table-candles.jpg",
@@ -3744,6 +3746,7 @@ ART_CAPTIONS = {
     "/art/haazinu-song-of-heaven-earth-rain-dew.jpg": "Ha'Azinu — Moses's Song of Heaven & Earth, Gentle Dew & Eagle's Wings · Ha'Azinu",
     "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg": "Aseret Yemei Teshuvah — Reconciliation, Mercy & Returning With Whole Heart · Ha'Azinu",
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg": "Simchat Torah & V'Zot HaBerachah — Dancing in Joy & Beginning Genesis Anew · Simchat Torah",
+    "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg": "Chatan Torah & Chatan Bereshit — Rolling Immediately Back to Genesis & Kol HaNe'arim · V'Zot HaBerachah",
     "/art/chayei-sara-rebecca-kindness-well-camels.jpg": "Rebecca's Unprompted Kindness (Chesed) at the Well of Aram Naharaim · Chayei Sara",
     "/art/toldot-isaac-wells-of-peace-rechovot.jpg": "Rechovot — Isaac Reopening Abraham's Wells & Choosing Peace Over Strife · Toldot",
     "/art/chanukah-window-menorah.jpg": "Pirsumei Nisa — The Chanukah Menorah Illuminating the Winter Night · Chanukah",
@@ -4320,7 +4323,7 @@ PARASHA_STORY_ARTS = {
         "/art/yom-kippur-white-ark.jpg",                         # Mon · 2nd Aliyah (YOM KIPPUR 5788 · 10 Tishrei): White Parochet & Pure Renewal
         "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",    # Tue · 3rd Aliyah: Walking Forward Forgiven & Renewed Into Joy
         "/art/devarim-moses-farewell-teaching-jordan.jpg",       # Wed · 4th Aliyah: Moses Blessing Every Single Tribe Before Mount Nebo (Deut 33)
-        "/art/jerusalem-scroll.jpg",                             # Thu · 5th Aliyah: Finishing Deuteronomy & Immediately Rolling Back to Bereshit!
+        "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg",  # Thu · 5th Aliyah: Finishing Deuteronomy & Immediately Rolling Back to Bereshit!
         "/art/shabbat-lights-peace.jpg",                         # Fri · 6th Aliyah (EREV SUKKOT 5788 · 14 Tishrei): Welcoming the Festival of Joy
         "/art/sukkot-arba-minim.jpg",                            # Sat · 7th Aliyah (1ST DAY SUKKOT 5788 · 15 Tishrei): Golden Etrog, Lulav & Sukkah!
     ),
@@ -4329,7 +4332,7 @@ PARASHA_STORY_ARTS = {
         "/art/yom-kippur-white-ark.jpg",
         "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
-        "/art/jerusalem-scroll.jpg",
+        "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg",
         "/art/shabbat-lights-peace.jpg",
         "/art/sukkot-arba-minim.jpg",
     ),
@@ -4338,7 +4341,7 @@ PARASHA_STORY_ARTS = {
         "/art/yom-kippur-white-ark.jpg",
         "/art/achrei-mot-yom-kippur-white-linen-ketoret.jpg",
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
-        "/art/jerusalem-scroll.jpg",
+        "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg",
         "/art/shabbat-lights-peace.jpg",
         "/art/sukkot-arba-minim.jpg",
     ),
@@ -4413,7 +4416,8 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         # Completing 54/54 Parashiyot — Ha'Azinu, V'Zot HaBerachah (Simchat Torah), Chayei Sara (Rebecca at the Well), Toldot (Isaac's Wells of Peace)
         (("vindicate his people", "compassion on his servants", "shabbat shuvah", "ten days of teshuvah", "aseret yemei teshuvah", "reconcile"), "/art/haazinu-aseret-yemei-teshuvah-reconciliation-mercy.jpg"),
         (("give ear, o heavens", "drop as the rain", "distill as the dew", "eagle that stirs", "ha'azinu", "haazinu", "remember the days of old"), "/art/haazinu-song-of-heaven-earth-rain-dew.jpg"),
-        (("this is the blessing", "v'zot haberachah", "vezot haberachah", "simchat torah", "hakafot", "torah that moses commanded", "eyes of all israel"), "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg"),
+        (("chatan torah", "chatan bereshit", "kol hanearim", "mighty hand", "great awesome power", "eyes of all israel"), "/art/vezot-rolling-torah-deuteronomy-to-bereshit.jpg"),
+        (("this is the blessing", "v'zot haberachah", "vezot haberachah", "simchat torah", "hakafot", "torah that moses commanded"), "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg"),
         (("draw for your camels", "ten camels", "rebecca", "rivkah", "pitcher", "trough", "chayei sara", "chayei sarah", "eliezer"), "/art/chayei-sara-rebecca-kindness-well-camels.jpg"),
         (("dug again the wells", "rehoboth", "rechovot", "made room for us", "hundredfold", "toldot", "isaac sowed"), "/art/toldot-isaac-wells-of-peace-rechovot.jpg"),
         # Parashat Ki Tavo, Nitzavim & Vayeilech — Bikkurim Procession, Standing United & Choose Life, Hakhel & Writing Torah
