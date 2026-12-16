@@ -2842,6 +2842,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Parashat Vaetchanan pairs the Ten Commandments' social harmony with Shabbat Nachamu ('Comfort, comfort My people') — teaching that true consolation begins when families and neighbors lift one another up in love.",
         "takeaway": "Bring a word of comfort to an elder and celebrate a neighbor's blessing today — that is the melody of Nachamu.",
     },
+    "/art/nitzavim-lo-bashamayim-torah-close-heart.jpg": {
+        "title": "Nitzavim — 'Lo BaShamayim Hi': Torah Is Very Close to You, in Your Mouth & Heart",
+        "verse_anchor": "Deuteronomy 30:11–14 · Opening Verse of Tanya & Bringing Wisdom Into Loving Action",
+        "hotspots": [
+            {"x": 16, "y": 36, "icon": "☁️", "label": "'Not in Heaven, Nor Across the Sea' (Lo BaShamayim Hi · Deut 30:12–13)", "detail": "High clouds and the distant blue sea shine beyond the arched window — Moses assures Israel that holiness is never reserved for distant clouds or unreachable oceans."},
+            {"x": 44, "y": 80, "icon": "📜", "label": "'Very Close to You — In Your Mouth & Heart' (Tanya · Deut 30:14)", "detail": "Right at the family wooden table, father, mother, and child smile over a Torah scroll with hand over heart — the Alter Rebbe opens the Tanya with this verse to teach that every single soul has the natural ability to love G-d and live Torah."},
+            {"x": 80, "y": 56, "icon": "🧺", "label": "'LaAsoto' — Turning Wisdom Into Everyday Loving Deeds (Deut 30:14)", "detail": "At the sunlit doorway, an older daughter hands fresh figs and warm flatbread to an elderly neighbor — fulfilling the crowning word of the verse: 'in your mouth and in your heart, to DO it.'"},
+        ],
+        "visual_details": [
+            "Arched limestone window opening onto sunlit clouds soaring above a tranquil distant Mediterranean horizon.",
+            "Smiling bearded father with hand over heart, modest mother, and eager young child gathered over an unrolled ivory scroll beside a clay cup and brass lamp.",
+            "Joyful daughter handing a woven basket of fresh figs and warm flatbread to a smiling elderly neighbor at the sunlit doorway.",
+        ],
+        "torah_meaning": "Deuteronomy 30:14 ('Ki Karov Eilecha HaDavar Me'od') is both the bridge between Parashat Nitzavim and Rosh Hashanah and the opening motto of Chabad's Tanya: spiritual greatness begins right at your own table and doorstep.",
+        "takeaway": "Don't wait for distant perfection — bring one warm word of Torah and one concrete act of kindness to life today.",
+    },
 }
 
 
