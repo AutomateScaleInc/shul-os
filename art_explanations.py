@@ -2874,6 +2874,22 @@ ART_EXPLANATIONS: Dict[str, Dict[str, Any]] = {
         "torah_meaning": "Rambam (Laws of Teshuvah 7:5) cites Deuteronomy 30:1–5 as the Torah's ironclad guarantee that Israel will return in Teshuvah and immediately be redeemed — no exile is ever final.",
         "takeaway": "Take one sincere step toward home today — Heaven meets every returning step with open arms.",
     },
+    "/art/nitzavim-selichot-elul-dawn-open-heart.jpg": {
+        "title": "Nitzavim & Vayeilech — Elul Selichot Dawn, Opening the Heart & 'The King Is in the Field'",
+        "verse_anchor": "Deuteronomy 30:6–10 & Elul Selichot · HaMelech BaSadeh & Generational Warmth",
+        "hotspots": [
+            {"x": 24, "y": 52, "icon": "🕯️", "label": "Dawn Selichot in the Month of Elul (Deut 30:5–10)", "detail": "Beneath glowing amber synagogue lanterns before sunrise, dignified early risers wrapped in woolen Tallitot gather quietly for Selichot — awakening mercy, peace, and renewal ahead of Rosh Hashanah."},
+            {"x": 58, "y": 59, "icon": "🤍", "label": "Opening the Hearts of Parents & Children (Deut 30:6)", "detail": "Beside a wooden shtender and Tzedakah box, a white-bearded grandfather gently drapes a Tallit over his smiling grandson's shoulders — bringing alive 'G-d will open your heart and your children's hearts to love Him.'"},
+            {"x": 86, "y": 36, "icon": "🌅", "label": "'The King Is in the Field' (HaMelech BaSadeh · Alter Rebbe)", "detail": "Rose-gold dawn warms the open olive and wheat fields outside the stone wall — evoking the Alter Rebbe's beloved Chabad parable of Elul: the King steps out into the open field to greet every soul warmly, right where they stand."},
+        ],
+        "visual_details": [
+            "Lantern-lit limestone synagogue colonnade at pre-dawn with dignified Jewish men in striped Tallitot and modest women arriving for Selichot.",
+            "Tender white-bearded grandfather draping a cream-and-blue Tallit over his smiling grandson's shoulders beside a carved wooden lectern and slotted Tzedakah box.",
+            "Radiant rose-gold Elul sunrise spreading warmly across terraced olive and wheat fields beyond the courtyard wall.",
+        ],
+        "torah_meaning": "The Alter Rebbe's famous Elul parable teaches that during the weeks of Nitzavim and Vayeilech, Heaven meets us out in the everyday field with an open smile — making prayer, Tzedakah, and Teshuvah deeply joyful and close.",
+        "takeaway": "Step into the day with a small coin of Tzedakah and an open heart — the King is already out in the field waiting to greet you.",
+    },
 }
 
 

@@ -2611,6 +2611,7 @@ ALL_ILLUMINATED_ARTS = [
     "/art/nitzavim-all-israel-standing-together-choose-life.jpg",
     "/art/nitzavim-lo-bashamayim-torah-close-heart.jpg",
     "/art/nitzavim-ingathering-ends-of-heaven-teshuvah.jpg",
+    "/art/nitzavim-selichot-elul-dawn-open-heart.jpg",
     "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg",
     "/art/haazinu-song-of-heaven-earth-rain-dew.jpg",
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg",
@@ -2755,6 +2756,7 @@ STORY_LOCKED_PARASHA_ARTS = {
     "/art/nitzavim-all-israel-standing-together-choose-life.jpg": {"nitzavim", "nitzavim-vayeilech"},
     "/art/nitzavim-lo-bashamayim-torah-close-heart.jpg": {"nitzavim", "nitzavim-vayeilech"},
     "/art/nitzavim-ingathering-ends-of-heaven-teshuvah.jpg": {"nitzavim", "nitzavim-vayeilech"},
+    "/art/nitzavim-selichot-elul-dawn-open-heart.jpg": {"nitzavim", "vayeilech", "nitzavim-vayeilech"},
     "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg": {"vayeilech", "nitzavim-vayeilech"},
     "/art/haazinu-song-of-heaven-earth-rain-dew.jpg": {"ha'azinu", "ha-azinu", "haazinu"},
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg": {"v'zot-haberachah", "v-zot-haberachah", "vezot-haberachah", "simchat-torah"},
@@ -3413,7 +3415,7 @@ PARASHA_CURATED_EXTRAS = {
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
         "/art/nitzavim-lo-bashamayim-torah-close-heart.jpg",
         "/art/nitzavim-ingathering-ends-of-heaven-teshuvah.jpg",
-        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/nitzavim-selichot-elul-dawn-open-heart.jpg",
         "/art/rosh-hashanah-shofar.jpg",
         "/art/shabbat-table-candles.jpg",
         "/art/shabbat-lights-peace.jpg",
@@ -3735,6 +3737,7 @@ ART_CAPTIONS = {
     "/art/nitzavim-all-israel-standing-together-choose-life.jpg": "Atem Nitzavim Hayom Kulchem — All Israel Standing United & 'Choose Life!' · Nitzavim",
     "/art/nitzavim-lo-bashamayim-torah-close-heart.jpg": "'Lo BaShamayim Hi' — Torah Is Very Close to You, in Your Mouth & Heart (Tanya) · Nitzavim",
     "/art/nitzavim-ingathering-ends-of-heaven-teshuvah.jpg": "VeShavta Ad Hashem — Teshuvah & Joyful Ingathering from the Ends of Heaven · Nitzavim",
+    "/art/nitzavim-selichot-elul-dawn-open-heart.jpg": "Elul Selichot Dawn — Opening the Heart & 'The King Is in the Field' · Nitzavim / Vayeilech",
     "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg": "Hakhel & the 613th Mitzvah — Assembling Every Generation & Writing a Sefer Torah · Vayeilech",
     "/art/haazinu-song-of-heaven-earth-rain-dew.jpg": "Ha'Azinu — Moses's Song of Heaven & Earth, Gentle Dew & Eagle's Wings · Ha'Azinu",
     "/art/vezot-haberachah-simchat-torah-blessing-dance.jpg": "Simchat Torah & V'Zot HaBerachah — Dancing in Joy & Beginning Genesis Anew · Simchat Torah",
@@ -4260,7 +4263,7 @@ PARASHA_STORY_ARTS = {
         "/art/devarim-moses-farewell-teaching-jordan.jpg",       # Mon · 2nd Aliyah: Covenant uniting present & all future generations (Deut 29:14)
         "/art/nitzavim-lo-bashamayim-torah-close-heart.jpg",     # Tue · 3rd Aliyah: 'Lo BaShamayim Hi' — Torah is not in heaven; very close to you! (Deut 30:11-14)
         "/art/nitzavim-ingathering-ends-of-heaven-teshuvah.jpg", # Wed · 4th Aliyah: Eternal promise of Teshuvah & ingathering from the ends of heaven (Deut 30:1-5)
-        "/art/jerusalem-western-wall-dawn.jpg",                  # Thu · 5th Aliyah: Selichot Dawn — Opening our hearts in Teshuvah during Elul
+        "/art/nitzavim-selichot-elul-dawn-open-heart.jpg",       # Thu · 5th Aliyah: Selichot Dawn — Opening our hearts in Teshuvah during Elul (Deut 30:6-10)
         "/art/rosh-hashanah-shofar.jpg",                         # Fri · 6th Aliyah: Elul Shofar — Awakening the soul right before Rosh Hashanah
         "/art/shabbat-table-candles.jpg",                        # Sat · 7th Aliyah: 'Therefore Choose Life!' · Shabbat Parashat Nitzavim
     ),
@@ -4269,7 +4272,7 @@ PARASHA_STORY_ARTS = {
         "/art/devarim-moses-farewell-teaching-jordan.jpg",       # Mon · 2nd Aliyah: 'Vayeilech Moshe' — Walking forward in growth at 120 (Deut 31:1)
         "/art/yitro-counsel-judges-tents.jpg",                   # Tue · 3rd Aliyah: 'Chazak VeEmatz' — Moses empowering Joshua with courage (Deut 31:7)
         "/art/torah-scribe-sofer.jpg",                           # Wed · 4th Aliyah: Every Jew's share in authoring a living Torah scroll (Deut 31:19)
-        "/art/jerusalem-western-wall-dawn.jpg",                  # Thu · 5th Aliyah: Selichot & Final Days of Elul — Seeking peace & forgiveness
+        "/art/nitzavim-selichot-elul-dawn-open-heart.jpg",       # Thu · 5th Aliyah: Selichot & Final Days of Elul — 'The King Is in the Field' & forgiveness
         "/art/shabbat-lights-peace.jpg",                         # Fri · 6th Aliyah (EREV ROSH HASHANAH 5788 · 29 Elul): Welcoming the New Year in peace
         "/art/rosh-hashanah-shofar.jpg",                         # Sat · 7th Aliyah (1ST DAY ROSH HASHANAH 5788 · 1 Tishrei): Shanah Tovah U'Metukah!
     ),
@@ -4278,7 +4281,7 @@ PARASHA_STORY_ARTS = {
         "/art/vayeilech-hakhel-writing-torah-scroll-generation.jpg",
         "/art/devarim-moses-farewell-teaching-jordan.jpg",
         "/art/torah-scribe-sofer.jpg",
-        "/art/jerusalem-western-wall-dawn.jpg",
+        "/art/nitzavim-selichot-elul-dawn-open-heart.jpg",
         "/art/rosh-hashanah-shofar.jpg",
         "/art/shabbat-table-candles.jpg",
     ),
@@ -4411,6 +4414,7 @@ def select_slide_illustration(slide: dict, parasha_key: str = "", fallback_art: 
         (("dug again the wells", "rehoboth", "rechovot", "made room for us", "hundredfold", "toldot", "isaac sowed"), "/art/toldot-isaac-wells-of-peace-rechovot.jpg"),
         # Parashat Ki Tavo, Nitzavim & Vayeilech — Bikkurim Procession, Standing United & Choose Life, Hakhel & Writing Torah
         (("first of all the fruit", "bikkurim", "put it in a basket", "rejoice in all the good", "ki tavo", "gerizim", "wandering aramean"), "/art/ki-tavo-bikkurim-joyful-procession-jerusalem.jpg"),
+        (("open your heart", "circumcise your heart", "love the lord your god with all your heart", "selichot", "king is in the field", "rejoice over you for good"), "/art/nitzavim-selichot-elul-dawn-open-heart.jpg"),
         (("ends of heaven", "gather you from all", "restore your fortunes", "return to the lord", "uprooted them", "bring you to the land that your ancestors"), "/art/nitzavim-ingathering-ends-of-heaven-teshuvah.jpg"),
         (("not in heaven", "lo bashamayim", "across the sea", "very close to you", "in your mouth and in your heart"), "/art/nitzavim-lo-bashamayim-torah-close-heart.jpg"),
         (("stand this day all of you", "atem nitzavim", "woodchopper", "water-drawer", "choose life", "nitzavim"), "/art/nitzavim-all-israel-standing-together-choose-life.jpg"),
